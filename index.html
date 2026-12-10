@@ -9,7 +9,7 @@
 <meta property="og:type" content="article">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=08070233">
 <link rel="alternate" hreflang="zh-Hans" href="zh/">
 </head>
 <body>
@@ -75,6 +75,10 @@
     <li><strong>Office and deference:</strong> leadership can become a post (an office). Deference is how much better a rival must be before the band replaces the current holder. Mild deference (0.02) means a slightly better rival wins; strong deference keeps holders in place.</li>
     <li><strong>Secret rite:</strong> the holder teaches the calendar only to a few chosen learners (initiates), instead of to anyone.</li>
     <li><strong>Lore:</strong> a band's shared memory that the tide <em>can</em> be predicted, without knowing how. It fades if nobody forecasts for a long time.</li>
+    <li><strong>Band-year:</strong> one band over one year. Ten bands over 2,000 years make 20,000 band-years.</li>
+    <li><strong>Seed, world, arm:</strong> a seed fixes the random numbers for one run, so each seed is one simulated world. An arm is one group of runs that share the same settings.</li>
+    <li><strong>Zone of proximal development:</strong> a learner can only pick up the next step they are ready for, not one further up the ladder (an idea from the psychologist Lev Vygotsky).</li>
+    <li><strong>Spearman correlation:</strong> a number from −1 to +1 saying how consistently one quantity rises (or falls) as another rises.</li>
     <li><strong>P3, P5 … P15:</strong> numbered versions of the model. Each added or fixed one thing; all of them, including failures, are in the repository.</li>
   </ul>
 </div>
@@ -94,7 +98,7 @@
   <div class="num">2 · Shellfish alone are not enough</div>
   <div class="chart" id="c-p14"></div>
   <p class="takeaway">At 1.5× inland returns the shore adds nothing. At 3× it adds about <span data-v="p14.cal3"></span> people to a band of <span data-v="p14.base"></span>, and only if the band has a tide calendar.</p>
-  <p class="note">How to read it: each bar is how many more people a band supports when it uses the shore, compared with bands that only hunt, scavenge and gather inland. Extra people per band compared with bands that only hunt, scavenge and gather inland, with 95% intervals. 3× is the measured best case; the year-round average is the unknown. 10 seeds, 1,500 years. Source: results/RESULTS_p14.md.</p>
+  <p class="note">How to read it: each bar is how many more people a band supports when it uses the shore, compared with bands that only hunt, scavenge and gather inland. Extra people per band compared with bands that only hunt, scavenge and gather inland, with 95% intervals. 3× matches the measured peak return (De Vynck et al. 2016); the year-round average is the unknown. 10 seeds, 1,500 years. Source: results/RESULTS_p14.md.</p>
 </section>
 
 <section class="scene wrongturn" id="s3">
@@ -192,7 +196,7 @@
   <span class="link">coast</span><span class="arr">→</span><span class="link">calendar</span><span class="arr">→</span><span class="link">prophet</span><span class="arr">→</span><span class="link">office</span><span class="arr">→</span><span class="link">teaching</span><span class="arr">→</span><span class="link">adolescence</span><span class="arr">→</span><span class="link pred">cooperative nest (predicted)</span><span class="arr">→</span><span class="link notrun">bow (not run)</span><span class="arr">→</span><span class="link notrun">out of Africa (not run)</span>
 </div>
 <p class="note">Solid: modelled. Dashed: predicted by the models, not built. Dotted: not run.</p>
-<p>Read the chain left to right. A coast with predictable tides rewards a band that knows the calendar. The calendar needs someone to hold it, the prophet, and that role can harden into an office. Keeping the office competent needs accurate teaching, and accurate teaching of a ladder of knowledge needs a long youth. A long youth costs food, so the models predict that someone else must help feed the young: a cooperative nest. That link, and the last two (the bow and the move out of Africa), are where this work points next. They are not results.</p>
+<p>The chain is the argument the models were built to test, not a proven sequence. Read it left to right. A coast with predictable tides rewards a band that knows the calendar. The calendar needs someone to hold it, the prophet, and that role can harden into an office. Keeping the office competent needs accurate teaching, and accurate teaching of a ladder of knowledge needs a long youth. A long youth costs food, so the models predict that someone else must help feed the young: a cooperative nest. That link, and the last two (the bow and the move out of Africa), are where this work points next. They are not results.</p>
 
 <div class="tablewrap">
 <table class="receipts" id="receipts">
@@ -231,6 +235,6 @@
 </main>
 <div class="tip" id="tip"></div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=08070233"></script>
 </body>
 </html>

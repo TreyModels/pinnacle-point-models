@@ -4,6 +4,7 @@
   const REPO = 'https://github.com/TreyModels/pinnacle-point-models';
   const FILES = ['timeline', 'tide_month', 'p14', 'windfall', 'p5', 'ladder', 'history', 'p8', 'p10', 'spearman', 'window', 'p13', 'p15'];
   const DATA = document.documentElement.dataset.data || 'data/';
+  const VER = (() => { try { return new URL(document.currentScript.src).searchParams.get('v') || ''; } catch (e) { return ''; } })();
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const f1 = d3.format('.1f'), f2 = d3.format('.2f'), sgn1 = d3.format('+.1f'), sgn2 = d3.format('+.2f'), pct = v => Math.round(v * 100);
@@ -638,7 +639,7 @@
   }
 
   // ------------------------------------------------------------------ boot
-  const getJSON = (f, tries = 3) => d3.json(`${DATA}${f}.json`).catch(e => tries > 1 ? new Promise(r => setTimeout(r, 400)).then(() => getJSON(f, tries - 1)) : Promise.reject(e));
+  const getJSON = (f, tries = 3) => d3.json(`${DATA}${f}.json${VER ? '?v=' + VER : ''}`).catch(e => tries > 1 ? new Promise(r => setTimeout(r, 400)).then(() => getJSON(f, tries - 1)) : Promise.reject(e));
   Promise.all(FILES.map(f => getJSON(f))).then(arr => {
     const D = {}; FILES.forEach((f, i) => { D[f] = arr[i]; });
     bind(values(D));
