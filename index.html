@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinnacle Point: what paid for modern behaviour, and how was it kept?</title>
+<meta name="description" content="Agent-based models of coastal foraging, tide calendars, prophets and cumulative culture at Pinnacle Point, South Africa. Every number read from the model result files.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<h1>Pinnacle Point: what paid for modern behaviour, and how was it kept?</h1>
+<p class="lede">Agent-based models of a stretch of the south coast of South Africa, from about 164,000 years ago. What we built, what came out, and where we went wrong.</p>
+<p class="byline">Trey Menefee, built with AI assistance. Code, results and every failed version: <a href="https://github.com/TreyModels/pinnacle-point-models">github.com/TreyModels/pinnacle-point-models</a></p>
+
+<div class="box">
+  <h2>How to read this page</h2>
+  <p>Settings are fixed. Every chart is drawn from the model's result files, and each one says which file. Model years are not calibrated to real dates.
+  <span class="tag measured">Measured</span> means published fieldwork or data.
+  <span class="tag assumed">Assumed</span> means our guess.
+  <span class="tag wrong">Wrong turn</span> means a mistake we made, kept on purpose.</p>
+  <p>The two biggest unknowns:</p>
+  <ul>
+    <li><strong>The average return from Cape shellfish.</strong> Only the peak has been measured (De Vynck et al. 2016). We run 1.5× and 3× inland plant gathering as scenarios.</li>
+    <li><strong>How much a fibre cast net catches.</strong> The one rate we found is for a modern nylon net on a lake.</li>
+  </ul>
+</div>
+
+<!-- ============================================================ OPENING -->
+<p class="part">The puzzle</p>
+<section class="scene" id="s0">
+  <div class="chart" id="c-timeline"></div>
+  <p class="takeaway">Signs of modern behaviour appear and vanish several times before they stick.</p>
+  <p class="note">This "flicker" is described by d'Errico &amp; Stringer (2011) and modelled by Powell, Shennan &amp; Thomas (2009). Dates are published estimates, not model output. Two questions follow: what paid for it, and how was the knowledge kept?</p>
+</section>
+
+<!-- ============================================================ HYPOTHESIS A -->
+<p class="part">Hypothesis A</p>
+<h3>A coastal windfall paid for it</h3>
+
+<section class="scene" id="s1">
+  <div class="num">1 · The coast keeps a calendar</div>
+  <div class="chart" id="c-tide"></div>
+  <p class="takeaway">The shellfish beds open only at the deepest daylight lows: about <span data-v="tide.good"></span> days in this month, bunched around new and full moon.</p>
+  <p class="note"><span class="tag measured">Measured</span>Mossel Bay tidal constants (published station analysis). <span class="tag assumed">Assumed</span>the bed is reachable below <span data-v="tide.thr"></span> m; weather is not shown. Over the year the count runs from <span data-v="tide.min"></span> to <span data-v="tide.max"></span> days a month. Source: <code>tides()</code> in models/provisioning/prov.py.</p>
+</section>
+
+<section class="scene" id="s2">
+  <div class="num">2 · Shellfish alone are not enough</div>
+  <div class="chart" id="c-p14"></div>
+  <p class="takeaway">At 1.5× inland returns the shore adds nothing. At 3× it adds about <span data-v="p14.cal3"></span> people to a band of <span data-v="p14.base"></span>, and only if the band has a tide calendar.</p>
+  <p class="note">Extra people per band compared with bands that only hunt, scavenge and gather inland, with 95% intervals. 3× is the measured best case; the year-round average is the unknown. 10 seeds, 1,500 years. Source: results/RESULTS_p14.md.</p>
+</section>
+
+<section class="scene wrongturn" id="s3">
+  <div class="num"><span class="tag wrong">Wrong turn</span>3 · The free windfall</div>
+  <div class="chart" id="c-windfall"></div>
+  <p class="takeaway">Our early models gave coastal bands a free 60% food bonus. Earned from real tides, even a perfect forecaster at 3× gets about <span data-v="wf.ratio"></span> of that.</p>
+  <p class="note">So the early coastal advantage was baked in through a starting parameter. We replaced it with food earned day by day from the tide model (P3). Units: extra food per day over staying inland, in inland foraging hours. Source: models/provisioning/prov_results.json.</p>
+</section>
+
+<section class="scene" id="s4">
+  <div class="num">4 · Nets would make it work</div>
+  <div class="chart" id="c-nets"></div>
+  <p class="takeaway">If simple nets returned 1.5–2× inland plant gathering, coastal bands would grow by <span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> people and gain <span data-v="p5.lev15"></span>–<span data-v="p5.lev20"></span> skill levels. At 1× nets do nothing.</p>
+  <p class="note">Rope and stone sinkers do not fossilise, so nets would be invisible in the record. <span class="tag assumed">Assumed</span>catch rates of 1–2×. The only measured cast-net rate we found (modern nylon net, Lake Kerinci) works out at about 1.0–1.25×, where nets add little. This is the key unmeasured number. A 30-minute walk to the beach roughly halves the effect. Paired differences from bands with no coastal food, 32 draws, 1,500 years. Source: results/RESULTS_p5.md.</p>
+</section>
+
+<!-- ============================================================ HYPOTHESIS B -->
+<p class="part">Hypothesis B</p>
+<h3>Henrich or Hidalgo? Both</h3>
+<p>Henrich: culture grows with the number of heads. Hidalgo: some knowledge is too big for one head and has to be split across people.</p>
+
+<section class="scene" id="s5">
+  <div class="num">5 · Henrich: more heads</div>
+  <div class="chart" id="c-henrich"></div>
+  <p class="takeaway">Nets raise skill by adding people: bands get bigger while each person knows slightly less.</p>
+  <p class="note">Each point is one net catch rate; change from bands with no coastal food. Source: results/RESULTS_p5.md (columns pop_coast, skills_pp_coast).</p>
+</section>
+
+<section class="scene" id="s6">
+  <div class="num">6 · Hidalgo: knowledge split across people</div>
+  <div class="chart" id="c-ladder"></div>
+  <p class="takeaway">The tide calendar is four pieces, and some need others first. Even in the best setting only about <span data-v="lad.best"></span>% of adults hold all four.</p>
+  <p class="note"><span class="tag assumed">Assumed</span>the four pieces and their order. Holding a piece you are not ready for is not possible (zone of proximal development). Share of adults holding all four at 3×, copy fidelity 5%; best of the arms shown. Source: models/prophet/prophet.py; results/RESULTS_p9.md.</p>
+</section>
+
+<!-- ============================================================ LAYERS -->
+<p class="part">Layers we had to add</p>
+<h3>Each one was a discovery, not a starting assumption</h3>
+
+<section class="scene" id="s7">
+  <div class="num">7 · The prophet</div>
+  <div class="chart" id="c-bands"></div>
+  <p class="takeaway">Whoever can say "the low shore opens in sixteen days" is checked by events. In this world a band was led by a forecaster in <span data-v="hist.ps"></span>% of years.</p>
+  <p class="note">Ten bands over 2,000 years. A filled dot means the band's leader holds all four tide pieces; the ring shows the band's lore; dot size is band size; the four ticks are the pieces the leader holds. Settings: shellfish 3×, copy fidelity 5%, secret rite, weak lore, mild deference (0.02). One world (seed 1); the 12-world average for these settings is <span data-v="hist.p9ps"></span>%. Source: results/band_history.json, made by scripts/run_band_history.py.</p>
+</section>
+
+<section class="scene" id="s8">
+  <div class="num">8 · Lore</div>
+  <div class="chart" id="c-lore"></div>
+  <p class="takeaway">A band that remembers the tide can be predicted rediscovers the calendar <span data-v="p8.lo"></span>–<span data-v="p8.hi"></span>× more often where the knowledge is rare.</p>
+  <p class="note">New forecasters per 1,000 band-years. <span class="tag assumed">Assumed</span>lore fades about 2% a year and spreads between bands. 12 worlds per arm, 2,000 years. Source: results/RESULTS_p8.md.</p>
+</section>
+
+<section class="scene" id="s9">
+  <div class="num">9 · Office or trap</div>
+  <div class="chart" id="c-phase"></div>
+  <p class="takeaway">Good teaching with mild deference gives a lasting, competent office. Strong deference gives power without knowledge.</p>
+  <p class="note">Each dot is one random world: copy fidelity across, deference to the office holder (how much better a rival must be to replace them) up. Regime rules from models/prophet/mc_prophet.py; each world is put in the first regime it meets, in the order entrenched, lasting office, common lore, lone prophet, no forecasting. Source: results/p10_mc.json (<span data-v="p10.n"></span> worlds).</p>
+</section>
+
+<section class="scene" id="s10">
+  <div class="num">10 · The master variable</div>
+  <div class="chart" id="c-spearman"></div>
+  <p class="takeaway">Across <span data-v="sp.n"></span> random worlds, teaching fidelity predicts forecasting and food far more than any other assumption.</p>
+  <p class="note">Spearman rank correlation of each assumed parameter with two outcomes. Source: results/RESULTS_p10.md.</p>
+</section>
+
+<section class="scene" id="s11">
+  <div class="num">11 · "Wait, why aren't adults learning?"</div>
+  <div class="chart" id="c-window"></div>
+  <p class="takeaway">With knowledge as a ladder, about 10 years of youth learning is the threshold: forecasting is rare with 6 years (<span data-v="win.p6"></span>% of years) and common with 10 (<span data-v="win.p10"></span>%).</p>
+  <p class="note"><span class="tag wrong">Wrong turn</span>In our first version (P11, dashed) teaching stopped when the learning window closed, so adults stopped learning. The fix (P12): lifelong learning, but only of pieces a person is ready for, with each teacher taking three learners a year. The cost is real: a longer window delays childbearing, and band size falls from <span data-v="win.s6"></span> at 6 years to <span data-v="win.s10"></span> at 10. The calendar gives back <span data-v="win.g10"></span> people. A shared surplus to carry the young (a cooperative nest) is the predicted missing piece; it is not in the model. 3×, copy fidelity 10%, 12 seeds, 3,000 years. Source: results/RESULTS_p11.md, RESULTS_p12.md.</p>
+</section>
+
+<section class="scene" id="s12">
+  <div class="num">12 · Where did they live?</div>
+  <div class="chart" id="c-res"></div>
+  <p class="takeaway">It depends on the cost of camping on the shore, which nobody has measured. At about 10%, bands with a calendar move camp to the shore at spring tides: <span data-v="res.sp"></span>% of spring weeks against <span data-v="res.np"></span>% of neap weeks.</p>
+  <p class="note">Marean predicted camp moves timed to spring tides; here they emerge from weekly camp choice. Without a calendar there is no spring timing. <span class="tag wrong">Wrong turn</span>until P13, "they visited rather than settled" was a setting, not a result. 3×, 10 seeds, 1,500 years. Source: results/RESULTS_p13.md.</p>
+</section>
+
+<section class="scene" id="s13">
+  <div class="num">13 · Climate shocks</div>
+  <div class="chart" id="c-shock"></div>
+  <p class="takeaway">The coast is a partial refuge: <span data-v="sh.lo"></span>–<span data-v="sh.hi"></span>% fewer band die-outs when inland food is halved. Shocks test whether knowledge survives; they do not create it.</p>
+  <p class="note">Band die-outs per world (8 seeds × 6,000 years). <span class="tag assumed">Assumed</span>shock size and length; no source gives the drop in inland food during Pleistocene cold spells. Bands with a calendar never lost forecasting for more than 100 years after a shock. Source: results/RESULTS_p15.md.</p>
+</section>
+
+<!-- ============================================================ CLOSING -->
+<p class="part">Closing</p>
+<h3>The chain, and the receipts</h3>
+<div class="chain">
+  <span class="link">coast</span><span class="arr">→</span><span class="link">calendar</span><span class="arr">→</span><span class="link">prophet</span><span class="arr">→</span><span class="link">office</span><span class="arr">→</span><span class="link">teaching</span><span class="arr">→</span><span class="link">adolescence</span><span class="arr">→</span><span class="link pred">cooperative nest (predicted)</span><span class="arr">→</span><span class="link notrun">bow (not run)</span><span class="arr">→</span><span class="link notrun">out of Africa (not run)</span>
+</div>
+<p class="note">Solid: modelled. Dashed: predicted by the models, not built. Dotted: not run.</p>
+
+<div class="tablewrap">
+<table class="receipts" id="receipts">
+<thead><tr><th>Status</th><th>What</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td><span class="tag measured">Measured</span></td><td>Mossel Bay tidal constants (M2, S2, K1, O1)</td><td><a data-f="models/provisioning/prov.py">prov.py</a></td></tr>
+<tr><td><span class="tag measured">Measured</span></td><td>Peak Cape shellfish return, about 4,500 kcal/h in ideal conditions (De Vynck et al. 2016)</td><td><a data-f="research/beach_menu_research.md">beach menu notes</a></td></tr>
+<tr><td><span class="tag measured">Measured</span></td><td>One cast-net rate: modern nylon net, Lake Kerinci, 1.74 kg/h (about 1.0–1.25×)</td><td><a data-f="results/RESULTS_p4.md">RESULTS_p4.md</a></td></tr>
+<tr><td><span class="tag measured">Measured</span></td><td>Archaeological dates in the timeline</td><td>cited under the chart</td></tr>
+<tr><td><span class="tag assumed">Assumed</span></td><td>Average shellfish return (run as 1.5× and 3×; 4.5× in P6–P13 is above any measured value). The repository's notes disagree on whether the 1,492 kcal/h figure behind 1.5× is a Cape mean or a Torres Strait reef-flat value.</td><td><a data-f="results/RESULTS_p6.md">RESULTS_p6.md</a>, <a data-f="README.md">README</a></td></tr>
+<tr><td><span class="tag assumed">Assumed</span></td><td>Fibre cast-net catch, 1–2× inland</td><td><a data-f="results/RESULTS_p5.md">RESULTS_p5.md</a></td></tr>
+<tr><td><span class="tag assumed">Assumed</span></td><td>Learning, deference and lore rates (P10 shows which matter)</td><td><a data-f="results/RESULTS_p10.md">RESULTS_p10.md</a></td></tr>
+<tr><td><span class="tag assumed">Assumed</span></td><td>Cost of camping on the shore; size of inland shocks; shellfish bed level; calm-sea odds</td><td><a data-f="results/ASSUMPTIONS_for_review.md">ASSUMPTIONS_for_review.md</a></td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>First model gave ritual its advantage through starting parameters; rebuilt on tide physics</td><td><a data-f="earlier/domus-toy">earlier/domus-toy</a></td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>Free 60% coastal windfall, about 7× the best real case; replaced by earned food (P3)</td><td><a data-f="models/provisioning/prov_results.json">prov_results.json</a></td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>Beliefs drawn per cell instead of per belief; tie-breaks favoured new-moon days; skill slots made learning zero-sum; the bow's coin flip counted as loss</td><td><a data-f="results/ASSUMPTIONS_for_review.md">ASSUMPTIONS_for_review.md</a> (known flaws)</td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>Stone tidal fish traps first treated as possibly ~5,000 years old; the source rules out a pre-colonial age</td><td><a data-f="results/RESULTS_p4.md">RESULTS_p4.md</a></td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>The 1,492 kcal/h baseline attributed to the wrong study for a while</td><td><a data-f="results/RESULTS_p6.md">RESULTS_p6.md</a></td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>Adults stopped learning when the window closed; fixed with lifelong learning inside the zone of proximal development</td><td><a data-f="results/RESULTS_p12.md">RESULTS_p12.md</a></td></tr>
+<tr><td><span class="tag wrong">Wrong turn</span></td><td>"Visited rather than settled" was a setting until P13 modelled camp choice</td><td><a data-f="results/RESULTS_p13.md">RESULTS_p13.md</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 style="margin-top:40px">Interpretation (the author's, not model output)</h3>
+<ul class="interp">
+  <li>Knowledge like the tide cycle would be kept in something like songlines: spiritual, animist. Whoever works out the cycle is seen as a prophet. The model represents the role, not the content.</li>
+  <li>Lore links to the "planning" leap in the author's Hominids paper: knowing that the problem can be solved.</li>
+  <li>Ochre and body marking as marks of earned competence is a hypothesis the model makes concrete, not something it shows.</li>
+</ul>
+
+<footer>
+  Every chart's numbers come from <code>site/data/*.json</code>, rebuilt from the result files by <code>scripts/build_data.py</code>. Open "the numbers" under any chart for the table.
+  Repository: <a href="https://github.com/TreyModels/pinnacle-point-models">TreyModels/pinnacle-point-models</a>.
+</footer>
+</main>
+<div class="tip" id="tip"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
