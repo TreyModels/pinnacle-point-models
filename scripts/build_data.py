@@ -289,3 +289,7 @@ def p15():
 
 if __name__ == '__main__':
     timeline(); tide_month(); p14(); windfall(); p5(); ladder(); history(); p8(); regimes(); spearman(); window(); p13(); p15()
+
+    # keep page asset links in step with the data and code (see stamp_site.py)
+    import subprocess, sys
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stamp_site.py')], check=True)

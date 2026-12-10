@@ -9,7 +9,7 @@
 <meta property="og:type" content="article">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=08070233">
 <link rel="alternate" hreflang="en" href="../">
 </head>
 <body>
@@ -58,7 +58,7 @@
   <h2>地点：尖峰角（Pinnacle Point）</h2>
   <p>南非南部海岸莫塞尔湾附近的一组海蚀洞。大约 16.4 万年前，那里的人吃贝类、使用红赭石，这是两者最早的证据之一（Marean 等，2007）。贝类只能在低潮时采集，而最丰富的贝床只在每月最低的几次潮水时露出，这些潮水随月相变化。</p>
   <h2>方法：基于主体的模型</h2>
-  <p>一种模拟一个个人的计算机程序。每个模拟的人出生、吃饭、向别人学习、教别人、生孩子、死亡，都遵循简单的规则。我们在许多随机世界里运行几千年，看会出现什么结果。如果某个结果其实是由起始设置预先决定的，我们会说明：这类错误标为<em>走错的路</em>。模型说明在既定假设下什么是可能的；它们无法说明真实发生了什么。</p>
+  <p>一种逐个模拟个人的计算机程序。每个模拟的人出生、吃饭、向别人学习、教别人、生孩子、死亡，都遵循简单的规则。我们在许多随机世界里运行几千年，看会出现什么结果。如果某个结果其实是由起始设置预先决定的，我们会说明：这类错误标为<em>走错的路</em>。模型说明在既定假设下什么是可能的；它们无法说明真实发生了什么。</p>
   <h2>本页用到的词</h2>
   <ul>
     <li><strong>游群：</strong>一起生活、一起觅食的 15 到 25 人左右的群体。</li>
@@ -75,6 +75,10 @@
     <li><strong>职位与服从：</strong>领导地位可以变成一个固定的位置（职位）。服从指挑战者必须比现任强多少，游群才会换人。轻度服从（0.02）意味着稍强的挑战者就能取代现任；强服从会让现任一直留在位上。</li>
     <li><strong>秘密仪式：</strong>掌握者只把潮汐历传给少数选定的学习者（传人），而不是谁都教。</li>
     <li><strong>口传：</strong>游群共同记得潮汐<em>可以</em>预测，但不知道怎么预测。如果很久没人预报，这种记忆会淡去。</li>
+    <li><strong>游群年：</strong>一个游群存在一年。十个游群存在 2,000 年，就是 20,000 个游群年。</li>
+    <li><strong>种子、世界、实验组：</strong>种子固定一次运行中的随机数，所以每个种子就是一个模拟世界。实验组是设置相同的一组运行。</li>
+    <li><strong>最近发展区：</strong>学习者只能学会自己已经准备好的下一步，而不能跳过去学更高的一级（来自心理学家维果茨基）。</li>
+    <li><strong>Spearman 相关系数：</strong>介于 −1 和 +1 之间的数，表示一个量随另一个量增加而一致地上升（或下降）的程度。</li>
     <li><strong>P3、P5……P15：</strong>模型的编号版本。每个版本增加或修正一处；包括失败的版本在内，全部保存在代码库里。</li>
   </ul>
 </div>
@@ -94,7 +98,7 @@
   <div class="num">2 · 单靠贝类不够</div>
   <div class="chart" id="c-p14"></div>
   <p class="takeaway">在内陆回报的 1.5 倍时，海岸毫无帮助。在 3 倍时，它让一个 <span data-v="p14.base"></span> 人的游群多出约 <span data-v="p14.cal3"></span> 人，而且前提是游群掌握潮汐历。</p>
-  <p class="note">怎样读：每根柱子表示一个利用海岸的游群，比只在内陆狩猎、拾荒和采集的游群多养活多少人，附 95% 区间。3 倍是实测的最好情形；全年平均值是未知数。10 个随机种子，1,500 年。来源：results/RESULTS_p14.md。</p>
+  <p class="note">怎样读：每根柱子表示一个利用海岸的游群，比只在内陆狩猎、拾荒和采集的游群多养活多少人，附 95% 区间。3 倍与实测的最高回报相当（De Vynck 等，2016）；全年平均值是未知数。10 个随机种子，1,500 年。来源：results/RESULTS_p14.md。</p>
 </section>
 
 <section class="scene wrongturn" id="s3">
@@ -108,29 +112,29 @@
   <div class="num">4 · 渔网可能行得通，前提是捕得够多</div>
   <div class="chart" id="c-nets"></div>
   <p class="takeaway">如果简单的渔网能捕到内陆植物采集的 1.5–2 倍，海岸游群会多出 <span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> 人，并多出 <span data-v="p5.lev15"></span>–<span data-v="p5.lev20"></span> 个技能层级。在唯一实测的约 1–1.25 倍下，作用很小。</p>
-  <p class="note">绳子和石网坠不会变成化石，所以渔网在考古记录中是看不见的。<span class="tag assumed">假设</span>捕获量为 1–2 倍。我们找到的唯一实测撒网数据（现代尼龙网，克林奇湖）折合约 1.0–1.25 倍，此时渔网作用很小。这是最关键的未测数字。到海滩步行 30 分钟，效果大约减半。与没有海岸食物的游群配对比较，32 次抽样，1,500 年。来源：results/RESULTS_p5.md。</p>
+  <p class="note">绳子和石网坠不会变成化石，所以渔网在考古记录中是看不见的。<span class="tag assumed">假设</span>捕获量为 1–2 倍。我们找到的唯一实测撒网数据（现代尼龙网，印度尼西亚克林奇湖，Lake Kerinci）折合约 1.0–1.25 倍，此时渔网作用很小。这是最关键的未测数字。到海滩步行 30 分钟，效果大约减半。与没有海岸食物的游群配对比较，32 次抽样，1,500 年。来源：results/RESULTS_p5.md。</p>
 </section>
 
 <!-- ============================================================ 假说 B -->
 <p class="part">假说 B</p>
-<h3>Henrich 还是 Hidalgo？两者都对</h3>
-<p>关于一个群体怎样保住复杂技能，有两种看法。人类学家 Joseph Henrich（2004）认为，规模更大、联系更紧密的群体能保住更多技能，因为人越多，模仿到高手的机会就越多；小群体会丢失技能。物理学家 César Hidalgo（2015）认为，有些知识对一个人来说太大，只有分布在几个必须合作的人身上时才存在。模型显示，两者各在不同的地方起作用。</p>
+<h3>亨里奇还是伊达尔戈？两者都对</h3>
+<p>关于一个群体怎样保住复杂技能，有两种看法。人类学家约瑟夫·亨里奇（Joseph Henrich，2004）认为，规模更大、联系更紧密的群体能保住更多技能，因为人越多，模仿到高手的机会就越多；小群体会丢失技能。物理学家塞萨尔·伊达尔戈（César Hidalgo，2015）认为，有些知识对一个人来说太大，只有分布在几个必须合作的人身上时才存在。模型显示，两者各在不同的地方起作用。</p>
 
 <section class="scene" id="s5">
-  <div class="num">5 · Henrich：更多的头脑</div>
+  <div class="num">5 · 亨里奇：更多的头脑</div>
   <div class="chart" id="c-henrich"></div>
-  <p class="takeaway">渔网靠增加人数来提高游群的技能，走的是 Henrich 的路：游群变大，而每个人懂得的反而略少。</p>
+  <p class="takeaway">渔网靠增加人数来提高游群的技能，走的是亨里奇的路：游群变大，而每个人懂得的反而略少。</p>
   <p class="note">怎样读：越往右，游群越大。所有点都在零以下：每个人掌握的技能略少，所以收益来自人更多，而不是人更聪明。每个点对应一种渔网捕获量；与没有海岸食物的游群相比。来源：results/RESULTS_p5.md（pop_coast、skills_pp_coast 两列）。</p>
 </section>
 
 <section class="scene" id="s6">
-  <div class="num">6 · Hidalgo：知识分散在多人身上</div>
+  <div class="num">6 · 伊达尔戈：知识分散在多人身上</div>
   <div class="chart" id="c-ladder"></div>
   <p class="takeaway">潮汐历由四块知识组成，有些必须先学会别的才能学。即使在最好的设置下，也只有约 <span data-v="lad.best"></span>% 的成年人掌握全部四块。</p>
   <p class="note"><span class="tag assumed">假设</span>四块知识及其顺序。还没准备好的那一块是学不会的（最近发展区）。在 3 倍、传授准确度 5% 下掌握全部四块的成年人比例；取所示各组中最好的。来源：models/prophet/prophet.py；results/RESULTS_p9.md。</p>
 </section>
 
-<p><strong>结论：两者都对。</strong>渔网走的是 Henrich 的路，靠更多的人。潮汐历是 Hidalgo 说的那种知识：很少完整地装在一个人的脑子里。于是出现了下一个问题：一个游群怎样保住只有极少数成员掌握的知识？</p>
+<p><strong>结论：两者都对。</strong>渔网走的是亨里奇的路，靠更多的人。潮汐历是伊达尔戈说的那种知识：很少完整地装在一个人的脑子里。于是出现了下一个问题：一个游群怎样保住只有极少数成员掌握的知识？</p>
 
 <!-- ============================================================ 层层加上去的部分 -->
 <p class="part">不得不加上的几层</p>
@@ -192,7 +196,7 @@
   <span class="link">海岸</span><span class="arr">→</span><span class="link">潮汐历</span><span class="arr">→</span><span class="link">先知</span><span class="arr">→</span><span class="link">职位</span><span class="arr">→</span><span class="link">传授</span><span class="arr">→</span><span class="link">青春期</span><span class="arr">→</span><span class="link pred">合作育幼（预测）</span><span class="arr">→</span><span class="link notrun">弓箭（未运行）</span><span class="arr">→</span><span class="link notrun">走出非洲（未运行）</span>
 </div>
 <p class="note">实线：已建模。虚线：模型预测、尚未建成。点线：未运行。</p>
-<p>从左往右读这条链。潮汐可以预测的海岸，会奖励掌握潮汐历的游群。潮汐历需要有人掌握，也就是先知，而这个角色可能固定成一个职位。要让职位上的人保持称职，需要准确的传授；而准确地传授一架知识的梯子，需要漫长的青少年期。漫长的青少年期耗费食物，所以模型预测必须有别人帮忙养育年轻人：合作育幼。这一环，以及最后两环（弓箭和走出非洲），是这项工作接下来要去的方向。它们不是结果。</p>
+<p>这条链是模型要检验的论证，而不是已被证明的先后顺序。从左往右读。潮汐可以预测的海岸，会奖励掌握潮汐历的游群。潮汐历需要有人掌握，也就是先知，而这个角色可能固定成一个职位。要让职位上的人保持称职，需要准确的传授；而准确地传授一架知识的梯子，需要漫长的青少年期。漫长的青少年期耗费食物，所以模型预测必须有别人帮忙养育年轻人：合作育幼。这一环，以及最后两环（弓箭和走出非洲），是这项工作接下来要去的方向。它们不是结果。</p>
 
 <div class="tablewrap">
 <table class="receipts" id="receipts">
@@ -209,7 +213,7 @@
 <tr><td><span class="tag wrong">走错的路</span></td><td>第一个模型通过起始参数让仪式占了优势；后来改为以潮汐物理为基础重建</td><td><a data-f="earlier/domus-toy">earlier/domus-toy</a></td></tr>
 <tr><td><span class="tag wrong">走错的路</span></td><td>白送的 60% 海岸横财，约为真实最好情形的 7 倍；改为靠劳动挣来的食物（P3）</td><td><a data-f="models/provisioning/prov_results.json">prov_results.json</a></td></tr>
 <tr><td><span class="tag wrong">走错的路</span></td><td>信念按格子抽取而不是按信念抽取；平局判定偏向新月日；技能槽让学习变成零和；把弓箭的随机抛硬币算作损失</td><td><a data-f="results/ASSUMPTIONS_for_review.md">ASSUMPTIONS_for_review.md</a>（已知缺陷）</td></tr>
-<tr><td><span class="tag wrong">走错的路</span></td><td>一度把石砌潮汐鱼梁当作可能有约 5,000 年历史；原始资料排除了殖民前的年代</td><td><a data-f="results/RESULTS_p4.md">RESULTS_p4.md</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>一度把石砌潮汐鱼栅当作可能有约 5,000 年历史；原始资料排除了殖民前的年代</td><td><a data-f="results/RESULTS_p4.md">RESULTS_p4.md</a></td></tr>
 <tr><td><span class="tag wrong">走错的路</span></td><td>1,492 千卡/小时这一基准曾一度被归到错误的研究名下</td><td><a data-f="results/RESULTS_p6.md">RESULTS_p6.md</a></td></tr>
 <tr><td><span class="tag wrong">走错的路</span></td><td>学习窗口关闭后成年人就停止学习；改为在最近发展区内终身学习</td><td><a data-f="results/RESULTS_p12.md">RESULTS_p12.md</a></td></tr>
 <tr><td><span class="tag wrong">走错的路</span></td><td>"来访而不是定居"在 P13 为扎营选择建模之前一直是一个设置</td><td><a data-f="results/RESULTS_p13.md">RESULTS_p13.md</a></td></tr>
@@ -231,7 +235,7 @@
 </main>
 <div class="tip" id="tip"></div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-<script src="i18n.js"></script>
-<script src="../app.js"></script>
+<script src="i18n.js?v=08070233"></script>
+<script src="../app.js?v=08070233"></script>
 </body>
 </html>

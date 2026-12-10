@@ -17,3 +17,7 @@ Preview locally:
 Publish (GitHub Pages serves the `gh-pages` branch, which holds the contents of this folder):
 
     git subtree push --prefix site origin gh-pages
+
+`build_data.py` finishes by running `scripts/stamp_site.py`, which adds a content hash (`?v=...`) to the page's
+script, style and data links so a cached old file is never paired with a new page. The Chinese page is `zh/index.html`;
+its chart labels are translated in `zh/i18n.js`, and it reads the same `data/*.json` as the English page.
