@@ -55,6 +55,7 @@ window.I18N = {
     // 9 相图
     'Only 6 worlds in results/p10_mc.json; the phase diagram needs the full run.': 'results/p10_mc.json 里只有 6 个世界；相图需要完整的运行结果。',
     'Regime': '状态', 'Worlds': '世界数', 'Share': '比例', 'Median food gain': '食物增益中位数',
+    'copy fidelity →': '传授准确度 →', 'deference →': '服从 →',
     'lasting office': '持久的职位', 'entrenched': '职位固化', 'lone prophet': '孤独的先知', 'no forecasting': '无人预报', 'common lore': '普遍的口传', 'other': '其他',
     // 10 Spearman
     'teaching fidelity': '传授的准确度', 'rare discovery rate': '罕见的自行发现率', 'lore on': '开启口传', 'open ritual': '公开仪式',
@@ -79,6 +80,7 @@ window.I18N = {
     'Forecasting lost >100 yr (calendar)': '预报中断超过 100 年（有潮汐历）',
   },
   patterns: [
+    ['^(lasting office|entrenched|lone prophet|no forecasting|common lore|other) \\((\\d+)%\\)$', '$1 ($2%)'],
     ['^(\\d+) ka$', '$1 千年前'], ['^~(\\d+) ka$', '约 $1 千年前'], ['^(\\d+)–(\\d+) ka$', '$1–$2 千年前'],
     ['^day (\\d+) of (\\d+)$', '第 $1 天（共 $2 天）'], ['^day (\\d+)$', '第 $1 天'], ['^Day (\\d+)$', '第 $1 天'],
     ['^year (\\d+) of (\\d+)$', '第 $1 年（共 $2 年）'], ['^year (\\d+)$', '第 $1 年'], ['^Band (\\d+)$', '第 $1 个游群'],
@@ -99,6 +101,7 @@ window.I18N = {
     ['^(.+) band die-outs per world$', '每个世界灭绝 $1 个游群'], ['^, every (\\d+) yr$', '，每 $1 年一次'],
   ],
   phrases: {
+    'lasting office (': '持久的职位（', 'entrenched (': '职位固化（', 'lone prophet (': '孤独的先知（', 'no forecasting (': '无人预报（', 'common lore (': '普遍的口传（', 'other (': '其他（', '%)': '%）',
     ' (forecaster)': '（预报者）', 'piece ': '第 ', ' and ': ' 和 ', ': ρ = ': '：ρ = ',
   },
 };
