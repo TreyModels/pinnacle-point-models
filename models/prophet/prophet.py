@@ -20,7 +20,7 @@ def yearly(s):
     for k,v in g.items(): out[k]=v[:NY*YD].reshape(NY,YD).mean(1)
     return out
 
-def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_decay=0.98,mix=0.05,n_init=2,delta=0.0,residence=False,q_shore=0.25,a_in=0.25,cm=0.05,I_in=1.0,sd_in=0.0,noshore=False,shock_R=0,shock_D=0,shock_cut=0.0,window=None,evolve=False,zpd=False,a0=0.5,W_ref=15.0,k_teach=3,c_lab=0.3,W_lo=4.0,W_hi=30.0,tribute=0.3,seed=1,B=10,Y=2000,K0=25,
+def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_decay=0.98,mix=0.05,n_init=2,delta=0.0,residence=False,q_shore=0.25,a_in=0.25,cm=0.05,I_in=1.0,sd_in=0.0,noshore=False,shock_R=0,shock_D=0,shock_cut=0.0,window=None,evolve=False,zpd=False,a0=0.5,W_ref=15.0,k_teach=3,c_lab=0.3,W_lo=4.0,W_hi=30.0,tribute=0.3,seed=1,log=None,B=10,Y=2000,K0=25,
         r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01):
     rng=np.random.default_rng(seed); G=yearly(s)
     rr=np.array(r,float)
@@ -62,6 +62,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
         st=0.8*st+0.2*(tg+rng.normal(0,noise,len(age)))
         adult=age>=18
         gain_b=np.zeros(B); fert_bonus=np.zeros(len(age))
+        if log is not None: lg_full=[None]*B; lg_np=[None]*B   # optional per-year log (read-only; no extra random draws)
         for b in range(B):
             mb=np.flatnonzero((band==b)&adult)
             if len(mb)==0: prophet[b]=-1; continue
@@ -80,6 +81,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
                 stuck[1]+=1; stuck[0]+= (not P[lead].all())
             full=P[lead].all()
             lid=ids[lead]
+            if log is not None: lg_full[b]=bool(full); lg_np[b]=int(P[lead].sum())
             if full:
                 if prophet[b]<0 and t-last_proph[b]>100 and t>=Y//4: origins+=1
                 last_proph[b]=t; L[b]=1.0
@@ -190,6 +192,10 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
         for b in np.flatnonzero(nb_arr<3):
             refounds[0]+=1
             src=np.argmax(nb_arr); mv=np.flatnonzero(band==src); mv=mv[rng.random(len(mv))<0.5]; band[mv]=b; nb_arr=np.bincount(band,minlength=B)
+        if log is not None:
+            nbl=np.bincount(band,minlength=B); hold=np.bincount(band[P.all(1)&(age>=18)],minlength=B)
+            log.append(dict(t=t,leader_full=lg_full,leader_pieces=lg_np,lore=[round(float(x),4) for x in L],
+                            pop=[int(x) for x in nbl],full_holders=[int(x) for x in hold]))
         if t>=Y//4:
             Whist.append(Wb.mean())
             stats['init_share'].append(ini.mean()); stats['pop'].append(len(age)/B); stats['holders_full'].append((P.all(1)&(age>=18)).mean())
