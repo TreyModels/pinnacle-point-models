@@ -68,19 +68,27 @@ def dump(name, obj):
 
 # ---------------------------------------------------------------- 0. timeline (published dates, not model output)
 LITERATURE = [
-    dict(label='Pinnacle Point 13B: shellfish and ochre', ka=164, lo=None, hi=None,
+    dict(kind='body', label='Oldest Homo sapiens fossils (Jebel Irhoud, Morocco)', ka=315, lo=None, hi=None,
+         src='Hublin et al. 2017, Nature 546; Richter et al. 2017, Nature 546'),
+    dict(kind='flicker', label='Pinnacle Point 13B: shellfish and red ochre', ka=164, lo=None, hi=None,
          src='Marean et al. 2007, Nature 449'),
-    dict(label='Blombos Cave: engraved ochre', ka=None, lo=100, hi=75,
+    dict(kind='flicker', label='Shell beads (Bizmoune Cave, Morocco)', ka=142, lo=None, hi=None,
+         src='Sehasseh et al. 2021, Science Advances 7'),
+    dict(kind='flicker', label='Blombos Cave: engraved ochre', ka=None, lo=100, hi=75,
          src='Henshilwood et al. 2002, Science 295; Henshilwood et al. 2009, J Hum Evol 57'),
-    dict(label='Still Bay', ka=None, lo=72, hi=71,
+    dict(kind='flicker', label='Still Bay tools', ka=None, lo=72, hi=71,
          src='Jacobs et al. 2008, Science 322'),
-    dict(label='Howiesons Poort', ka=None, lo=65, hi=60,
+    dict(kind='flicker', label='Howiesons Poort tools', ka=None, lo=65, hi=60,
          src='Jacobs et al. 2008, Science 322'),
+    dict(kind='sticks', label='Lasting spread out of Africa', ka=None, lo=60, hi=50,
+         src='Bergstr\u00f6m et al. 2021, Nature 590'),
+    dict(kind='sticks', label='People reach Australia (65 ka is debated; 50 ka is secure)', ka=None, lo=65, hi=50,
+         src='Clarkson et al. 2017, Nature 547; O\'Connell et al. 2018, PNAS 115'),
 ]
 
 
 def timeline():
-    dump('timeline', dict(events=LITERATURE, range=[300, 40],
+    dump('timeline', dict(events=LITERATURE, range=[320, 40],
                           note='Published dates (ka = thousand years ago). Not model output.'))
 
 
