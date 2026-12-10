@@ -7,6 +7,9 @@ This repository is the full audit trail: every model version, the ones that fail
 and the literature notes behind the parameters. Rule throughout: mechanisms go in, outcomes must come out. Nothing that
 we report as a finding was written into the model as a starting advantage.
 
+Public page (one scrolling story, built from the result files): https://treymodels.github.io/pinnacle-point-models/
+Source in `site/`; data rebuilt by `scripts/build_data.py`.
+
 ## Two hypotheses and what the models say
 
 **A. A coastal windfall paid for it.**
@@ -89,3 +92,14 @@ working directory (exported from models/provisioning/prov.py).
 Average (not peak) Cape shellfish return by tide height; fibre cast-net catch rates; the inland cost of camping on the
 shore; size of inland food loss in Pleistocene stadials. Learning, deference and lore rates are assumptions; P10 shows
 which ones matter.
+
+## Notes on this public copy
+- Private machine and server paths were replaced throughout the history before publishing (`/Users/<name>/` -> `~/`,
+  server work directories -> `./server/`, a sandbox output path -> the working directory). Inside
+  `earlier/domus-rev7-server/results/domus-rev7-results.tgz` this changed one line of `run_rev7.log`, so that file's
+  entry in both copies of `SHA256SUMS` was updated. No model code or result values changed.
+- `results/p10_mc.json` in the first commit held only 6 of the 3,000 P10 draws (a partial checkpoint). It was
+  regenerated with the same seeds (`models/prophet/mc_prophet.py 3000 4`); see the commit that replaced it.
+- `models/prophet/prophet.py` `run()` gained an optional `log` argument (a per-year, per-band record); with `log=None`
+  results are identical to before (checked on four configurations).
+
