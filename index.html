@@ -5,18 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pinnacle Point: what paid for modern behaviour, and how was it kept?</title>
 <meta name="description" content="Agent-based models of coastal foraging, tide calendars, prophets and cumulative culture at Pinnacle Point, South Africa. Every number read from the model result files.">
+<meta property="og:title" content="Pinnacle Point: what paid for modern behaviour, and how was it kept?">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="zh-Hans" href="zh/">
 </head>
 <body>
+<a class="skip" href="#answer">Skip to the short answer</a>
 <main>
-
+<p class="lang"><a href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></p>
 <h1>Pinnacle Point: what paid for modern behaviour, and how was it kept?</h1>
 <p class="lede">Agent-based models of a stretch of the south coast of South Africa, from about 164,000 years ago. What we built, what came out, and where we went wrong.</p>
 <p class="byline">Trey Menefee, built with AI assistance. Code, results and every failed version: <a href="https://github.com/TreyModels/pinnacle-point-models">github.com/TreyModels/pinnacle-point-models</a></p>
 
 <div class="box">
   <h2>How to read this page</h2>
-  <p>Settings are fixed. Every chart is drawn from the model's result files, and each one says which file. Model years are not calibrated to real dates.
+  <p>There are no sliders. Each chart shows one fixed set of model runs; where a setting is uncertain, the alternatives are shown side by side. Every chart is drawn from the model's result files, and each one says which file. Model years are not calibrated to real dates.
   <span class="tag measured">Measured</span> means published fieldwork or data.
   <span class="tag assumed">Assumed</span> means our guess.
   <span class="tag wrong">Wrong turn</span> means a mistake we made, kept on purpose.</p>
@@ -28,12 +34,50 @@
 </div>
 
 <!-- ============================================================ OPENING -->
-<p class="part">The puzzle</p>
+<p class="part">Background</p>
+<h3>Bodies first, behaviour later</h3>
+<p>People who look like us, anatomically modern humans, lived in Africa by about 300,000 years ago. For most of the time since, they left few of the traces we link with people today: symbols, ornaments, art, finely made tools, trade over long distances. Archaeologists call this package <em>behavioural modernity</em>.</p>
+<p>Its signs do appear early, but they keep disappearing. Engraved ochre, shell beads and new kinds of tools show up in one period and then vanish for thousands of years. Only after about 60,000 years ago does the package stay switched on. Soon after, modern humans spread out of Africa for good and reached Australia, a trip that needs boats and planning across open sea.</p>
+
 <section class="scene" id="s0">
   <div class="chart" id="c-timeline"></div>
-  <p class="takeaway">Signs of modern behaviour appear and vanish several times before they stick.</p>
-  <p class="note">This "flicker" is described by d'Errico &amp; Stringer (2011) and modelled by Powell, Shennan &amp; Thomas (2009). Dates are published estimates, not model output. Two questions follow: what paid for it, and how was the knowledge kept?</p>
+  <p class="takeaway">For more than 200,000 years, signs of modern behaviour flicker on and off. Then they stay on, and people spread across the world.</p>
+  <p class="note">How to read it: time runs from left (older) to right (more recent); ka means thousands of years ago. Faded marks are signs that appeared and then vanished. This "flicker" is described by d'Errico &amp; Stringer (2011) and modelled by Powell, Shennan &amp; Thomas (2009). Dates are published estimates, not model output.</p>
 </section>
+
+<p>Why the flicker? One idea is that the knowledge behind these behaviours is fragile. It has to be taught, and it is lost when groups shrink or teaching breaks down. This project looks at one place where early signs appear and asks two questions: <strong>what paid for it, and how was the knowledge kept?</strong></p>
+
+<div class="box answer" id="answer">
+  <h2>The short answer</h2>
+  <p><strong>What paid for it?</strong> Not shellfish on their own. In the models the shore helps only if it returns 3× as much food per hour as inland plant gathering, and only if the band knows the tide calendar; even then it adds about <span data-v="p14.cal3"></span> people to a band. Nets made of plant fibre would pay well (<span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> extra people per band) if they caught 1.5–2× inland returns. At the one catch rate anyone has measured (about 1–1.25×) they add little. So the answer turns on two numbers nobody has measured yet.</p>
+  <p><strong>How was it kept?</strong> The tide calendar comes in pieces that have to be learned in order, so few people ever hold all of it (at best about <span data-v="lad.best"></span>% of adults). It lasted in the models when the person who held it led the band, when the band remembered that the tide could be predicted at all, and above all when teaching was accurate. With about 10 years of learning in youth, forecasting is common (<span data-v="win.p10"></span>% of years); with 6 years it is rare (<span data-v="win.p6"></span>%).</p>
+  <p>These are results from models under stated assumptions. They show what could work, not what happened.</p>
+</div>
+
+<div class="box">
+  <h2>The place: Pinnacle Point</h2>
+  <p>A set of sea caves near Mossel Bay on the south coast of South Africa. About 164,000 years ago people there ate shellfish and used red ochre, among the earliest evidence of either (Marean et al. 2007). Shellfish can only be gathered at low tide, and the richest beds are uncovered only at the lowest tides of the month, which follow the moon.</p>
+  <h2>The method: agent-based models</h2>
+  <p>A computer simulation of individual people. Each simulated person is born, eats, learns from others, teaches, has children and dies, following simple rules. We run thousands of years in many random worlds and look at what comes out. Where a result was really built in by a starting setting, we say so: those mistakes are marked <em>Wrong turn</em>. The models show what is possible under stated assumptions; they cannot show what actually happened.</p>
+  <h2>Words used on this page</h2>
+  <ul>
+    <li><strong>Band:</strong> a group of about 15 to 25 people who live and forage together.</li>
+    <li><strong>× inland returns:</strong> food per hour from the shore, compared with gathering plants inland. 2× means twice as much food per hour.</li>
+    <li><strong>Spring and neap tides:</strong> spring tides (nothing to do with the season) come around new and full moon and have the lowest lows; neap tides fall in between.</li>
+    <li><strong>Tide calendar, forecaster:</strong> knowing in advance which days the shellfish beds will be open. A forecaster is a person who holds that knowledge.</li>
+    <li><strong>Skill level:</strong> how many layers of a shared technology a band can actually perform.</li>
+    <li><strong>95% interval:</strong> the range the result falls in across repeated random runs; a whisker that crosses zero means no clear effect.</li>
+  </ul>
+  <h2>Model settings you will meet</h2>
+  <ul>
+    <li><strong>Copy fidelity:</strong> the chance that one lesson passes a piece of knowledge on correctly. 5% means a learner needs many lessons.</li>
+    <li><strong>Prophet:</strong> our word for a forecaster who leads the band because the forecasts come true.</li>
+    <li><strong>Office and deference:</strong> leadership can become a post (an office). Deference is how much better a rival must be before the band replaces the current holder. Mild deference (0.02) means a slightly better rival wins; strong deference keeps holders in place.</li>
+    <li><strong>Secret rite:</strong> the holder teaches the calendar only to a few chosen learners (initiates), instead of to anyone.</li>
+    <li><strong>Lore:</strong> a band's shared memory that the tide <em>can</em> be predicted, without knowing how. It fades if nobody forecasts for a long time.</li>
+    <li><strong>P3, P5 … P15:</strong> numbered versions of the model. Each added or fixed one thing; all of them, including failures, are in the repository.</li>
+  </ul>
+</div>
 
 <!-- ============================================================ HYPOTHESIS A -->
 <p class="part">Hypothesis A</p>
@@ -43,14 +87,14 @@
   <div class="num">1 · The coast keeps a calendar</div>
   <div class="chart" id="c-tide"></div>
   <p class="takeaway">The shellfish beds open only at the deepest daylight lows: about <span data-v="tide.good"></span> days in this month, bunched around new and full moon.</p>
-  <p class="note"><span class="tag measured">Measured</span>Mossel Bay tidal constants (published station analysis). <span class="tag assumed">Assumed</span>the bed is reachable below <span data-v="tide.thr"></span> m; weather is not shown. Over the year the count runs from <span data-v="tide.min"></span> to <span data-v="tide.max"></span> days a month. Source: <code>tides()</code> in models/provisioning/prov.py.</p>
+  <p class="note">How to read it: the blue line is the height of the sea over one month; grey bands are night. The bed can be reached only when the line drops below the dashed level in daylight (orange). <span class="tag measured">Measured</span>Mossel Bay tidal constants (published station analysis). <span class="tag assumed">Assumed</span>the bed is reachable below <span data-v="tide.thr"></span> m; weather is not shown. Over the year the count runs from <span data-v="tide.min"></span> to <span data-v="tide.max"></span> days a month. Source: <code>tides()</code> in models/provisioning/prov.py.</p>
 </section>
 
 <section class="scene" id="s2">
   <div class="num">2 · Shellfish alone are not enough</div>
   <div class="chart" id="c-p14"></div>
   <p class="takeaway">At 1.5× inland returns the shore adds nothing. At 3× it adds about <span data-v="p14.cal3"></span> people to a band of <span data-v="p14.base"></span>, and only if the band has a tide calendar.</p>
-  <p class="note">Extra people per band compared with bands that only hunt, scavenge and gather inland, with 95% intervals. 3× is the measured best case; the year-round average is the unknown. 10 seeds, 1,500 years. Source: results/RESULTS_p14.md.</p>
+  <p class="note">How to read it: each bar is how many more people a band supports when it uses the shore, compared with bands that only hunt, scavenge and gather inland. Extra people per band compared with bands that only hunt, scavenge and gather inland, with 95% intervals. 3× is the measured best case; the year-round average is the unknown. 10 seeds, 1,500 years. Source: results/RESULTS_p14.md.</p>
 </section>
 
 <section class="scene wrongturn" id="s3">
@@ -61,22 +105,22 @@
 </section>
 
 <section class="scene" id="s4">
-  <div class="num">4 · Nets would make it work</div>
+  <div class="num">4 · Nets could make it work, if they caught enough</div>
   <div class="chart" id="c-nets"></div>
-  <p class="takeaway">If simple nets returned 1.5–2× inland plant gathering, coastal bands would grow by <span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> people and gain <span data-v="p5.lev15"></span>–<span data-v="p5.lev20"></span> skill levels. At 1× nets do nothing.</p>
+  <p class="takeaway">If simple nets returned 1.5–2× inland plant gathering, coastal bands would grow by <span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> people and gain <span data-v="p5.lev15"></span>–<span data-v="p5.lev20"></span> skill levels. At the one measured rate, about 1–1.25×, they add little.</p>
   <p class="note">Rope and stone sinkers do not fossilise, so nets would be invisible in the record. <span class="tag assumed">Assumed</span>catch rates of 1–2×. The only measured cast-net rate we found (modern nylon net, Lake Kerinci) works out at about 1.0–1.25×, where nets add little. This is the key unmeasured number. A 30-minute walk to the beach roughly halves the effect. Paired differences from bands with no coastal food, 32 draws, 1,500 years. Source: results/RESULTS_p5.md.</p>
 </section>
 
 <!-- ============================================================ HYPOTHESIS B -->
 <p class="part">Hypothesis B</p>
 <h3>Henrich or Hidalgo? Both</h3>
-<p>Henrich: culture grows with the number of heads. Hidalgo: some knowledge is too big for one head and has to be split across people.</p>
+<p>Two ideas about how a group keeps complex skills. The anthropologist Joseph Henrich (2004) argued that bigger, better-connected groups keep more, because more people means more chances to copy a skilled teacher; small groups lose skills. The physicist César Hidalgo (2015) argues that some knowledge is too large for one person and exists only when it is spread across several people who must work together. The models show each at work in a different place.</p>
 
 <section class="scene" id="s5">
   <div class="num">5 · Henrich: more heads</div>
   <div class="chart" id="c-henrich"></div>
-  <p class="takeaway">Nets raise skill by adding people: bands get bigger while each person knows slightly less.</p>
-  <p class="note">Each point is one net catch rate; change from bands with no coastal food. Source: results/RESULTS_p5.md (columns pop_coast, skills_pp_coast).</p>
+  <p class="takeaway">Nets raise a band's skill by adding people, Henrich's route: bands get bigger while each person knows slightly less.</p>
+  <p class="note">How to read it: moving right means bigger bands. All points sit below zero: each person knows slightly fewer skills, so the gain comes from having more people, not smarter ones. Each point is one net catch rate; change from bands with no coastal food. Source: results/RESULTS_p5.md (columns pop_coast, skills_pp_coast).</p>
 </section>
 
 <section class="scene" id="s6">
@@ -86,28 +130,30 @@
   <p class="note"><span class="tag assumed">Assumed</span>the four pieces and their order. Holding a piece you are not ready for is not possible (zone of proximal development). Share of adults holding all four at 3×, copy fidelity 5%; best of the arms shown. Source: models/prophet/prophet.py; results/RESULTS_p9.md.</p>
 </section>
 
+<p><strong>Verdict: both.</strong> Nets work through Henrich's route, more people. The tide calendar is Hidalgo's kind of knowledge: it is rarely all in one head. That raises the next question: how does a band keep knowledge that so few of its members hold?</p>
+
 <!-- ============================================================ LAYERS -->
 <p class="part">Layers we had to add</p>
-<h3>Each one was a discovery, not a starting assumption</h3>
+<h3>Each was added because the model before it failed without it</h3>
 
 <section class="scene" id="s7">
   <div class="num">7 · The prophet</div>
   <div class="chart" id="c-bands"></div>
-  <p class="takeaway">Whoever can say "the low shore opens in sixteen days" is checked by events. In this world a band was led by a forecaster in <span data-v="hist.ps"></span>% of years.</p>
-  <p class="note">Ten bands over 2,000 years. A filled dot means the band's leader holds all four tide pieces; the ring shows the band's lore; dot size is band size; the four ticks are the pieces the leader holds. Settings: shellfish 3×, copy fidelity 5%, secret rite, weak lore, mild deference (0.02). One world (seed 1); the 12-world average for these settings is <span data-v="hist.p9ps"></span>%. Source: results/band_history.json, made by scripts/run_band_history.py.</p>
+  <p class="takeaway">Someone who says "the low shore opens in sixteen days" is proved right or wrong by events, so a band can tell knowledge from bluff. In this run such a forecaster, a "prophet", led the band in <span data-v="hist.ps"></span>% of band-years.</p>
+  <p class="note">How to read it: the area chart below the dots is the share of the ten bands led by a forecaster in each year; it starts at zero, because nobody knows the calendar at first, and climbs once it is discovered. A filled dot means the band's leader holds all four tide pieces; the ring shows the band's lore; dot size is band size; the four ticks are the pieces the leader holds. Settings: shellfish 3×, copy fidelity 5%, secret rite, weak lore, mild deference (0.02). One world (seed 1); the 12-world average for these settings is <span data-v="hist.p9ps"></span>%. Source: results/band_history.json, made by scripts/run_band_history.py.</p>
 </section>
 
 <section class="scene" id="s8">
   <div class="num">8 · Lore</div>
   <div class="chart" id="c-lore"></div>
   <p class="takeaway">A band that remembers the tide can be predicted rediscovers the calendar <span data-v="p8.lo"></span>–<span data-v="p8.hi"></span>× more often where the knowledge is rare.</p>
-  <p class="note">New forecasters per 1,000 band-years. <span class="tag assumed">Assumed</span>lore fades about 2% a year and spreads between bands. 12 worlds per arm, 2,000 years. Source: results/RESULTS_p8.md.</p>
+  <p class="note">How to read it: taller bars mean the calendar is found again more often after being lost. New forecasters per 1,000 band-years. <span class="tag assumed">Assumed</span>lore fades about 2% a year and spreads between bands. 12 worlds per arm, 2,000 years. Source: results/RESULTS_p8.md.</p>
 </section>
 
 <section class="scene" id="s9">
   <div class="num">9 · Office or trap</div>
   <div class="chart" id="c-phase"></div>
-  <p class="takeaway">Good teaching with mild deference gives a lasting, competent office. Strong deference gives power without knowledge.</p>
+  <p class="takeaway">Good teaching with mild deference gives a lasting, competent office. Strong deference keeps holders in power who no longer know the calendar.</p>
   <p class="note">Each dot is one random world: copy fidelity across, deference to the office holder (how much better a rival must be to replace them) up. Regime rules from models/prophet/mc_prophet.py; each world is put in the first regime it meets, in the order entrenched, lasting office, common lore, lone prophet, no forecasting. Source: results/p10_mc.json (<span data-v="p10.n"></span> worlds).</p>
 </section>
 
@@ -115,28 +161,28 @@
   <div class="num">10 · The master variable</div>
   <div class="chart" id="c-spearman"></div>
   <p class="takeaway">Across <span data-v="sp.n"></span> random worlds, teaching fidelity predicts forecasting and food far more than any other assumption.</p>
-  <p class="note">Spearman rank correlation of each assumed parameter with two outcomes. Source: results/RESULTS_p10.md.</p>
+  <p class="note">How to read it: we drew every uncertain setting at random 3,000 times. A long bar means that setting strongly moves the outcome; near zero means it hardly matters. Spearman rank correlation of each assumed parameter with two outcomes. Source: results/RESULTS_p10.md.</p>
 </section>
 
 <section class="scene" id="s11">
   <div class="num">11 · "Wait, why aren't adults learning?"</div>
   <div class="chart" id="c-window"></div>
   <p class="takeaway">With knowledge as a ladder, about 10 years of youth learning is the threshold: forecasting is rare with 6 years (<span data-v="win.p6"></span>% of years) and common with 10 (<span data-v="win.p10"></span>%).</p>
-  <p class="note"><span class="tag wrong">Wrong turn</span>In our first version (P11, dashed) teaching stopped when the learning window closed, so adults stopped learning. The fix (P12): lifelong learning, but only of pieces a person is ready for, with each teacher taking three learners a year. The cost is real: a longer window delays childbearing, and band size falls from <span data-v="win.s6"></span> at 6 years to <span data-v="win.s10"></span> at 10. The calendar gives back <span data-v="win.g10"></span> people. A shared surplus to carry the young (a cooperative nest) is the predicted missing piece; it is not in the model. 3×, copy fidelity 10%, 12 seeds, 3,000 years. Source: results/RESULTS_p11.md, RESULTS_p12.md.</p>
+  <p class="note">How to read it: moving right, children spend more years learning before they work as adults. <span class="tag wrong">Wrong turn</span>In our first version (P11, dashed) teaching stopped when the learning window closed, so adults stopped learning, and the four pieces could be learned in any order. That made the calendar easier than it is, which is why the dashed line sits higher. The fix (P12): pieces must be learned in order, and learning goes on for life, but only of the next piece a person is ready for, with each teacher taking three learners a year. The cost is real: a longer window delays childbearing, and band size falls from <span data-v="win.s6"></span> at 6 years to <span data-v="win.s10"></span> at 10. The calendar gives back <span data-v="win.g10"></span> people. A shared surplus to carry the young (a cooperative nest) is the predicted missing piece; it is not in the model. 3×, copy fidelity 10%, 12 seeds, 3,000 years. Source: results/RESULTS_p11.md, RESULTS_p12.md.</p>
 </section>
 
 <section class="scene" id="s12">
   <div class="num">12 · Where did they live?</div>
   <div class="chart" id="c-res"></div>
   <p class="takeaway">It depends on the cost of camping on the shore, which nobody has measured. At about 10%, bands with a calendar move camp to the shore at spring tides: <span data-v="res.sp"></span>% of spring weeks against <span data-v="res.np"></span>% of neap weeks.</p>
-  <p class="note">Marean predicted camp moves timed to spring tides; here they emerge from weekly camp choice. Without a calendar there is no spring timing. <span class="tag wrong">Wrong turn</span>until P13, "they visited rather than settled" was a setting, not a result. 3×, 10 seeds, 1,500 years. Source: results/RESULTS_p13.md.</p>
+  <p class="note">How to read it: moving right, camping on the shore costs more inland food. The orange line (spring tides) staying above the blue (neap tides) means bands time their visits to the tide. Marean predicted camp moves timed to spring tides; here they emerge from weekly camp choice. Without a calendar there is no spring timing. This checks one consequence of the chain: knowing the calendar changes where people live. <span class="tag wrong">Wrong turn</span>until P13, "they visited rather than settled" was a setting, not a result. 3×, 10 seeds, 1,500 years. Source: results/RESULTS_p13.md.</p>
 </section>
 
 <section class="scene" id="s13">
   <div class="num">13 · Climate shocks</div>
   <div class="chart" id="c-shock"></div>
   <p class="takeaway">The coast is a partial refuge: <span data-v="sh.lo"></span>–<span data-v="sh.hi"></span>% fewer band die-outs when inland food is halved. Shocks test whether knowledge survives; they do not create it.</p>
-  <p class="note">Band die-outs per world (8 seeds × 6,000 years). <span class="tag assumed">Assumed</span>shock size and length; no source gives the drop in inland food during Pleistocene cold spells. Bands with a calendar never lost forecasting for more than 100 years after a shock. Source: results/RESULTS_p15.md.</p>
+  <p class="note">How to read it: shorter bars are better (fewer bands die out). Shocks cut inland food for 200 or 1,300 years. Band die-outs per world (8 seeds × 6,000 years). <span class="tag assumed">Assumed</span>shock size and length; no source gives the drop in inland food during Pleistocene cold spells. Bands with a calendar never lost forecasting for more than 100 years after a shock. This checks that the chain survives a bad climate. Source: results/RESULTS_p15.md.</p>
 </section>
 
 <!-- ============================================================ CLOSING -->
@@ -146,6 +192,7 @@
   <span class="link">coast</span><span class="arr">→</span><span class="link">calendar</span><span class="arr">→</span><span class="link">prophet</span><span class="arr">→</span><span class="link">office</span><span class="arr">→</span><span class="link">teaching</span><span class="arr">→</span><span class="link">adolescence</span><span class="arr">→</span><span class="link pred">cooperative nest (predicted)</span><span class="arr">→</span><span class="link notrun">bow (not run)</span><span class="arr">→</span><span class="link notrun">out of Africa (not run)</span>
 </div>
 <p class="note">Solid: modelled. Dashed: predicted by the models, not built. Dotted: not run.</p>
+<p>Read the chain left to right. A coast with predictable tides rewards a band that knows the calendar. The calendar needs someone to hold it, the prophet, and that role can harden into an office. Keeping the office competent needs accurate teaching, and accurate teaching of a ladder of knowledge needs a long youth. A long youth costs food, so the models predict that someone else must help feed the young: a cooperative nest. That link, and the last two (the bow and the move out of Africa), are where this work points next. They are not results.</p>
 
 <div class="tablewrap">
 <table class="receipts" id="receipts">

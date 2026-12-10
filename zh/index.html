@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-data="../data/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尖峰角：是什么支撑了现代行为，知识又是怎样保存下来的？</title>
+<meta name="description" content="用基于主体的模型研究南非尖峰角的海岸觅食、潮汐历、先知与累积文化。每个数字都直接读自模型结果文件。">
+<meta property="og:title" content="尖峰角：是什么支撑了现代行为，知识又是怎样保存下来的？">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="../">
+</head>
+<body>
+<a class="skip" href="#answer">跳到简短的回答</a>
+<main>
+<p class="lang"><a href="../" hreflang="en" lang="en">English</a></p>
+<h1>尖峰角：是什么支撑了现代行为，知识又是怎样保存下来的？</h1>
+<p class="lede">关于南非南部海岸一小段、约 16.4 万年前的基于主体的模型。我们建了什么，得出了什么，以及在哪里走错了路。</p>
+<p class="byline">Trey Menefee，借助 AI 完成。代码、结果以及每一个失败的版本：<a href="https://github.com/TreyModels/pinnacle-point-models">github.com/TreyModels/pinnacle-point-models</a></p>
+
+<div class="box">
+  <h2>怎样读这一页</h2>
+  <p>页面上没有滑块。每张图展示一组固定的模型运行结果；某个设置不确定时，几种取值并排给出。每张图都画自模型的结果文件，并注明是哪个文件。模型里的年份没有对应到真实年代。
+  <span class="tag measured">实测</span>指已发表的田野工作或数据。
+  <span class="tag assumed">假设</span>指我们的推测。
+  <span class="tag wrong">走错的路</span>指我们犯过的错误，特意保留。</p>
+  <p>两个最大的未知数：</p>
+  <ul>
+    <li><strong>开普地区贝类的平均回报。</strong>只测过最高值（De Vynck 等，2016）。我们把它设为内陆植物采集的 1.5 倍和 3 倍两种情形来运行。</li>
+    <li><strong>植物纤维撒网能捕到多少。</strong>我们找到的唯一数据来自一张现代尼龙网，在湖上。</li>
+  </ul>
+</div>
+
+<!-- ============================================================ 开头 -->
+<p class="part">背景</p>
+<h3>先有身体，后有行为</h3>
+<p>长相和我们一样的人，即解剖学意义上的现代人，大约 30 万年前已经生活在非洲。但此后的大部分时间里，他们很少留下我们今天视为"人类特有"的痕迹：符号、饰品、艺术、精细的工具、远距离交换。考古学家把这一整套称为<em>行为现代性</em>。</p>
+<p>它的迹象出现得很早，却一再消失。刻纹赭石、贝壳珠和新式石器在某个时期出现，随后几千年不见踪影。直到大约 6 万年前，这套行为才稳定地保留下来。不久之后，现代人永久地走出非洲，并到达澳大利亚，而这段旅程需要船只，也需要跨越开阔海面的计划。</p>
+
+<section class="scene" id="s0">
+  <div class="chart" id="c-timeline"></div>
+  <p class="takeaway">二十多万年里，现代行为的迹象时隐时现。后来它们保留下来，人类随之走向全世界。</p>
+  <p class="note">怎样读：时间从左（较早）到右（较近）；"千年前"即距今多少千年。褪色的标记是出现后又消失的迹象。这种"时隐时现"由 d'Errico 和 Stringer（2011）描述，Powell、Shennan 和 Thomas（2009）做过模型。年代是已发表的估计，不是模型输出。</p>
+</section>
+
+<p>为什么会时隐时现？一种看法是，支撑这些行为的知识很脆弱。它必须靠传授，人群一缩小或传授一中断，就会失传。本项目选了一个最早出现这些迹象的地点，问两个问题：<strong>是什么支撑了它，知识又是怎样保存下来的？</strong></p>
+
+<div class="box answer" id="answer">
+  <h2>简短的回答</h2>
+  <p><strong>是什么支撑了它？</strong>单靠贝类不够。在模型里，只有当海岸每小时提供的食物达到内陆植物采集的 3 倍，并且游群掌握潮汐历时，海岸才有帮助；即便如此，每个游群也只多出约 <span data-v="p14.cal3"></span> 人。如果植物纤维做的渔网能捕到内陆回报的 1.5–2 倍，渔网就很划算（每个游群多出 <span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> 人）。但在唯一实测过的捕获量（约 1–1.25 倍）下，渔网作用很小。所以答案取决于两个还没有人测过的数字。</p>
+  <p><strong>知识是怎样保存下来的？</strong>潮汐历由几块知识组成，必须按顺序学，所以很少有人能全部掌握（最多约 <span data-v="lad.best"></span>% 的成年人）。在模型里，它能延续下来的条件是：掌握它的人领导游群；游群记得潮汐是可以预测的；最重要的是传授要准确。青少年阶段有大约 10 年学习时间时，预报很常见（<span data-v="win.p10"></span>% 的年份）；只有 6 年时则很少见（<span data-v="win.p6"></span>%）。</p>
+  <p>这些是模型在既定假设下的结果。它们说明什么样的机制行得通，而不是说明过去真的发生了什么。</p>
+</div>
+
+<div class="box">
+  <h2>地点：尖峰角（Pinnacle Point）</h2>
+  <p>南非南部海岸莫塞尔湾附近的一组海蚀洞。大约 16.4 万年前，那里的人吃贝类、使用红赭石，这是两者最早的证据之一（Marean 等，2007）。贝类只能在低潮时采集，而最丰富的贝床只在每月最低的几次潮水时露出，这些潮水随月相变化。</p>
+  <h2>方法：基于主体的模型</h2>
+  <p>一种模拟一个个人的计算机程序。每个模拟的人出生、吃饭、向别人学习、教别人、生孩子、死亡，都遵循简单的规则。我们在许多随机世界里运行几千年，看会出现什么结果。如果某个结果其实是由起始设置预先决定的，我们会说明：这类错误标为<em>走错的路</em>。模型说明在既定假设下什么是可能的；它们无法说明真实发生了什么。</p>
+  <h2>本页用到的词</h2>
+  <ul>
+    <li><strong>游群：</strong>一起生活、一起觅食的 15 到 25 人左右的群体。</li>
+    <li><strong>内陆回报的几倍：</strong>在海岸每小时获得的食物，与在内陆采集植物相比。2 倍就是每小时多一倍食物。</li>
+    <li><strong>大潮与小潮：</strong>大潮出现在新月和满月前后，低潮最低；小潮在两者之间。</li>
+    <li><strong>潮汐历、预报者：</strong>事先知道哪几天贝床会露出。预报者就是掌握这种知识的人。</li>
+    <li><strong>技能层级：</strong>一个游群实际能完成的、层层叠加的共享技术有几层。</li>
+    <li><strong>95% 区间：</strong>在多次随机运行中结果落入的范围；误差线跨过零，说明没有明确的效果。</li>
+  </ul>
+  <h2>会遇到的模型设置</h2>
+  <ul>
+    <li><strong>传授准确度：</strong>一次教学把一块知识正确传下去的概率。5% 意味着学习者需要上很多次课。</li>
+    <li><strong>先知：</strong>我们对这样一种预报者的称呼：因为预报应验而领导游群。</li>
+    <li><strong>职位与服从：</strong>领导地位可以变成一个固定的位置（职位）。服从指挑战者必须比现任强多少，游群才会换人。轻度服从（0.02）意味着稍强的挑战者就能取代现任；强服从会让现任一直留在位上。</li>
+    <li><strong>秘密仪式：</strong>掌握者只把潮汐历传给少数选定的学习者（传人），而不是谁都教。</li>
+    <li><strong>口传：</strong>游群共同记得潮汐<em>可以</em>预测，但不知道怎么预测。如果很久没人预报，这种记忆会淡去。</li>
+    <li><strong>P3、P5……P15：</strong>模型的编号版本。每个版本增加或修正一处；包括失败的版本在内，全部保存在代码库里。</li>
+  </ul>
+</div>
+
+<!-- ============================================================ 假说 A -->
+<p class="part">假说 A</p>
+<h3>海岸带来的横财支撑了它</h3>
+
+<section class="scene" id="s1">
+  <div class="num">1 · 海岸自带一本日历</div>
+  <div class="chart" id="c-tide"></div>
+  <p class="takeaway">贝床只在白天最深的低潮时露出：这个月大约 <span data-v="tide.good"></span> 天，集中在新月和满月前后。</p>
+  <p class="note">怎样读：蓝线是一个月里的海面高度；灰色带是夜晚。只有当蓝线在白天降到虚线以下（橙色）时，才能到达贝床。<span class="tag measured">实测</span>莫塞尔湾潮汐常数（已发表的潮位站分析）。<span class="tag assumed">假设</span>海面低于 <span data-v="tide.thr"></span> 米时可以到达贝床；图中没有考虑天气。全年中每月的好日子从 <span data-v="tide.min"></span> 天到 <span data-v="tide.max"></span> 天不等。来源：models/provisioning/prov.py 中的 <code>tides()</code>。</p>
+</section>
+
+<section class="scene" id="s2">
+  <div class="num">2 · 单靠贝类不够</div>
+  <div class="chart" id="c-p14"></div>
+  <p class="takeaway">在内陆回报的 1.5 倍时，海岸毫无帮助。在 3 倍时，它让一个 <span data-v="p14.base"></span> 人的游群多出约 <span data-v="p14.cal3"></span> 人，而且前提是游群掌握潮汐历。</p>
+  <p class="note">怎样读：每根柱子表示一个利用海岸的游群，比只在内陆狩猎、拾荒和采集的游群多养活多少人，附 95% 区间。3 倍是实测的最好情形；全年平均值是未知数。10 个随机种子，1,500 年。来源：results/RESULTS_p14.md。</p>
+</section>
+
+<section class="scene wrongturn" id="s3">
+  <div class="num"><span class="tag wrong">走错的路</span>3 · 免费的横财</div>
+  <div class="chart" id="c-windfall"></div>
+  <p class="takeaway">我们早期的模型白送给海岸游群 60% 的食物加成。如果食物要靠真实潮汐去挣，即便是 3 倍回报下的完美预报者，也只能得到其中约 <span data-v="wf.ratio"></span>。</p>
+  <p class="note">也就是说，早期模型里的海岸优势是由一个起始参数预先放进去的。我们把它换成了每天从潮汐模型中挣来的食物（P3）。单位：每天比留在内陆多得的食物，折合内陆觅食小时。来源：models/provisioning/prov_results.json。</p>
+</section>
+
+<section class="scene" id="s4">
+  <div class="num">4 · 渔网可能行得通，前提是捕得够多</div>
+  <div class="chart" id="c-nets"></div>
+  <p class="takeaway">如果简单的渔网能捕到内陆植物采集的 1.5–2 倍，海岸游群会多出 <span data-v="p5.pop15"></span>–<span data-v="p5.pop20"></span> 人，并多出 <span data-v="p5.lev15"></span>–<span data-v="p5.lev20"></span> 个技能层级。在唯一实测的约 1–1.25 倍下，作用很小。</p>
+  <p class="note">绳子和石网坠不会变成化石，所以渔网在考古记录中是看不见的。<span class="tag assumed">假设</span>捕获量为 1–2 倍。我们找到的唯一实测撒网数据（现代尼龙网，克林奇湖）折合约 1.0–1.25 倍，此时渔网作用很小。这是最关键的未测数字。到海滩步行 30 分钟，效果大约减半。与没有海岸食物的游群配对比较，32 次抽样，1,500 年。来源：results/RESULTS_p5.md。</p>
+</section>
+
+<!-- ============================================================ 假说 B -->
+<p class="part">假说 B</p>
+<h3>Henrich 还是 Hidalgo？两者都对</h3>
+<p>关于一个群体怎样保住复杂技能，有两种看法。人类学家 Joseph Henrich（2004）认为，规模更大、联系更紧密的群体能保住更多技能，因为人越多，模仿到高手的机会就越多；小群体会丢失技能。物理学家 César Hidalgo（2015）认为，有些知识对一个人来说太大，只有分布在几个必须合作的人身上时才存在。模型显示，两者各在不同的地方起作用。</p>
+
+<section class="scene" id="s5">
+  <div class="num">5 · Henrich：更多的头脑</div>
+  <div class="chart" id="c-henrich"></div>
+  <p class="takeaway">渔网靠增加人数来提高游群的技能，走的是 Henrich 的路：游群变大，而每个人懂得的反而略少。</p>
+  <p class="note">怎样读：越往右，游群越大。所有点都在零以下：每个人掌握的技能略少，所以收益来自人更多，而不是人更聪明。每个点对应一种渔网捕获量；与没有海岸食物的游群相比。来源：results/RESULTS_p5.md（pop_coast、skills_pp_coast 两列）。</p>
+</section>
+
+<section class="scene" id="s6">
+  <div class="num">6 · Hidalgo：知识分散在多人身上</div>
+  <div class="chart" id="c-ladder"></div>
+  <p class="takeaway">潮汐历由四块知识组成，有些必须先学会别的才能学。即使在最好的设置下，也只有约 <span data-v="lad.best"></span>% 的成年人掌握全部四块。</p>
+  <p class="note"><span class="tag assumed">假设</span>四块知识及其顺序。还没准备好的那一块是学不会的（最近发展区）。在 3 倍、传授准确度 5% 下掌握全部四块的成年人比例；取所示各组中最好的。来源：models/prophet/prophet.py；results/RESULTS_p9.md。</p>
+</section>
+
+<p><strong>结论：两者都对。</strong>渔网走的是 Henrich 的路，靠更多的人。潮汐历是 Hidalgo 说的那种知识：很少完整地装在一个人的脑子里。于是出现了下一个问题：一个游群怎样保住只有极少数成员掌握的知识？</p>
+
+<!-- ============================================================ 层层加上去的部分 -->
+<p class="part">不得不加上的几层</p>
+<h3>每一层都是因为前一个模型缺了它就失败</h3>
+
+<section class="scene" id="s7">
+  <div class="num">7 · 先知</div>
+  <div class="chart" id="c-bands"></div>
+  <p class="takeaway">一个人说"低潮的海岸十六天后会露出来"，事情一到就能证明他对不对，所以游群分得清真本事和虚张声势。在这次运行中，这样的预报者，也就是"先知"，在 <span data-v="hist.ps"></span>% 的游群年里领导游群。</p>
+  <p class="note">怎样读：圆点下方的面积图是每年十个游群中由预报者领导的比例；它从零开始，因为一开始没有人懂潮汐历，被发现之后才逐渐上升。实心圆点表示该游群首领掌握全部四块潮汐知识；外圈表示游群的口传；圆点大小表示游群人数；四个刻度是首领掌握的知识块。设置：贝类 3 倍，传授准确度 5%，秘密仪式，弱口传，轻度服从（0.02）。一个世界（种子 1）；同样设置下 12 个世界的平均值为 <span data-v="hist.p9ps"></span>%。来源：results/band_history.json，由 scripts/run_band_history.py 生成。</p>
+</section>
+
+<section class="scene" id="s8">
+  <div class="num">8 · 口传</div>
+  <div class="chart" id="c-lore"></div>
+  <p class="takeaway">在知识稀少的地方，记得"潮汐可以预测"的游群重新发现潮汐历的频率要高 <span data-v="p8.lo"></span>–<span data-v="p8.hi"></span> 倍。</p>
+  <p class="note">怎样读：柱子越高，潮汐历失传后被重新发现得越频繁。每 1,000 游群年新出现的预报者人数。<span class="tag assumed">假设</span>口传每年淡化约 2%，并在游群之间传播。每组 12 个世界，2,000 年。来源：results/RESULTS_p8.md。</p>
+</section>
+
+<section class="scene" id="s9">
+  <div class="num">9 · 职位还是陷阱</div>
+  <div class="chart" id="c-phase"></div>
+  <p class="takeaway">良好的传授加上轻度服从，会产生一个持久而称职的职位。强服从则让已经不懂潮汐历的人继续掌权。</p>
+  <p class="note">每个点是一个随机世界：横轴为传授准确度，纵轴为对职位持有者的服从（挑战者必须强多少才能取代他）。状态的判定规则来自 models/prophet/mc_prophet.py；每个世界归入它满足的第一个状态，顺序为：职位固化、持久的职位、普遍的口传、孤独的先知、无人预报。来源：results/p10_mc.json（<span data-v="p10.n"></span> 个世界）。</p>
+</section>
+
+<section class="scene" id="s10">
+  <div class="num">10 · 主变量</div>
+  <div class="chart" id="c-spearman"></div>
+  <p class="takeaway">在 <span data-v="sp.n"></span> 个随机世界中，传授准确度对预报和食物的影响远远大于其他任何假设。</p>
+  <p class="note">怎样读：我们把每个不确定的设置随机抽取了 3,000 次。柱子越长，说明这个设置对结果的影响越大；接近零说明几乎无关紧要。数值是每个假设参数与两个结果之间的 Spearman 等级相关系数。来源：results/RESULTS_p10.md。</p>
+</section>
+
+<section class="scene" id="s11">
+  <div class="num">11 · "等等，成年人为什么不学了？"</div>
+  <div class="chart" id="c-window"></div>
+  <p class="takeaway">当知识是一架梯子时，青少年阶段约 10 年的学习是门槛：学 6 年时预报很少见（<span data-v="win.p6"></span>% 的年份），学 10 年时就很常见（<span data-v="win.p10"></span>%）。</p>
+  <p class="note">怎样读：越往右，孩子在成为劳动的成年人之前学习的年数越多。<span class="tag wrong">走错的路</span>在我们的第一个版本（P11，虚线）里，学习窗口一关闭，教学就停止，成年人不再学习，而且四块知识可以按任意顺序学。这让潮汐历显得比实际容易，所以虚线更高。修正（P12）：知识必须按顺序学，学习持续终身，但只学自己已准备好的下一块，每位老师每年带三个学生。代价是真实的：学习窗口越长，生育越晚，游群人数从 6 年时的 <span data-v="win.s6"></span> 人降到 10 年时的 <span data-v="win.s10"></span> 人。潮汐历补回 <span data-v="win.g10"></span> 人。模型预测，缺失的一环是一份共同的剩余来养育年轻人（合作育幼）；它不在模型里。3 倍，传授准确度 10%，12 个种子，3,000 年。来源：results/RESULTS_p11.md、RESULTS_p12.md。</p>
+</section>
+
+<section class="scene" id="s12">
+  <div class="num">12 · 他们住在哪里？</div>
+  <div class="chart" id="c-res"></div>
+  <p class="takeaway">这取决于在海岸扎营的代价，而这个代价没有人测过。在约 10% 时，掌握潮汐历的游群会在大潮期间把营地搬到海岸：大潮周有 <span data-v="res.sp"></span>% 在海岸，小潮周只有 <span data-v="res.np"></span>%。</p>
+  <p class="note">怎样读：越往右，在海岸扎营损失的内陆食物越多。橙线（大潮）高于蓝线（小潮），说明游群按潮汐安排去海岸的时间。Marean 曾预测搬营会配合大潮；在这里，这一点从每周的扎营选择中自然出现。没有潮汐历就没有大潮配合。这检验了链条的一个推论：掌握潮汐历会改变人们住在哪里。<span class="tag wrong">走错的路</span>直到 P13 之前，"他们是来访而不是定居"一直是一个设置，而不是结果。3 倍，10 个种子，1,500 年。来源：results/RESULTS_p13.md。</p>
+</section>
+
+<section class="scene" id="s13">
+  <div class="num">13 · 气候冲击</div>
+  <div class="chart" id="c-shock"></div>
+  <p class="takeaway">海岸是部分的避难所：内陆食物减半时，灭绝的游群少 <span data-v="sh.lo"></span>–<span data-v="sh.hi"></span>%。冲击检验知识能否存活下来；它们并不创造知识。</p>
+  <p class="note">怎样读：柱子越短越好（灭绝的游群越少）。冲击让内陆食物减少 200 年或 1,300 年。每个世界灭绝的游群数（8 个种子 × 6,000 年）。<span class="tag assumed">假设</span>冲击的大小和时长；没有资料给出更新世寒冷期内陆食物下降了多少。掌握潮汐历的游群在冲击后从未中断预报超过 100 年。这检验了链条能否经受恶劣气候。来源：results/RESULTS_p15.md。</p>
+</section>
+
+<!-- ============================================================ 结尾 -->
+<p class="part">结尾</p>
+<h3>链条，以及凭据</h3>
+<div class="chain">
+  <span class="link">海岸</span><span class="arr">→</span><span class="link">潮汐历</span><span class="arr">→</span><span class="link">先知</span><span class="arr">→</span><span class="link">职位</span><span class="arr">→</span><span class="link">传授</span><span class="arr">→</span><span class="link">青春期</span><span class="arr">→</span><span class="link pred">合作育幼（预测）</span><span class="arr">→</span><span class="link notrun">弓箭（未运行）</span><span class="arr">→</span><span class="link notrun">走出非洲（未运行）</span>
+</div>
+<p class="note">实线：已建模。虚线：模型预测、尚未建成。点线：未运行。</p>
+<p>从左往右读这条链。潮汐可以预测的海岸，会奖励掌握潮汐历的游群。潮汐历需要有人掌握，也就是先知，而这个角色可能固定成一个职位。要让职位上的人保持称职，需要准确的传授；而准确地传授一架知识的梯子，需要漫长的青少年期。漫长的青少年期耗费食物，所以模型预测必须有别人帮忙养育年轻人：合作育幼。这一环，以及最后两环（弓箭和走出非洲），是这项工作接下来要去的方向。它们不是结果。</p>
+
+<div class="tablewrap">
+<table class="receipts" id="receipts">
+<thead><tr><th>状态</th><th>内容</th><th>出处</th></tr></thead>
+<tbody>
+<tr><td><span class="tag measured">实测</span></td><td>莫塞尔湾潮汐常数（M2、S2、K1、O1）</td><td><a data-f="models/provisioning/prov.py">prov.py</a></td></tr>
+<tr><td><span class="tag measured">实测</span></td><td>开普地区贝类的最高回报，理想条件下约 4,500 千卡/小时（De Vynck 等，2016）</td><td><a data-f="research/beach_menu_research.md">海滩食物笔记</a></td></tr>
+<tr><td><span class="tag measured">实测</span></td><td>一个撒网数据：现代尼龙网，克林奇湖，1.74 千克/小时（约 1.0–1.25 倍）</td><td><a data-f="results/RESULTS_p4.md">RESULTS_p4.md</a></td></tr>
+<tr><td><span class="tag measured">实测</span></td><td>时间线中的考古年代</td><td>见图下注释</td></tr>
+<tr><td><span class="tag assumed">假设</span></td><td>贝类平均回报（按 1.5 倍和 3 倍运行；P6–P13 中的 4.5 倍高于任何实测值）。代码库的笔记对 1.5 倍背后的 1,492 千卡/小时究竟是开普地区平均值还是托雷斯海峡礁坪数据说法不一。</td><td><a data-f="results/RESULTS_p6.md">RESULTS_p6.md</a>、<a data-f="README.md">README</a></td></tr>
+<tr><td><span class="tag assumed">假设</span></td><td>植物纤维撒网的捕获量，内陆的 1–2 倍</td><td><a data-f="results/RESULTS_p5.md">RESULTS_p5.md</a></td></tr>
+<tr><td><span class="tag assumed">假设</span></td><td>学习、服从和口传的速率（P10 显示哪些重要）</td><td><a data-f="results/RESULTS_p10.md">RESULTS_p10.md</a></td></tr>
+<tr><td><span class="tag assumed">假设</span></td><td>在海岸扎营的代价；内陆冲击的大小；贝床高度；海面平静的概率</td><td><a data-f="results/ASSUMPTIONS_for_review.md">ASSUMPTIONS_for_review.md</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>第一个模型通过起始参数让仪式占了优势；后来改为以潮汐物理为基础重建</td><td><a data-f="earlier/domus-toy">earlier/domus-toy</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>白送的 60% 海岸横财，约为真实最好情形的 7 倍；改为靠劳动挣来的食物（P3）</td><td><a data-f="models/provisioning/prov_results.json">prov_results.json</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>信念按格子抽取而不是按信念抽取；平局判定偏向新月日；技能槽让学习变成零和；把弓箭的随机抛硬币算作损失</td><td><a data-f="results/ASSUMPTIONS_for_review.md">ASSUMPTIONS_for_review.md</a>（已知缺陷）</td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>一度把石砌潮汐鱼梁当作可能有约 5,000 年历史；原始资料排除了殖民前的年代</td><td><a data-f="results/RESULTS_p4.md">RESULTS_p4.md</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>1,492 千卡/小时这一基准曾一度被归到错误的研究名下</td><td><a data-f="results/RESULTS_p6.md">RESULTS_p6.md</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>学习窗口关闭后成年人就停止学习；改为在最近发展区内终身学习</td><td><a data-f="results/RESULTS_p12.md">RESULTS_p12.md</a></td></tr>
+<tr><td><span class="tag wrong">走错的路</span></td><td>"来访而不是定居"在 P13 为扎营选择建模之前一直是一个设置</td><td><a data-f="results/RESULTS_p13.md">RESULTS_p13.md</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 style="margin-top:40px">解读（作者的看法，不是模型输出）</h3>
+<ul class="interp">
+  <li>像潮汐周期这样的知识，很可能保存在类似"歌之版图"（songlines）的东西里：带有精神性、泛灵论色彩。弄懂这个周期的人被视为先知。模型表现的是这个角色，而不是知识的内容。</li>
+  <li>口传与作者关于人族的论文中"计划"那一步跃升相关：知道这个问题是可以解决的。</li>
+  <li>把赭石和身体标记看作挣来的能力的标志，是模型让它变得具体的一个假说，而不是模型证明的东西。</li>
+</ul>
+
+<footer>
+  每张图的数字都来自 <code>site/data/*.json</code>，由 <code>scripts/build_data.py</code> 从结果文件重新生成。打开任意一张图下方的"数据表"即可查看表格。
+  代码库：<a href="https://github.com/TreyModels/pinnacle-point-models">TreyModels/pinnacle-point-models</a>。
+</footer>
+</main>
+<div class="tip" id="tip"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="i18n.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

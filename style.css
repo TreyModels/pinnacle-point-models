@@ -122,3 +122,20 @@ footer { font-family: var(--sans); font-size: 0.8rem; color: var(--text-secondar
   .chart { padding: 6px 2px 4px; }
 }
 @media (prefers-reduced-motion: reduce) { .tip { transition: none; } }
+
+/* short answer box */
+.box.answer { border-left: 4px solid var(--series-1); }
+.box.answer p { margin: 8px 0; }
+
+/* language switch */
+.lang { text-align: right; font-size: 0.9rem; margin: 0 0 8px; }
+
+/* Chinese: CJK serif body, sans for UI, a little more line height */
+html:lang(zh) body { font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", serif; line-height: 1.85; }
+html:lang(zh) .note, html:lang(zh) .box, html:lang(zh) .controls, html:lang(zh) .tip, html:lang(zh) table { font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+html:lang(zh) em { font-style: normal; font-weight: 600; }
+
+/* keyboard focus and skip link */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--series-1); outline-offset: 2px; border-radius: 2px; }
+.skip { position: absolute; left: -9999px; top: 8px; background: var(--surface-1); padding: 6px 10px; border: 1px solid var(--rule); }
+.skip:focus { left: 8px; z-index: 10; }

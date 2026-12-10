@@ -3,15 +3,35 @@
   'use strict';
   const REPO = 'https://github.com/TreyModels/pinnacle-point-models';
   const FILES = ['timeline', 'tide_month', 'p14', 'windfall', 'p5', 'ladder', 'history', 'p8', 'p10', 'spearman', 'window', 'p13', 'p15'];
+  const DATA = document.documentElement.dataset.data || 'data/';
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const f1 = d3.format('.1f'), f2 = d3.format('.2f'), sgn1 = d3.format('+.1f'), sgn2 = d3.format('+.2f'), pct = v => Math.round(v * 100);
   const tip = document.getElementById('tip');
+  // Translation: zh/i18n.js sets window.I18N = { exact: {en: zh}, patterns: [[regex, replacement], ...] }.
+  const I18N = window.I18N || null;
+  const PAT = I18N ? I18N.patterns.map(([r, t]) => [new RegExp(r), t]) : [];
+  const PHR = I18N ? Object.entries(I18N.phrases || {}).sort((a, b) => b[0].length - a[0].length) : [];
+  function tr(s) {
+    if (!I18N || !s) return s;
+    const k = s.trim(); if (!k) return s;
+    if (Object.prototype.hasOwnProperty.call(I18N.exact, k)) return s.replace(k, I18N.exact[k]);
+    let out = k; for (const [r, t] of PAT) if (r.test(out)) out = out.replace(r, t);
+    if (/[a-z]{2}/i.test(out)) for (const [en, zh] of PHR) out = out.split(en).join(zh);
+    return out === k ? s : s.replace(k, out);
+  }
+  const trHTML = html => I18N ? html.split(/(<[^>]+>)/).map(c => c.startsWith('<') ? c : tr(c)).join('') : html;
+  function localize(root) {
+    if (!I18N || !root) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; const todo = [];
+    while ((n = w.nextNode())) { const t = tr(n.textContent); if (t !== n.textContent) todo.push([n, t]); }
+    todo.forEach(([n, t]) => { n.textContent = t; });
+  }
   const charts = [];
 
   // ------------------------------------------------------------------ helpers
   function showTip(ev, html) {
-    tip.innerHTML = html; tip.style.opacity = 1;
+    tip.innerHTML = trHTML(html); tip.style.opacity = 1;
     const w = tip.offsetWidth, x = Math.min(ev.pageX + 12, window.scrollX + document.documentElement.clientWidth - w - 8);
     tip.style.left = x + 'px'; tip.style.top = (ev.pageY - tip.offsetHeight - 12) + 'px';
   }
@@ -58,55 +78,120 @@
   function controls(el, label) {
     if (el.querySelector('.controls')) return el.querySelector('.controls');
     const c = d3.select(el).append('div').attr('class', 'controls');
-    c.append('button').attr('class', 'play').text('Play');
-    c.append('button').attr('class', 'replay').text('Replay');
-    c.append('span').attr('class', 'clock').text(label || '');
+    c.append('button').attr('class', 'play').text(tr('Play'));
+    c.append('button').attr('class', 'replay').text(tr('Replay'));
+    c.append('span').attr('class', 'clock').attr('aria-live', 'off').text(label || '');
     return c.node();
   }
   // a simple frame player: draw(frame) for frame in [0, n)
   function player(el, n, fps, draw, clockText) {
     const ctl = controls(el);
-    const st = { frame: reduceMotion ? n - 1 : 0, running: false, timer: null, t0: 0, f0: 0 };
+    // Show the finished picture until the chart scrolls into view, then play from the start.
+    const st = { frame: n - 1, running: false, timer: null, t0: 0, f0: 0, played: false };
     const btn = ctl.querySelector('.play'), clock = ctl.querySelector('.clock');
-    function render() { draw(st.frame); clock.textContent = clockText(st.frame); }
-    function stop() { st.running = false; if (st.timer) st.timer.stop(); btn.textContent = st.frame >= n - 1 ? 'Play' : 'Play'; }
+    function render() { draw(st.frame); clock.textContent = tr(clockText(st.frame)); }
+    function stop() { st.running = false; if (st.timer) st.timer.stop(); btn.textContent = tr('Play'); }
     function start() {
       if (st.frame >= n - 1) st.frame = 0;
-      st.running = true; btn.textContent = 'Pause'; st.f0 = st.frame;
+      st.running = true; btn.textContent = tr('Pause'); st.f0 = st.frame;
       st.timer = d3.timer(el2 => {
         st.frame = Math.min(n - 1, st.f0 + Math.floor(el2 * fps / 1000)); render();
-        if (st.frame >= n - 1) { stop(); btn.textContent = 'Play'; }
+        if (st.frame >= n - 1) stop();
       });
     }
     btn.onclick = () => (st.running ? stop() : start());
     ctl.querySelector('.replay').onclick = () => { stop(); st.frame = 0; start(); };
-    st.render = render; st.startIfIdle = () => { if (!reduceMotion && !st.running && st.frame === 0) start(); };
+    st.render = render; st.startIfIdle = () => { if (!reduceMotion && !st.running && !st.played) { st.played = true; st.frame = 0; start(); } };
     return st;
   }
-  function register(id, draw) { const el = document.getElementById(id); if (el) { charts.push([el, draw]); draw(el); } }
+  // Entry animation, run once when the chart scrolls into view. Marks opt in by class:
+  //   a-grow (bars, grow from data-y0), a-growx (bars, grow from data-x0), a-draw (lines draw on), a-fade (fade in, staggered).
+  function animateIn(el) {
+    if (reduceMotion) return;
+    const svg = d3.select(el).select('svg.main'); if (svg.empty()) return;
+    const gr = svg.selectAll('.a-grow'), gx = svg.selectAll('.a-growx');
+    const sg = Math.min(90, 1200 / Math.max(1, gr.size())), sx = Math.min(70, 1200 / Math.max(1, gx.size()));
+    gr.each(function (d, i) {
+      const y0 = +this.getAttribute('data-y0'), s = d3.select(this);
+      s.attr('transform', `translate(0,${y0}) scale(1,0.001) translate(0,${-y0})`).transition().delay(150 + i * sg).duration(800).ease(d3.easeCubicOut)
+        .attr('transform', `translate(0,${y0}) scale(1,1) translate(0,${-y0})`);
+    });
+    gx.each(function (d, i) {
+      const x0 = +this.getAttribute('data-x0'), s = d3.select(this);
+      s.attr('transform', `translate(${x0},0) scale(0.001,1) translate(${-x0},0)`).transition().delay(150 + i * sx).duration(800).ease(d3.easeCubicOut)
+        .attr('transform', `translate(${x0},0) scale(1,1) translate(${-x0},0)`);
+    });
+    svg.selectAll('path.a-draw').each(function (d, i) {
+      const s = d3.select(this), dash = s.attr('stroke-dasharray');
+      if (dash) { s.attr('opacity', 0).transition().delay(300 + i * 400).duration(900).attr('opacity', 1); return; }
+      const L = this.getTotalLength();
+      s.attr('stroke-dasharray', `${L} ${L}`).attr('stroke-dashoffset', L).transition().delay(200 + i * 400).duration(1400).ease(d3.easeCubicInOut)
+        .attr('stroke-dashoffset', 0).on('end', function () { d3.select(this).attr('stroke-dasharray', null).attr('stroke-dashoffset', null); });
+    });
+    const fades = svg.selectAll('.a-fade'), n = fades.size();
+    fades.each(function (d, i) {
+      const s = d3.select(this), o = s.attr('opacity') || 1;
+      s.attr('opacity', 0).transition().delay(500 + i * Math.min(120, 1500 / Math.max(1, n))).duration(500).attr('opacity', o);
+    });
+  }
+  function register(id, draw, animated) {
+    const el = document.getElementById(id); if (!el) return;
+    const scene = el.closest('.scene') || el, d2 = e => {
+      draw(e); localize(scene);
+      // Screen readers get the takeaway sentence; the table under each chart has the numbers.
+      const sv = e.querySelector('svg.main'), tk = scene.querySelector('.takeaway');
+      if (sv) { sv.setAttribute('role', 'img'); if (tk) sv.setAttribute('aria-label', tk.textContent.replace(/\s+/g, ' ').trim()); }
+    };
+    charts.push([el, d2]); d2(el);
+    if (!animated) onVisible(el, () => animateIn(el));
+  }
 
-  // ------------------------------------------------------------------ 0. timeline
+  // ------------------------------------------------------------------ 0. timeline (animated: bodies, flicker, it sticks)
   function cTimeline(D) {
-    const T = D.timeline;
+    const T = D.timeline, E = T.events;
+    let parts, st;
     register('c-timeline', el => {
-      const rows = T.events.length, m = { l: 10, r: 10, t: 10, b: 28 };
-      const { g, iw, ih } = svgIn(el, 26 * rows + 44, m);
+      const narrow = el.clientWidth < 520, rowH = narrow ? 34 : 28, m = { l: 10, r: 10, t: 10, b: 40 };
+      const { g, iw, ih } = svgIn(el, rowH * E.length + 58, m);
       const x = d3.scaleLinear().domain(T.range).range([0, iw]);
       g.append('g').attr('class', 'axis').attr('transform', `translate(0,${ih})`)
-        .call(d3.axisBottom(x).ticks(iw < 400 ? 5 : 10).tickFormat(d => d + ' ka').tickSizeOuter(0));
-      const ev = g.selectAll('g.ev').data(T.events).join('g').attr('class', 'ev').attr('transform', (d, i) => `translate(0,${8 + i * 26})`);
+        .call(d3.axisBottom(x).ticks(iw < 400 ? 5 : 10).tickFormat(d => d).tickSizeOuter(0));
+      g.append('text').attr('class', 'lab').attr('x', iw).attr('y', ih + 30).attr('text-anchor', 'end').text('thousand years ago (ka)');
+      const col = k => k === 'body' ? css('--text-secondary') : k === 'flicker' ? css('--glow') : css('--series-1');
+      const ev = g.selectAll('g.ev').data(E).join('g').attr('class', 'ev').attr('transform', (d, i) => `translate(0,${10 + i * rowH})`);
       ev.each(function (d) {
-        const s = d3.select(this), c = css('--series-1');
-        if (d.ka != null) s.append('circle').attr('cx', x(d.ka)).attr('r', 5).attr('fill', c);
-        else s.append('rect').attr('x', x(d.lo)).attr('width', Math.max(6, x(d.hi) - x(d.lo))).attr('y', -4).attr('height', 8).attr('rx', 3).attr('fill', c);
-        const xe = d.ka != null ? x(d.ka) : x(d.hi), xs = d.ka != null ? x(d.ka) : x(d.lo);
-        const right = xe + 8 + d.label.length * 6 < iw;
-        s.append('text').attr('class', 'val').attr('x', right ? xe + 8 : xs - 8).attr('dy', '0.35em').attr('text-anchor', right ? 'start' : 'end').text(d.label);
+        const s = d3.select(this), c = col(d.kind);
+        if (d.kind === 'body') s.append('rect').attr('class', 'mk').attr('x', x(d.ka)).attr('width', iw - x(d.ka)).attr('y', -3).attr('height', 6).attr('rx', 3).attr('fill', c);
+        else if (d.ka != null) s.append('circle').attr('class', 'mk').attr('cx', x(d.ka)).attr('r', 6).attr('fill', c);
+        else s.append('rect').attr('class', 'mk').attr('x', x(d.lo)).attr('width', Math.max(8, x(d.hi) - x(d.lo))).attr('y', -5).attr('height', 10).attr('rx', 3).attr('fill', c);
+        const xs = d.ka != null ? x(d.ka) : x(d.lo), xe = d.ka != null ? x(d.ka) : x(d.hi);
+        const lab = d.kind === 'body' ? d.label + ' →' : d.label;
+        const t = s.append('text').attr('class', 'val').attr('text-anchor', 'start').text(tr(lab));
+        const w = t.node().getComputedTextLength();
+        // right of the mark if it fits, else left, else above the mark (kept inside the plot)
+        if (d.kind === 'body') t.attr('x', Math.min(xs + 4, iw - w)).attr('y', -8);
+        else if (xe + 10 + w <= iw) t.attr('x', xe + 10).attr('dy', '0.35em');
+        else if (xs - 10 - w >= 0) t.attr('x', xs - 10 - w).attr('dy', '0.35em');
+        else t.attr('x', Math.max(0, Math.min(xs, iw - w))).attr('y', -9);
       });
       hover(ev, d => `<b>${d.label}</b><br>${d.ka != null ? '~' + d.ka : d.lo + '–' + d.hi} ka<br>${d.src}`);
+      parts = { ev };
+      if (st) st.render();
     });
-    numbers(document.getElementById('c-timeline'), ['Event', 'Date (ka)', 'Source'],
-      T.events.map(e => [e.label, e.ka != null ? '~' + e.ka : e.lo + '–' + e.hi, e.src]), 'timeline');
+    const el = document.getElementById('c-timeline');
+    legend(el, [['modern human bodies', css('--text-secondary')], ['signs that appear, then vanish', css('--glow')], ['signs that stay', css('--series-1')]]);
+    // frames: 0..E.length*20; event i appears at frame i*20, flicker events fade after 12 frames
+    const step = 20, NF = E.length * step + 10;
+    st = player(el, NF, 14, f => {
+      parts.ev.attr('opacity', (d, i) => {
+        const t = f - i * step; if (t < 0) return 0;
+        if (d.kind !== 'flicker') return Math.min(1, t / 5);
+        if (t < 5) return t / 5; if (t < 12) return 1; return Math.max(0.3, 1 - (t - 12) / 8 * 0.7);
+      });
+    }, f => f >= NF - 1 ? 'the package stays on' : f < step ? 'bodies like ours' : E[Math.min(E.length - 1, Math.floor(f / step))].kind === 'sticks' ? 'it sticks' : 'the flicker');
+    st.render(); onVisible(el, () => st.startIfIdle());
+    numbers(el, ['Event', 'Date (ka)', 'Kind', 'Source'],
+      E.map(e => [e.label, e.ka != null ? '~' + e.ka : e.lo + '–' + e.hi, e.kind, e.src]), 'timeline');
   }
 
   // ------------------------------------------------------------------ 1. tide month
@@ -179,14 +264,14 @@
     g.append('line').attr('x1', 0).attr('x2', iw).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', css('--text-secondary'));
     const gg = g.selectAll('g.grp').data(groups).join('g').attr('transform', d => `translate(${x0(d.key)},0)`);
     const bars = gg.selectAll('g.bar').data(gr => series.map(s => ({ gr, s, ...val(gr, s) }))).join('g').attr('class', 'bar');
-    bars.append('path').attr('fill', d => d.s.color).attr('d', d => {
+    bars.append('path').attr('class', 'a-grow').attr('data-y0', y(0)).attr('fill', d => d.s.color).attr('d', d => {
       const bx = x1(d.s.key), bw = x1.bandwidth(), y0 = y(0), y1 = y(d.v), r = Math.min(4, bw / 2, Math.abs(y0 - y1));
       if (d.v >= 0) return `M${bx},${y0}V${y1 + r}Q${bx},${y1} ${bx + r},${y1}H${bx + bw - r}Q${bx + bw},${y1} ${bx + bw},${y1 + r}V${y0}Z`;
       return `M${bx},${y0}V${y1 - r}Q${bx},${y1} ${bx + r},${y1}H${bx + bw - r}Q${bx + bw},${y1} ${bx + bw},${y1 - r}V${y0}Z`;
     });
     bars.filter(d => d.lo != null).append('line').attr('x1', d => x1(d.s.key) + x1.bandwidth() / 2).attr('x2', d => x1(d.s.key) + x1.bandwidth() / 2)
-      .attr('y1', d => y(d.lo)).attr('y2', d => y(d.hi)).attr('stroke', css('--text-primary')).attr('stroke-width', 1.2);
-    if (opts.labels) bars.append('text').attr('class', 'val').attr('text-anchor', 'middle').attr('x', d => x1(d.s.key) + x1.bandwidth() / 2)
+      .attr('y1', d => y(d.lo)).attr('y2', d => y(d.hi)).attr('stroke', css('--text-primary')).attr('stroke-width', 1.2).attr('class', 'a-fade');
+    if (opts.labels) bars.append('text').attr('class', 'val a-fade').attr('text-anchor', 'middle').attr('x', d => x1(d.s.key) + x1.bandwidth() / 2)
       .attr('y', d => y(Math.max(d.v, d.hi ?? d.v)) - 5).text(d => opts.labels(d));
     hover(bars, opts.tip);
     if (opts.ylabel) g.append('text').attr('class', 'lab').attr('x', 0).attr('y', -4).text(opts.ylabel);
@@ -220,10 +305,10 @@
       g.append('g').attr('class', 'grid').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).ticks(5).tickSize(-ih).tickFormat(''));
       g.append('g').attr('class', 'axis').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).ticks(5).tickSizeOuter(0));
       const r = g.selectAll('g.r').data(rows).join('g').attr('transform', (d, i) => `translate(0,${i * rh})`);
-      r.append('rect').attr('y', 15).attr('height', 9).attr('rx', 3).attr('width', d => Math.max(2, x(d.v)))
+      r.append('rect').attr('class', 'a-growx').attr('data-x0', 0).attr('y', 15).attr('height', 9).attr('rx', 3).attr('width', d => Math.max(2, x(d.v)))
         .attr('fill', d => d.wrong ? 'none' : css('--series-1')).attr('stroke', d => d.wrong ? css('--wrong') : 'none').attr('stroke-dasharray', d => d.wrong ? '4 2' : null);
       r.append('text').attr('class', 'lab').attr('y', 8).text(d => d.label);
-      r.append('text').attr('class', 'val').attr('y', 23).attr('x', d => Math.max(2, x(d.v)) + 4).text(d => f2(d.v));
+      r.append('text').attr('class', 'val a-fade').attr('y', 23).attr('x', d => Math.max(2, x(d.v)) + 4).text(d => f2(d.v));
       hover(r, d => `<b>${d.label}</b><br>${f2(d.v)} inland-hours of extra food per day`);
     });
     const el = document.getElementById('c-windfall');
@@ -249,11 +334,11 @@
         g.append('g').attr('class', 'axis').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).tickFormat(d => d + '×').tickSizeOuter(0));
         g.append('line').attr('x1', 0).attr('x2', iw).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', css('--text-secondary'));
         g.append('text').attr('class', 'head').attr('y', -8).text(p.t);
-        g.append('path').datum(R).attr('fill', css('--series-1')).attr('opacity', 0.15)
+        g.append('path').datum(R).attr('class', 'a-fade').attr('fill', css('--series-1')).attr('opacity', 0.15)
           .attr('d', d3.area().x(r => x(r.net)).y0(r => y(r[p.k].lo)).y1(r => y(r[p.k].hi)));
-        g.append('path').datum(R).attr('fill', 'none').attr('stroke', css('--series-1')).attr('stroke-width', 2)
+        g.append('path').datum(R).attr('class', 'a-draw').attr('fill', 'none').attr('stroke', css('--series-1')).attr('stroke-width', 2)
           .attr('d', d3.line().x(r => x(r.net)).y(r => y(r[p.k].diff)));
-        const pt = g.selectAll('circle').data(R).join('circle').attr('cx', r => x(r.net)).attr('cy', r => y(r[p.k].diff)).attr('r', 4.5)
+        const pt = g.selectAll('circle').data(R).join('circle').attr('class', 'a-fade').attr('cx', r => x(r.net)).attr('cy', r => y(r[p.k].diff)).attr('r', 4.5)
           .attr('fill', css('--series-1')).attr('stroke', css('--surface-1')).attr('stroke-width', 2);
         hover(pt, r => `<b>nets at ${r.net}× inland</b><br>${p.t}: ${sgn2(r[p.k].diff)} [${sgn2(r[p.k].lo)}, ${sgn2(r[p.k].hi)}]`);
         g.append('text').attr('class', 'lab').attr('x', iw / 2).attr('y', ih + 28).attr('text-anchor', 'middle').text('net catch, × inland plant gathering');
@@ -277,10 +362,10 @@
       g.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', ih).attr('stroke', css('--text-secondary'));
       g.append('text').attr('class', 'lab').attr('x', iw).attr('y', ih + 32).attr('text-anchor', 'end').text('extra people per band →');
       g.append('text').attr('class', 'lab').attr('x', 4).attr('y', -4).text('↑ change in skills held per person');
-      const s = g.selectAll('g.p').data(R).join('g').attr('class', 'p');
+      const s = g.selectAll('g.p').data(R).join('g').attr('class', 'p a-fade');
       s.append('line').attr('x1', r => x(r.pop_coast.lo)).attr('x2', r => x(r.pop_coast.hi)).attr('y1', r => y(r.skills_pp_coast.diff)).attr('y2', r => y(r.skills_pp_coast.diff)).attr('stroke', css('--muted-mark'));
       s.append('line').attr('x1', r => x(r.pop_coast.diff)).attr('x2', r => x(r.pop_coast.diff)).attr('y1', r => y(r.skills_pp_coast.lo)).attr('y2', r => y(r.skills_pp_coast.hi)).attr('stroke', css('--muted-mark'));
-      g.append('path').datum(R).attr('fill', 'none').attr('stroke', css('--series-1')).attr('stroke-width', 2)
+      g.append('path').datum(R).attr('class', 'a-draw').attr('fill', 'none').attr('stroke', css('--series-1')).attr('stroke-width', 2)
         .attr('d', d3.line().x(r => x(r.pop_coast.diff)).y(r => y(r.skills_pp_coast.diff)));
       s.append('circle').attr('cx', r => x(r.pop_coast.diff)).attr('cy', r => y(r.skills_pp_coast.diff)).attr('r', 5).attr('fill', css('--series-1')).attr('stroke', css('--surface-1')).attr('stroke-width', 2);
       s.append('text').attr('class', 'val').attr('x', r => x(r.pop_coast.diff) + 8).attr('y', r => y(r.skills_pp_coast.diff) - 8).text(r => 'nets ' + r.net + '×');
@@ -309,10 +394,10 @@
         .append('path').attr('d', 'M0,0L10,5L0,10z').attr('fill', css('--text-secondary'));
       P.forEach((row, j) => row.forEach((v, k) => {
         if (!v) return; const a = nodes[k], b = nodes[j];
-        g.append('path').attr('fill', 'none').attr('stroke', css('--text-secondary')).attr('stroke-width', 1.5).attr('marker-end', 'url(#arrow)')
+        g.append('path').attr('class', 'a-fade').attr('fill', 'none').attr('stroke', css('--text-secondary')).attr('stroke-width', 1.5).attr('marker-end', 'url(#arrow)')
           .attr('d', `M${a.x + bw},${a.y + bh / 2}C${(a.x + bw + b.x) / 2},${a.y + bh / 2} ${(a.x + bw + b.x) / 2},${b.y + bh / 2} ${b.x},${b.y + bh / 2}`);
       }));
-      const n = g.selectAll('g.node').data(Object.values(nodes)).join('g').attr('class', 'node').attr('transform', d => `translate(${d.x},${d.y})`);
+      const n = g.selectAll('g.node').data(Object.values(nodes).sort((a, b) => a.l - b.l)).join('g').attr('class', 'node a-fade').attr('transform', d => `translate(${d.x},${d.y})`);
       n.append('rect').attr('width', bw).attr('height', bh).attr('rx', 6).attr('fill', css('--surface-1')).attr('stroke', css('--series-1')).attr('stroke-width', 1.5);
       n.append('text').attr('class', 'val').attr('x', 8).attr('y', 16).style('font-weight', 600).text(d => 'piece ' + (d.j + 1));
       n.each(function (d) {
@@ -327,7 +412,7 @@
       const x = d3.scaleLinear().domain([0, Math.max(0.2, d3.max(L.arms, a => a.full_holders))]).range([0, iw - 50]);
       const r = gb.selectAll('g.r').data(L.arms).join('g').attr('transform', (d, i) => `translate(0,${12 + i * 26})`);
       r.append('text').attr('class', 'lab').attr('y', 8).text(d => d.label);
-      r.append('rect').attr('y', 12).attr('height', 8).attr('rx', 3).attr('width', d => Math.max(2, x(d.full_holders))).attr('fill', css('--series-1'));
+      r.append('rect').attr('class', 'a-growx').attr('data-x0', 0).attr('y', 12).attr('height', 8).attr('rx', 3).attr('width', d => Math.max(2, x(d.full_holders))).attr('fill', css('--series-1'));
       r.append('text').attr('class', 'val').attr('y', 20).attr('x', d => Math.max(2, x(d.full_holders)) + 4).text(d => f1(d.full_holders * 100) + '%');
       hover(r, d => `<b>${d.label}</b><br>${f1(d.full_holders * 100)}% of adults hold all four<br>forecaster leads ${pct(d.prophet_share)}% of band-years`);
     });
@@ -419,7 +504,7 @@
         const sel = P.filter(p => p.regime === reg);
         g.append('text').attr('class', 'head').attr('y', -8).text(`${reg} (${pct(sel.length / P.length)}%)`);
         g.selectAll('circle.o').data(P.filter(p => p.regime !== reg)).join('circle').attr('class', 'o').attr('cx', p => x(p.f0)).attr('cy', p => y(p.delta)).attr('r', 1.6).attr('fill', css('--muted-mark')).attr('opacity', 0.5);
-        const c = g.selectAll('circle.s').data(sel).join('circle').attr('class', 's').attr('cx', p => x(p.f0)).attr('cy', p => y(p.delta)).attr('r', 2.2).attr('fill', css('--series-1')).attr('opacity', 0.8);
+        const c = g.append('g').attr('class', 'a-fade').selectAll('circle.s').data(sel).join('circle').attr('class', 's').attr('cx', p => x(p.f0)).attr('cy', p => y(p.delta)).attr('r', 2.2).attr('fill', css('--series-1')).attr('opacity', 0.8);
         if (i % cols === 0) g.append('text').attr('class', 'lab').attr('x', -m.l + 2).attr('y', -8).attr('dy', 0).text('');
         if (Math.floor(i / cols) === 1) g.append('text').attr('class', 'lab').attr('x', iw).attr('y', ih + 26).attr('text-anchor', 'end').text('copy fidelity →');
         if (i % cols === 0) g.append('text').attr('class', 'lab').attr('transform', `translate(${-28},${ih}) rotate(-90)`).text('deference →');
@@ -453,7 +538,7 @@
       g.selectAll('text.nm').data(R).join('text').attr('class', 'lab').attr('x', -6).attr('y', r => y(r.assumption) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end')
         .text(r => NAMES[r.assumption] || r.assumption);
       const cells = g.selectAll('g.c').data(R.flatMap(r => ser.map(s => ({ r, s, v: r[s.k] })))).join('g').attr('class', 'c');
-      cells.append('rect').attr('x', d => x(Math.min(0, d.v))).attr('width', d => Math.max(1, Math.abs(x(d.v) - x(0)))).attr('y', d => y(d.r.assumption) + yb(d.s.k))
+      cells.append('rect').attr('class', 'a-growx').attr('data-x0', x(0)).attr('x', d => x(Math.min(0, d.v))).attr('width', d => Math.max(1, Math.abs(x(d.v) - x(0)))).attr('y', d => y(d.r.assumption) + yb(d.s.k))
         .attr('height', yb.bandwidth()).attr('rx', 2).attr('fill', d => d.s.c);
       cells.filter(d => d.r === R[0]).append('text').attr('class', 'val').attr('x', d => x(d.v) + (d.v >= 0 ? 4 : -4)).attr('text-anchor', d => d.v >= 0 ? 'start' : 'end')
         .attr('y', d => y(d.r.assumption) + yb(d.s.k) + yb.bandwidth() / 2).attr('dy', '0.35em').text(d => sgn2(d.v));
@@ -477,8 +562,8 @@
       g.append('text').attr('class', 'lab').attr('x', iw).attr('y', ih + 42).attr('text-anchor', 'end').text('years of youth learning after age 8 →');
       g.append('text').attr('class', 'lab').attr('x', 0).attr('y', -4).text('band-years led by a forecaster');
       ser.forEach(s => {
-        g.append('path').datum(R).attr('fill', 'none').attr('stroke', s.c).attr('stroke-width', 2).attr('stroke-dasharray', s.dash || null).attr('d', d3.line().x(r => x(r.W)).y(r => y(r[s.k])));
-        const p = g.selectAll('circle.' + s.k).data(R).join('circle').attr('class', s.k).attr('cx', r => x(r.W)).attr('cy', r => y(r[s.k])).attr('r', 4.5).attr('fill', s.c).attr('stroke', css('--surface-1')).attr('stroke-width', 2);
+        g.append('path').datum(R).attr('class', 'a-draw').attr('fill', 'none').attr('stroke', s.c).attr('stroke-width', 2).attr('stroke-dasharray', s.dash || null).attr('d', d3.line().x(r => x(r.W)).y(r => y(r[s.k])));
+        const p = g.selectAll('circle.' + s.k).data(R).join('circle').attr('class', s.k + ' a-fade').attr('cx', r => x(r.W)).attr('cy', r => y(r[s.k])).attr('r', 4.5).attr('fill', s.c).attr('stroke', css('--surface-1')).attr('stroke-width', 2);
         hover(p, r => `<b>${s.label}</b><br>window ${r.W} years: forecaster in ${pct(r[s.k])}% of band-years${s.k === 'p12_prophet' ? `<br>band size ${f1(r.p12_size)}; calendar adds ${sgn2(r.p12_gain)}` : ''}`);
       });
     });
@@ -504,8 +589,8 @@
       const q10 = R.find(r => Math.abs(r.q - 0.1) < 1e-9);
       if (q10) g.append('line').attr('x1', x(q10.q)).attr('x2', x(q10.q)).attr('y1', 0).attr('y2', ih).attr('stroke', css('--muted-mark')).attr('stroke-dasharray', '2 3');
       ser.forEach(s => {
-        g.append('path').datum(R).attr('fill', 'none').attr('stroke', s.c).attr('stroke-width', 2).attr('stroke-dasharray', s.dash || null).attr('d', d3.line().x(r => x(r.q)).y(r => y(r[s.k])));
-        const p = g.selectAll('circle.' + s.k).data(R).join('circle').attr('class', s.k).attr('cx', r => x(r.q)).attr('cy', r => y(r[s.k])).attr('r', 4).attr('fill', s.c).attr('stroke', css('--surface-1')).attr('stroke-width', 2);
+        g.append('path').datum(R).attr('class', 'a-draw').attr('fill', 'none').attr('stroke', s.c).attr('stroke-width', 2).attr('stroke-dasharray', s.dash || null).attr('d', d3.line().x(r => x(r.q)).y(r => y(r[s.k])));
+        const p = g.selectAll('circle.' + s.k).data(R).join('circle').attr('class', s.k + ' a-fade').attr('cx', r => x(r.q)).attr('cy', r => y(r[s.k])).attr('r', 4).attr('fill', s.c).attr('stroke', css('--surface-1')).attr('stroke-width', 2);
         hover(p, r => `<b>${s.label}</b><br>camping cost ${pct(r.q)}%: ${pct(r[s.k])}% on the shore${s.k !== 'weeks_nocal' ? `<br>camp moves per year ${f1(r.moves_cal)}` : ''}`);
       });
     });
@@ -553,7 +638,8 @@
   }
 
   // ------------------------------------------------------------------ boot
-  Promise.all(FILES.map(f => d3.json(`data/${f}.json`))).then(arr => {
+  const getJSON = (f, tries = 3) => d3.json(`${DATA}${f}.json`).catch(e => tries > 1 ? new Promise(r => setTimeout(r, 400)).then(() => getJSON(f, tries - 1)) : Promise.reject(e));
+  Promise.all(FILES.map(f => getJSON(f))).then(arr => {
     const D = {}; FILES.forEach((f, i) => { D[f] = arr[i]; });
     bind(values(D));
     [cTimeline, cTide, cP14, cWindfall, cNets, cHenrich, cLadder, cBands, cLore, cPhase, cSpearman, cWindow, cRes, cShock].forEach(fn => {
@@ -564,6 +650,7 @@
       if (Math.abs(window.innerWidth - lastW) < 30) return; lastW = window.innerWidth;
       clearTimeout(window.__rz); window.__rz = setTimeout(() => charts.forEach(([el, draw]) => draw(el)), 150);
     });
+    document.querySelectorAll('.scene').forEach(localize);
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => charts.forEach(([el, draw]) => draw(el)));
-  }).catch(e => { console.error(e); document.querySelector('main').insertAdjacentHTML('afterbegin', '<p class="note">Could not load the data files.</p>'); });
+  }).catch(e => { console.error(e); document.querySelector('main').insertAdjacentHTML('afterbegin', '<p class="note">' + tr('Could not load the data files.') + '</p>'); });
 })();
