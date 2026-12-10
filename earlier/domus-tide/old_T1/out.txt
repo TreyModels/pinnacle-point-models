@@ -1,0 +1,60 @@
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+10 of 320
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+20 of 320
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+30 of 320
+Traceback (most recent call last):
+  File "~/domus-tide/mc.py", line 73, in <module>
+    f.write(json.dumps(r)+'\n'); f.flush(); R.append(r)
+OSError: [Errno 28] No space left on device
+40 of 320
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+50 of 320
+~/domus-tide/tide.py:94: RuntimeWarning: overflow encountered in multiply
+  draw=rng.beta(a*bs+1,b*bs+1)+rng.random((k,180))*1e-9
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages/numpy/core/_methods.py:181: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+~/domus-tide/tide.py:163: RuntimeWarning: invalid value encountered in subtract
+  A[g]+=psi*(SA[None]-A[g]); Bc[g]+=psi*(SB[None]-Bc[g])
+60 of 320
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

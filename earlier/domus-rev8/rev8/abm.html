@@ -1,0 +1,2332 @@
+<title>Release and Capture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: instrument panel. A header with tabs, then a working area with the map and charts on the left and the control column on the right. */
+:root {
+  --bg: #eef2f0;
+  --panel: #fbfcfb;
+  --panel2: #f3f6f4;
+  --ink: #12201c;
+  --ink2: #465652;
+  --muted: #74847f;
+  --line: #d6ded9;
+  --grid: #e5eae7;
+  --capture: #1c5cab;
+  --release: #b0490c;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s7: #4a3aa7;
+  --tint: rgba(42,120,214,0.16);
+  --focus: #1c5cab;
+  --ok: #0a6b0a;
+  --warn: #8a5a00;
+  --bad: #b02a2a;
+  --display: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c1110; --panel: #141a19; --panel2: #101615; --ink: #eaf1ee; --ink2: #b3c1bc; --muted: #7f908b;
+    --line: #26302e; --grid: #1e2826; --capture: #7db2f0; --release: #f39562;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s7: #9085e9; --tint: rgba(57,135,229,0.22); --focus: #7db2f0;
+    --ok: #57c257; --warn: #e0b04a; --bad: #ee7b7b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0c1110; --panel: #141a19; --panel2: #101615; --ink: #eaf1ee; --ink2: #b3c1bc; --muted: #7f908b;
+  --line: #26302e; --grid: #1e2826; --capture: #7db2f0; --release: #f39562;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s7: #9085e9; --tint: rgba(57,135,229,0.22); --focus: #7db2f0;
+  --ok: #57c257; --warn: #e0b04a; --bad: #ee7b7b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 14px; line-height: 1.5; padding-inline: 16px; padding-block: 0 40px; }
+h1, h2, h3, p { margin: 0; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.wrap { max-width: 1480px; margin-inline: auto; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+/* header */
+.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; padding-block: 22px 14px; }
+.top h1 { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.02em; line-height: 1.05; text-wrap: balance; }
+.top .sub { color: var(--ink2); max-width: 62ch; margin-top: 6px; }
+.tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); width: 100%; }
+.tab { background: none; border: 0; padding: 9px 14px; color: var(--ink2); font-weight: 500; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--capture); }
+.tab:hover { color: var(--ink); }
+.pane[hidden] { display: none !important; }
+
+/* buttons */
+.btn { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; font-weight: 500; line-height: 1.3; color: var(--ink); }
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--capture); border-color: var(--capture); color: #fff; }
+:root[data-theme="dark"] .btn.primary { color: #06121f; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.primary { color: #06121f; } }
+.btn.small { padding: 3px 9px; font-size: 12.5px; }
+.btn[disabled] { opacity: 0.5; cursor: default; }
+.field { display: inline-flex; align-items: center; gap: 6px; color: var(--ink2); font-size: 12.5px; }
+.field select, .field input[type=number], .field input[type=text] { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; color: var(--ink); }
+
+/* simulation layout */
+.sim { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; align-items: start; padding-top: 14px; }
+.main { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.toolbar .sep { width: 1px; align-self: stretch; background: var(--line); margin-inline: 2px; }
+.scn { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.scn b { font-family: var(--display); font-weight: 600; font-size: 15px; }
+.scn p { color: var(--ink2); max-width: 90ch; }
+.scn .watch { color: var(--ink2); font-size: 13px; }
+.scn .watch span { color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px; margin-right: 6px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.stat { padding: 8px 12px; border-right: 1px solid var(--line); min-width: 0; }
+.stat:last-child { border-right: 0; }
+.stat .l { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat .v { font-family: var(--mono); font-size: 20px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px 8px; min-width: 0; }
+.card h3 { font-family: var(--body); font-size: 13px; font-weight: 600; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.card h3 small { font-weight: 400; color: var(--muted); font-size: 12px; }
+.mapwrap { position: relative; }
+#map { width: 100%; height: 400px; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink2); padding-top: 6px; }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+.legend i.sq { border-radius: 2px; }
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.chartbox { position: relative; }
+.chartbox canvas { display: block; width: 100%; }
+.tt { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; font-size: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.15); z-index: 5; white-space: nowrap; }
+.tt .r { display: flex; gap: 8px; align-items: center; }
+.tt i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.tt b { font-family: var(--mono); font-weight: 500; }
+.leg { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 12px; color: var(--ink2); }
+.leg span { display: inline-flex; align-items: center; gap: 5px; }
+.leg svg { width: 14px; height: 10px; }
+
+/* controls */
+.controls { position: sticky; top: 8px; max-height: calc(100vh - 16px); overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.controls .hd { padding: 10px 12px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.controls .hd b { font-family: var(--display); font-size: 15px; font-weight: 600; }
+details.grp { border-bottom: 1px solid var(--line); }
+details.grp:last-child { border-bottom: 0; }
+details.grp > summary { list-style: none; cursor: pointer; padding: 9px 12px; font-weight: 600; font-size: 13px; display: flex; align-items: center; gap: 8px; }
+details.grp > summary::-webkit-details-marker { display: none; }
+details.grp > summary::before { content: ""; width: 6px; height: 6px; border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); transform: rotate(-45deg); transition: transform 0.15s; }
+details.grp[open] > summary::before { transform: rotate(45deg); }
+.tag { font-size: 11px; font-weight: 500; padding: 1px 7px; border-radius: 10px; border: 1px solid currentColor; }
+.tag.rel { color: var(--release); }
+.tag.cap { color: var(--capture); }
+.tag.oth { color: var(--muted); }
+.grp .body { padding: 2px 12px 10px; display: flex; flex-direction: column; gap: 9px; }
+.ctl { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; }
+.ctl label { font-size: 12.5px; color: var(--ink); }
+.ctl label em { font-style: normal; color: var(--muted); font-family: var(--mono); font-size: 11px; margin-left: 4px; }
+.ctl output { font-family: var(--mono); font-size: 12px; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.ctl input[type=range] { grid-column: 1 / -1; width: 100%; accent-color: var(--capture); margin: 2px 0 0; }
+.ctl .tip { grid-column: 1 / -1; font-size: 11.5px; color: var(--muted); line-height: 1.35; }
+.rel-grp .ctl input[type=range] { accent-color: var(--release); }
+.note { font-size: 12px; color: var(--muted); padding: 0 12px 10px; }
+
+/* experiments */
+.exp-head { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 14px 0; }
+.exp-head p { color: var(--ink2); max-width: 74ch; }
+.exps { display: flex; flex-direction: column; gap: 14px; }
+.exp { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.exp .row1 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: flex-start; }
+.exp h2 { font-family: var(--display); font-weight: 600; font-size: 18px; letter-spacing: -0.01em; }
+.exp .claim { color: var(--ink2); max-width: 80ch; }
+.exp .design { color: var(--muted); font-size: 12.5px; max-width: 90ch; }
+.exp .sub-tag { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 10px; padding: 0 7px; margin-left: 8px; font-family: var(--body); font-weight: 500; vertical-align: 2px; }
+.bar { height: 4px; background: var(--grid); border-radius: 2px; overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--capture); transition: width 0.2s; }
+.res { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.verdict { padding: 10px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel2); font-size: 13.5px; }
+.verdict b { display: inline-block; margin-right: 6px; }
+.verdict.ok b { color: var(--ok); }
+.verdict.no b { color: var(--bad); }
+.verdict.mix b { color: var(--warn); }
+table.dt { border-collapse: collapse; font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; }
+table.dt th, table.dt td { border-bottom: 1px solid var(--line); padding: 3px 10px; text-align: right; white-space: nowrap; }
+table.dt th:first-child, table.dt td:first-child { text-align: left; }
+.scroll { overflow-x: auto; max-width: 100%; }
+details.data > summary { cursor: pointer; color: var(--ink2); font-size: 12.5px; }
+.grid22 { display: grid; grid-template-columns: auto repeat(2, minmax(120px, 1fr)); gap: 6px; align-items: stretch; max-width: 640px; }
+.gcell { background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+.gcell .n { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.gcell .v { font-family: var(--mono); font-size: 18px; }
+.gcell .b { height: 5px; background: var(--grid); border-radius: 3px; margin-top: 4px; overflow: hidden; }
+.gcell .b i { display: block; height: 100%; background: var(--s1); }
+.ghead { font-size: 12px; color: var(--ink2); align-self: center; padding: 0 4px; }
+.custom { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
+.custom .field { flex-direction: column; align-items: flex-start; gap: 3px; }
+
+/* notes */
+.notes { max-width: 900px; padding-top: 16px; display: flex; flex-direction: column; gap: 20px; }
+.notes h2 { font-family: var(--display); font-weight: 600; font-size: 21px; letter-spacing: -0.01em; margin-bottom: 6px; }
+.notes p { color: var(--ink2); margin-bottom: 8px; max-width: 76ch; }
+.notes ol { margin: 0; padding-left: 20px; color: var(--ink2); max-width: 76ch; display: flex; flex-direction: column; gap: 4px; }
+.notes table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.notes th, .notes td { text-align: left; vertical-align: top; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.notes th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 500; }
+.notes td:first-child { color: var(--ink); font-weight: 500; }
+.notes td { color: var(--ink2); }
+.notes code { font-family: var(--mono); font-size: 12px; background: var(--panel2); padding: 0 4px; border-radius: 3px; }
+
+@media (max-width: 1080px) {
+  .sim { grid-template-columns: minmax(0, 1fr); }
+  .controls { position: static; max-height: none; }
+}
+@media (max-width: 720px) {
+  .charts { grid-template-columns: minmax(0, 1fr); }
+  #map { height: 300px; }
+  .stat .v { font-size: 17px; }
+  .exp { padding: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Release and Capture</h1>
+      <p class="sub">An agent-based model of the working paper by Trey Menefee (draft for discussion, September 2026). Foraging bands pay for development, explore, learn, lose and store practices while the climate shifts.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" id="tab-sim" aria-selected="true" aria-controls="pane-sim">Simulation</button>
+      <button class="tab" role="tab" id="tab-exp" aria-selected="false" aria-controls="pane-exp">Experiments</button>
+      <button class="tab" role="tab" id="tab-notes" aria-selected="false" aria-controls="pane-notes">Model notes</button>
+    </div>
+  </header>
+
+  <section class="pane" id="pane-sim" role="tabpanel" aria-labelledby="tab-sim">
+    <div class="sim">
+      <div class="main">
+        <div class="toolbar">
+          <label class="field">Scenario <select id="scn"></select></label>
+          <button class="btn primary" id="play" aria-label="Run or pause">Run</button>
+          <button class="btn" id="step">Step</button>
+          <button class="btn" id="reset">Reset</button>
+          <label class="field">Speed <select id="speed">
+            <option value="1">1 yr/frame</option><option value="3">3</option><option value="8" selected>8</option><option value="20">20</option><option value="60">60</option></select></label>
+          <label class="field">Seed <input type="number" id="seed" value="5" min="1" max="99999" style="width:72px"></label>
+          <span class="sep"></span>
+          <button class="btn" id="crash" title="Kill 90% of people at random">Crash 90%</button>
+          <button class="btn" id="isolate" title="Keep the two bands nearest the biggest one, flood the rest">Isolate 2 bands</button>
+          <button class="btn" id="restore" title="Reopen every band so people can resettle">Restore range</button>
+        </div>
+        <div class="scn" id="scnbox"></div>
+        <div class="stats" id="stats"></div>
+        <div class="card mapwrap">
+          <h3>Bands and people <small id="mapnote"></small></h3>
+          <div class="chartbox"><canvas id="map"></canvas><div class="tt" id="maptt" hidden></div></div>
+          <div class="legend" id="maplegend"></div>
+        </div>
+        <div class="charts" id="charts"></div>
+      </div>
+      <aside class="controls" aria-label="Model parameters">
+        <div class="hd"><b>Parameters</b><button class="btn small" id="defaults">Back to defaults</button></div>
+        <div id="ctls"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="pane" id="pane-exp" role="tabpanel" aria-labelledby="tab-exp" hidden>
+    <div class="exp-head">
+      <p>Each experiment runs the model many times with different seeds and reads the outcome off the last part of every run. Verdicts are computed from those runs. They report what this model does with the mechanisms as written, so a result that confirms a prediction shows the mechanism is sufficient in the model, and a result that fails shows where the paper's argument needs another mechanism.</p>
+      <label class="field"><input type="checkbox" id="useLive"> Start from the sliders in the Simulation tab</label>
+      <label class="field">Years per run <input type="number" id="xTicks" value="1500" min="300" max="6000" step="100" style="width:80px"></label>
+      <label class="field">Replicates <input type="number" id="xReps" value="3" min="1" max="8" style="width:56px"></label>
+      <button class="btn primary" id="runAll">Run all</button>
+      <span class="mono" id="poolinfo" style="color:var(--muted);font-size:12px"></span>
+    </div>
+    <div class="exps" id="exps"></div>
+  </section>
+
+  <section class="pane" id="pane-notes" role="tabpanel" aria-labelledby="tab-notes" hidden>
+    <div class="notes" id="notes"></div>
+  </section>
+</div>
+<script id="abm-model">
+/* Release and Capture ABM core. Runs in Node and in the browser. */
+(function (root) {
+'use strict';
+
+const MAXP = 24000;     // max practices ever created in one run
+const NREG = 3;         // climate regimes
+const KINDS = ['subsistence', 'storage', 'network', 'teaching'];
+
+const DEFAULTS = {
+  seed: 1,
+  nBands: 12,
+  refugiaShare: 0.25, refugiaRichness: 1.8, poorRichness: 0.9,
+  K0: 45, y0: 1.5,
+  climateVar: 0.5,
+  // release levers
+  coop: 0.6,          // cooperative provisioning: share of surplus that can be pooled for others' young
+  devShare: 0.6,      // share of pooled surplus sent to development rather than births
+  window: 16,         // years of dependency before independent production
+  explore: 0.3,       // share of adolescent slack spent on exploration
+  maint: 0.6,         // upkeep: how far catching up on the band's common repertoire crowds out exploring (0 = never)
+  adultExplore: 0.05, // adult exploration time as fraction of Lmax
+  adultLearn: 0.04,   // adult learning time as fraction of Lmax
+  cLit: 0,            // learning units required to install trace-reading capacity (0 = free/off)
+  Lmax: 10,
+  // capture levers
+  teach: 0.2, fidelity: 0.75, reach: 0.25, neighbor: 0.35, storage: 0.03, decay: 0.03,
+  traceUse: 0.7,      // how usable a stored trace is for a learner, relative to a living carrier (old fixed value was about 0.4)
+  // rival-account mechanisms, switched off at defaults
+  cog: 1,             // global cognitive multiplier
+  gEffect: 1,         // inherited individual g has effect only when g differs from 1
+  gSelect: 0,         // individual-fertility weighting is enabled only in the g-selection experiment
+  sigRet: 0, sigMid: 32, sigWidth: 1.5,
+  costScale: 1,
+  // fire
+  fireCook: 0, fireSocial: 0,
+  // feedback and innovation
+  infraGain: 1, innov: 1, recomb: 0.6, conform: 0.5, payoff: 1.5,
+  accom: 0,
+  // demography and economy
+  mig: 0.03, fission: 70,
+  jw: 0.45, G: 1.5, B0: 2.5, cb: 6, f0: 0.05, fmax: 0.25, poolBase: 0.25,
+  // ---- revision 5 switches. All are off/neutral at these defaults, so rev4 output is reproduced exactly. ----
+  maxP: 24000,        // capacity for practices ever created in one run (raise for big or long runs)
+  world: 0,           // 0 = rev4 layout (nBands bands, 3 near + 3 random ties, fixed refugia); 1 = grid world
+  gridW: 10, gridH: 10, // grid world size in band slots; row 0 is the coast
+  nLong: 3,           // grid world: random long ties per band
+  tieDecay: 3,        // grid world: long ties are drawn with probability proportional to exp(-distance / tieDecay), distance in slots
+  initPerBand: 16,    // agents per band at start
+  firstBirthLink: 0,  // 1 = a woman cannot give birth before max(15, w + fbGap)
+  fbGap: 2,
+  dispersal: 0,       // share of a hungry band that leaves after 5 straight years with food ratio below 0.8
+  redisc: 0,          // 1 = rediscovery mechanics on (lost practices can be reinvented; losses and regains are logged)
+  pdRho: 0.5,         // correlation between log learning cost and log discovery difficulty
+  pdK: 0.5,           // reinvention: chance per exploration success = min(1, pdK * 5 / pd) for an eligible lost practice
+  herit: 0,           // 1 = dependency window w and exploring share xs are inherited from the mother with mutation
+  wMut: 0.5, xsMut: 0.03,
+  fertBeta: 0,        // with herit = 1: fertility multiplied by max(0, 1 + fertBeta * (own productivity / band mean - 1))
+  hazChild: 1,        // multiplier on background mortality before age 15 (demographic calibration)
+  regimePeriod: 0     // > 0: climate regime switches with probability 1 / regimePeriod per year (0 = rev4 rule)
+};
+
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+const clamp = (x, a, b) => x < a ? a : x > b ? b : x;
+
+function baseHazard(a) {
+  if (a < 1) return 0.12;
+  if (a < 5) return 0.03;
+  if (a < 15) return 0.008;
+  if (a < 40) return 0.01;
+  if (a < 60) return 0.01 + 0.0025 * (a - 40);
+  return 0.06 + 0.01 * (a - 60);
+}
+
+class ABM {
+  constructor(params) {
+    this.P = Object.assign({}, DEFAULTS, params || {});
+    this.reset();
+  }
+
+  reset() {
+    const P = this.P;
+    this.rng = mulberry32(P.seed >>> 0);
+    this.t = 0;
+    this.nextAgentId = 1;
+    this.nB = P.world === 1 ? P.gridW * P.gridH : P.nBands;
+    const nB = this.nB, rng = this.rng;
+    // practices
+    this.MX = P.maxP || MAXP;
+    this.pc = new Float32Array(this.MX); this.pb = new Float32Array(this.MX);
+    this.pkind = new Uint8Array(this.MX); this.ptag = new Int8Array(this.MX);
+    this.pmat = new Float32Array(this.MX);
+    this.pp1 = new Int32Array(this.MX).fill(-1); this.pp2 = new Int32Array(this.MX).fill(-1);
+    this.pdepth = new Uint8Array(this.MX); this.pbirth = new Int32Array(this.MX);
+    this.pext = new Int32Array(this.MX).fill(-1); this.porigDead = new Int32Array(this.MX).fill(-1);
+    this.pcar = new Int32Array(this.MX);
+    this.effv = new Float32Array(this.MX);
+    this.mark = new Int32Array(this.MX); this.stamp = 0;
+    this.bandCount = new Int16Array(nB * this.MX);
+    this.stock = new Float32Array(nB * this.MX);
+    this.qual = new Uint8Array(nB * this.MX);
+    this.nextP = 0;
+    this.live = [];
+    this.totalInnov = 0; this.totalExt = 0;
+    this.innovByClass = [0, 0, 0]; // decayed counts: children, adolescents, adults
+    this.regime = 0; this.cl = 0;
+    this.windowPop = P.window; this.fidPop = P.fidelity;
+    this.events = []; this.schedule = []; this.full = false;
+    this.preCrash = null;
+    this.series = { t: [], N: [], C: [], Ccar: [], Cst: [], cx: [], depth: [], cap: [], dcc: [], dpl: [], slack: [], mult: [], skill: [], budget: [], adolPop: [], inn: [], ext: [], red: [], adol: [], rep: [], phi: [], links: [], tau: [], sig: [], rho: [] };
+    this.innRate = 0; this.extRate = 0; this.dccEma = 0; this.capture = 0; this.captureN = 0;
+    // bands
+    this.rng2 = mulberry32(((P.seed >>> 0) ^ 0x9E3779B9) >>> 0); // second stream: every rev5 draw uses it, so rev4 draws are untouched
+    this.bands = [];
+    if (P.world === 1) this.buildGrid(); else {
+      const cols = Math.ceil(Math.sqrt(nB * 1.3));
+      const rows = Math.ceil(nB / cols);
+      this.bands = [];
+      const nRef = Math.max(1, Math.round(P.refugiaShare * nB));
+      const refIdx = new Set();
+      while (refIdx.size < nRef) refIdx.add(Math.floor(rng() * nB));
+      for (let i = 0; i < nB; i++) {
+        const c = i % cols, r = Math.floor(i / cols);
+        const b = {
+          idx: i,
+          x: (c + 0.5 + (rng() - 0.5) * 0.5) / cols,
+          y: (r + 0.5 + (rng() - 0.5) * 0.5) / rows,
+          refugium: refIdx.has(i),
+          rich: refIdx.has(i) ? P.refugiaRichness : P.poorRichness * (0.85 + 0.3 * rng()),
+          open: true, agents: [], loc: 0, s: 0.3, phi: 1,
+          idxSto: 0, idxNet: 0, idxTch: 0, tauEff: 0, sigEff: 0, rhoEff: 0,
+          ties: [], active: [], avail: [], mult: 1, skillB: 0, S: 0, F: 0, nd: 0, repN: 0
+        };
+        this.bands.push(b);
+      }
+      for (let i = 0; i < nB; i++) {
+        const d = this.bands.map((o, j) => [j === i ? 9 : Math.hypot(o.x - this.bands[i].x, o.y - this.bands[i].y), j]).sort((a, b) => a[0] - b[0]);
+        for (let k = 0; k < Math.min(3, nB - 1); k++) this.addTie(i, d[k][1], false);
+        let added = 0, guard = 0;
+        while (added < 3 && guard++ < 60 && nB > 5) {
+          const j = Math.floor(rng() * nB);
+          if (j !== i && !this.bands[i].ties.some(t => t.to === j)) { this.addTie(i, j, true); added++; }
+        }
+      }
+    }
+    this.initBandsRev5();
+
+    // founders: four ape-grade traditions
+    for (let k = 0; k < 4; k++) this.newPractice({ c: 3, b: 0.08, kind: 0, tag: -1, mat: 0.3, p1: -1, p2: -1, depth: 0, orig: null });
+    for (const b of this.bands) {
+      for (let k = 0; k < P.initPerBand; k++) this.spawn(b, Math.floor(rng() * 40), true);
+    }
+    this.refreshLive();
+  }
+
+  // ---- rev5: grid world. Row 0 is the coast. Short ties to the 4 neighbouring slots, plus nLong distance-decayed long ties.
+  buildGrid() {
+    const P = this.P, W = P.gridW, H = P.gridH, r2 = this.rng2;
+    for (let i = 0; i < W * H; i++) {
+      const c = i % W, r = Math.floor(i / W);
+      this.bands.push({
+        idx: i, gx: c, gy: r, x: (c + 0.5) / W, y: (r + 0.5) / H,
+        refugium: false, coast: r === 0,
+        rich: P.poorRichness * (0.85 + 0.3 * r2()),
+        open: true, agents: [], loc: 0, s: 0.3, phi: 1,
+        idxSto: 0, idxNet: 0, idxTch: 0, tauEff: 0, sigEff: 0, rhoEff: 0,
+        ties: [], active: [], avail: [], mult: 1, skillB: 0, S: 0, F: 0, nd: 0, repN: 0
+      });
+    }
+    for (const b of this.bands) {
+      for (const [dx, dy] of [[1, 0], [0, 1]]) {
+        const c = b.gx + dx, r = b.gy + dy;
+        if (c < W && r < H) this.addTie(b.idx, r * W + c, false);
+      }
+    }
+    for (const b of this.bands) {
+      let added = 0, guard = 0;
+      while (added < P.nLong && guard++ < 500) {
+        const j = Math.floor(r2() * W * H);
+        if (j === b.idx || b.ties.some(t => t.to === j)) continue;
+        const o = this.bands[j], d = Math.hypot(o.gx - b.gx, o.gy - b.gy);
+        if (r2() < Math.exp(-d / P.tieDecay)) { this.addTie(b.idx, j, true); added++; }
+      }
+    }
+  }
+
+  // ---- rev5: per-band and per-practice bookkeeping (no random draws here)
+  initBandsRev5() {
+    const MX = this.MX, nB = this.nB, P = this.P;
+    for (const b of this.bands) {
+      if (b.coast === undefined) b.coast = false;
+      b.wfAdd = 0; b.wfMult = 1; b.hungry = 0; b.py = 0; b.iso = 0; b.ov = null; b.lost = null; b.rich0 = b.rich; b.nAdult = 0;
+    }
+    this.pOrig = new Int16Array(MX).fill(-1);
+    this.pd = new Float32Array(MX);
+    this.revived = 0;
+    if (P.redisc) {
+      this.bandHas = new Uint8Array(nB * MX);
+      for (const b of this.bands) b.lost = new Set();
+      this.lossLog = []; // rows: [band, practice, tLoss, aliveElsewhere, tRegain(-1), route(0 none,1 contact,2 reinvent,3 migrant,4 trace)]
+      this.lossOpen = new Map(); // key band*MX+p -> index in lossLog
+    }
+    this.cal = { reached15: 0, died15: 0, fbSum: 0, fbN: 0, ibiSum: 0, ibiN: 0, tfrSum: 0, tfrN: 0,
+      deathAge: new Int32Array(100), births: 0, momAgeSum: 0, N0: null };
+  }
+
+  gauss2() {
+    const r = this.rng2;
+    return Math.sqrt(-2 * Math.log(r() + 1e-12)) * Math.cos(2 * Math.PI * r());
+  }
+
+  addTie(i, j, isLong) {
+    const A = this.bands[i], B = this.bands[j];
+    if (!A.ties.some(t => t.to === j)) A.ties.push({ to: j, long: isLong });
+    if (!B.ties.some(t => t.to === i)) B.ties.push({ to: i, long: isLong });
+  }
+
+  gauss() {
+    const r = this.rng;
+    return Math.sqrt(-2 * Math.log(r() + 1e-12)) * Math.cos(2 * Math.PI * r());
+  }
+
+  spawn(b, age, founder, motherG, mother) {
+    const rng = this.rng, P = this.P;
+    const a = {
+      id: this.nextAgentId++, age, sex: rng() < 0.5 ? 0 : 1, band: b.idx,
+      w: clamp(Math.round(this.windowPop + this.gauss()), 8, 30),
+      know: new Set(), target: -1, prog: 0, tcost: 0, orig: null, mult: 1,
+      g: motherG == null ? 1 : motherG,
+      litProg: 0, lit: P.cLit <= 0 ? 1 : 0,
+      nb: 0, lastBirth: -1
+    };
+    // rev5 heritable traits: genotype wg (dependency window, years) and xsg (exploring share)
+    if (P.herit) {
+      if (mother && mother.wg != null) {
+        a.wg = clamp(mother.wg + P.wMut * this.gauss2(), 8, 30);
+        a.xsg = clamp(mother.xsg + P.xsMut * this.gauss2(), 0, 1);
+        a.w = clamp(Math.round(a.wg), 8, 30);
+      } else { a.wg = a.w; a.xsg = P.explore; }
+    }
+    if (founder && age >= 8) for (let p = 0; p < 4; p++) this.acquire(a, b, p, 0);
+    b.agents.push(a);
+    return a;
+  }
+
+  // route (rev5 logging only): 0 founder/new, 1 learned from a partner band (contact), 2 reinvented, 3 arrived with a migrant
+  acquire(a, b, p, route) {
+    if (a.know.has(p)) return;
+    a.know.add(p);
+    const k = b.idx * this.MX + p;
+    if (this.bandHas && this.bandCount[k] === 0 && this.stock[k] < 0.3) this.noteRegain(b, p, route || 1);
+    this.bandCount[k]++;
+    this.pcar[p]++;
+  }
+
+  // rev5 rediscovery bookkeeping
+  noteRegain(b, p, route) {
+    const k = b.idx * this.MX + p;
+    this.bandHas[k] = 1;
+    const li = this.lossOpen.get(k);
+    if (li === undefined) return;
+    const row = this.lossLog[li];
+    row[4] = this.t; row[5] = route;
+    this.lossOpen.delete(k);
+    this.lostDel(b, p);
+  }
+  noteLoss(b, p, aliveElsewhere) {
+    const k = b.idx * this.MX + p;
+    this.bandHas[k] = 0;
+    if (this.lossOpen.has(k)) return;
+    this.lossOpen.set(k, this.lossLog.length);
+    this.lossLog.push([b.idx, p, this.t, aliveElsewhere ? 1 : 0, -1, 0]);
+    this.lostAdd(b, p);
+  }
+  lostAdd(b, p) {
+    if (!b.lostArr) { b.lostArr = []; b.lostIdx = new Map(); }
+    if (b.lostIdx.has(p)) return;
+    b.lostIdx.set(p, b.lostArr.length); b.lostArr.push(p);
+  }
+  lostDel(b, p) {
+    if (!b.lostArr || !b.lostIdx.has(p)) return;
+    const i = b.lostIdx.get(p), last = b.lostArr.pop();
+    if (last !== p) { b.lostArr[i] = last; b.lostIdx.set(last, i); }
+    b.lostIdx.delete(p);
+  }
+
+  newPractice(o) {
+    if (this.nextP >= this.MX) { this.full = true; return -1; }
+    const p = this.nextP++;
+    this.pc[p] = o.c * this.P.costScale; this.pb[p] = o.b; this.pkind[p] = o.kind; this.ptag[p] = o.tag;
+    this.pmat[p] = o.mat; this.pp1[p] = o.p1; this.pp2[p] = o.p2;
+    this.pdepth[p] = o.depth; this.pbirth[p] = this.t;
+    this.pOrig[p] = o.orig ? o.orig.band : -1;
+    if (this.P.redisc) {
+      const r = clamp(this.P.pdRho, -1, 1);
+      this.pd[p] = 5 * Math.exp(r * Math.log(this.pc[p] / 5) + Math.sqrt(1 - r * r) * 0.7 * this.gauss2());
+    }
+    this.live.push(p);
+    return p;
+  }
+
+  removeAgent(a) {
+    const off = a.band * this.MX;
+    for (const p of a.know) { this.bandCount[off + p]--; this.pcar[p]--; }
+    if (a.orig) for (const p of a.orig) if (this.porigDead[p] < 0) this.porigDead[p] = this.t;
+    a.dead = true;
+    const c = this.cal;
+    if (c) { c.deathAge[Math.min(99, a.age)]++; if (a.age < 15) c.died15++; }
+  }
+
+  refreshLive() {
+    const nl = [];
+    const nB = this.nB, st = this.stock;
+    for (const p of this.live) {
+      let keep = this.pcar[p] > 0;
+      if (!keep) for (let b = 0; b < nB; b++) if (st[b * this.MX + p] >= 0.3) { keep = true; break; }
+      if (keep) nl.push(p);
+      else {
+        if (this.bandHas) for (let b = 0; b < nB; b++) if (this.bandHas[b * this.MX + p]) this.noteLoss(this.bands[b], p, false);
+        this.pext[p] = this.t; this.totalExt++; this.extRate += 1;
+        for (let b = 0; b < nB; b++) st[b * this.MX + p] = 0;
+      }
+    }
+    this.live = nl;
+  }
+
+  setParam(k, v) { this.P[k] = v; if (k === 'window') { /* new cohorts adopt it */ this.windowPop = v; } if (k === 'fidelity') this.fidPop = v; }
+
+  // ---- events -------------------------------------------------------
+  crash(frac, mark) {
+    if (mark) this.preCrash = { t: this.t, live: this.live.slice(), carriersBefore: new Map(this.live.map(p => [p, this.pcar[p]])) };
+    let killed = 0;
+    for (const b of this.bands) {
+      const keep = [];
+      for (const a of b.agents) {
+        if (this.rng() < frac) { this.removeAgent(a); killed++; } else keep.push(a);
+      }
+      b.agents = keep;
+    }
+    if (mark && this.preCrash) {
+      this.preCrash.carriersAfter = new Map(this.preCrash.live.map(p => [p, this.pcar[p]]));
+      this.preCrash.noCarrier = this.preCrash.live.filter(p =>
+        (this.preCrash.carriersBefore.get(p) || 0) > 0 && (this.preCrash.carriersAfter.get(p) || 0) === 0
+      );
+    }
+    this.events.push({ t: this.t, label: 'Crash ' + Math.round(frac * 100) + '%' });
+    this.refreshLive();
+    return killed;
+  }
+
+  isolate(k) {
+    const nB = this.nB;
+    // keep the k bands nearest to the most populous band
+    let hub = this.bands[0];
+    for (const b of this.bands) if (b.agents.length > hub.agents.length) hub = b;
+    const order = this.bands.map(b => [Math.hypot(b.x - hub.x, b.y - hub.y), b.idx]).sort((a, b) => a[0] - b[0]);
+    const keep = new Set(order.slice(0, k).map(o => o[1]));
+    for (const b of this.bands) {
+      if (keep.has(b.idx)) continue;
+      for (const a of b.agents) this.removeAgent(a);
+      b.agents = []; b.open = false;
+      for (let p = 0; p < this.nextP; p++) this.stock[b.idx * this.MX + p] = 0;
+    }
+    this.events.push({ t: this.t, label: 'Isolate to ' + k + ' bands' });
+    this.refreshLive();
+  }
+
+  restore() {
+    for (const b of this.bands) b.open = true;
+    this.events.push({ t: this.t, label: 'Restore range' });
+  }
+
+  // ---- one year -----------------------------------------------------
+  step() {
+    const P = this.P, rng = this.rng, nB = this.nB;
+    this.t++;
+    const t = this.t;
+    for (const ev of this.schedule) {
+      if (ev.t !== t || ev.done) continue;
+      ev.done = true;
+      if (ev.set) { for (const k in ev.set) this.setParam(k, ev.set[k]); this.events.push({ t, label: ev.label || 'Parameters change' }); }
+      if (ev.crash) this.crash(ev.crash, ev.mark);
+      if (ev.isolate) this.isolate(ev.isolate);
+      if (ev.restore) this.restore();
+      if (ev.bandSet) this.bandSet(ev.bands, ev.bandSet, ev.label);
+      if (ev.snapshot) this.snapshotRegion(ev.bands, ev.snapshot);
+      if (ev.originStart) this.orig0 = { t, p: this.nextP, py: this.bands.map(b => b.py) };
+    }
+    const bands = this.bands;
+    // climate
+    if (P.regimePeriod > 0) { if (this.rng2() < 1 / P.regimePeriod) this.regime = (this.regime + 1 + Math.floor(this.rng2() * (NREG - 1))) % NREG; }
+    else if (rng() < 0.02 * P.climateVar) { this.regime = (this.regime + 1 + Math.floor(rng() * (NREG - 1))) % NREG; }
+    this.cl = 0.85 * this.cl + 0.2 * P.climateVar * this.gauss();
+    for (const b of bands) b.loc = 0.7 * b.loc + 0.15 * P.climateVar * this.gauss();
+    // effective value of practices under the current regime
+    for (const p of this.live) {
+      this.effv[p] = this.pkind[p] === 0 ? this.pb[p] * ((this.ptag[p] < 0 || this.ptag[p] === this.regime) ? 1 : 0.2) : 0;
+    }
+    // band effective capture parameters (lagged infrastructure) and active links
+    for (const b of bands) {
+      const g = P.infraGain;
+      const sigX = (b.repN - P.sigMid) / Math.max(1e-6, P.sigWidth);
+      const sigBoost = P.sigRet > 0 ? P.sigRet / (1 + Math.exp(-clamp(sigX, -60, 60))) : 0;
+      b.tauEff = clamp(P.teach + 0.45 * g * b.idxTch + sigBoost, 0, 1);
+      b.sigEff = clamp(P.storage + 0.5 * g * b.idxSto + sigBoost, 0, 1);
+      b.rhoEff = clamp(P.reach + 0.4 * g * b.idxNet + 0.3 * P.fireSocial + sigBoost, 0, 1);
+      b.active = [];
+      if (!b.open) continue;
+      const pn = clamp(P.neighbor + 0.5 * b.rhoEff, 0, 1);
+      for (const tie of b.ties) {
+        const o = bands[tie.to];
+        if (!o.open) continue;
+        if (o.iso !== b.iso) continue; // rev5: no tie of any kind crosses an isolation boundary
+        if (rng() < (tie.long ? b.rhoEff : pn)) b.active.push(tie.to);
+      }
+    }
+    // availability of practices for learners in each band
+    const qual = this.qual, bc = this.bandCount, st = this.stock;
+    for (const b of bands) {
+      b.avail.length = 0;
+      const off = b.idx * this.MX;
+      let Ist = 0, Inet = 0, Itch = 0, repN = 0;
+      for (const p of this.live) {
+        let q = 0;
+        const cnt = bc[off + p];
+        if (cnt > 0) { q = 3; repN++; }
+        else if (st[off + p] >= 0.3) q = 1;
+        else {
+          for (let k = 0; k < b.active.length; k++) if (bc[b.active[k] * this.MX + p] > 0) { q = 2; break; }
+        }
+        qual[off + p] = q;
+        if (this.bandHas) {
+          const present = q === 3 || q === 1;
+          if (present) this.bandHas[off + p] = 1;
+          else if (this.bandHas[off + p]) this.noteLoss(b, p, true);
+        }
+        if (q > 0) b.avail.push(p);
+        if (q === 3 || q === 1) {
+          const kd = this.pkind[p];
+          if (kd === 1) Ist += this.pb[p]; else if (kd === 2) Inet += this.pb[p]; else if (kd === 3) Itch += this.pb[p];
+        }
+      }
+      b.repN = repN;
+      b.nextIdxSto = 1 - Math.exp(-Ist / 0.5);
+      b.nextIdxNet = 1 - Math.exp(-Inet / 0.5);
+      b.nextIdxTch = 1 - Math.exp(-Itch / 0.5);
+    }
+    // economy, survival, births, learning per band
+    let sumF = 0, sumS = 0, popN = 0, sumMult = 0, nProd = 0, ndTot = 0, sSum = 0, sumB = 0, ndAll = 0;
+    let newInnov = 0;
+    for (const b of bands) {
+      const ags = b.agents;
+      const Nb = ags.length;
+      if (Nb === 0) { b.s = 0; b.phi = 1; b.skillB = 0; b.mult = 1; continue; }
+      const dens = 1 / (1 + Nb / P.K0);
+      const Reff = clamp(b.rich * b.wfMult * Math.exp(this.cl + b.loc), 0.3, 2.6);
+      const wfA = b.wfAdd; // rev5 low-skill windfall: food per worker-equivalent that the skill multiplier does not touch
+      b.py += Nb;
+      let Pb = 0, Need = 0, nd = 0, nFem = 0, femMult = 0, mAdult = 0, nAdult = 0, bSum = 0;
+      for (const a of ags) {
+        let B = 0, Braw = 0;
+        const stamp = ++this.stamp, mk = this.mark;
+        for (const p of a.know) { const q1 = this.pp1[p]; if (q1 >= 0) { mk[q1] = stamp; mk[this.pp2[p]] = stamp; } }
+        for (const p of a.know) if (mk[p] !== stamp) { B += this.effv[p]; if (this.pkind[p] === 0) Braw += this.pb[p]; }
+        const mult = 1 + P.G * (1 - Math.exp(-B / P.B0)) + P.fireCook;
+        a.mult = mult;
+        const age = a.age;
+        let wt, need;
+        if (age < 5) { wt = 0; need = 0.4; }
+        else if (age < a.w) { wt = P.jw * (1 - b.s); need = age < 12 ? 0.6 : 0.85; nd++; }
+        else if (age < 55) { wt = 1; need = 1; mAdult += mult; nAdult++; sumB += Braw; bSum += Braw; }
+        else { wt = 0.5; need = 0.85; }
+        Pb += wt * P.y0 * Reff * mult * dens;
+        if (wfA) Pb += wt * P.y0 * wfA * dens;
+        Need += need;
+        if (a.sex === 0 && age >= 15 && age < 45) { nFem++; femMult += mult; }
+      }
+      const phi = Need > 0 ? Pb / Need : 1;
+      b.phi = phi;
+      const S = Math.max(0, Pb - Need);
+      const ov = b.ov;
+      const devShareB = ov && ov.devShare != null ? ov.devShare : P.devShare;
+      const coopB = ov && ov.coop != null ? ov.coop : P.coop;
+      const F = devShareB * S * (coopB + (1 - coopB) * P.poolBase);
+      b.hungry = phi < 0.8 ? b.hungry + 1 : 0;
+      b.nAdult = nAdult;
+      const Rf = S - F;
+      b.S = S; b.F = F; b.nd = nd; ndAll += nd;
+      sumF += F; sumS += S;
+      const meanMult = nAdult > 0 ? mAdult / nAdult : 1;
+      b.mult = meanMult; b.skillB = nAdult ? bSum / nAdult : 0;
+      sumMult += mAdult; nProd += nAdult;
+      let cS = P.jw * P.y0 * Reff * dens * meanMult;
+      if (wfA) cS += P.jw * P.y0 * wfA * dens;
+      const sNext = nd > 0 ? clamp(F / (nd * cS), 0, 1) : 0;
+      // survival
+      const starve = phi < 1 ? Math.min(0.6, 0.6 * (1 - phi)) : 0;
+      const survivors = [];
+      for (const a of ags) {
+        let hz = baseHazard(a.age) * (a.age < 15 ? P.hazChild : 1) + starve * (a.age < 5 ? 1.5 : 1);
+        if (a.age >= 80 || rng() < hz) this.removeAgent(a); else survivors.push(a);
+      }
+      // births
+      const pb = clamp(P.f0 + Rf / (Math.max(1, nFem) * P.cb), 0, P.fmax);
+      const newborns = [];
+      const meanFemMult = femMult > 0 ? femMult / nFem : 1;
+      for (const a of survivors) {
+        let fitnessWeight = P.gSelect > 0 ? Math.min(2, a.mult / meanFemMult) : 1;
+        if (P.herit && P.fertBeta) fitnessWeight *= Math.max(0, 1 + P.fertBeta * (a.mult / meanFemMult - 1));
+        const minAge = P.firstBirthLink ? Math.max(15, a.w + P.fbGap) : 15;
+        if (a.sex === 0 && a.age >= minAge && a.age < 45 && rng() < pb * fitnessWeight) newborns.push(a);
+      }
+      // learning and innovation (survivors only)
+      const sCur = b.s;
+      // upkeep: the band's common repertoire (practices known by at least half its adults), weighted by learning cost
+      let comTot = 0; const com = [];
+      if (P.maint > 0) {
+        const off = b.idx * this.MX, half = Math.max(1, 0.5 * nAdult);
+        for (const p of this.live) if (bc[off + p] >= half) { com.push(p); comTot += this.pc[p]; }
+      }
+      const fidEff = clamp(this.fidPop + (1 - this.fidPop) * 0.5 * b.tauEff, 0, 1);
+      const social = 1 + 0.35 * P.fireSocial;
+      for (const a of survivors) {
+        const age = a.age;
+        let learnT = 0, expT = 0;
+        if (age >= 5 && age < a.w) {
+          const slack = P.Lmax * sCur;
+          // backlog: cost-weighted share of the common repertoire this learner has not yet mastered
+          let back = 0;
+          if (comTot > 0) { let miss = 0; for (const p of com) if (!a.know.has(p)) miss += this.pc[p]; back = miss / comTot; }
+          const crowd = 1 - clamp(P.maint, 0, 1) * back;
+          const xs = (age < 12 ? 0.1 : (P.herit ? a.xsg : P.explore)) * crowd;
+          learnT = slack * (1 - xs); expT = slack * xs;
+          sSum += sCur; ndTot++;
+        } else if (age >= a.w) {
+          learnT = P.Lmax * P.adultLearn * (age >= 55 ? 0.5 : 1);
+          expT = P.Lmax * P.adultExplore * (age >= 55 ? 0.3 : 1);
+        }
+        if (P.cLit > 0 && a.lit < 1 && learnT > 0) {
+          const invest = Math.min(learnT, P.cLit - a.litProg);
+          a.litProg += invest;
+          a.lit = clamp(a.litProg / P.cLit, 0, 1);
+          learnT -= invest;
+        }
+        if (learnT > 0) this.learn(a, b, learnT * social, fidEff);
+        const gEff = P.gEffect === 0 ? 1 : a.g;
+        if (expT > 0 && rng() < 1 - Math.exp(-0.006 * P.innov * P.cog * gEff * expT)) {
+          if (this.innovate(a, b)) {
+            newInnov++;
+            this.innovByClass[age < 12 ? 0 : age < a.w ? 1 : 2] += 1;
+          }
+        }
+      }
+      const cal = this.cal;
+      for (const m of newborns) {
+        this.spawn(b, 0, false, m.g, m);
+        cal.births++; cal.momAgeSum += m.age;
+        if (m.lastBirth < 0) { cal.fbSum += m.age; cal.fbN++; } else { cal.ibiSum += t - m.lastBirth; cal.ibiN++; }
+        m.lastBirth = t; m.nb++;
+      }
+      for (const a of survivors) {
+        a.age++;
+        if (a.age === 15) cal.reached15++;
+        if (a.age === 45 && a.sex === 0) { cal.tfrSum += a.nb; cal.tfrN++; }
+      }
+      // rebuild list: survivors plus newborns (spawn pushed onto b.agents which still holds old array)
+      const born = b.agents.slice(Nb);
+      b.agents = survivors.concat(born);
+      b.sNext = sNext;
+    }
+    for (const b of bands) { if (b.sNext !== undefined) { b.s = 0.65 * b.s + 0.35 * b.sNext; b.sNext = undefined; } }
+    for (const b of bands) { b.idxSto = b.nextIdxSto; b.idxNet = b.nextIdxNet; b.idxTch = b.nextIdxTch; }
+    // migration between active partners
+    for (const b of bands) {
+      if (!b.open || b.active.length === 0 || b.agents.length === 0) continue;
+      const stay = [];
+      for (const a of b.agents) {
+        if (a.sex === 0 && a.age >= 14 && a.age <= 22 && rng() < P.mig) {
+          let best = -1, bw = 0, tw = 0;
+          const ws = b.active.map(j => Math.max(0.05, bands[j].phi));
+          for (const w of ws) tw += w;
+          let r = rng() * tw;
+          for (let k = 0; k < ws.length; k++) { r -= ws[k]; if (r <= 0) { best = b.active[k]; break; } }
+          if (best < 0) best = b.active[b.active.length - 1];
+          this.moveAgent(a, b, bands[best]);
+        } else stay.push(a);
+      }
+      b.agents = stay.filter(a => a.band === b.idx);
+    }
+    // fission into empty or thin bands
+    for (const b of bands) {
+      if (b.agents.length < P.fission) continue;
+      const cands = b.ties.map(x => bands[x.to]).filter(o => o.open && o.agents.length < 6 && o.iso === b.iso);
+      if (!cands.length) continue;
+      const tgt = cands[Math.floor(rng() * cands.length)];
+      const movers = [];
+      const pool = b.agents.filter(a => a.age >= 5 && a.age < 40);
+      for (let k = 0; k < 8 && pool.length; k++) movers.push(pool.splice(Math.floor(rng() * pool.length), 1)[0]);
+      for (const a of movers) this.moveAgent(a, b, tgt);
+      b.agents = b.agents.filter(a => a.band === b.idx);
+    }
+    // rev5 dispersal: a band hungry for 5 straight years sends a share of its people to the best-fed partner band,
+    // or to an empty neighbouring slot if no partner is well fed. Never across an isolation boundary.
+    if (P.dispersal > 0) {
+      const r2 = this.rng2;
+      for (const b of bands) {
+        if (b.hungry < 5 || b.agents.length === 0) continue;
+        b.hungry = 0;
+        const partners = b.ties.map(x => bands[x.to]).filter(o => o.open && o.iso === b.iso);
+        if (!partners.length) continue;
+        let tgt = null, bestPhi = -1;
+        for (const o of partners) if (o.agents.length > 0 && o.phi > bestPhi) { bestPhi = o.phi; tgt = o; }
+        if (!tgt || bestPhi < 1) { const empty = partners.filter(o => o.agents.length === 0); if (empty.length) tgt = empty[Math.floor(r2() * empty.length)]; }
+        if (!tgt) continue;
+        const stay = [];
+        for (const a of b.agents) { if (r2() < P.dispersal) this.moveAgent(a, b, tgt); else stay.push(a); }
+        b.agents = stay;
+      }
+    }
+    // storage deposit and decay
+    for (const b of bands) {
+      const off = b.idx * this.MX;
+      for (const p of this.live) {
+        const cnt = bc[off + p];
+        let s = st[off + p];
+        if (cnt > 0 && b.sigEff > 0 && rng() < b.sigEff * this.pmat[p] * Math.min(1, cnt / 2)) s = 1;
+        s *= (1 - P.decay);
+        if (s < 0.05) s = 0;
+        st[off + p] = s;
+      }
+    }
+    this.refreshLive();
+    // accommodation (reduced form): genome follows the cultural environment slowly
+    if (P.accom > 0 && t % 10 === 0) {
+      const rep = this.meanRepertoire();
+      const drive = 1 - Math.exp(-rep / 12);
+      const wT = P.window + P.accom * (24 - P.window) * drive;
+      const fT = P.fidelity + P.accom * (0.98 - P.fidelity) * drive;
+      this.windowPop += (wT - this.windowPop) * (10 / 600);
+      this.fidPop += (fT - this.fidPop) * (10 / 600);
+    } else if (P.accom === 0) { this.windowPop = P.window; this.fidPop = P.fidelity; }
+    if (this.snaps && t % 25 === 0) this.trackSnaps();
+    // bookkeeping
+    this.record(sumF, sumS, sumMult, nProd, sSum, ndTot, newInnov, sumB, ndAll);
+    return this;
+  }
+
+  moveAgent(a, from, to) {
+    const fo = from.idx * this.MX, tf = to.idx * this.MX;
+    for (const p of a.know) {
+      this.bandCount[fo + p]--;
+      if (this.bandHas && this.bandCount[tf + p] === 0 && this.stock[tf + p] < 0.3) this.noteRegain(to, p, 3);
+      this.bandCount[tf + p]++;
+    }
+    a.band = to.idx; a.target = -1; a.prog = 0;
+    to.agents.push(a);
+  }
+
+  meanRepertoire() {
+    let s = 0, n = 0;
+    for (const b of this.bands) for (const a of b.agents) if (a.age >= a.w) { s += a.know.size; n++; }
+    return n ? s / n : 0;
+  }
+
+  learn(a, b, learnT, fidEff) {
+    const rng = this.rng, qual = this.qual, off = b.idx * this.MX;
+    const gEff = this.P.gEffect === 0 ? 1 : a.g;
+    const cogEff = this.P.cog * gEff;
+    const fidCognitive = clamp(1 - (1 - fidEff) / Math.max(1e-9, cogEff), 0, 1);
+    let T = learnT, guard = 0;
+    while (T > 1e-6 && guard++ < 4) {
+      if (a.target < 0 || qual[off + a.target] === 0 || a.know.has(a.target)) {
+        a.target = this.pickTarget(a, b);
+        a.prog = 0;
+        if (a.target < 0) return;
+      }
+      const p = a.target, q = qual[off + p];
+      const traceSkill = this.P.cLit > 0 ? a.lit : 1;
+      const eff = (q === 3 ? 1 + b.tauEff * 1.5 : q === 2 ? 0.7 : this.P.traceUse * traceSkill) * cogEff;
+      const need = (a.tcost - a.prog) / eff;
+      if (T >= need) {
+        T -= need;
+        if (rng() < fidCognitive) { this.acquire(a, b, p, q === 2 ? 1 : 0); a.target = -1; a.prog = 0; }
+        else a.prog = 0;
+      } else { a.prog += T * eff; T = 0; }
+    }
+  }
+
+  pickTarget(a, b) {
+    const av = b.avail, n = av.length;
+    if (!n) return -1;
+    const rng = this.rng, P = this.P, off = b.idx * this.MX;
+    const Nb = Math.max(1, b.agents.length);
+    let tw = 0;
+    const cand = [], wts = [], costs = [];
+    for (let k = 0; k < 14; k++) {
+      const p = av[Math.floor(rng() * n)];
+      if (a.know.has(p) || cand.indexOf(p) >= 0) continue;
+      const p1 = this.pp1[p];
+      let cost = this.pc[p], val = this.pb[p];
+      if (p1 >= 0) {
+        const k1 = a.know.has(p1), k2 = a.know.has(this.pp2[p]);
+        if (k1 || k2) {
+          const p2 = this.pp2[p];
+          val = Math.max(0.01, val - Math.max(k1 ? this.pb[p1] : 0, k2 ? this.pb[p2] : 0));
+          cost = Math.max(1, cost - Math.max(k1 ? this.pc[p1] : 0, k2 ? this.pc[p2] : 0) + 0.5);
+        } else cost *= 1.6;
+      }
+      if (this.pkind[p] === 0) { if (!(this.ptag[p] < 0 || this.ptag[p] === this.regime)) val *= 0.5; } else val *= 0.8;
+      const q = this.qual[off + p];
+      const qf = q === 3 ? 1 : q === 2 ? 0.6 : 0.85 * P.traceUse;
+      // a stored practice nobody carries is not penalized to zero by conformity: the trace itself is evidence others once used it
+      const prev = Math.max(this.bandCount[off + p] / Nb, q === 1 ? 0.3 * P.traceUse * Math.min(1, this.stock[off + p]) : 0);
+      const w = Math.pow(val / cost, P.payoff) * qf * Math.pow(0.15 + prev, P.conform);
+      cand.push(p); wts.push(w); costs.push(cost); tw += w;
+    }
+    if (!cand.length) return -1;
+    let r = rng() * tw, pick = cand.length - 1;
+    for (let k = 0; k < cand.length; k++) { r -= wts[k]; if (r <= 0) { pick = k; break; } }
+    a.tcost = costs[pick];
+    return cand[pick];
+  }
+
+  // rev5: try to reinvent a practice this band has lost. Eligible if the inventor knows its parent practices (or it has none).
+  tryRevive(a, b) {
+    const arr = b.lostArr;
+    if (!arr || !arr.length) return false;
+    const r2 = this.rng2;
+    for (let k = 0; k < 6; k++) {
+      const p = arr[Math.floor(r2() * arr.length)];
+      const p1 = this.pp1[p];
+      if (p1 >= 0 && !(a.know.has(p1) && a.know.has(this.pp2[p]))) continue;
+      if (a.know.has(p)) continue;
+      if (r2() < Math.min(1, this.P.pdK * 5 / this.pd[p])) {
+        if (this.pext[p] >= 0 && this.pcar[p] === 0 && this.live.indexOf(p) < 0) this.live.push(p); // was extinct everywhere
+        this.acquire(a, b, p, 2);
+        this.revived++;
+        return true;
+      }
+      return false;
+    }
+    return false;
+  }
+
+  innovate(a, b) {
+    const rng = this.rng, P = this.P;
+    if (P.redisc && this.tryRevive(a, b)) return false;
+    let c, bo, p1 = -1, p2 = -1, depth = 0;
+    if (a.know.size >= 2 && rng() < P.recomb) {
+      const arr = Array.from(a.know);
+      // tinkerers work on their best skills: parents are drawn in proportion to value^1.5
+      let tw = 0; const ws = arr.map(p => { const w = Math.pow(this.pb[p] + 0.02, 1.5); tw += w; return w; });
+      const draw = () => { let r = rng() * tw; for (let k = 0; k < arr.length; k++) { r -= ws[k]; if (r <= 0) return arr[k]; } return arr[arr.length - 1]; };
+      p1 = draw(); p2 = draw();
+      if (p2 === p1) { p2 = arr[(arr.indexOf(p1) + 1) % arr.length]; }
+      c = Math.min(60, Math.max(this.pc[p1], this.pc[p2]) + 0.5 + 2 * rng());
+      bo = Math.max(this.pb[p1], this.pb[p2]) + 0.03 + 0.07 * rng();
+      depth = Math.min(250, Math.max(this.pdepth[p1], this.pdepth[p2]) + 1);
+    } else {
+      c = 2 + 3 * rng(); bo = 0.03 + 0.09 * rng();
+    }
+    const r = rng();
+    let kind = r < 0.62 ? 0 : r < 0.74 ? 1 : r < 0.87 ? 2 : 3;
+    let tag = kind === 0 && rng() < 0.5 ? this.regime : -1;
+    if (p1 >= 0 && rng() < 0.8) { kind = this.pkind[p1]; tag = this.ptag[p1]; }
+    const p = this.newPractice({ c, b: bo, kind, tag, mat: rng(), p1, p2, depth, orig: a });
+    if (p < 0) return false;
+    this.acquire(a, b, p);
+    (a.orig || (a.orig = [])).push(p);
+    this.totalInnov++; this.innRate += 1;
+    return true;
+  }
+
+  record(sumF, sumS, sumMult, nProd, sSum, ndTot, newInnov, sumB, ndAll) {
+    const S = this.series, t = this.t;
+    let N = 0, Ccar = 0, cx = 0, depth = 0, cst = 0, links = 0, nAd = 0;
+    for (const b of this.bands) { N += b.agents.length; links += b.active.length; for (const a of b.agents) if (a.age >= 12 && a.age < a.w) nAd++; }
+    S.adolPop.push(N ? nAd / N : 0);
+    let carSum = 0;
+    for (const p of this.live) {
+      cx += this.pc[p];
+      if (this.pdepth[p] > depth) depth = this.pdepth[p];
+      if (this.pcar[p] > 0) { Ccar++; carSum += this.pcar[p]; } else cst++;
+    }
+    // capture: survival to 30 years after the originator's death, cohorts with originator death in a recent window
+    if (t % 10 === 0) {
+      let n = 0, ok = 0;
+      const lo = t - 430, hi = t - 30;
+      for (let p = this.nextP - 1; p >= 0; p--) {
+        const d = this.porigDead[p];
+        if (d < 0) continue;
+        if (d > hi) continue;
+        if (d < lo) continue;
+        n++;
+        const e = this.pext[p];
+        if (e < 0 || e > d + 30) ok++;
+      }
+      this.captureN = n;
+      this.capture = n >= 5 ? ok / n : NaN;
+    }
+    this.innRate *= 0.99; this.extRate *= 0.99;
+    for (let k = 0; k < 3; k++) this.innovByClass[k] *= 0.995;
+    const icSum = this.innovByClass[0] + this.innovByClass[1] + this.innovByClass[2];
+    const dcc = sumS > 1e-9 ? sumF / sumS : 0;
+    this.dccEma = 0.9 * this.dccEma + 0.1 * dcc;
+    const rep = t % 5 === 0 ? this.meanRepertoire() : (S.rep.length ? S.rep[S.rep.length - 1] : 0);
+    let tauS = 0, sigS = 0, rhoS = 0, nbOpen = 0;
+    for (const b of this.bands) if (b.open && b.agents.length) { tauS += b.tauEff; sigS += b.sigEff; rhoS += b.rhoEff; nbOpen++; }
+    S.t.push(t); S.N.push(N); S.C.push(this.live.length); S.Ccar.push(Ccar); S.Cst.push(cst);
+    S.cx.push(cx); S.depth.push(depth); S.cap.push(this.capture);
+    S.dcc.push(this.dccEma);
+    this.dplEma = 0.9 * (this.dplEma || 0) + 0.1 * (ndAll ? sumF / ndAll : 0);
+    S.dpl.push(this.dplEma); S.slack.push(ndTot ? sSum / ndTot : 0);
+    S.mult.push(nProd ? sumMult / nProd : 1);
+    S.skill.push(nProd ? sumB / nProd : 0);
+    S.budget.push(ndTot ? (sSum / ndTot) * this.P.Lmax * Math.max(0, this.windowPop - 5) : 0);
+    S.inn.push(this.innRate * 0.01); S.ext.push(this.extRate * 0.01);
+    S.red.push(Ccar ? carSum / Ccar : 0); S.adol.push(icSum > 0.5 ? this.innovByClass[1] / icSum : NaN);
+    S.rep.push(rep);
+    let phiS = 0; for (const b of this.bands) if (b.agents.length) phiS += b.phi * b.agents.length;
+    S.phi.push(N ? phiS / N : 1);
+    S.links.push(nbOpen ? links / nbOpen : 0);
+    S.tau.push(nbOpen ? tauS / nbOpen : 0); S.sig.push(nbOpen ? sigS / nbOpen : 0); S.rho.push(nbOpen ? rhoS / nbOpen : 0);
+  }
+
+  // ================= rev5 events and metrics =================
+  selectBands(sel) {
+    if (Array.isArray(sel)) return sel.map(i => this.bands[i]);
+    if (sel === 'coast') return this.bands.filter(b => b.coast);
+    if (sel === 'inland') return this.bands.filter(b => !b.coast);
+    if (sel === 'iso') return this.bands.filter(b => b.iso === 1);
+    if (sel === 'mainland') return this.bands.filter(b => b.iso !== 1);
+    return this.bands.slice();
+  }
+  // bandSet keys: richMul (richness = starting richness x value), wfLow (low-skill windfall of this size, e.g. 1.6 = +60% of
+  // starting richness as food the skill multiplier does not touch), wfSkill (skill-intensive windfall: richness multiplier),
+  // ov ({devShare, coop} overrides or null), iso (1 = cut off from bands with iso 0)
+  bandSet(sel, o, label) {
+    for (const b of this.selectBands(sel)) {
+      if ('richMul' in o) b.rich = b.rich0 * o.richMul;
+      if ('wfLow' in o) b.wfAdd = Math.max(0, o.wfLow - 1) * b.rich0;
+      if ('wfSkill' in o) b.wfMult = o.wfSkill;
+      if ('ov' in o) b.ov = o.ov;
+      if ('iso' in o) b.iso = o.iso;
+    }
+    this.events.push({ t: this.t, label: label || 'Band settings change' });
+  }
+  presentIn(bands, p) {
+    for (const b of bands) { const k = b.idx * this.MX + p; if (this.bandCount[k] > 0 || this.stock[k] >= 0.3) return true; }
+    return false;
+  }
+  snapshotRegion(sel, name) {
+    const bands = this.selectBands(sel);
+    this.snaps = this.snaps || {};
+    const ps = this.live.filter(p => this.presentIn(bands, p));
+    this.snaps[name] = { t: this.t, bands: bands.map(b => b.idx), ps, lostT: new Int32Array(ps.length).fill(-1), backT: new Int32Array(ps.length).fill(-1) };
+  }
+  // every 25 years: for each practice present in a snapshot region at snapshot time, record when it first vanished from the
+  // whole region and when (if ever) it came back
+  trackSnaps() {
+    for (const k in this.snaps) {
+      const sn = this.snaps[k], bands = sn.bands.map(i => this.bands[i]);
+      for (let i = 0; i < sn.ps.length; i++) {
+        const present = this.presentIn(bands, sn.ps[i]);
+        if (!present && sn.lostT[i] < 0) sn.lostT[i] = this.t;
+        else if (present && sn.lostT[i] >= 0 && sn.backT[i] < 0) sn.backT[i] = this.t;
+      }
+    }
+  }
+  terciles(vals) {
+    const x = vals.filter(Number.isFinite).slice().sort((a, b) => a - b);
+    if (x.length < 3) return [Infinity, Infinity];
+    return [x[Math.floor(x.length / 3)], x[Math.floor(2 * x.length / 3)]];
+  }
+  regionSurvival(name) {
+    const sn = this.snaps && this.snaps[name];
+    if (!sn) return null;
+    const bands = sn.bands.map(i => this.bands[i]);
+    const ps = sn.ps, alive = ps.map(p => this.presentIn(bands, p) ? 1 : 0);
+    const tc = this.terciles(ps.map(p => this.pc[p])), td = this.terciles(ps.map(p => this.pd[p]));
+    const ter = (v, th) => v < th[0] ? 0 : v < th[1] ? 1 : 2;
+    const idx = ps.map((p, i) => i);
+    const summ = ids => {
+      const lost = ids.filter(i => sn.lostT[i] >= 0), back = lost.filter(i => sn.backT[i] >= 0);
+      const yrs = lost.map(i => sn.lostT[i] - sn.t).sort((a, b) => a - b), yb = back.map(i => sn.backT[i] - sn.lostT[i]).sort((a, b) => a - b);
+      return { n: ids.length, keptNow: ids.length ? ids.reduce((a, i) => a + alive[i], 0) / ids.length : null,
+        everLost: ids.length ? lost.length / ids.length : null, cameBack: lost.length ? back.length / lost.length : null,
+        medianYearsToLoss: yrs.length ? yrs[yrs.length >> 1] : null, medianYearsToReturn: yb.length ? yb[yb.length >> 1] : null };
+    };
+    const out = summ(idx);
+    out.byCost = [0, 1, 2].map(k => summ(idx.filter(i => ter(this.pc[ps[i]], tc) === k)));
+    out.byDiscovery = this.P.redisc ? [0, 1, 2].map(k => summ(idx.filter(i => ter(this.pd[ps[i]], td) === k))) : null;
+    if (this.lossLog) out.bandLevel = this.rediscSummary(new Set(sn.bands), sn.t);
+    return out;
+  }
+  groupStats(bands) {
+    let N = 0, occ = 0, sk = 0, na = 0, phiW = 0;
+    const sizes = [];
+    for (const b of bands) {
+      const n = b.agents.length; N += n;
+      if (n > 0) { occ++; sizes.push(n); sk += (b.skillB || 0) * (b.nAdult || 0); na += (b.nAdult || 0); phiW += b.phi * n; }
+    }
+    let rep = 0, cx = 0, depth = 0;
+    for (const p of this.live) {
+      let has = false;
+      for (const b of bands) if (this.bandCount[b.idx * this.MX + p] > 0) { has = true; break; }
+      if (has) { rep++; cx += this.pc[p]; if (this.pdepth[p] > depth) depth = this.pdepth[p]; }
+    }
+    sizes.sort((a, b) => a - b);
+    return { N, bandsOccupied: occ, medianBandSize: sizes.length ? sizes[sizes.length >> 1] : 0,
+      skill: na ? sk / na : 0, practices: rep, complexity: cx, depthMax: depth, foodRatio: N ? phiW / N : null };
+  }
+  rediscSummary(bandFilter, tMin) {
+    if (!this.lossLog) return null;
+    const t = this.t, rows = this.lossLog.filter(r => (!bandFilter || bandFilter.has(r[0])) && (tMin == null || r[2] >= tMin));
+    const all = []; for (let p = 0; p < this.nextP; p++) all.push(p);
+    const tc = this.terciles(all.map(p => this.pc[p])), td = this.terciles(all.map(p => this.pd[p]));
+    const ter = (v, th) => v < th[0] ? 0 : v < th[1] ? 1 : 2;
+    const med = a => { const x = a.slice().sort((u, v) => u - v); return x.length ? x[x.length >> 1] : null; };
+    const summ = rs => {
+      const old = rs.filter(r => r[2] <= t - 500), reg = rs.filter(r => r[4] >= 0);
+      const within = old.filter(r => r[4] >= 0 && r[4] - r[2] <= 500).length;
+      const rt = k => reg.length ? reg.filter(r => r[5] === k).length / reg.length : null;
+      return { nLoss: rs.length, lostEverywhere: rs.length ? rs.filter(r => r[3] === 0).length / rs.length : null,
+        regainedEver: rs.length ? reg.length / rs.length : null, regained500: old.length ? within / old.length : null,
+        medianYearsToRegain: med(reg.map(r => r[4] - r[2])),
+        viaContact: rt(1), viaReinvention: rt(2), viaMigrant: rt(3) };
+    };
+    const out = summ(rows);
+    out.byCost = [0, 1, 2].map(k => summ(rows.filter(r => ter(this.pc[r[1]], tc) === k)));
+    out.byDiscovery = [0, 1, 2].map(k => summ(rows.filter(r => ter(this.pd[r[1]], td) === k)));
+    return out;
+  }
+  // restart the demographic counters (used to measure calibration over a window after burn-in)
+  resetCal() {
+    this.cal = { reached15: 0, died15: 0, fbSum: 0, fbN: 0, ibiSum: 0, ibiN: 0, tfrSum: 0, tfrN: 0,
+      deathAge: new Int32Array(100), births: 0, momAgeSum: 0, N0: null };
+  }
+  metrics5() {
+    const c = this.cal, S = this.series, bands = this.bands;
+    let dm = 15, dmax = -1; for (let a = 15; a < 100; a++) if (c.deathAge[a] > dmax) { dmax = c.deathAge[a]; dm = a; }
+    const Nn = S.N.length, back = Math.min(1000, Nn - 1);
+    const N1 = S.N[Nn - 1], N0 = S.N[Nn - 1 - back];
+    const occ = bands.filter(b => b.agents.length > 0).map(b => b.agents.length).sort((a, b) => a - b);
+    const cal = { N: N1, bandsOccupied: occ.length, medianBandSize: occ.length ? occ[occ.length >> 1] : 0,
+      surv15: c.reached15 + c.died15 ? c.reached15 / (c.reached15 + c.died15) : null,
+      ageFirstBirth: c.fbN ? c.fbSum / c.fbN : null, interbirth: c.ibiN ? c.ibiSum / c.ibiN : null,
+      completedFertility: c.tfrN ? c.tfrSum / c.tfrN : null, modalAdultDeathAge: dm,
+      meanMotherAge: c.births ? c.momAgeSum / c.births : null,
+      growthPerYear: N0 > 0 && N1 > 0 && back > 0 ? Math.log(N1 / N0) / back : null };
+    const out = { t: this.t, extinct: N1 === 0, cal, all: this.groupStats(bands), practicesCreated: this.nextP, capacityHit: this.full, revived: this.revived };
+    if (this.P.world === 1) {
+      const coast = bands.filter(b => b.coast), inland = bands.filter(b => !b.coast);
+      out.coast = this.groupStats(coast); out.inland = this.groupStats(inland);
+      // export: of live practices born on the coast, the share carried inland; of practices carried inland, the share born on the coast
+      const cSet = new Set(coast.map(b => b.idx));
+      let cb = 0, cbIn = 0, inl = 0, inlC = 0;
+      for (const p of this.live) {
+        const bornC = cSet.has(this.pOrig[p]);
+        let carriedIn = false;
+        for (const b of inland) if (this.bandCount[b.idx * this.MX + p] > 0) { carriedIn = true; break; }
+        if (bornC) { cb++; if (carriedIn) cbIn++; }
+        if (carriedIn) { inl++; if (bornC) inlC++; }
+      }
+      out.coastBornCarriedInland = cb ? cbIn / cb : null;
+      out.inlandPracticesBornOnCoast = inl ? inlC / inl : null;
+      // origin of complex practices: share of the costliest quarter of all practices ever made that were invented on the coast,
+      // divided by the coast's share of person-years (1 = no coastal excess)
+      const costs = []; for (let p = 4; p < this.nextP; p++) costs.push(this.pc[p]);
+      costs.sort((a, b) => a - b);
+      const cut = costs.length ? costs[Math.floor(0.75 * costs.length)] : Infinity;
+      let nC = 0, nCc = 0; for (let p = 4; p < this.nextP; p++) if (this.pc[p] >= cut) { nC++; if (cSet.has(this.pOrig[p])) nCc++; }
+      const pyAll = bands.reduce((a, b) => a + b.py, 0), pyC = coast.reduce((a, b) => a + b.py, 0);
+      out.complexBornOnCoastShare = nC ? nCc / nC : null;
+      out.coastPersonYearShare = pyAll ? pyC / pyAll : null;
+      out.coastOriginRatio = nC && pyAll && pyC ? (nCc / nC) / (pyC / pyAll) : null;
+      // the same ratio restricted to practices invented since the last originStart event (e.g. during a windfall)
+      if (this.orig0) {
+        const o = this.orig0, cs = [];
+        for (let p = o.p; p < this.nextP; p++) cs.push(this.pc[p]);
+        cs.sort((a, b) => a - b);
+        const cut2 = cs.length ? cs[Math.floor(0.75 * cs.length)] : Infinity;
+        let m = 0, mc = 0; for (let p = o.p; p < this.nextP; p++) if (this.pc[p] >= cut2) { m++; if (cSet.has(this.pOrig[p])) mc++; }
+        let pa = 0, pc2 = 0; for (const b of bands) { const d = b.py - o.py[b.idx]; pa += d; if (b.coast) pc2 += d; }
+        out.sinceOriginStart = { from: o.t, practicesMade: this.nextP - o.p, complexBornOnCoastShare: m ? mc / m : null,
+          coastPersonYearShare: pa ? pc2 / pa : null, coastOriginRatio: m && pa && pc2 ? (mc / m) / (pc2 / pa) : null };
+      }
+    }
+    if (bands.some(b => b.iso === 1)) { out.iso = this.groupStats(bands.filter(b => b.iso === 1)); out.mainland = this.groupStats(bands.filter(b => b.iso !== 1)); }
+    if (this.lossLog) {
+      out.redisc = this.rediscSummary(null);
+      if (out.iso) out.rediscIso = this.rediscSummary(new Set(bands.filter(b => b.iso === 1).map(b => b.idx)));
+    }
+    if (this.snaps) { out.regions = {}; for (const k in this.snaps) out.regions[k] = this.regionSurvival(k); }
+    if (this.P.herit) {
+      let sw = 0, sx = 0, n = 0;
+      for (const b of bands) for (const a of b.agents) if (a.age >= 15) { sw += a.wg; sx += a.xsg; n++; }
+      out.traits = { meanWindow: n ? sw / n : null, meanExplore: n ? sx / n : null };
+    }
+    return out;
+  }
+
+  run(n) { for (let i = 0; i < n; i++) this.step(); return this; }
+
+  // survival 30 years after the originator's death, for the cheapest and costliest thirds of practices whose originator died 30 to 800 years ago
+  captureByCost() {
+    const t = this.t, rows = [];
+    for (let p = 0; p < this.nextP; p++) { const d = this.porigDead[p]; if (d < 0 || d > t - 30 || d < t - 800) continue; const e = this.pext[p]; rows.push([this.pc[p], (e < 0 || e > d + 30) ? 1 : 0]); }
+    if (rows.length < 9) return [null, null];
+    rows.sort((a, b) => a[0] - b[0]);
+    const n = rows.length, lo = rows.slice(0, Math.floor(n / 3)), hi = rows.slice(Math.floor(2 * n / 3));
+    const mu = a => a.reduce((s, x) => s + x[1], 0) / a.length;
+    return [mu(lo), mu(hi)];
+  }
+  // share of practices alive just before a marked crash that are still alive now, split by materiality
+  crashSurvival() {
+    if (!this.preCrash) return [null, null];
+    const alive = new Set(this.live), pre = this.preCrash.live;
+    const H = pre.filter(p => this.pmat[p] > 0.5), L = pre.filter(p => this.pmat[p] <= 0.5);
+    const sh = a => a.length ? a.filter(p => alive.has(p)).length / a.length : null;
+    return [sh(H), sh(L)];
+  }
+
+  crashNoCarrierSurvival() {
+    if (!this.preCrash || !this.preCrash.noCarrier) return [null, null, 0];
+    const alive = new Set(this.live), ids = this.preCrash.noCarrier;
+    const H = ids.filter(p => this.pmat[p] > 0.5), L = ids.filter(p => this.pmat[p] <= 0.5);
+    const sh = a => a.length ? a.filter(p => alive.has(p)).length / a.length : null;
+    return [sh(H), sh(L), ids.length];
+  }
+
+  metrics(w) {
+    const out = {};
+    const cc = this.captureByCost(); out.capCheap = cc[0]; out.capCostly = cc[1];
+    const cs = this.crashSurvival(); out.survHi = cs[0]; out.survLo = cs[1];
+    const nc = this.crashNoCarrierSurvival(); out.survHiNC = nc[0]; out.survLoNC = nc[1]; out.nNoCar = nc[2];
+    for (const k of ['N', 'C', 'Ccar', 'Cst', 'cx', 'depth', 'cap', 'dcc', 'dpl', 'slack', 'mult', 'skill', 'budget', 'adolPop', 'inn', 'ext', 'red', 'adol', 'rep', 'phi', 'links', 'tau', 'sig', 'rho']) {
+      const v = this.tail(k, w); out[k] = Number.isNaN(v) ? null : v;
+    }
+    return out;
+  }
+
+  // mean of a series over the last `w` ticks (ignoring NaN)
+  tail(key, w) {
+    const a = this.series[key]; let s = 0, n = 0;
+    for (let i = Math.max(0, a.length - w); i < a.length; i++) if (!Number.isNaN(a[i])) { s += a[i]; n++; }
+    return n ? s / n : NaN;
+  }
+}
+
+function* sweepJob(spec) {
+  const m = new ABM(Object.assign({}, spec.params, { seed: spec.seed }));
+  if (spec.schedule) m.schedule = spec.schedule.map(x => Object.assign({}, x));
+  for (let i = 0; i < spec.ticks; i += 25) { m.run(Math.min(25, spec.ticks - i)); yield i / spec.ticks; }
+  return m.metrics(spec.tail || Math.round(spec.ticks * 0.2));
+}
+function* rampJob(spec) {
+  const m = new ABM(Object.assign({}, spec.params, { seed: spec.seed }));
+  m.setParam(spec.param, spec.levels[0]);
+  const up = [], down = [];
+  const total = spec.levels.length * 2 * spec.L; let done = 0;
+  function* pass(levels, out) {
+    for (const v of levels) {
+      m.setParam(spec.param, v);
+      for (let i = 0; i < spec.L; i += 25) { const n = Math.min(25, spec.L - i); m.run(n); done += n; yield done / total; }
+      out.push(m.metrics(Math.round(spec.L * 0.25)));
+    }
+  }
+  yield* pass(spec.levels, up);
+  yield* pass(spec.levels.slice().reverse(), down);
+  down.reverse();
+  return { up, down };
+}
+function makeJob(spec) { return spec.kind === 'ramp' ? rampJob(spec) : sweepJob(spec); }
+
+root.ABM = ABM; root.ABM_makeJob = makeJob;
+root.ABM_DEFAULTS = DEFAULTS;
+root.ABM_KINDS = KINDS;
+if (typeof module !== 'undefined') module.exports = { ABM, DEFAULTS, KINDS, makeJob };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+(function(){
+"use strict";
+/* Experiment designs, aggregation and verdicts. No DOM here so Node can run the same code. */
+const RCX = (function () {
+  const M = {
+    skill: { label: 'Skill capital', d: 2 }, depth: { label: 'Ratchet depth', d: 1 }, C: { label: 'Practices in use', d: 0 },
+    cap: { label: 'Capture', d: 2 }, inn: { label: 'New practices per year', d: 2 }, N: { label: 'Population', d: 0 },
+    rep: { label: 'Practices known per adult', d: 1 }, budget: { label: 'Learning budget per child', d: 1 },
+    links: { label: 'Contacts per band per year', d: 2 }, ext: { label: 'Practices lost per year', d: 2 },
+    adol: { label: 'Adolescent share of innovations', d: 2 }, slack: { label: 'Child slack', d: 2 },
+    capCheap: { label: 'Capture, easiest third of practices', d: 2 }, capCostly: { label: 'Capture, hardest third of practices', d: 2 },
+    survHi: { label: 'Survival after crash, material practices', d: 2 }, survLo: { label: 'Survival after crash, non-material practices', d: 2 },
+    survHiNC: { label: 'Survival after total carrier loss, material practices', d: 2 }, survLoNC: { label: 'Survival after total carrier loss, non-material practices', d: 2 },
+    nNoCar: { label: 'Practices with no carriers after crash', d: 0 },
+    dpl: { label: 'Development resources per learner', d: 2 }, dcc: { label: 'Share of surplus to development', d: 2 }
+  };
+  const f = (v, d) => v == null || Number.isNaN(v) ? 'n/a' : v.toFixed(d == null ? 2 : d);
+  const mean = (a) => { const b = a.filter(x => x != null && !Number.isNaN(x)); return b.length ? b.reduce((s, x) => s + x, 0) / b.length : null; };
+  const sd = (a) => { const b = a.filter(x => x != null && !Number.isNaN(x)); if (b.length < 2) return 0; const m = mean(b); return Math.sqrt(b.reduce((s, x) => s + (x - m) ** 2, 0) / (b.length - 1)); };
+  const se = (a) => { const b = a.filter(x => x != null && !Number.isNaN(x)); return b.length > 1 ? sd(b) / Math.sqrt(b.length) : 0; };
+  function spearman(x, y) {
+    const n = x.length; if (n < 3) return 0;
+    const rk = (a) => { const idx = a.map((v, i) => [v, i]).sort((p, q) => p[0] - q[0]); const r = new Array(n); idx.forEach((p, k) => r[p[1]] = k); return r; };
+    const rx = rk(x), ry = rk(y), mx = (n - 1) / 2; let num = 0, dx = 0, dy = 0;
+    for (let i = 0; i < n; i++) { num += (rx[i] - mx) * (ry[i] - mx); dx += (rx[i] - mx) ** 2; dy += (ry[i] - mx) ** 2; }
+    return dx && dy ? num / Math.sqrt(dx * dy) : 0;
+  }
+  function slope(x, y) { const n = x.length; if (n < 2) return null; const mx = mean(x), my = mean(y); let num = 0, den = 0; for (let i = 0; i < n; i++) { num += (x[i] - mx) * (y[i] - my); den += (x[i] - mx) ** 2; } return den ? num / den : null; }
+
+  const REL = { lo: { coop: 0.05, devShare: 0.1, window: 10, explore: 0.05 }, hi: { coop: 0.8, devShare: 0.7, window: 16, explore: 0.3 } };
+  const CAP = { lo: { teach: 0, fidelity: 0.25, reach: 0, neighbor: 0.1, storage: 0, infraGain: 0 }, hi: { teach: 0.5, fidelity: 0.9, reach: 0.4, neighbor: 0.4, storage: 0.3, infraGain: 1 } };
+
+  const EXPS = [
+    { id: 'grid', kind: 'grid', title: 'Release and capture together', ref: '§3',
+      claim: 'Release acts only on a substrate able to capture what it releases. Neither lever alone should build much, and the two together should build far more than the sum of the parts.',
+      design: 'Four settings: release low or high crossed with capture low or high. Release sets cooperative provisioning, surplus sent to development, dependency window and exploring. Capture sets teaching, copy fidelity, contacts, storage and self-built tools.',
+      metrics: ['skill', 'depth', 'N'] },
+    { id: 'budget', kind: 'sweep', title: 'Learning resources matter most for demanding practices', ref: '§11, prediction 1',
+      claim: 'Additional learning resources should improve the persistence of practices that take long to master more than that of simple practices. A community short of learning time keeps its simple skills and loses the demanding ones first.',
+      design: 'Sweeps the share of pooled surplus sent to development from 0 to 0.9, which sets resources per learner. Capture is split by learning cost: the easiest and hardest thirds of practices whose originator died 30 to 800 years before the end of the run. The test compares how much each third gains across the sweep.', x: 'devShare', xLabel: 'Surplus sent to development', values: [0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9],
+      series: [{ name: 'Default settings', over: {} }], metrics: ['capCheap', 'capCostly', 'skill', 'budget'], test: { type: 'interact', lo: 'capCheap', hi: 'capCostly' } },
+    { id: 'capture', kind: 'sweep', title: 'Capture infrastructure improves persistence', ref: '§5, prediction 2',
+      claim: 'Practices with more carriers, teaching and material support persist longer.',
+      design: 'Sweeps material storage from 0 to 0.8 with self-built tools switched off so storage acts alone. Capture is the share of practices still alive 30 years after their originator died.',
+      x: 'storage', xLabel: 'Material storage', values: [0, 0.1, 0.2, 0.4, 0.6, 0.8], base: { infraGain: 0 },
+      series: [{ name: 'Storage only', over: {} }], metrics: ['cap', 'depth'], test: { type: 'mono', metric: 'cap' } },
+    { id: 'slack', kind: 'sweep', title: 'Exploratory slack increases novelty', ref: '§6, prediction 3',
+      claim: 'More discretionary time raises experimentation, independent of transmission fidelity.',
+      design: 'Sweeps the share of adolescent slack spent exploring from 0 to 0.8. Time spent exploring is time not spent learning, so the second chart shows what it costs.',
+      x: 'explore', xLabel: 'Adolescent slack spent exploring', values: [0, 0.15, 0.3, 0.45, 0.6, 0.8],
+      series: [{ name: 'Default settings', over: {} }], metrics: ['inn', 'skill'], test: { type: 'mono', metric: 'inn', tradeoff: 'skill' } },
+    { id: 'constrain', kind: 'sweep', title: 'Developmental budgets constrain accumulation', ref: '§4, prediction 4',
+      claim: 'The amount of culture a population can accumulate is bounded by how much development it can finance.',
+      design: 'Sweeps cooperative provisioning, which sets how much of the surplus helpers can pool for other people\'s children, from 0 to 1.',
+      x: 'coop', xLabel: 'Cooperative provisioning', values: [0, 0.2, 0.4, 0.6, 0.8, 1],
+      series: [{ name: 'Default settings', over: {} }], metrics: ['skill', 'depth'], test: { type: 'mono', metric: 'skill' } },
+    { id: 'threshold', kind: 'sweep', title: 'History dependence where retention feedback is strong', ref: '§11, prediction 5',
+      claim: 'Where retention rises steeply with existing culture, populations with the same current size and slack can hold different stocks because of their history. Smooth accumulation alone is compatible with the model; the test is history dependence.',
+      design: 'Equal-time design. Every run spends its first half at a starting group size (small, middle or large) and its second half at the same middle size, so all runs end with identical parameters and identical time at them. Capture is weak (no storage or teaching), so retention depends on self-built tools. Uses twice the replicates. If runs that started large end above the run held at the middle size throughout, and runs that started small end below it, the past matters. If the large start ends no higher than the constant run, a gap between starts reflects slow catching up, not a second resting state.',
+      x: 'K0', xLabel: 'Starting group size scale (all runs end at 19)', values: [14, 19, 35], switchAt: 0.5, switchSet: { K0: 19 }, repMult: 2,
+      base: { infraGain: 3, storage: 0, teach: 0, reach: 0.02, neighbor: 0.2 }, series: [{ name: 'Weak capture', over: {} }], metrics: ['skill', 'depth', 'N'], test: { type: 'history', metric: 'skill', mid: 19 } },
+    { id: 'decouple', kind: 'sweep', title: 'External storage reduces vulnerability to carrier loss', ref: '§11, prediction 6',
+      claim: 'After comparable losses of practitioners, practices with accessible, interpretable records should persist or recover more reliably. (An earlier version predicted that storage flattens the link between population size and complexity; an earlier run of this model and an analytic check both rejected that, and the paper dropped it.)',
+      design: 'Sweeps material storage with self-built tools off. 150 years before the end, a crash kills 85% of people. The test compares the survival, 150 years later, of practices alive just before the crash, split by materiality: only material practices leave traces, so storage should help them more than non-material ones.',
+      x: 'storage', xLabel: 'Material storage', values: [0, 0.2, 0.5, 0.8], crashBeforeEnd: 150, crashFrac: 0.85,
+      base: { infraGain: 0 }, series: [{ name: 'Default settings', over: {} }], metrics: ['survHi', 'survLo'], test: { type: 'carrier' } },
+    { id: 'crowd', kind: 'sweep', title: 'A growing repertoire crowds out exploration', ref: '§11, prediction 7',
+      claim: 'Accumulated culture can crowd out the free time that created it: learners spend more of their budget catching up on what exists and less exploring.',
+      design: 'Sweeps upkeep, the strength with which an unmastered common repertoire takes time away from exploring. At 0 exploring time is fixed; at 1 a learner who knows none of the band\'s common practices does not explore at all. The crowding is assumed, so the informative outputs are what it does to innovation, depth and skill.',
+      x: 'maint', xLabel: 'Upkeep crowding out exploring', values: [0, 0.25, 0.5, 0.75, 1],
+      series: [{ name: 'Default settings', over: {} }], metrics: ['inn', 'depth', 'skill'], test: { type: 'crowd' } },
+    { id: 'adol', kind: 'sweep', sub: true, title: 'Adolescents supply a large share of innovation', ref: '§6, prediction 8',
+      claim: 'Innovation disproportionately originates among adolescents in small-scale societies.',
+      design: 'Sweeps the adolescent exploring share and compares the adolescent share of new practices with the adolescent share of the population. This follows from the model\'s assumption that adolescents hold the most free time, so it checks the arithmetic more than the empirical claim.',
+      x: 'explore', xLabel: 'Adolescent slack spent exploring', values: [0, 0.15, 0.3, 0.45, 0.6],
+      series: [{ name: 'Default settings', over: {} }], metrics: ['adol', 'inn'], test: { type: 'adol' } },
+    { id: 'fire', kind: 'sweep', sub: true, title: 'Fire and the fireside niche', ref: '§7, prediction 9',
+      claim: 'Firelit settings should be associated with narrative about absent people and events.',
+      design: 'The model has no narrative variable, so it cannot test this claim as stated. Fireside hours enter only as extra learning speed and as upkeep of long-range ties. The sweep shows whether that much helps retention.',
+      x: 'fireSocial', xLabel: 'Fireside hours', values: [0, 0.25, 0.5, 0.75, 1],
+      series: [{ name: 'Default settings', over: {} }], metrics: ['skill', 'links'], test: { type: 'fire' } }
+  ];
+
+  function buildSpecs(exp, base, ticks, reps) {
+    const specs = [], meta = [];
+    const seedOf = (ri) => 1000 + ri * 7;
+    if (exp.kind === 'sweep') {
+      const R = reps * (exp.repMult || 1);
+      const sched = [];
+      if (exp.switchAt) sched.push({ t: Math.round(ticks * exp.switchAt), set: exp.switchSet, label: 'Switch to common setting' });
+      if (exp.crashBeforeEnd) sched.push({ t: Math.max(1, ticks - exp.crashBeforeEnd), crash: exp.crashFrac, mark: true, label: 'Crash' });
+      exp.series.forEach((s, si) => exp.values.forEach((v, xi) => { for (let ri = 0; ri < R; ri++) {
+        const spec = { kind: 'sweep', params: Object.assign({}, base, exp.base || {}, s.over, { [exp.x]: v }), ticks, seed: seedOf(ri) };
+        if (sched.length) spec.schedule = sched;
+        if (exp.switchAt) spec.tail = Math.round(ticks * 0.15);
+        specs.push(spec); meta.push({ si, xi, ri });
+      } }));
+    } else if (exp.kind === 'grid') {
+      [['lo', 'lo'], ['lo', 'hi'], ['hi', 'lo'], ['hi', 'hi']].forEach(([r, c], ci) => { for (let ri = 0; ri < reps; ri++) {
+        specs.push({ kind: 'sweep', params: Object.assign({}, base, REL[r], CAP[c]), ticks, seed: seedOf(ri) }); meta.push({ ci, ri });
+      } });
+    } else if (exp.kind === 'ramp') {
+      reps = reps * 2;
+      for (let ri = 0; ri < reps; ri++) {
+        specs.push({ kind: 'ramp', params: Object.assign({}, base, exp.base || {}), param: exp.param, levels: exp.levels, L: exp.L, seed: seedOf(ri) }); meta.push({ ri });
+      }
+      for (let ri = 0; ri < reps; ri++) {
+        specs.push({ kind: 'sweep', params: Object.assign({}, base, exp.base || {}, { [exp.param]: exp.levels[0] }), ticks: 2 * exp.levels.length * exp.L, tail: Math.round(exp.L * 0.25), seed: seedOf(ri) }); meta.push({ ri, ctrl: true });
+      }
+    }
+    return { specs, meta };
+  }
+
+  function aggregate(exp, meta, results) {
+    if (exp.kind === 'sweep') {
+      const out = exp.series.map(s => ({ name: s.name, per: exp.values.map(() => []) }));
+      meta.forEach((m, i) => out[m.si].per[m.xi][m.ri] = results[i]);
+      return out.map(o => {
+        const stat = {};
+        for (const k of Object.keys(M).concat(['adolPop'])) {
+          stat[k] = { mean: o.per.map(r => mean(r.map(x => x[k]))), se: o.per.map(r => se(r.map(x => x[k]))), vals: o.per.map(r => r.map(x => x[k])) };
+        }
+        return { name: o.name, xs: exp.values.slice(), stat };
+      });
+    }
+    if (exp.kind === 'grid') {
+      const cells = [[], [], [], []]; meta.forEach((m, i) => cells[m.ci][m.ri] = results[i]);
+      const stat = {}; for (const k of Object.keys(M).concat(['adolPop'])) stat[k] = cells.map(r => ({ mean: mean(r.map(x => x[k])), se: se(r.map(x => x[k])), vals: r.map(x => x[k]) }));
+      return { cells: stat };
+    }
+    if (exp.kind === 'ramp') {
+      const st = {};
+      const ctrl = results.filter((_, i) => meta[i].ctrl); results = results.filter((_, i) => !meta[i].ctrl);
+      for (const k of Object.keys(M)) {
+        const up = exp.levels.map((_, li) => results.map(r => r.up[li][k])), dn = exp.levels.map((_, li) => results.map(r => r.down[li][k]));
+        st[k] = { up: { mean: up.map(mean), se: up.map(se), vals: up }, down: { mean: dn.map(mean), se: dn.map(se), vals: dn } };
+      }
+      const cs = {}; for (const k of Object.keys(M)) cs[k] = { mean: mean(ctrl.map(x => x[k])), se: se(ctrl.map(x => x[k])), vals: ctrl.map(x => x[k]) };
+      return { xs: exp.levels.slice(), stat: st, reps: results.length, ctrl: cs };
+    }
+  }
+
+  function verdict(exp, data) {
+    const T = exp.test;
+    if (exp.kind === 'grid') {
+      const s = data.cells.skill, dpt = data.cells.depth; // order: neither, capture only, release only, both
+      const [n0, c1, r1, b1] = s.map(x => x.mean);
+      const syn = b1 - r1 - c1 + n0, synSe = Math.sqrt(s.reduce((a, x) => a + x.se ** 2, 0));
+      const best1 = Math.max(r1, c1);
+      const ok = b1 - best1 > 2 * Math.sqrt(s[3].se ** 2 + s[best1 === r1 ? 2 : 1].se ** 2) && syn > 2 * synSe;
+      const L = (x) => Math.log(Math.max(x, 1e-3)), logInt = L(b1) - L(r1) - L(c1) + L(n0);
+      const logTxt = ` On a log scale the interaction is ${f(logInt)}. A value near zero means the two act as independent multipliers (release multiplies skill by about ${f(r1 / Math.max(n0, 1e-3), 1)}, capture by about ${f(c1 / Math.max(n0, 1e-3), 1)}): they are complements, each raising what the other is worth, but the model shows no synergy beyond multiplication. A clearly positive value would mean more than multiplicative synergy.`;
+      return { cls: ok ? 'ok' : 'no', head: ok ? 'Complements in this model.' : 'Not supported at these settings.',
+        text: logTxt.trim() + ' ' + `Skill capital is ${f(n0)} with neither, ${f(r1)} with release only, ${f(c1)} with capture only and ${f(b1)} with both. Adding the two single effects to the baseline would give ${f(r1 + c1 - n0)}, so the interaction is ${f(syn)} (± ${f(synSe)}). Depth runs ${f(dpt[0].mean, 1)}, ${f(dpt[2].mean, 1)}, ${f(dpt[1].mean, 1)} and ${f(dpt[3].mean, 1)}.` };
+    }
+    if (exp.kind === 'ramp') {
+      const st = data.stat[T.metric], nn = data.stat.N;
+      const gaps = []; // per-rep mean gap
+      for (let r = 0; r < data.reps; r++) { let g = 0, c = 0; for (let li = 0; li < data.xs.length; li++) { const u = st.up.vals[li][r], d = st.down.vals[li][r]; if (u != null && d != null) { g += d - u; c++; } } gaps.push(c ? g / c : null); }
+      const gm = mean(gaps), gs = se(gaps), lvl = mean(st.up.mean.concat(st.down.mean));
+      const nGaps = []; for (let r = 0; r < data.reps; r++) { let g = 0, c = 0; for (let li = 0; li < data.xs.length; li++) { const u = nn.up.vals[li][r], d = nn.down.vals[li][r]; if (u != null && d != null) { g += d - u; c++; } } nGaps.push(c ? g / c : null); }
+      const ngm = mean(nGaps), ngs = se(nGaps);
+      const surv = (arr) => arr.filter(v => v != null && v > 0.02);
+      const dv = st.down.vals[0], cv = data.ctrl[T.metric].vals;
+      const dS = surv(dv), cS = surv(cv);
+      const dm = mean(dS), cm = mean(cS), dse = se(dS), cse = se(cS);
+      const beats = dS.length > 1 && cS.length > 1 && dm - cm > 2 * Math.sqrt(dse ** 2 + cse ** 2);
+      const ok = gm > 2 * gs && beats;
+      const tot = 2 * exp.levels.length * exp.L;
+      return { cls: ok ? 'ok' : 'mix', head: ok ? 'History dependence found.' : 'The gap between branches is explained by elapsed time.',
+        text: `Averaged over the levels, skill capital on the falling branch exceeds the rising branch by ${f(gm)} (± ${f(gs)}, ${f(100 * gm / Math.max(lvl, 1e-9), 0)}% of the mean level) and population by ${f(ngm, 0)} (± ${f(ngs, 0)}). At the lowest group size, ${dS.length} of ${dv.length} falling-branch runs survive with a mean of ${f(dm)}, and ${cS.length} of ${cv.length} control runs held at that size for the same ${tot.toLocaleString('en-US')} years survive with a mean of ${f(cm)}. ` + (ok ? 'A group that already holds a deep stock keeps more of it at a given size than a group building it from scratch, so the past matters beyond elapsed time.' : 'Among survivors the control reaches about the same level, so the ratchet keeps turning slowly with time at any size where people persist. The model shows no separate high state at a given group size.' + (dS.length / dv.length > cS.length / cv.length ? ` The survival counts (${dS.length} of ${dv.length} against ${cS.length} of ${cv.length}) hint that earlier history raises the chance of persisting at a small size, but this many runs cannot settle it.` : '')) };
+    }
+    const S0 = data[0];
+    const edgeGain = (k) => { const m = S0.stat[k].mean, se2 = S0.stat[k].se; const n = m.length; return { g: (m[n - 1] + m[n - 2]) / 2 - (m[0] + m[1]) / 2, se: Math.sqrt((se2[0] ** 2 + se2[1] ** 2 + se2[n - 1] ** 2 + se2[n - 2] ** 2) / 4) }; };
+    if (T.type === 'interact') {
+      const a = edgeGain(T.lo), b = edgeGain(T.hi), d = b.g - a.g, dse = Math.sqrt(a.se ** 2 + b.se ** 2);
+      const ok = d > 2 * dse && b.g > 0;
+      return { cls: ok ? 'ok' : (d > 0 ? 'mix' : 'no'), head: ok ? 'Supported in this model.' : (d > 0 ? 'Direction as predicted, within noise.' : 'Not supported at these settings.'),
+        text: `From the lowest to the highest budgets, capture of the easiest third of practices changes by ${f(a.g)} (± ${f(a.se)}) and capture of the hardest third by ${f(b.g)} (± ${f(b.se)}), a difference of ${f(d)} (± ${f(dse)}). The hardest third also gets harder as budgets rise, because richer populations sustain costlier practices, which works against the prediction.` };
+    }
+    if (T.type === 'history') {
+      const m = S0.stat[T.metric], xs = S0.xs, iLo = 0, iMid = xs.indexOf(T.mid), iHi = xs.length - 1;
+      const lo = m.mean[iLo], mid = m.mean[iMid], hi = m.mean[iHi], sLo = m.se[iLo], sMid = m.se[iMid], sHi = m.se[iHi];
+      const hiAbove = hi - mid > 2 * Math.sqrt(sHi ** 2 + sMid ** 2), loBelow = mid - lo > 2 * Math.sqrt(sLo ** 2 + sMid ** 2);
+      const ok = hiAbove && loBelow;
+      const zHi = (hi - mid) / Math.max(1e-9, Math.sqrt(sHi ** 2 + sMid ** 2));
+      if (hiAbove && !loBelow) return { cls: 'mix', head: 'Weak sign of a persistent high state.',
+        text: `After equal time at the same final setting, skill capital is ${f(lo)} (± ${f(sLo)}) for runs that started small, ${f(mid)} (± ${f(sMid)}) for runs held at the middle size throughout and ${f(hi)} (± ${f(sHi)}) for runs that started large. Runs that started large end ${f(zHi, 1)} standard errors above the constant run, which is what a second, higher resting state would produce, but runs that started small do not end below it. Treat this as a lead: rerun with more replicates and longer runs before drawing a conclusion.` };
+      return { cls: ok ? 'ok' : 'mix', head: ok ? 'History dependence found.' : (loBelow ? 'Slow catching up, no second resting state.' : 'No history dependence at this horizon.'),
+        text: `After equal time at the same final setting, skill capital is ${f(lo)} (± ${f(sLo)}) for runs that started small, ${f(mid)} (± ${f(sMid)}) for runs held at the middle size throughout and ${f(hi)} (± ${f(sHi)}) for runs that started large. ` + (ok ? 'Runs that started large stay above the constant run and runs that started small stay below it, so the past matters at this horizon. Longer runs would show whether the gap closes.' : (loBelow ? 'Runs that started small lag, but runs that started large do not stay above the constant run, so the gap reflects slow accumulation after a poor start rather than a separate high state. The paper\'s bistability needs retention to rise more steeply with existing culture than it does here.' : 'Starting conditions leave no lasting mark at these settings.')) };
+    }
+    if (T.type === 'carrier') {
+      const a = edgeGain('survLo'), b = edgeGain('survHi'), d = b.g - a.g, dse = Math.sqrt(a.se ** 2 + b.se ** 2);
+      const ok = d > 2 * dse && b.g > 2 * b.se;
+      return { cls: ok ? 'ok' : (d > 0 ? 'mix' : 'no'), head: ok ? 'Supported in this model.' : (d > 0 ? 'Direction as predicted, within noise.' : 'Not supported at these settings.'),
+        text: `From no storage to heavy storage, post-crash survival of material practices changes by ${f(b.g)} (± ${f(b.se)}) and of non-material practices by ${f(a.g)} (± ${f(a.se)}). The prediction needs the first to exceed the second. Survival here counts practices that are carried or held as a usable trace 150 years after the crash.` };
+    }
+    if (T.type === 'crowd') {
+      const im = S0.stat.inn.mean, dm = S0.stat.depth.mean, sm = S0.stat.skill.mean, xs = S0.xs, n = xs.length;
+      return { cls: 'mix', head: 'Partly built in; read the consequences.',
+        text: `Raising upkeep from ${xs[0]} to ${xs[n - 1]} changes new practices per year from ${f(im[0])} to ${f(im[n - 1])}, ratchet depth from ${f(dm[0], 1)} to ${f(dm[n - 1], 1)} and skill capital from ${f(sm[0])} to ${f(sm[n - 1])}. The crowding is an assumption, so a fall in innovation is expected. What the model adds is whether depth and skill suffer, which depends on whether time moved from exploring to learning pays for itself.` };
+    }
+    if (T.type === 'mono') {
+      const mm = S0.stat[T.metric].mean, xs = S0.xs, ss = S0.stat[T.metric].se;
+      const rho = spearman(xs, mm), gain = (mm[mm.length - 1] + mm[mm.length - 2]) / 2 - (mm[0] + mm[1]) / 2;
+      const pse = Math.sqrt(mean(ss.map(x => x * x)) * 2 / 2);
+      const ok = rho >= 0.8 && gain > 2 * pse;
+      let extra = '';
+      if (T.tradeoff) {
+        const tm = S0.stat[T.tradeoff].mean; let bi = 0; tm.forEach((v, i) => { if (v > tm[bi]) bi = i; });
+        extra = ` ${M[T.tradeoff].label} peaks at ${xs[bi]} and is ${f(tm[bi] > 0 ? 100 * (tm[bi] - tm[tm.length - 1]) / tm[bi] : 0, 0)}% lower at ${xs[xs.length - 1]}, so exploring buys variation at the price of learning time.`;
+      }
+      return { cls: ok ? 'ok' : 'no', head: ok ? 'Supported in this model.' : 'Not supported at these settings.',
+        text: `${M[T.metric].label} moves from ${f(mm[0], M[T.metric].d)} at ${xs[0]} to ${f(mm[mm.length - 1], M[T.metric].d)} at ${xs[xs.length - 1]} (Spearman ρ = ${f(rho)}).${extra}` };
+    }
+    if (T.type === 'decouple') {
+      const per = data.map(S => { const sl = []; const reps = S.stat.N.vals[0].length; for (let r = 0; r < reps; r++) { const lx = [], ly = []; S.xs.forEach((_, xi) => { const n = S.stat.N.vals[xi][r], y = S.stat[T.metric].vals[xi][r]; if (n > 5 && y > 0) { lx.push(Math.log(n)); ly.push(Math.log(y)); } }); const s = slope(lx, ly); if (s != null) sl.push(s); } return { m: mean(sl), se: se(sl) }; });
+      const [a, b] = per; const ok = b.m < 0.8 * a.m && a.m - b.m > 2 * Math.sqrt(a.se ** 2 + b.se ** 2);
+      const cm0 = data[0].stat[T.metric].mean, cm1 = data[1].stat[T.metric].mean;
+      const lift = mean(cm0.map((v, i) => cm0[i] > 0 ? cm1[i] / cm0[i] : null));
+      return { cls: ok ? 'ok' : 'no', head: ok ? 'Supported in this model.' : 'Not supported in this model.',
+        text: `The log-log slope of practices in use against population is ${f(a.m)} (± ${f(a.se)}) with no storage and ${f(b.m)} (± ${f(b.se)}) with heavy storage. ` + (ok ? 'Storage flattens the link between population and complexity.' : `Heavy storage raises practices in use by a factor of ${f(lift)} on average but leaves the slope where it was, so the stock still scales with the number of people. The paper's claim may hold for another measure of complexity, such as depth, or for loss rates in very small populations, which this sweep does not isolate.`) };
+    }
+    if (T.type === 'adol') {
+      const sh = S0.stat.adol.mean, ap = S0.stat.adolPop.mean, xs = S0.xs;
+      const rows = xs.map((x, i) => ({ x, sh: sh[i], ap: ap[i], r: sh[i] != null && ap[i] ? sh[i] / ap[i] : null })).filter(r => r.x >= 0.15);
+      const ok = rows.length && rows.every(r => r.r != null && r.r >= 1.5);
+      const mid = rows.find(r => r.x >= 0.3) || rows[0];
+      return { cls: ok ? 'ok' : 'no', head: ok ? 'Follows from the model\'s assumptions.' : 'Not found.',
+        text: mid ? `At an exploring share of ${mid.x}, adolescents account for ${f(100 * mid.sh, 0)}% of new practices and make up ${f(100 * mid.ap, 0)}% of the population, a ratio of ${f(mid.r, 1)}. The ratio comes from the assumption that adolescents hold the most free time, so it shows the accounting works and gives no independent evidence.` : 'No data.' };
+    }
+    if (T.type === 'fire') {
+      const sm = S0.stat.skill.mean, sSe = S0.stat.skill.se, lm = S0.stat.links.mean;
+      const gain = sm[sm.length - 1] - sm[0], pse = Math.sqrt(sSe[0] ** 2 + sSe[sSe.length - 1] ** 2);
+      return { cls: 'mix', head: 'Only partly testable.',
+        text: `Full fireside hours change skill capital from ${f(sm[0])} to ${f(sm[sm.length - 1])} (${gain > 2 * pse ? 'a clear rise' : 'within noise'}) and contacts per band per year from ${f(lm[0])} to ${f(lm[lm.length - 1])}. The prediction about narrative needs a comparative ethnographic test, since the model has no way to represent storytelling.` };
+    }
+    return { cls: 'mix', head: '', text: '' };
+  }
+
+  return { M, EXPS, buildSpecs, aggregate, verdict, REL, CAP, f, mean, se };
+})();
+if (typeof module !== 'undefined') module.exports = RCX;
+
+/* ---------- helpers ---------- */
+const $ = (s, el) => (el || document).querySelector(s);
+const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
+const DEF = window.ABM_DEFAULTS;
+const ABMc = window.ABM;
+const cssv = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function el(tag, attrs, html) {
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs) { if (k === 'class') e.className = attrs[k]; else if (k === 'style') e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+  if (html != null) e.innerHTML = html;
+  return e;
+}
+function fmt(v, d) {
+  if (v == null || Number.isNaN(v)) return 'n/a';
+  const a = Math.abs(v);
+  if (d != null) return v.toFixed(d);
+  if (a >= 1000) return Math.round(v).toLocaleString('en-US');
+  if (a >= 100) return v.toFixed(0);
+  if (a >= 10) return v.toFixed(1);
+  if (a >= 1) return v.toFixed(2);
+  if (a === 0) return '0';
+  return v.toFixed(2);
+}
+function niceStep(range, n) {
+  const raw = range / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p;
+  return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p;
+}
+function niceTicks(lo, hi, n) {
+  if (!(hi > lo)) { hi = lo + 1; }
+  const st = niceStep(hi - lo, n), out = [];
+  for (let v = Math.ceil(lo / st - 1e-9) * st; v <= hi + 1e-9; v += st) out.push(+v.toFixed(10));
+  return out;
+}
+function mean(a) { const b = a.filter(x => x != null && !Number.isNaN(x)); return b.length ? b.reduce((s, x) => s + x, 0) / b.length : null; }
+function sd(a) { const b = a.filter(x => x != null && !Number.isNaN(x)); if (b.length < 2) return 0; const m = mean(b); return Math.sqrt(b.reduce((s, x) => s + (x - m) * (x - m), 0) / (b.length - 1)); }
+function se(a) { const b = a.filter(x => x != null && !Number.isNaN(x)); return b.length > 1 ? sd(b) / Math.sqrt(b.length) : 0; }
+function spearman(x, y) {
+  const n = x.length; if (n < 3) return 0;
+  const rk = (a) => { const idx = a.map((v, i) => [v, i]).sort((p, q) => p[0] - q[0]); const r = new Array(n); idx.forEach((p, k) => r[p[1]] = k); return r; };
+  const rx = rk(x), ry = rk(y), mx = (n - 1) / 2;
+  let num = 0, dx = 0, dy = 0;
+  for (let i = 0; i < n; i++) { num += (rx[i] - mx) * (ry[i] - mx); dx += (rx[i] - mx) ** 2; dy += (ry[i] - mx) ** 2; }
+  return dx && dy ? num / Math.sqrt(dx * dy) : 0;
+}
+function slope(x, y) {
+  const n = x.length; if (n < 2) return 0;
+  const mx = mean(x), my = mean(y);
+  let num = 0, den = 0;
+  for (let i = 0; i < n; i++) { num += (x[i] - mx) * (y[i] - my); den += (x[i] - mx) ** 2; }
+  return den ? num / den : 0;
+}
+
+/* ---------- chart ---------- */
+const SHAPES = ['circle', 'square', 'triangle', 'diamond'];
+function drawShape(ctx, shape, x, y, r) {
+  ctx.beginPath();
+  if (shape === 'circle') ctx.arc(x, y, r, 0, Math.PI * 2);
+  else if (shape === 'square') ctx.rect(x - r, y - r, 2 * r, 2 * r);
+  else if (shape === 'triangle') { ctx.moveTo(x, y - r * 1.2); ctx.lineTo(x + r * 1.15, y + r * 0.9); ctx.lineTo(x - r * 1.15, y + r * 0.9); ctx.closePath(); }
+  else { ctx.moveTo(x, y - r * 1.25); ctx.lineTo(x + r * 1.25, y); ctx.lineTo(x, y + r * 1.25); ctx.lineTo(x - r * 1.25, y); ctx.closePath(); }
+}
+const ALL_CHARTS = [];
+class Chart {
+  constructor(host, o) {
+    ALL_CHARTS.push(this);
+    this.host = host;
+    this.o = Object.assign({ height: 150, yMin: 0, yMax: null, fmtY: fmt, fmtX: (v) => fmt(v), shared: false, markers: false, xTicks: 5 }, o || {});
+    this.cv = el('canvas'); this.cv.style.height = this.o.height + 'px';
+    this.tt = el('div', { class: 'tt' }); this.tt.hidden = true;
+    host.appendChild(this.cv); host.appendChild(this.tt);
+    this.series = []; this.events = []; this.hover = null;
+    this.cv.addEventListener('mousemove', (e) => this.onMove(e));
+    this.cv.addEventListener('mouseleave', () => { this.hover = null; this.tt.hidden = true; this.draw(); });
+    this.cv.addEventListener('touchstart', (e) => { if (e.touches[0]) this.onMove(e.touches[0]); }, { passive: true });
+    this.ro = new ResizeObserver(() => this.draw()); this.ro.observe(host);
+    this.cv.setAttribute('role', 'img');
+  }
+  set(series, events) { this.series = series; this.events = events || []; this.draw(); if (this.o.label) this.cv.setAttribute('aria-label', this.o.label); }
+  layout() {
+    const w = this.host.clientWidth || 300, h = this.o.height;
+    const L = 46, R = this.o.endLabels ? 62 : 14, T = 10, B = 24;
+    return { w, h, L, R, T, B, pw: Math.max(10, w - L - R), ph: h - T - B };
+  }
+  domain() {
+    let xmin = Infinity, xmax = -Infinity, ymin = Infinity, ymax = -Infinity;
+    for (const s of this.series) {
+      const x = s.x; if (!x) continue;
+      for (let i = 0; i < x.length; i++) {
+        const y = s.y[i]; if (y == null || Number.isNaN(y)) continue;
+        if (x[i] < xmin) xmin = x[i]; if (x[i] > xmax) xmax = x[i];
+        const hi = s.hi ? (s.hi[i] != null ? s.hi[i] : y) : y, lo = s.lo ? (s.lo[i] != null ? s.lo[i] : y) : y;
+        if (hi > ymax) ymax = hi; if (lo < ymin) ymin = lo;
+      }
+    }
+    if (!isFinite(xmin)) { xmin = 0; xmax = 1; ymin = 0; ymax = 1; }
+    if (xmax === xmin) xmax = xmin + 1;
+    if (this.o.xDomain) { xmin = this.o.xDomain[0]; xmax = this.o.xDomain[1]; }
+    let y0 = this.o.yMin != null ? this.o.yMin : ymin;
+    if (this.o.yMin === 0 && ymin < 0) y0 = ymin;
+    let y1 = this.o.yMax != null ? this.o.yMax : ymax * 1.08;
+    if (!(y1 > y0)) y1 = y0 + 1;
+    return { xmin, xmax, ymin: y0, ymax: y1 };
+  }
+  draw() {
+    const cv = this.cv, ctx = cv.getContext('2d'), dpr = window.devicePixelRatio || 1;
+    this.series.forEach(s => { if (s.cv) s.color = cssv(s.cv); });
+    const lay = this.layout(); const { w, h, L, R, T, B, pw, ph } = lay;
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.height = h + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
+    const D = this.domain(); this.dom = D; this.lay = lay;
+    const X = (v) => L + (v - D.xmin) / (D.xmax - D.xmin) * pw, Y = (v) => T + ph - (v - D.ymin) / (D.ymax - D.ymin) * ph;
+    this.X = X; this.Y = Y;
+    const cGrid = cssv('--grid'), cMuted = cssv('--muted'), cInk = cssv('--ink'), cLine = cssv('--line'), cPanel = cssv('--panel');
+    ctx.font = '10.5px ' + cssv('--mono'); ctx.textBaseline = 'middle';
+    // y grid and labels
+    const yt = niceTicks(D.ymin, D.ymax, 4);
+    const ystep = yt.length > 1 ? yt[1] - yt[0] : 1;
+    const ydec = ystep >= 1 ? 0 : Math.min(3, Math.ceil(-Math.log10(ystep) - 1e-9));
+    const tickFmt = (v) => Math.abs(v) >= 1000 ? Math.round(v).toLocaleString('en-US') : v.toFixed(ydec);
+    ctx.lineWidth = 1;
+    for (const v of yt) {
+      const y = Math.round(Y(v)) + 0.5;
+      ctx.strokeStyle = v === 0 ? cLine : cGrid; ctx.beginPath(); ctx.moveTo(L, y); ctx.lineTo(L + pw, y); ctx.stroke();
+      ctx.fillStyle = cMuted; ctx.textAlign = 'right'; ctx.fillText(tickFmt(v), L - 6, y);
+    }
+    // x labels
+    const xt = niceTicks(D.xmin, D.xmax, this.o.xTicks);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    for (const v of xt) { const x = X(v); if (x < L - 1 || x > L + pw + 1) continue; ctx.fillStyle = cMuted; ctx.fillText(this.o.fmtX(v), Math.min(Math.max(x, L + 8), L + pw - 8), T + ph + 6); }
+    if (this.o.xLabel) { ctx.textAlign = 'right'; ctx.fillStyle = cMuted; ctx.fillText(this.o.xLabel, L + pw, T + ph + 6 + 0); }
+    // event markers
+    ctx.save(); ctx.setLineDash([3, 3]); ctx.strokeStyle = cMuted; ctx.lineWidth = 1;
+    for (const ev of this.events) {
+      if (ev.t < D.xmin || ev.t > D.xmax) continue;
+      const x = Math.round(X(ev.t)) + 0.5; ctx.beginPath(); ctx.moveTo(x, T); ctx.lineTo(x, T + ph); ctx.stroke();
+    }
+    ctx.restore();
+    // series
+    ctx.save(); ctx.beginPath(); ctx.rect(L - 2, T - 4, pw + 4, ph + 8); ctx.clip();
+    this.series.forEach((s, si) => {
+      const x = s.x, n = x.length; if (!n) return;
+      const col = s.color;
+      const stride = Math.max(1, Math.floor(n / 700));
+      if (s.lo && s.hi) {
+        ctx.fillStyle = col; ctx.globalAlpha = 0.14; ctx.beginPath(); let started = false;
+        for (let i = 0; i < n; i += stride) { if (s.hi[i] == null) continue; const px = X(x[i]), py = Y(s.hi[i]); if (!started) { ctx.moveTo(px, py); started = true; } else ctx.lineTo(px, py); }
+        for (let i = n - 1; i >= 0; i -= 1) { if (s.lo[i] == null) continue; if (i % stride && i !== n - 1) continue; ctx.lineTo(X(x[i]), Y(s.lo[i])); }
+        ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+      }
+      ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      if (s.dash) ctx.setLineDash(s.dash); else ctx.setLineDash([]);
+      ctx.beginPath(); let pen = false;
+      for (let i = 0; i < n; i += stride) {
+        const y = s.y[i]; if (y == null || Number.isNaN(y)) { pen = false; continue; }
+        const px = X(x[i]), py = Y(y); if (!pen) { ctx.moveTo(px, py); pen = true; } else ctx.lineTo(px, py);
+      }
+      ctx.stroke(); ctx.setLineDash([]);
+      if (this.o.markers) {
+        const shape = SHAPES[si % SHAPES.length];
+        for (let i = 0; i < n; i++) { const y = s.y[i]; if (y == null || Number.isNaN(y)) continue; drawShape(ctx, shape, X(x[i]), Y(y), 4); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = cPanel; ctx.lineWidth = 1.5; ctx.stroke(); }
+      } else {
+        for (let i = n - 1; i >= 0; i--) { const y = s.y[i]; if (y == null || Number.isNaN(y)) continue; ctx.beginPath(); ctx.arc(X(x[i]), Y(y), 3.5, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = cPanel; ctx.lineWidth = 1.5; ctx.stroke(); break; }
+      }
+    });
+    ctx.restore();
+    if (this.o.endLabels) {
+      ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.font = '11px ' + cssv('--body');
+      const ys = [];
+      this.series.forEach((s) => { for (let i = s.x.length - 1; i >= 0; i--) { if (s.y[i] != null && !Number.isNaN(s.y[i])) { ys.push({ s, y: Y(s.y[i]) }); break; } } });
+      ys.sort((a, b) => a.y - b.y); for (let i = 1; i < ys.length; i++) if (ys[i].y - ys[i - 1].y < 12) ys[i].y = ys[i - 1].y + 12;
+      for (const p of ys) { ctx.fillStyle = cInk; ctx.fillText(p.s.short || p.s.name, L + pw + 8, p.y); }
+    }
+    // hover
+    if (this.hover) {
+      const hv = this.hover; ctx.strokeStyle = cMuted; ctx.lineWidth = 1; ctx.setLineDash([]);
+      if (this.o.shared) { const x = Math.round(X(hv.x)) + 0.5; ctx.beginPath(); ctx.moveTo(x, T); ctx.lineTo(x, T + ph); ctx.stroke(); }
+      for (const p of hv.pts) { ctx.beginPath(); ctx.arc(X(p.x), Y(p.y), 5, 0, Math.PI * 2); ctx.fillStyle = p.color; ctx.fill(); ctx.strokeStyle = cPanel; ctx.lineWidth = 2; ctx.stroke(); }
+    }
+  }
+  onMove(e) {
+    if (!this.dom || !this.series.length) return;
+    const r = this.cv.getBoundingClientRect(); const mx = e.clientX - r.left, my = e.clientY - r.top;
+    const { L, pw, T, ph } = this.lay, D = this.dom;
+    if (mx < L - 4 || mx > L + pw + 4) { this.hover = null; this.tt.hidden = true; this.draw(); return; }
+    const xv = D.xmin + (mx - L) / pw * (D.xmax - D.xmin);
+    let pts = [], hx = xv, lines = [];
+    if (this.o.shared) {
+      let bestI = -1, bd = Infinity; const s0 = this.series.reduce((a, b) => (b.x.length > a.x.length ? b : a), this.series[0]);
+      for (let i = 0; i < s0.x.length; i++) { const d = Math.abs(s0.x[i] - xv); if (d < bd) { bd = d; bestI = i; } }
+      if (bestI < 0) return; hx = s0.x[bestI];
+      for (const s of this.series) {
+        let bi = -1, bdd = Infinity; for (let i = 0; i < s.x.length; i++) { const d = Math.abs(s.x[i] - hx); if (d < bdd) { bdd = d; bi = i; } }
+        if (bi >= 0 && s.y[bi] != null && !Number.isNaN(s.y[bi])) { pts.push({ x: s.x[bi], y: s.y[bi], color: s.color }); lines.push(`<div class="r"><i style="background:${s.color}"></i>${s.name} <b>${this.o.fmtY(s.y[bi])}</b></div>`); }
+      }
+      lines.unshift(`<div style="color:var(--muted)">${this.o.xName || 'Year'} ${this.o.fmtX(hx)}</div>`);
+      const ev = this.events.find(v => Math.abs(v.t - hx) < (D.xmax - D.xmin) / pw * 4);
+      if (ev) lines.push(`<div style="color:var(--muted)">${ev.label}</div>`);
+    } else {
+      let best = null, bd = Infinity;
+      this.series.forEach((s) => { for (let i = 0; i < s.x.length; i++) { const y = s.y[i]; if (y == null || Number.isNaN(y)) continue; const px = this.X(s.x[i]), py = this.Y(y); const d = Math.hypot(px - mx, py - my); if (d < bd) { bd = d; best = { s, i }; } } });
+      if (!best || bd > 40) { this.hover = null; this.tt.hidden = true; this.draw(); return; }
+      const s = best.s, i = best.i; pts.push({ x: s.x[i], y: s.y[i], color: s.color }); hx = s.x[i];
+      const errTxt = s.se && s.se[i] ? ` ± ${this.o.fmtY(s.se[i])}` : '';
+      lines.push(`<div class="r"><i style="background:${s.color}"></i>${s.name}</div><div style="color:var(--muted)">${this.o.xName || ''} ${this.o.fmtX(s.x[i])}</div><div><b>${this.o.fmtY(s.y[i])}</b>${errTxt}</div>`);
+    }
+    this.hover = { x: hx, pts }; this.tt.innerHTML = lines.join(''); this.tt.hidden = false;
+    const tw = this.tt.offsetWidth; let left = this.X(hx) + 12; if (left + tw > this.lay.w) left = this.X(hx) - tw - 12;
+    this.tt.style.left = Math.max(0, left) + 'px'; this.tt.style.top = '6px';
+    this.draw();
+  }
+}
+function legendHTML(series) {
+  return series.map((s, i) => {
+    const shape = SHAPES[i % SHAPES.length];
+    const c = s.cv ? 'var(' + s.cv + ')' : s.color;
+    const sv = shape === 'circle' ? '<circle cx="7" cy="5" r="3.5"' : shape === 'square' ? '<rect x="3.5" y="1.5" width="7" height="7"' : shape === 'triangle' ? '<polygon points="7,0.5 11,9 3,9"' : '<polygon points="7,0.5 12,5 7,9.5 2,5"';
+    return `<span><svg viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="14" y2="5" style="stroke:${c}" stroke-width="2" ${s.dash ? 'stroke-dasharray="3 2"' : ''}/>${sv} style="fill:${c}"/></svg>${s.name}</span>`;
+  }).join('');
+}
+
+/* ---------- parameters and scenarios ---------- */
+const GROUPS = [
+  { id: 'release', title: 'Release', tag: 'rel', cls: 'rel-grp', open: true, tagText: 'time and energy for the young' },
+  { id: 'capture', title: 'Capture', tag: 'cap', open: true, tagText: 'what persists' },
+  { id: 'fire', title: 'Fire', tag: 'oth', tagText: '§7' },
+  { id: 'pressure', title: 'Climate and group size', tag: 'oth', tagText: '§2, §8' },
+  { id: 'feedback', title: 'Feedback and learning rules', tag: 'oth', tagText: '§3, §11' },
+  { id: 'accom', title: 'Genetic accommodation', tag: 'oth', tagText: '§10' },
+  { id: 'land', title: 'Landscape', tag: 'oth', tagText: 'applies on Reset', reset: true }
+];
+const PARAMS = [
+  { k: 'coop', g: 'release', label: 'Cooperative provisioning', min: 0, max: 1, step: 0.05, ref: '§4', tip: 'Share of the surplus that helpers can pool for other people\'s children. At zero only mothers\' own households pay.' },
+  { k: 'devShare', g: 'release', label: 'Surplus sent to development', min: 0, max: 1, step: 0.05, ref: '§4', tip: 'Share of the pooled surplus spent on the young instead of on births. This is developmental carrying capacity.' },
+  { k: 'window', g: 'release', label: 'Dependency window (years)', min: 8, max: 26, step: 1, ref: '§4', tip: 'Age at which a child becomes a full producer. Longer windows raise the ceiling on what a child can learn and cost the band production.' },
+  { k: 'explore', g: 'release', label: 'Adolescent slack spent exploring', min: 0, max: 0.9, step: 0.05, ref: '§6', tip: 'Share of an adolescent\'s free time used to try new things. The rest goes to learning from others.' },
+  { k: 'maint', g: 'release', label: 'Upkeep crowds out exploring', min: 0, max: 1, step: 0.05, ref: '§11', tip: 'How far catching up on the band\'s common repertoire takes time away from exploring. At 0 exploring time is fixed; at 1 a learner who has mastered none of the common practices does not explore.' },
+  { k: 'teach', g: 'capture', label: 'Teaching', min: 0, max: 1, step: 0.05, ref: '§3', tip: 'Speeds learning when a carrier lives in the learner\'s own band and raises copy fidelity.' },
+  { k: 'fidelity', g: 'capture', label: 'Copy fidelity', min: 0.05, max: 1, step: 0.05, ref: '§3', tip: 'Chance that a finished learning attempt works. A failed attempt wastes all the time spent.' },
+  { k: 'reach', g: 'capture', label: 'Long-range ties', min: 0, max: 1, step: 0.05, ref: '§5', tip: 'Chance per year that a tie to a distant band is in use. This is release from proximity.' },
+  { k: 'neighbor', g: 'capture', label: 'Neighbor contact', min: 0, max: 1, step: 0.05, ref: '§5', tip: 'Chance per year that a tie to a nearby band is in use.' },
+  { k: 'storage', g: 'capture', label: 'Material storage', min: 0, max: 1, step: 0.05, ref: '§5', tip: 'Chance per year that a carried practice leaves a durable trace at the site, weighted by how material the practice is.' },
+  { k: 'decay', g: 'capture', label: 'Storage decay per year', min: 0, max: 0.15, step: 0.01, ref: '§5', tip: 'Stored traces fade at this rate unless carriers renew them.' },
+  { k: 'traceUse', g: 'capture', label: 'Stored traces usable', min: 0, max: 1, step: 0.05, ref: '§11', tip: 'How easily a learner can relearn a practice from a stored trace, relative to learning from a living carrier. Low values mean records exist but are hard to read.' },
+  { k: 'fireCook', g: 'fire', label: 'Cooking bonus to energy', min: 0, max: 0.5, step: 0.05, ref: '§7', tip: 'Adds to every producer\'s output multiplier.' },
+  { k: 'fireSocial', g: 'fire', label: 'Fireside hours', min: 0, max: 1, step: 0.05, ref: '§7', tip: 'Extends social time. Raises learning speed by up to 35% and keeps long-range ties active.' },
+  { k: 'climateVar', g: 'pressure', label: 'Climate variability', min: 0, max: 2, step: 0.05, ref: '§2', tip: 'Scales year-to-year swings in food and the chance that the climate regime flips, which devalues practices tuned to the old regime.' },
+  { k: 'K0', g: 'pressure', label: 'Group size scale', min: 8, max: 90, step: 1, ref: '§11', tip: 'Band density at which per-person production halves. A stand-in for how many people share a connected range.' },
+  { k: 'infraGain', g: 'feedback', label: 'Culture builds its own capture tools', min: 0, max: 3, step: 0.1, ref: '§3', tip: 'How strongly retained teaching, storage and exchange practices raise teaching, storage and long-range ties in a band.' },
+  { k: 'G', g: 'feedback', label: 'Return to accumulated skill', min: 0.5, max: 4, step: 0.1, ref: '§11', tip: 'Maximum gain in output that skilled adults can reach.' },
+  { k: 'innov', g: 'feedback', label: 'Innovation rate', min: 0.2, max: 3, step: 0.1, ref: '§6', tip: 'Scales how often exploring time yields something new.' },
+  { k: 'payoff', g: 'feedback', label: 'Payoff bias in learning', min: 0.5, max: 3, step: 0.1, ref: '§5', tip: 'How strongly learners favor practices with a high value per unit of learning cost.' },
+  { k: 'conform', g: 'feedback', label: 'Conformity', min: 0, max: 1, step: 0.05, ref: '§5', tip: 'Extra pull toward practices that many people in the band already carry.' },
+  { k: 'accom', g: 'accom', label: 'Accommodation strength', min: 0, max: 1, step: 0.05, ref: '§10', tip: 'Lets the dependency window and copy fidelity drift upward over about 600 years, in proportion to the repertoire adults carry. A reduced-form stand-in for selection following the niche.' },
+  { k: 'nBands', g: 'land', label: 'Number of bands', min: 6, max: 24, step: 1, ref: '§8', tip: 'Bands in the range.', reset: true },
+  { k: 'refugiaShare', g: 'land', label: 'Share of bands that are refugia', min: 0.05, max: 1, step: 0.05, ref: '§8', tip: 'Refugia have dense, predictable resources.', reset: true },
+  { k: 'refugiaRichness', g: 'land', label: 'Refugium richness', min: 0.6, max: 3.5, step: 0.1, ref: '§8', tip: 'Food multiplier in refugia.', reset: true },
+  { k: 'poorRichness', g: 'land', label: 'Other band richness', min: 0.3, max: 1.5, step: 0.05, ref: '§8', tip: 'Food multiplier elsewhere.', reset: true }
+];
+const PMAP = {}; PARAMS.forEach(p => PMAP[p.k] = p);
+
+const APE = { coop: 0.05, devShare: 0.1, window: 10, explore: 0.05, teach: 0, fidelity: 0.5, reach: 0, neighbor: 0.15, storage: 0, infraGain: 0 };
+const SCEN = {
+  full: { name: 'Full stack', blurb: 'Every lever is on and the range starts with four shared ape-grade habits.', watch: 'Skill capital climbs for about a thousand years, then depth keeps creeping up while population holds steady.', params: {}, events: [] },
+  ape: { name: 'Ape-grade baseline', blurb: 'Little cooperative provisioning, short dependency, weak copying, no storage and few contacts.', watch: 'Innovations appear at a modest rate and few outlive their originators. Depth stays near one or two.', params: APE, events: [] },
+  kanzi: { name: 'Release without capture', blurb: 'Rich provisioning, long dependency and lots of exploring, with poor copying, no teaching, no storage and no long ties.', watch: 'Innovation stays high and capture stays low. Skill capital plateaus far below the full stack.', params: { coop: 0.9, devShare: 0.7, window: 16, explore: 0.5, teach: 0, fidelity: 0.3, reach: 0, neighbor: 0.1, storage: 0, infraGain: 0 }, events: [] },
+  capnorel: { name: 'Capture without release', blurb: 'Strong teaching, copying, storage and ties, with almost no surplus for development and a short dependency window.', watch: 'Capture is high but learning budgets are tiny, so there is little to retain.', params: { coop: 0.05, devShare: 0.1, window: 10, explore: 0.1, teach: 0.6, fidelity: 0.95, reach: 0.5, storage: 0.5 }, events: [] },
+  stair: { name: 'The sequence', blurb: 'Starts from the ape-grade baseline and switches levers on in the order the paper proposes.', watch: 'Each switch lifts skill capital, and the late ones (storage, ties) lift depth and practices in use the most.', params: APE, events: [
+    { t: 500, label: 'Provisioning and longer growth', set: { coop: 0.6, devShare: 0.5, window: 16 } },
+    { t: 1200, label: 'Fire', set: { fireCook: 0.15, fireSocial: 0.6 } },
+    { t: 1900, label: 'Storage and teaching', set: { storage: 0.25, teach: 0.4, infraGain: 1 } },
+    { t: 2600, label: 'Release from proximity', set: { reach: 0.5, neighbor: 0.4, fidelity: 0.85 } },
+    { t: 3300, label: 'Adolescent exploring', set: { explore: 0.3 } }] },
+  msa: { name: 'Refugia and unstable climate', blurb: 'A few rich coastal-style refugia, poor land elsewhere, a shifting climate. Variability rises at year 2000 and settles at year 3000.', watch: 'Population and the count of practices swing with the climate. Depth survives because the refugia keep carriers and stores.', params: { climateVar: 1.0, refugiaShare: 0.17, refugiaRichness: 2.6, poorRichness: 0.7, storage: 0.1 }, events: [
+    { t: 2000, label: 'Climate destabilizes', set: { climateVar: 1.7 } },
+    { t: 3000, label: 'Climate settles', set: { climateVar: 1.0 } }] },
+  isol: { name: 'Isolation and recovery', blurb: 'Full stack until year 2000, then one band is cut off and loses 90% of its people. The range reopens at year 3200.', watch: 'Practices in use fall by half or more. The remnant keeps its deepest skills. Breadth returns after the range reopens.', params: {}, events: [
+    { t: 2000, label: 'Isolate to one band, lose 90%', isolate: 1, crash: 0.9 },
+    { t: 3200, label: 'Range reopens', restore: true }] },
+  nean: { name: 'Small networks', blurb: 'Fewer bands, thin contact, weak storage, modest teaching. A stylized low-connectivity population.', watch: 'Innovation rate and practices in use stay low even with long dependency. Treat as a stress test of the network argument, since the Neanderthal comparison is contested.', params: { nBands: 8, K0: 30, reach: 0.02, neighbor: 0.15, storage: 0.05, teach: 0.15, fidelity: 0.7, coop: 0.5, devShare: 0.5, window: 14, infraGain: 0.5 }, events: [] },
+  hol: { name: 'External storage', blurb: 'Heavy storage and teaching with high returns to skill. An 85% crash hits at year 1500.', watch: 'Capture stays near 0.9 and practices in use recover fast after the crash.', params: { storage: 0.6, teach: 0.5, infraGain: 2, G: 2 }, events: [
+    { t: 1500, label: 'Crash 85%', crash: 0.85 }] }
+};
+
+/* ---------- state ---------- */
+let scenKey = 'full', base = {}, model = null, running = false, speed = 8, frameN = 0;
+const charts = {};
+const CH = [
+  { id: 'N', title: 'Population', unit: 'people', ser: [{ k: 'N', name: 'People', cv: '--ink2' }] },
+  { id: 'skill', title: 'Skill capital', unit: 'mean boost of an adult\'s best practices', ser: [{ k: 'skill', name: 'Skill capital', cv: '--s1' }] },
+  { id: 'depth', title: 'Ratchet depth', unit: 'longest chain of improvements still in use', ser: [{ k: 'depth', name: 'Depth', cv: '--s1' }] },
+  { id: 'C', title: 'Practices in use', unit: 'count', ser: [{ k: 'C', name: 'In use', cv: '--s1' }, { k: 'Cst', name: 'Held only in stores', cv: '--s3' }], legend: true },
+  { id: 'cap', title: 'Capture', unit: 'share of practices still alive 30 years after their originator died', ser: [{ k: 'cap', name: 'Capture', cv: '--s1' }], yMax: 1 },
+  { id: 'budget', title: 'Learning budget per child', unit: 'learning units before independence, 20-year average', ser: [{ k: 'budget', name: 'Budget', cv: '--s2', smooth: 20 }] },
+  { id: 'dpl', title: 'Development resources per learner', unit: 'pooled food per dependent per year, smoothed', ser: [{ k: 'dpl', name: 'Per learner', cv: '--s2' }] },
+  { id: 'rates', title: 'Innovation and loss', unit: 'per year', ser: [{ k: 'inn', name: 'New practices', cv: '--s2' }, { k: 'ext', name: 'Practices lost', cv: '--ink2', dash: [4, 3] }], legend: true },
+  { id: 'infra', title: 'Capture infrastructure', unit: '0 to 1, band average', ser: [{ k: 'tau', name: 'Teaching', cv: '--s1' }, { k: 'sig', name: 'Storage', cv: '--s3' }, { k: 'rho', name: 'Long ties', cv: '--s7' }], yMax: 1, legend: true }
+];
+
+function initCharts() {
+  const host = $('#charts');
+  for (const c of CH) {
+    const card = el('div', { class: 'card' });
+    card.appendChild(el('h3', null, `${c.title} <small>${c.unit}</small>`));
+    if (c.legend) card.appendChild(el('div', { class: 'leg', id: 'leg-' + c.id }));
+    const box = el('div', { class: 'chartbox' });
+    card.appendChild(box); host.appendChild(card);
+    charts[c.id] = new Chart(box, { height: 150, shared: true, yMax: c.yMax != null ? c.yMax : null, label: c.title + ' over time', fmtX: (v) => Math.round(v).toLocaleString('en-US') });
+    if (c.legend) $('#leg-' + c.id).innerHTML = legendHTML(c.ser.map(s => ({ name: s.name, cv: s.cv, dash: s.dash })));
+  }
+}
+function smoothed(s, arr) {
+  const w = s.smooth; const c = s.cache && s.cache.model === model ? s.cache : (s.cache = { model, y: [] });
+  for (let i = c.y.length; i < arr.length; i++) { let a = 0, n = 0; for (let j = Math.max(0, i - w + 1); j <= i; j++) { a += arr[j]; n++; } c.y.push(a / n); }
+  return c.y;
+}
+function updateCharts() {
+  const S = model.series;
+  for (const c of CH) {
+    charts[c.id].set(c.ser.map(s => ({ x: S.t, y: s.smooth ? smoothed(s, S[s.k]) : S[s.k], name: s.name, cv: s.cv, dash: s.dash, short: s.name })), model.events);
+  }
+}
+
+/* ---------- controls ---------- */
+function buildControls() {
+  const host = $('#ctls'); host.innerHTML = '';
+  for (const g of GROUPS) {
+    const d = el('details', { class: 'grp ' + (g.cls || '') }); if (g.open) d.open = true;
+    d.appendChild(el('summary', null, `${g.title} <span class="tag ${g.tag}">${g.tagText}</span>`));
+    const body = el('div', { class: 'body' });
+    for (const p of PARAMS.filter(x => x.g === g.id)) {
+      const c = el('div', { class: 'ctl' });
+      c.appendChild(el('label', { for: 'p-' + p.k }, `${p.label}<em>${p.ref}</em>`));
+      c.appendChild(el('output', { id: 'o-' + p.k, for: 'p-' + p.k }));
+      const inp = el('input', { type: 'range', id: 'p-' + p.k, min: p.min, max: p.max, step: p.step });
+      c.appendChild(inp); c.appendChild(el('div', { class: 'tip' }, p.tip));
+      body.appendChild(c);
+      inp.addEventListener('input', () => onSlider(p, +inp.value, false));
+      inp.addEventListener('change', () => onSlider(p, +inp.value, true));
+    }
+    d.appendChild(body); host.appendChild(d);
+  }
+}
+function fmtParam(p, v) { return p.step >= 1 ? String(Math.round(v)) : p.step >= 0.1 ? v.toFixed(1) : v.toFixed(2); }
+function syncSliders() {
+  for (const p of PARAMS) {
+    const v = model.P[p.k]; const inp = $('#p-' + p.k); if (!inp) continue;
+    inp.value = v; $('#o-' + p.k).textContent = fmtParam(p, v);
+  }
+}
+function onSlider(p, v, commit) {
+  $('#o-' + p.k).textContent = fmtParam(p, v);
+  if (p.reset) { base[p.k] = v; model.P[p.k] = v; $('#o-' + p.k).textContent = fmtParam(p, v) + ' *'; return; }
+  const old = model.P[p.k];
+  model.setParam(p.k, v);
+  if (commit && old !== v && model.t > 0) { model.events.push({ t: model.t, label: `${p.label}: ${fmtParam(p, old)} to ${fmtParam(p, v)}` }); updateCharts(); }
+}
+
+/* ---------- scenario and run control ---------- */
+function startModel(warm) {
+  const sc = SCEN[scenKey];
+  const seed = Math.max(1, Math.round(+$('#seed').value || 5));
+  const p = Object.assign({}, DEF, sc.params, base, { seed });
+  model = new ABMc(p);
+  model.schedule = (sc.events || []).map(e => Object.assign({}, e));
+  lastEvN = 0;
+  syncSliders();
+  $('#scnbox').innerHTML = `<b>${sc.name}</b><p>${sc.blurb}</p><div class="watch"><span>Watch for</span>${sc.watch}</div>`;
+  if (warm) { for (let i = 0; i < warm; i++) model.step(); }
+  refresh();
+}
+let lastEvN = 0;
+function refresh() { updateStats(); updateCharts(); drawMap(); }
+
+function updateStats() {
+  const S = model.series, k = S.t.length - 1;
+  const g = (key, d) => k >= 0 && S[key][k] != null && !Number.isNaN(S[key][k]) ? fmt(S[key][k], d) : 'n/a';
+  const items = [['Year', String(model.t)], ['People', g('N', 0)], ['Skill capital', g('skill')], ['Depth', g('depth', 0)], ['In use', g('C', 0)], ['Capture', g('cap')], ['Budget / child', g('budget', 1)]];
+  const host = $('#stats');
+  if (!host.children.length) items.forEach((it, i) => host.appendChild(el('div', { class: 'stat' }, `<div class="l"></div><div class="v"></div>`)));
+  items.forEach((it, i) => { const s = host.children[i]; s.children[0].textContent = it[0]; s.children[1].textContent = it[1]; });
+}
+
+function frame() {
+  if (running && model) {
+    const t0 = performance.now();
+    for (let i = 0; i < speed && performance.now() - t0 < 14; i++) model.step();
+    if (model.events.length !== lastEvN) { lastEvN = model.events.length; syncSliders(); }
+    if (model.series.N[model.series.N.length - 1] === 0 && model.t > 20) { running = false; setPlay(); }
+    frameN++;
+    updateStats(); drawMap();
+    if (frameN % 4 === 0) updateCharts();
+  }
+  requestAnimationFrame(frame);
+}
+function setPlay() { const b = $('#play'); b.textContent = running ? 'Pause' : 'Run'; b.setAttribute('aria-pressed', running ? 'true' : 'false'); }
+
+/* ---------- map ---------- */
+const STAGE_VARS = ['--muted', '--s3', '--s2', '--ink', '--s7'];
+const STAGE_NAMES = ['Infants (0 to 4)', 'Children (5 to 11)', 'Adolescents', 'Adults', 'Elders (55+)'];
+let mapGeo = null;
+function drawMap() {
+  const cv = $('#map'), ctx = cv.getContext('2d'), dpr = window.devicePixelRatio || 1;
+  const w = cv.clientWidth, h = cv.clientHeight; if (!w) return;
+  if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
+  const cInk = cssv('--ink'), cInk2 = cssv('--ink2'), cMuted = cssv('--muted'), cLine = cssv('--line'), cS1 = cssv('--s1'), cS3 = cssv('--s3'), cPanel = cssv('--panel');
+  const stageCols = STAGE_VARS.map(cssv);
+  const mx = 34, my = 30, W = w - 2 * mx, H = h - 2 * my;
+  const B = model.bands;
+  const nB = B.length, cols = Math.ceil(Math.sqrt(nB * 1.3)), rows = Math.ceil(nB / cols);
+  const cell = Math.min(W / cols, H / rows), Rcap = Math.max(14, cell / 2 - 8);
+  const px = (b) => mx + b.x * W, py = (b) => my + b.y * H;
+  mapGeo = [];
+  // ties
+  ctx.lineWidth = 1;
+  for (const b of B) for (const t of b.ties) {
+    if (t.to < b.idx) continue; const o = B[t.to];
+    const act = b.active.indexOf(o.idx) >= 0 || o.active.indexOf(b.idx) >= 0;
+    ctx.beginPath(); ctx.moveTo(px(b), py(b)); ctx.lineTo(px(o), py(o));
+    if (act) { ctx.strokeStyle = cS1; ctx.globalAlpha = t.long ? 0.55 : 0.9; ctx.lineWidth = t.long ? 1 : 1.8; ctx.setLineDash(t.long ? [5, 4] : []); }
+    else { ctx.strokeStyle = cLine; ctx.globalAlpha = t.long ? 0.35 : 0.9; ctx.lineWidth = 1; ctx.setLineDash(t.long ? [2, 4] : []); }
+    ctx.stroke(); ctx.globalAlpha = 1; ctx.setLineDash([]);
+  }
+  ctx.font = '10.5px ' + cssv('--mono'); ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+  let total = 0;
+  for (const b of B) {
+    const N = b.agents.length; total += N; const x = px(b), y = py(b);
+    const R = N ? Math.min(Rcap, 9 + 3.4 * Math.sqrt(N)) : 10;
+    mapGeo.push({ b, x, y, R: Math.max(R, 14) });
+    if (!b.open) {
+      ctx.strokeStyle = cMuted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.arc(x, y, 12, 0, 7); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = cMuted; ctx.fillText('flooded', x, y + 16); continue;
+    }
+    // tint by skill
+    ctx.beginPath(); ctx.arc(x, y, R, 0, Math.PI * 2);
+    ctx.fillStyle = cPanel; ctx.fill();
+    ctx.globalAlpha = 0.08 + 0.5 * Math.min(1, b.skillB / 2.5); ctx.fillStyle = cS1; ctx.fill(); ctx.globalAlpha = 1;
+    ctx.lineWidth = b.refugium ? 2.4 : 1; ctx.strokeStyle = b.refugium ? cInk2 : cMuted; ctx.stroke();
+    // storage arc
+    if (b.idxSto > 0.02) { ctx.beginPath(); ctx.arc(x, y, R + 4, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, b.idxSto)); ctx.strokeStyle = cS3; ctx.lineWidth = 3; ctx.lineCap = 'round'; ctx.stroke(); ctx.lineCap = 'butt'; }
+    // dots
+    if (N) {
+      const lists = [[], [], [], [], []];
+      for (const a of b.agents) lists[a.age < 5 ? 0 : a.age < 12 ? 1 : a.age < a.w ? 2 : a.age < 55 ? 3 : 4].push(a);
+      const c = Math.min(3.6, (R - 4) / Math.sqrt(N + 1) * 0.92), dr = Math.max(0.9, Math.min(1.8, c * 0.42));
+      let i = 0;
+      for (const order of [3, 4, 2, 1, 0]) {
+        ctx.fillStyle = stageCols[order];
+        for (const a of lists[order]) { const r = c * Math.sqrt(i + 0.5), th = i * 2.39996; ctx.beginPath(); ctx.arc(x + r * Math.cos(th), y + r * Math.sin(th), dr, 0, 7); ctx.fill(); i++; }
+      }
+    }
+    ctx.fillStyle = cMuted; ctx.fillText(`${N} · ${b.skillB.toFixed(1)}`, x, y + R + 8);
+  }
+  if (total === 0) { ctx.fillStyle = cInk; ctx.font = '600 15px ' + cssv('--body'); ctx.textBaseline = 'middle'; ctx.fillText('No one is left. Press Reset to try again.', w / 2, h / 2); }
+  $('#mapnote').textContent = 'label under each band: people · mean skill capital';
+}
+function initMapUI() {
+  $('#maplegend').innerHTML = STAGE_NAMES.map((n, i) => `<span><i style="background:var(${STAGE_VARS[i]})"></i>${n}</span>`).join('') +
+    '<span><i class="sq" style="background:var(--s1);opacity:.45"></i>Tint: skill capital</span><span><i class="sq" style="background:var(--s3)"></i>Arc: stored practices</span><span>Thick outline: refugium</span><span>Blue line: contact this year (dashed = long tie)</span>';
+  const cv = $('#map'), tt = $('#maptt');
+  cv.addEventListener('mousemove', (e) => {
+    if (!mapGeo) return; const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    const hit = mapGeo.find(g => Math.hypot(g.x - x, g.y - y) <= g.R + 6);
+    if (!hit) { tt.hidden = true; return; }
+    const b = hit.b;
+    tt.innerHTML = `<div><b>Band ${b.idx + 1}</b> ${b.refugium ? '(refugium)' : ''} ${b.open ? '' : '(flooded)'}</div>` +
+      `<div>People <b>${b.agents.length}</b> · practices carried <b>${b.repN}</b></div><div>Skill capital <b>${b.skillB.toFixed(2)}</b> · food ratio <b>${b.phi.toFixed(2)}</b></div>` +
+      `<div>Child slack <b>${b.s.toFixed(2)}</b> · richness <b>${b.rich.toFixed(2)}</b></div><div>Teaching <b>${b.tauEff.toFixed(2)}</b> · storage <b>${b.sigEff.toFixed(2)}</b> · long ties <b>${b.rhoEff.toFixed(2)}</b></div>`;
+    tt.hidden = false; let left = hit.x + hit.R + 10; if (left + tt.offsetWidth > cv.clientWidth) left = hit.x - hit.R - tt.offsetWidth - 10;
+    tt.style.left = Math.max(0, left) + 'px'; tt.style.top = Math.max(0, hit.y - 30) + 'px';
+  });
+  cv.addEventListener('mouseleave', () => { tt.hidden = true; });
+  new ResizeObserver(() => { if (model) drawMap(); }).observe(cv);
+}
+
+function initSimUI() {
+  const sel = $('#scn');
+  for (const k in SCEN) sel.appendChild(el('option', { value: k }, SCEN[k].name));
+  sel.value = scenKey;
+  sel.addEventListener('change', () => { scenKey = sel.value; base = {}; running = false; startModel(0); setPlay(); });
+  $('#play').addEventListener('click', () => { running = !running; setPlay(); });
+  $('#step').addEventListener('click', () => { running = false; setPlay(); model.step(); if (model.events.length !== lastEvN) { lastEvN = model.events.length; syncSliders(); } refresh(); });
+  $('#reset').addEventListener('click', () => { startModel(0); });
+  $('#speed').addEventListener('change', (e) => { speed = +e.target.value; });
+  $('#seed').addEventListener('change', () => startModel(0));
+  $('#crash').addEventListener('click', () => { model.crash(0.9); refresh(); });
+  $('#isolate').addEventListener('click', () => { model.isolate(2); refresh(); });
+  $('#restore').addEventListener('click', () => { model.restore(); refresh(); });
+  $('#defaults').addEventListener('click', () => { scenKey = 'full'; base = {}; sel.value = 'full'; startModel(0); });
+}
+
+/* ---------- experiments ---------- */
+const SER_CV = ['--s1', '--s2', '--s3'];
+let busy = false;
+const pool = {
+  mode: 'init', ws: [],
+  init() {
+    if (this.mode !== 'init') return;
+    try {
+      const src = document.getElementById('abm-model').textContent +
+        '\nself.onmessage=function(e){var d=e.data;var g=ABM_makeJob(d.spec);var r,last=0;while(!(r=g.next()).done){if(r.value-last>0.08){last=r.value;self.postMessage({id:d.id,p:r.value});}}self.postMessage({id:d.id,result:r.value});};';
+      this.url = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
+      const n = Math.max(1, Math.min(6, (navigator.hardwareConcurrency || 2) - 1));
+      for (let i = 0; i < n; i++) this.ws.push(new Worker(this.url));
+      this.mode = 'worker';
+    } catch (e) { this.mode = 'main'; this.ws = []; }
+    this.info();
+  },
+  info() { $('#poolinfo').textContent = this.mode === 'worker' ? `${this.ws.length} background ${this.ws.length === 1 ? 'worker' : 'workers'}` : 'running on the main thread'; },
+  async run(specs, onProg) {
+    this.init();
+    if (this.mode === 'worker') {
+      try { return await this.runWorkers(specs, onProg); }
+      catch (e) { this.mode = 'main'; this.ws.forEach(w => w.terminate()); this.ws = []; this.info(); }
+    }
+    return this.runMain(specs, onProg);
+  },
+  runWorkers(specs, onProg) {
+    const n = specs.length, results = new Array(n), prog = new Array(n).fill(0); let next = 0, done = 0;
+    return new Promise((resolve, reject) => {
+      const report = () => onProg && onProg(prog.reduce((a, b) => a + b, 0) / n);
+      const send = (w) => { if (next >= n) return; const id = next++; w.postMessage({ id, spec: specs[id] }); };
+      let got = false;
+      const guard = setTimeout(() => { if (!got) reject(new Error('worker timeout')); }, 8000);
+      this.ws.forEach(w => {
+        w.onerror = (e) => { clearTimeout(guard); reject(e); };
+        w.onmessage = (e) => {
+          got = true; const d = e.data;
+          if (d.p != null) { prog[d.id] = d.p; report(); }
+          else { results[d.id] = d.result; prog[d.id] = 1; done++; report(); if (done === n) resolve(results); else send(w); }
+        };
+        send(w);
+      });
+    });
+  },
+  async runMain(specs, onProg) {
+    const results = [];
+    for (let i = 0; i < specs.length; i++) {
+      const g = ABM_makeJob(specs[i]); let r, t0 = performance.now();
+      while (!(r = g.next()).done) {
+        if (performance.now() - t0 > 30) { onProg && onProg((i + r.value) / specs.length); await new Promise(res => setTimeout(res, 0)); t0 = performance.now(); }
+      }
+      results.push(r.value); onProg && onProg((i + 1) / specs.length);
+    }
+    return results;
+  }
+};
+
+function baseParams() {
+  if ($('#useLive').checked && model) { const p = Object.assign({}, model.P); delete p.seed; return p; }
+  return Object.assign({}, DEF);
+}
+function expSettings() { return { ticks: Math.max(300, Math.min(6000, +$('#xTicks').value || 1500)), reps: Math.max(1, Math.min(8, Math.round(+$('#xReps').value || 3))) }; }
+
+function tableHTML(head, rows) {
+  return `<div class="scroll"><table class="dt"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+const pm = (m, s, d) => `${RCX.f(m, d)} ± ${RCX.f(s, d)}`;
+
+function renderSweep(exp, data, host, metrics) {
+  const res = host.querySelector('.res'); res.innerHTML = '';
+  for (const k of metrics) {
+    const M = RCX.M[k];
+    const card = el('div', { class: 'card' }); card.appendChild(el('h3', null, M.label));
+    const series = data.map((S, i) => {
+      const mean = S.stat[k].mean, sev = S.stat[k].se;
+      return { x: exp.xMetric ? S.stat[exp.xMetric].mean : S.xs, y: mean, lo: mean.map((v, j) => v == null ? null : v - sev[j]), hi: mean.map((v, j) => v == null ? null : v + sev[j]), se: sev, name: S.name, cv: SER_CV[i % 3], short: S.name };
+    });
+    if (series.length > 1) card.appendChild(el('div', { class: 'leg', style: 'margin-top:4px' })).innerHTML = legendHTML(series);
+    const box = el('div', { class: 'chartbox' }); card.appendChild(box); res.appendChild(card);
+    const ch = new Chart(box, { height: 190, markers: true, xName: exp.xLabel, xLabel: '', yMin: k === 'cap' ? 0 : 0, yMax: k === 'cap' ? 1 : null, fmtY: (v) => RCX.f(v, M.d > 1 ? (Math.abs(v) >= 100 ? 0 : 1) : 2), fmtX: (v) => fmt(v), label: M.label + ' by ' + exp.xLabel, xTicks: 5 });
+    ch.set(series, []);
+  }
+  const rows = []; const head = [exp.xLabel]; data.forEach(S => metrics.forEach(k => head.push(`${data.length > 1 ? S.name + ': ' : ''}${RCX.M[k].label}`)));
+  data[0].xs.forEach((x, xi) => { const r = [fmt(x)]; data.forEach(S => metrics.forEach(k => r.push(pm(S.stat[k].mean[xi], S.stat[k].se[xi], RCX.M[k].d)))); rows.push(r); });
+  return tableHTML(head, rows);
+}
+function renderRamp(exp, data, host) {
+  const res = host.querySelector('.res'); res.innerHTML = '';
+  for (const k of exp.metrics) {
+    const M = RCX.M[k], st = data.stat[k];
+    const card = el('div', { class: 'card' }); card.appendChild(el('h3', null, M.label));
+    const mk = (b, name, cv) => ({ x: data.xs, y: b.mean, lo: b.mean.map((v, j) => v - b.se[j]), hi: b.mean.map((v, j) => v + b.se[j]), se: b.se, name, cv });
+    const series = [mk(st.up, 'Group size rising', '--s1'), mk(st.down, 'Group size falling', '--s2')];
+    card.appendChild(el('div', { class: 'leg', style: 'margin-top:4px' })).innerHTML = legendHTML(series);
+    const box = el('div', { class: 'chartbox' }); card.appendChild(box); res.appendChild(card);
+    new Chart(box, { height: 190, markers: true, xName: exp.xLabel, fmtY: (v) => RCX.f(v, M.d > 1 ? (Math.abs(v) >= 100 ? 0 : 1) : 2), fmtX: (v) => fmt(v), label: M.label + ' on the rising and falling branches' }).set(series, []);
+  }
+  const rows = data.xs.map((x, i) => [fmt(x)].concat(exp.metrics.flatMap(k => [pm(data.stat[k].up.mean[i], data.stat[k].up.se[i], RCX.M[k].d), pm(data.stat[k].down.mean[i], data.stat[k].down.se[i], RCX.M[k].d)])));
+  const head = [exp.xLabel].concat(exp.metrics.flatMap(k => [RCX.M[k].label + ' rising', RCX.M[k].label + ' falling']));
+  return tableHTML(head, rows);
+}
+function renderGrid(exp, data, host) {
+  const res = host.querySelector('.res'); res.innerHTML = '';
+  const c = data.cells; const mx = Math.max(...c.skill.map(x => x.mean), 0.01);
+  const cell = (i) => `<div class="gcell"><div class="n">Skill capital</div><div class="v">${RCX.f(c.skill[i].mean)} <span style="font-size:12px;color:var(--muted)">± ${RCX.f(c.skill[i].se)}</span></div><div class="b"><i style="width:${Math.max(2, 100 * c.skill[i].mean / mx)}%"></i></div><div class="n" style="margin-top:6px">Depth ${RCX.f(c.depth[i].mean, 1)} · People ${RCX.f(c.N[i].mean, 0)}</div></div>`;
+  const g = el('div', { class: 'grid22' });
+  g.innerHTML = `<span></span><span class="ghead">Capture low</span><span class="ghead">Capture high</span><span class="ghead">Release low</span>${cell(0)}${cell(1)}<span class="ghead">Release high</span>${cell(2)}${cell(3)}`;
+  res.appendChild(g);
+  const names = ['Neither', 'Capture only', 'Release only', 'Both'];
+  return tableHTML(['Setting', 'Skill capital', 'Depth', 'People'], names.map((n, i) => [n, pm(c.skill[i].mean, c.skill[i].se), pm(c.depth[i].mean, c.depth[i].se, 1), pm(c.N[i].mean, c.N[i].se, 0)]));
+}
+
+function buildExpCards() {
+  const host = $('#exps');
+  for (const exp of RCX.EXPS) {
+    const card = el('div', { class: 'exp', id: 'exp-' + exp.id });
+    card.innerHTML = `<div class="row1"><div><h2>${exp.title}<span class="sub-tag">${exp.ref}${exp.sub ? ', subsidiary' : ''}</span></h2></div><button class="btn primary run">Run</button></div>` +
+      `<p class="claim">${exp.claim}</p><p class="design">${exp.design}</p><div class="bar" hidden><i></i></div><div class="out" hidden><div class="res"></div><div class="verdict"></div><details class="data"><summary>Show the numbers</summary><div class="tbl"></div></details></div>`;
+    host.appendChild(card);
+    card.querySelector('.run').addEventListener('click', () => runExp(exp));
+  }
+  // custom sweep
+  const c = el('div', { class: 'exp', id: 'exp-custom' });
+  const opts = PARAMS.filter(p => !p.reset).map(p => `<option value="${p.k}">${p.label}</option>`).join('');
+  const mets = Object.keys(RCX.M).map(k => `<option value="${k}">${RCX.M[k].label}</option>`).join('');
+  c.innerHTML = `<div class="row1"><div><h2>Your own sweep</h2></div><button class="btn primary run">Run</button></div><p class="claim">Vary one parameter across a range and read off one outcome. Optionally split into two lines by a second parameter.</p>` +
+    `<div class="custom"><label class="field">Parameter<select id="cu-p">${opts}</select></label><label class="field">From<input type="number" id="cu-a" step="any" style="width:80px"></label><label class="field">To<input type="number" id="cu-b" step="any" style="width:80px"></label><label class="field">Points<input type="number" id="cu-n" value="7" min="3" max="15" style="width:64px"></label><label class="field">Outcome<select id="cu-m">${mets}</select></label>` +
+    `<label class="field">Split by<select id="cu-s"><option value="">Nothing</option>${opts}</select></label><label class="field">Line A<input type="number" id="cu-sa" step="any" style="width:80px"></label><label class="field">Line B<input type="number" id="cu-sb" step="any" style="width:80px"></label></div>` +
+    `<div class="bar" hidden><i></i></div><div class="out" hidden><div class="res"></div><details class="data" open><summary>The numbers</summary><div class="tbl"></div></details></div>`;
+  host.appendChild(c);
+  const setRange = () => { const p = PMAP[$('#cu-p').value]; $('#cu-a').value = p.min; $('#cu-b').value = p.max; };
+  const setSplit = () => { const p = PMAP[$('#cu-s').value]; if (p) { $('#cu-sa').value = p.min; $('#cu-sb').value = p.max; } else { $('#cu-sa').value = ''; $('#cu-sb').value = ''; } $('#cu-sa').disabled = $('#cu-sb').disabled = !p; };
+  $('#cu-p').addEventListener('change', setRange); $('#cu-s').addEventListener('change', setSplit);
+  $('#cu-p').value = 'coop'; setRange(); setSplit(); $('#cu-m').value = 'skill';
+  c.querySelector('.run').addEventListener('click', runCustom);
+}
+
+function setBusy(b) { busy = b; $$('#pane-exp .run, #runAll').forEach(x => x.disabled = b); }
+async function runExp(exp) {
+  if (busy) return; setBusy(true);
+  const card = $('#exp-' + exp.id), bar = card.querySelector('.bar'), fill = bar.firstElementChild, out = card.querySelector('.out');
+  bar.hidden = false; fill.style.width = '0%';
+  try {
+    const { ticks, reps } = expSettings();
+    const { specs, meta } = RCX.buildSpecs(exp, baseParams(), ticks, reps);
+    const results = await pool.run(specs, (p) => { fill.style.width = Math.round(p * 100) + '%'; });
+    const data = RCX.aggregate(exp, meta, results);
+    out.hidden = false;
+    let tbl;
+    if (exp.kind === 'sweep') tbl = renderSweep(exp, data, card, exp.metrics);
+    else if (exp.kind === 'ramp') tbl = renderRamp(exp, data, card);
+    else tbl = renderGrid(exp, data, card);
+    card.querySelector('.tbl').innerHTML = tbl;
+    const v = RCX.verdict(exp, data);
+    const vb = card.querySelector('.verdict'); vb.className = 'verdict ' + v.cls; vb.innerHTML = `<b>${v.head}</b>${v.text}`;
+  } catch (e) {
+    out.hidden = false; card.querySelector('.res').innerHTML = ''; const vb = card.querySelector('.verdict'); vb.className = 'verdict no'; vb.innerHTML = '<b>The run failed.</b>' + String(e && e.message || e);
+  }
+  bar.hidden = true; setBusy(false);
+}
+async function runCustom() {
+  if (busy) return; setBusy(true);
+  const card = $('#exp-custom'), bar = card.querySelector('.bar'), fill = bar.firstElementChild, out = card.querySelector('.out');
+  bar.hidden = false; fill.style.width = '0%';
+  try {
+    const { ticks, reps } = expSettings();
+    const key = $('#cu-p').value, a = +$('#cu-a').value, b = +$('#cu-b').value, n = Math.max(3, Math.min(15, Math.round(+$('#cu-n').value || 7)));
+    const metric = $('#cu-m').value, sk = $('#cu-s').value;
+    const p = PMAP[key];
+    const xs = Array.from({ length: n }, (_, i) => +(a + (b - a) * i / (n - 1)).toFixed(4));
+    const series = sk ? [{ name: `${PMAP[sk].label} ${$('#cu-sa').value}`, over: { [sk]: +$('#cu-sa').value } }, { name: `${PMAP[sk].label} ${$('#cu-sb').value}`, over: { [sk]: +$('#cu-sb').value } }] : [{ name: 'All runs', over: {} }];
+    const exp = { id: 'custom', kind: 'sweep', title: 'Your own sweep', x: key, xLabel: p.label, values: xs, series, metrics: [metric] };
+    const { specs, meta } = RCX.buildSpecs(exp, baseParams(), ticks, reps);
+    const results = await pool.run(specs, (q) => { fill.style.width = Math.round(q * 100) + '%'; });
+    const data = RCX.aggregate(exp, meta, results);
+    out.hidden = false;
+    card.querySelector('.tbl').innerHTML = renderSweep(exp, data, card, [metric]);
+  } catch (e) { out.hidden = false; card.querySelector('.res').innerHTML = '<p>The run failed: ' + String(e && e.message || e) + '</p>'; }
+  bar.hidden = true; setBusy(false);
+}
+async function runAll() { for (const exp of RCX.EXPS) await runExp(exp); }
+
+/* ---------- notes ---------- */
+function buildNotes() {
+  $('#notes').innerHTML = `
+  <div><h2>What one year looks like</h2>
+  <p>One tick is one year. By default twelve bands sit on a small map, joined by nearby ties that are often in use and long ties that are used less. Every year, in this order:</p>
+  <ol>
+    <li>The climate moves. Food around each band swings, and the climate regime flips now and then. A flip cuts the value of practices tuned to the old regime to a fifth.</li>
+    <li>Each band sorts the practices it can reach: carried by someone in the band, carried in a partner band that is in contact this year, or held as a trace at the site.</li>
+    <li>Adults, elders and children who are not yet fully released produce food. Skilled people produce more, with diminishing returns. Output per person falls as a band gets crowded.</li>
+    <li>Food is shared by need. A shortfall raises mortality, most of all for infants.</li>
+    <li>Surplus is split. Cooperative provisioning sets how much of it can be pooled for other people's children, and the development share sets how much of the pooled part frees children from foraging. Everything else pays for births.</li>
+    <li>Children and adolescents spend their free time learning. Adolescents put part of it into exploring. Adults do a little of both. A learner picks among reachable practices, weighting by value per unit of learning cost, with a pull toward common ones. Learning has to be finished, and a failed attempt wastes the time.</li>
+    <li>Exploring can produce a new practice. It is either fresh and cheap, or an improvement built from two things the explorer knows. Improvements cost more to learn and are worth more. A learner who already knows a parent pays only for the difference.</li>
+    <li>Young women move between bands that are in contact and carry what they know. A crowded band sends settlers to an empty neighbor.</li>
+    <li>Carriers leave traces at their site, in proportion to how material each practice is. Traces fade. A practice is lost when nobody carries it and no trace remains.</li>
+  </ol></div>
+
+  <div><h2>Paper term to model variable</h2>
+  <table>
+    <thead><tr><th>In the paper</th><th>In the model</th></tr></thead>
+    <tbody>
+    <tr><td>Release</td><td>Cooperative provisioning, development share, dependency window and exploring share. Together they set slack, the share of a child's foraging time that is freed for learning and exploring.</td></tr>
+    <tr><td>Developmental carrying capacity (§4)</td><td>Resources a population can sustain per learner across development. The page shows development resources per learner (pooled food per dependent per year) and learning budget per child (free learning units per year times years of dependency). The share of surplus sent to development is a lever that sets this budget; it is not the budget itself.</td></tr>
+    <tr><td>Upkeep crowding out exploration (§11)</td><td>An adolescent's exploring share is cut in proportion to the cost-weighted share of the band's common practices (known by at least half its adults) that the adolescent has not yet mastered, scaled by the upkeep slider.</td></tr>
+    <tr><td>Accessible, interpretable records (§11)</td><td>Stored traces can be relearned at an efficiency set by the stored-traces-usable slider, and a traced practice is not treated as unknown by the conformity pull.</td></tr>
+    <tr><td>Exploratory slack (§6)</td><td>Adolescent slack times the exploring share sets the yearly chance of a new practice. Adults explore at a small fixed rate.</td></tr>
+    <tr><td>Capture (§3)</td><td>The share of practices whose originator died between 30 and 430 years ago that were still alive 30 years after that death. This is the paper's definition, measured on the run.</td></tr>
+    <tr><td>Copying fidelity, carriers, reach, teaching, storage (§3, §5)</td><td>Copy fidelity is the chance a finished attempt works. Carriers are counted per band. Reach is the yearly use of ties. Teaching speeds learning from a carrier in the same band. Storage is the chance per year that a carried practice leaves a trace.</td></tr>
+    <tr><td>The substrate is a product of earlier cycles (§3)</td><td>Practices of three kinds, teaching, storage and exchange, raise those capacities in the band that retains them. The strength of this loop is the slider called culture builds its own capture tools.</td></tr>
+    <tr><td>Installation and scaffolding (§3)</td><td>Skill acquired by a learner stays with the learner. Stored traces and teaching act as scaffolds. The outputs do not separate the two.</td></tr>
+    <tr><td>Fire (§7)</td><td>A cooking bonus to output and extra fireside hours that speed learning and keep long ties in use. The model has no narrative variable.</td></tr>
+    <tr><td>Refugia and climate (§2, §8)</td><td>Bands differ in richness. Variability sets the size of food swings and the flip rate of the climate regime.</td></tr>
+    <tr><td>Genetic accommodation (§10)</td><td>A reduced form. The dependency window and copy fidelity drift toward higher values over about 600 years, in proportion to the repertoire adults carry. There is no inheritance of individual traits.</td></tr>
+    <tr><td>The threshold model (§11)</td><td>There is no equation in the code. The stock of practices, the loss rate and the survival of new variants all come from what individuals do, and the Experiments tab tests what follows.</td></tr>
+    </tbody></table></div>
+
+  <div><h2>Measures</h2>
+  <p><b>Skill capital</b> is the mean, over adults, of the summed boost of the practices they know. An improvement replaces the value of its parents in a person who knows both. <b>Ratchet depth</b> is the longest chain of improvements still in use. <b>Practices in use</b> counts everything carried or stored, including shallow ones. <b>Learning budget per child</b> multiplies free learning units per year by the years of dependency. Numbers are illustrative and are not fitted to any data.</p></div>
+
+  <div><h2>What the model leaves out</h2>
+  <p>Language as a system, and large-scale cooperation among unrelated adults (the part of the argument Turchin's multilevel selection covers). Sex differences in adolescence. Real Pleistocene population sizes, dates and durations, since a year here is a stand-in for a generation-scale step. Neanderthal genomics. The content of symbolic practices. Skill decay within a lifetime. Inheritance of individual traits, so selection appears only through the accommodation drift. The Small networks scenario is a stress test of the network argument and does not claim to represent Neanderthals, where the evidence is contested.</p></div>`;
+}
+
+/* ---------- boot ---------- */
+function initTabs() {
+  const tabs = $$('.tab');
+  const show = (id) => {
+    tabs.forEach(t => t.setAttribute('aria-selected', t.id === 'tab-' + id ? 'true' : 'false'));
+    $$('.pane').forEach(p => p.hidden = p.id !== 'pane-' + id);
+    if (id === 'sim' && model) { refresh(); }
+    if (id !== 'sim') { running = false; setPlay(); }
+    history.replaceState(null, '', '#' + id);
+  };
+  tabs.forEach(t => t.addEventListener('click', () => show(t.id.slice(4))));
+  tabs.forEach((t, i) => t.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; n.focus(); n.click(); } }));
+  const h = (location.hash || '').slice(1); if (['exp', 'notes'].includes(h)) show(h);
+}
+function redrawAll() { ALL_CHARTS.forEach(c => c.draw()); if (model && !$('#pane-sim').hidden) drawMap(); }
+function boot() {
+  buildControls(); initCharts(); initMapUI(); initSimUI(); buildExpCards(); buildNotes(); initTabs();
+  $('#runAll').addEventListener('click', runAll);
+  startModel(500);
+  running = true; setPlay();
+  requestAnimationFrame(frame);
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', redrawAll); } catch (e) { /* older browsers */ }
+  new MutationObserver(redrawAll).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(redrawAll);
+}
+boot();
+
+})();
+</script>

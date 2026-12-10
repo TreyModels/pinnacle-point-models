@@ -1,0 +1,43 @@
+{
+  "params": {
+    "f0": 0.0989,
+    "fmax": 0.2971,
+    "cb": 7.8302,
+    "K0": 39.1493,
+    "hazChild": 1.1156,
+    "poorRichness": 1.2264
+  },
+  "score": 2.331,
+  "achieved": {
+    "medianBandSize": 29.583333333333332,
+    "surv15": 0.5870004517662816,
+    "ageFirstBirth": 20.69343027225684,
+    "completedFertility": 4.615093776149018,
+    "growthPerYear": 0.000015034421589127582,
+    "bandsOccupied": 99.83333333333333,
+    "N": 2986.816666666666
+  },
+  "targets": {
+    "medianBandSize": [
+      30,
+      5
+    ],
+    "surv15": [
+      0.57,
+      0.05
+    ],
+    "ageFirstBirth": [
+      19.5,
+      1
+    ],
+    "completedFertility": [
+      5.5,
+      1
+    ],
+    "growthPerYear": [
+      0,
+      0.0005
+    ]
+  },
+  "note": "Only demographic parameters were tuned. Interbirth interval is not a target: the model has no postpartum infertility, so with forager-like completed fertility its interval comes out longer than the observed 3.3 years."
+}

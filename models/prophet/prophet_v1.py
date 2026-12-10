@@ -1,0 +1,138 @@
+"""rev P7: can a tide prophet emerge, earn standing, and pass the role on?
+Bands live 1 h inland from the Mossel Bay shore. Each day's extra food comes from the real tide model (prov.py, daily gains,
+9 test years) under the forecasting rule the band follows. Nothing below says a prophet must appear.
+
+Knowledge pieces [A]: 0 moon-day count, 1 daily ~50-min shift of the low, 2 seasonal/daylight shift, 3 which lows go deep enough.
+What a person can forecast from the pieces they hold [A]:
+  none -> watch the water (live); shift only -> repeat yesterday; moon count -> moon-day table (learned);
+  moon+shift+season -> half the days perfect, else table; all four -> 90% of days perfect, else table.
+Each person's forecast is checked against what the tide actually did: standing = running average of the food their forecasts
+would have brought (+ noise). A band follows its highest-standing adult. Followed forecaster may receive a share of the
+extra food (tribute), which raises their fertility. Learners pick teachers by standing (prestige-biased copying) and copy each
+piece with fidelity f per year; ritual raises f and costs food. Discovery needs beach experience; pieces 2-3 are rare.
+"""
+import numpy as np, json, sys, multiprocessing as mp
+DG={s:{k:np.array(v) for k,v in o.items()} for s,o in json.load(open('daily_gain.json')).items()}
+NY=9; YD=365
+
+def yearly(s):
+    g=DG[s]; out={}
+    for k,v in g.items(): out[k]=v[:NY*YD].reshape(NY,YD).mean(1)
+    return out
+
+def run(s='4.5',possible=True,ritual=False,tribute=0.3,seed=1,B=10,Y=2000,K0=25,
+        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01):
+    rng=np.random.default_rng(seed); G=yearly(s)
+    rr=np.array(r,float)
+    if not possible: rr[2:]=0.0
+    f=min(0.95,f0*rit_mult) if ritual else f0
+    # people: band, age, pieces(4 bool), standing, parent id, id
+    n0=B*K0; band=np.repeat(np.arange(B),K0); age=rng.integers(0,50,n0).astype(float)
+    P=np.zeros((n0,4),bool); st=np.zeros(n0); pid=-np.ones(n0,int); ids=np.arange(n0); nxt=n0
+    prophet=-np.ones(B,int); tenure=np.zeros(B); stats=dict(pop=[],prophet_years=0,band_years=0,tenures=[],succ_student=0,succ_total=0,
+               gain=[],holders_full=[],proph_kids=[],other_kids=[])
+    teacher_of={}
+    def tier_gain(p,y):
+        m,sh,se,dp=p
+        if m and sh and se and dp: q=0.9
+        elif m and sh and se: q=0.5
+        else: q=0.0
+        if m: base=G['learned'][y]
+        elif sh: base=G['yesterday'][y]
+        else: base=G['live'][y]
+        return q*G['perfect'][y]+(1-q)*base
+    for t in range(Y):
+        y=rng.integers(NY)
+        # forecasts checked against the tide -> standing
+        tg=np.array([tier_gain(P[i],y) for i in range(len(age))])
+        st=0.8*st+0.2*(tg+rng.normal(0,noise,len(age)))
+        adult=age>=18
+        gain_b=np.zeros(B); fert_bonus=np.zeros(len(age))
+        for b in range(B):
+            mb=np.flatnonzero((band==b)&adult)
+            if len(mb)==0: prophet[b]=-1; continue
+            lead=mb[np.argmax(st[mb])]
+            full=P[lead].all()
+            lid=ids[lead]
+            if full:
+                stats['prophet_years']+=1
+                if prophet[b]!=lid:
+                    if prophet[b]>=0: stats['tenures'].append(tenure[b])
+                    if prophet[b]>=0:
+                        stats['succ_total']+=1
+                        if teacher_of.get(lid,-9)==prophet[b] or pid[lead]==prophet[b]: stats['succ_student']+=1
+                    prophet[b]=lid; tenure[b]=0
+                tenure[b]+=1
+            else:
+                if prophet[b]>=0: stats['tenures'].append(tenure[b]); prophet[b]=-1; tenure[b]=0
+            stats['band_years']+=1
+            gb=tier_gain(P[lead],y)-(c_rit if ritual else 0.0)
+            gain_b[b]=gb
+            nb=int((band==b).sum())
+            if tribute>0 and gb>0: fert_bonus[lead]+=tribute*gb*nb   # share of the band's extra food
+        stats['gain'].append(gain_b.mean())
+        # demography
+        nb_arr=np.bincount(band,minlength=B)
+        K=K0*(1+np.maximum(gain_b,-0.5))
+        wom=(age>=16)&(age<45)
+        pb=0.16*(1+fert_bonus)*np.clip(1-nb_arr[band]/(1.2*K[band]),0,None)*wom
+        pb=np.clip(pb,0,0.9)
+        born=rng.random(len(age))<pb
+        dth=(rng.random(len(age))<np.where(age<5,0.06,np.where(age<45,0.015,0.06)))|(age>70)
+        par=np.flatnonzero(born)
+        n_new=len(par)
+        if t>=Y//4:
+            fullh=P.all(1)&wom
+            stats['proph_kids'].append(born[fullh].mean() if fullh.any() else np.nan)
+            stats['other_kids'].append(born[(~fullh)&wom].mean() if ((~fullh)&wom).any() else np.nan)
+        band=np.concatenate([band,band[par]]); age=np.concatenate([age,np.zeros(n_new)]); P=np.vstack([P,np.zeros((n_new,4),bool)])
+        st=np.concatenate([st,np.zeros(n_new)]); pid=np.concatenate([pid,ids[par]]); ids=np.concatenate([ids,np.arange(nxt,nxt+n_new)]); nxt+=n_new
+        keep=np.concatenate([~dth,np.ones(n_new,bool)])
+        band,age,P,st,pid,ids=band[keep],age[keep],P[keep],st[keep],pid[keep],ids[keep]
+        age+=1
+        # discovery (needs beach experience: adults only) and teaching
+        n=len(age); ad=age>=15
+        disc=(rng.random((n,4))<rr[None,:])&ad[:,None]
+        P|=disc
+        young=np.flatnonzero((age>=8)&(age<25))
+        for b in range(B):
+            mb=np.flatnonzero((band==b)&(age>=18))
+            yb=young[band[young]==b]
+            if len(mb)==0 or len(yb)==0: continue
+            w=np.exp(beta*(st[mb]-st[mb].max())); w/=w.sum()
+            T=rng.choice(mb,size=len(yb),p=w)
+            cp=P[T]&(rng.random((len(yb),4))<f)
+            P[yb]|=cp
+            for j,i in enumerate(yb):
+                if cp[j].any(): teacher_of[ids[i]]=ids[T[j]]
+        # extinct bands refounded from the largest band (fission)
+        nb_arr=np.bincount(band,minlength=B)
+        for b in np.flatnonzero(nb_arr<3):
+            src=np.argmax(nb_arr); mv=np.flatnonzero(band==src); mv=mv[rng.random(len(mv))<0.5]; band[mv]=b; nb_arr=np.bincount(band,minlength=B)
+        if t>=Y//4:
+            stats['pop'].append(len(age)/B); stats['holders_full'].append((P.all(1)&(age>=18)).mean())
+    return dict(pop=float(np.mean(stats['pop'])),prophet_share=stats['prophet_years']/max(1,stats['band_years']),
+                tenure=float(np.mean(stats['tenures'])) if stats['tenures'] else 0.0,
+                succ_student=stats['succ_student']/max(1,stats['succ_total']),
+                gain=float(np.mean(stats['gain'][Y//4:])),full_holders=float(np.mean(stats['holders_full'])),
+                prophet_birth=float(np.nanmean(stats['proph_kids'])) if stats['proph_kids'] else float('nan'),
+                other_birth=float(np.nanmean(stats['other_kids'])))
+
+ARMS={'impossible':dict(possible=False),'possible':dict(),'possible_ritual':dict(ritual=True),
+      'possible_notribute':dict(tribute=0.0),'possible_ritual_notribute':dict(ritual=True,tribute=0.0)}
+def job(a):
+    s,f0,rr,arm,seed=a; return a,run(s=s,seed=seed,f0=f0,r=(0.02,0.03,rr,rr),**ARMS[arm])
+if __name__=='__main__':
+    N=int(sys.argv[1]); Y=int(sys.argv[2]) if len(sys.argv)>2 else 2000
+    jobs=[(s,f0,rr,arm,sd) for s in ('3.0','4.5') for f0 in (0.05,0.15) for rr in (0.0005,0.002) for arm in ARMS for sd in range(N)]
+    with mp.Pool(2) as p: R=p.map(job,jobs)
+    json.dump([[list(a),o] for a,o in R],open('p7_mc.json','w'))
+    keys=['pop','prophet_share','tenure','succ_student','gain','full_holders','prophet_birth','other_birth']
+    L=['# Rev P7: tide prophet, %d worlds per arm, %d years, band 1 h inland'%(N,Y),'','| ratio | copy fidelity | rare discovery | arm | '+' | '.join(keys)+' |','|---|---|---|---|'+'---|'*len(keys)]
+    for s in ('3.0','4.5'):
+     for f0 in (0.05,0.15):
+      for rr in (0.0005,0.002):
+        for arm in ARMS:
+            v=[o for a,o in R if tuple(a[:4])==(s,f0,rr,arm)]
+            L.append('| %s | %s | %s | %s | '%(s,f0,rr,arm)+' | '.join('%.3f'%np.nanmean([o[k] for o in v]) for k in keys)+' |')
+    txt='\n'.join(L); open('RESULTS_p7.md','w').write(txt+'\n'); print(txt)

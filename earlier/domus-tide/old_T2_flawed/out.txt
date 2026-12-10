@@ -1,0 +1,17 @@
+10 of 320
+20 of 320
+30 of 320
+40 of 320
+50 of 320
+60 of 320
+70 of 320
+80 of 320
+90 of 320
+100 of 320
+110 of 320
+120 of 320
+130 of 320
+140 of 320
+150 of 320
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

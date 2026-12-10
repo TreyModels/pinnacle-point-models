@@ -1,0 +1,7 @@
+config                 any2  any3  origins ext  linAlive frac2 first2 first3 reach3
+plain (no ritual)      0.00  0.00     0.3   0.3   0.00 0.00  10205    nan 0.00
+ritual                 0.12  0.08     0.5   0.2   0.23 0.23   8295  10270 0.17
+ritual, no contact     0.00  0.00     0.2   0.2   0.00 0.00   7012    nan 0.00
+ritual, 5x contact     0.44  0.36     0.9   0.2   0.68 0.68   6654   9002 0.65
+ritual, 5x shocks      0.09  0.07     0.3   0.2   0.18 0.17   9973  12609 0.18
+plain, 5x contact      0.38  0.27     0.8   0.1   0.58 0.55   6635   8936 0.55

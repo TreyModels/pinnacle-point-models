@@ -1,0 +1,61 @@
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Release and Capture</h1>
+      <p class="sub">An agent-based model of the working paper by Trey Menefee (draft for discussion, September 2026). Foraging bands pay for development, explore, learn, lose and store practices while the climate shifts.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" id="tab-sim" aria-selected="true" aria-controls="pane-sim">Simulation</button>
+      <button class="tab" role="tab" id="tab-exp" aria-selected="false" aria-controls="pane-exp">Experiments</button>
+      <button class="tab" role="tab" id="tab-notes" aria-selected="false" aria-controls="pane-notes">Model notes</button>
+    </div>
+  </header>
+
+  <section class="pane" id="pane-sim" role="tabpanel" aria-labelledby="tab-sim">
+    <div class="sim">
+      <div class="main">
+        <div class="toolbar">
+          <label class="field">Scenario <select id="scn"></select></label>
+          <button class="btn primary" id="play" aria-label="Run or pause">Run</button>
+          <button class="btn" id="step">Step</button>
+          <button class="btn" id="reset">Reset</button>
+          <label class="field">Speed <select id="speed">
+            <option value="1">1 yr/frame</option><option value="3">3</option><option value="8" selected>8</option><option value="20">20</option><option value="60">60</option></select></label>
+          <label class="field">Seed <input type="number" id="seed" value="5" min="1" max="99999" style="width:72px"></label>
+          <span class="sep"></span>
+          <button class="btn" id="crash" title="Kill 90% of people at random">Crash 90%</button>
+          <button class="btn" id="isolate" title="Keep the two bands nearest the biggest one, flood the rest">Isolate 2 bands</button>
+          <button class="btn" id="restore" title="Reopen every band so people can resettle">Restore range</button>
+        </div>
+        <div class="scn" id="scnbox"></div>
+        <div class="stats" id="stats"></div>
+        <div class="card mapwrap">
+          <h3>Bands and people <small id="mapnote"></small></h3>
+          <div class="chartbox"><canvas id="map"></canvas><div class="tt" id="maptt" hidden></div></div>
+          <div class="legend" id="maplegend"></div>
+        </div>
+        <div class="charts" id="charts"></div>
+      </div>
+      <aside class="controls" aria-label="Model parameters">
+        <div class="hd"><b>Parameters</b><button class="btn small" id="defaults">Back to defaults</button></div>
+        <div id="ctls"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="pane" id="pane-exp" role="tabpanel" aria-labelledby="tab-exp" hidden>
+    <div class="exp-head">
+      <p>Each experiment runs the model many times with different seeds and reads the outcome off the last part of every run. Verdicts are computed from those runs. They report what this model does with the mechanisms as written, so a result that confirms a prediction shows the mechanism is sufficient in the model, and a result that fails shows where the paper's argument needs another mechanism.</p>
+      <label class="field"><input type="checkbox" id="useLive"> Start from the sliders in the Simulation tab</label>
+      <label class="field">Years per run <input type="number" id="xTicks" value="1500" min="300" max="6000" step="100" style="width:80px"></label>
+      <label class="field">Replicates <input type="number" id="xReps" value="3" min="1" max="8" style="width:56px"></label>
+      <button class="btn primary" id="runAll">Run all</button>
+      <span class="mono" id="poolinfo" style="color:var(--muted);font-size:12px"></span>
+    </div>
+    <div class="exps" id="exps"></div>
+  </section>
+
+  <section class="pane" id="pane-notes" role="tabpanel" aria-labelledby="tab-notes" hidden>
+    <div class="notes" id="notes"></div>
+  </section>
+</div>

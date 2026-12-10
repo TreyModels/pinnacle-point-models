@@ -1,0 +1,10 @@
+lev_coast     median rel 3.22 mixed 4.02 admin 4.69 | admin-rel +1.952 [+1.634,+2.271] up 103/120 | mixed-rel +1.354
+lev_inland    median rel 2.11 mixed 1.86 admin 1.84 | admin-rel +0.636 [+0.289,+0.984] up 73/120 | mixed-rel +0.119
+lev_max       median rel 5.00 mixed 8.00 admin 9.00 | admin-rel +2.575 [+2.340,+2.810] up 113/120 | mixed-rel +2.133
+notch_losses  median rel 652.50 mixed 740.00 admin 562.00 | admin-rel -77.483 [-230.051,+75.084] up 42/120 | mixed-rel +85.242
+skills_coast  median rel 12.62 mixed 25.78 admin 28.20 | admin-rel +13.195 [+12.068,+14.321] up 119/120 | mixed-rel +11.050
+skills_inland median rel 8.41 mixed 16.28 admin 18.41 | admin-rel +8.594 [+7.393,+9.796] up 115/120 | mixed-rel +6.666
+skills_pp     median rel 2.58 mixed 2.55 admin 2.56 | admin-rel -0.016 [-0.029,-0.002] up 53/120 | mixed-rel -0.009
+pop_coast     median rel 35.60 mixed 37.79 admin 38.59 | admin-rel +3.152 [+2.463,+3.842] up 102/120 | mixed-rel +2.210
+rho with admin gain (coast): {'g': 0.14, 'wf': 0.19, 'mu': -0.08, 'phi': 0.25, 'C': 0.15, 'mig': -0.27, 'N0': 0.59, 'kspare': -0.12, 'coast': -0.02}
+admin gain inland (no windfall bands) mean +0.636; coast +1.952

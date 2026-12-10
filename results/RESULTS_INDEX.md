@@ -1,0 +1,22 @@
+# Results so far: index (9 Dec 2026)
+
+All model years are uncalibrated. See ASSUMPTIONS_for_review.md (in tide_abm/) for every assumption and known flaw.
+
+## Earlier JS models (rev7 to rev10a)
+- rev7: `bridge_attachments/RESULTS_rev7.md` (DeepSeek server, 370 runs). Exploratory.
+- rev8: `domus-rev8/rev8/results/rev8/` (RESULTS_rev8.md, rev8.jsonl, PREREG_rev8.md). Most predictions not supported; markers removed dropped ties but gave no complexity gain.
+- rev8b (lifetime contacts): `domus-rev8b/`. Share of lifetimes meeting >150 people: about 7% without the windfall, 33–36% with it.
+- rev9: `domus-rev9-server/results/rev9/` (RESULTS_rev9.md, rev9.jsonl). Windfall did not raise complexity per person in any cell; hoarding rule leaked (keepers 81–100%).
+- rev9 Monte Carlo: `bridge_attachments/RESULTS_mc9.md`, `mc9.jsonl`, `mc_draws.json`. 0/400 draws met the "scarce but persistent" targets.
+- rev10a overlay: `rev10a_overlay.tgz` (run status: see bridge; DeepSeek queued it after the MC).
+- rev9 package: `rev9_pack.tgz`.
+
+## Python toy and tide models (domus-toy, domus-tide, tide_abm)
+- `domus-toy/`: first calendar toys (cal.py, cal2.py, cal3.py, RESULTS_mc3.md). Ritual advantage there was built in (circular); superseded.
+- `RESULTS_tideMC.md` (rev T2b): tide map found and lost often (median about 7 origins in 4,000 years) but rarely held by more than 1% of coastal adults; ritual as a memory aid +2 points on average.
+- `RESULTS_econ.md` (rev T3): no stepping stone from scheduled hunting to the tide map; scheduled hunting itself never took hold; coastal bands more unequal but not richer.
+- Tech tree runs (results printed in chat, raw json in domus-tide/tide_abm: tree_mc.json, alloc_mc.json): windfall raises the community stack about 2 notches, through more people; assigning youths to gaps roughly doubles skills held.
+- `RESULTS_b2.md`: Henrich vs Hidalgo. Copying loss and band size matter most; capacity matters; linking cost not tested fairly (notches needed only 1–2 people). Nutrition adds about a third of a notch on the coast.
+- `RESULTS_b3.md`: frontier with skill cap. Bow did not help spread; ate capacity (artefact of the cap).
+- `RESULTS_b4.md`: no cap. Bow assembled in 73/80 worlds, carried by frontier bands about 12% of the time; still cost about half a notch; no spread gain. Band size, encoding, learning cost, link reliability drive bow persistence.
+- `RESULTS_b5.md` (B5b, fixed): removing windfall −2.1 coastal notches, long window −1.0, graduation gate −1.0 (inland −1.1); markers' strength no effect; bands converged on adulthood at about 20–21; child death up to half of births harmless; bow still lowers the stack (traced to the +3% home benefit assumption). Spread into empty land failed in every version.
