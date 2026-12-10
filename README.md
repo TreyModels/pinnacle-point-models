@@ -99,7 +99,8 @@ which ones matter.
   `earlier/domus-rev7-server/results/domus-rev7-results.tgz` this changed one line of `run_rev7.log`, so that file's
   entry in both copies of `SHA256SUMS` was updated. No model code or result values changed.
 - `results/p10_mc.json` in the first commit held only 6 of the 3,000 P10 draws (a partial checkpoint). It was
-  regenerated with the same seeds (`models/prophet/mc_prophet.py 3000 4`); see the commit that replaced it.
+  regenerated with the same seeds (`models/prophet/mc_prophet.py 3000 4`). The regenerated `RESULTS_p10.md` is
+  byte-identical to the committed one, so the full file matches the published summary.
 - `models/prophet/prophet.py` `run()` gained an optional `log` argument (a per-year, per-band record); with `log=None`
   results are identical to before (checked on four configurations).
 
