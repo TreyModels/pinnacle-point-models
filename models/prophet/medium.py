@@ -43,7 +43,8 @@ def bits(rung, slip):
     return float(np.maximum(n - loss, 0).mean())
 
 def run(rung, d, s, skill='tide', seed=1, Y=3000, B=10, K0=25, eye=1.0, slip=0.05, own=0.1, demo=5.0, k_teach=3, adult_rate=0.5,
-        mark_loss=0.02, mark_cost=0.01, tribute=0.3, beta=40.0, noise=0.01, tol=0.3, nobody_reads=False):
+        mark_loss=0.02, mark_cost=0.01, tribute=0.3, beta=40.0, noise=0.01, tol=0.3, nobody_reads=False, disc_all=None, lesson_p=1.0):
+    # disc_all, lesson_p: added after stage 1 for the follow-up checks; the defaults change nothing
     rung = str(rung); rng = np.random.default_rng(seed); T = mt.build(d, s); marks = rung[0] == '3'; tide = skill == 'tide'
     target = float(T.best.mean()); live, yest = T.live.mean(1), T.yesterday.mean(1); fb0, fb1 = live.mean(), max(live.mean(), yest.mean())
     needed = bool(target > max(fb1, 0.002))
@@ -51,6 +52,7 @@ def run(rung, d, s, skill='tide', seed=1, Y=3000, B=10, K0=25, eye=1.0, slip=0.0
     else:
         J = 20; truth = np.random.default_rng(7).random(J); disc = np.full(J, 0.03); osd = np.full(J, 0.15); need = np.zeros((J, J), bool)
         gr = np.full(J, np.exp(np.mean(np.log(GRAINS[rung] / RANGE)))) if rung != '0' else None
+    if disc_all is not None: disc = np.full(J, disc_all)
     sd = use_sd(rung, eye, slip); n = B * K0
     band = np.repeat(np.arange(B), K0); age = rng.integers(0, 50, n).astype(float); Q = np.full((n, J), np.nan)
     st = np.zeros(n); cal = np.full(n, np.nan); lit = np.zeros(n, bool); ids = np.arange(n); nxt = n
@@ -120,7 +122,7 @@ def run(rung, d, s, skill='tide', seed=1, Y=3000, B=10, K0=25, eye=1.0, slip=0.0
         if tide: Q[:, 1] = np.where(np.isnan(Q[:, 1]), np.nan, np.maximum(Q[:, 1], 0.5))
         # 6. lessons
         if rung != '0':
-            held = ~np.isnan(Q); want_l = (age >= 8) & (~held.all(1)) & (rng.random(n) < np.where(age < 25, 1.0, adult_rate))
+            held = ~np.isnan(Q); want_l = (age >= 8) & (~held.all(1)) & (rng.random(n) < lesson_p * np.where(age < 25, 1.0, adult_rate))
             for b in range(B):
                 who = np.flatnonzero((band == b) & want_l); mb = np.flatnonzero((band == b) & (age >= 18))
                 if len(who) == 0 or len(mb) == 0: continue
