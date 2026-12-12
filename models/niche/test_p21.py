@@ -103,6 +103,35 @@ def test_break_kills_head_knowledge_in_baseline():
     assert o['ntide_rule'][249] == 0           # nobody holds a tide rule after 100 years without the shore
 
 
+def test_p21_stored_world_reproduces():
+    """Defaults (q_name = 1, mark_noise = 0) must reproduce stored P21 worlds, including marks arms."""
+    import json
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'results', 'p21', 'p21_worlds.jsonl')
+    want = {('trace', 64), ('decoy', 64), ('trace', 1024)}
+    seen = set(); n = 0
+    for line in open(path):
+        d = json.loads(line); t = d['task']
+        key = (t['arm'], t['M'])
+        if t['kind'] == 'break' and key in want and key not in seen and t['L'] == 3 and t['slots'] == 'priced' and t['G_meet'] == 1.0 and t['seed'] == 1:
+            seen.add(key)
+            kw = {k: v for k, v in t.items() if k != 'kind'}
+            r = p21.summarize(p21.run(**kw))
+            for k in ('relight', 'censor', 'lit_pre', 'shared_ss', 'food_ss', 'ntrace_pre', 'ntrace_ret'):
+                assert r[k] == d[k] or abs(r[k] - d[k]) < 1e-9, (t, k, r[k], d[k])
+            n += 1
+    assert n == len(want)
+
+
+def test_mark_options():
+    a = p21.summarize(p21.run(arm='trace', Y0=150, BREAK=20, YRET=20, M=64, seed=3))
+    b = p21.summarize(p21.run(arm='trace', Y0=150, BREAK=20, YRET=20, M=64, seed=3, q_name=1.0, mark_noise=0.0))
+    assert a == b
+    o = p21.run(arm='trace', Y0=150, BREAK=20, YRET=20, M=64, seed=3, q_name=0.0)
+    assert o['ntrace'].max() > 0                       # marks exist, but name nothing (place marks)
+    o = p21.run(arm='trace', Y0=150, BREAK=20, YRET=20, M=64, seed=3, q_name=0.3, mark_noise=0.5)
+    assert o['ntrace'].max() > 0
+
+
 if __name__ == '__main__':
     for k, v in list(globals().items()):
         if k.startswith('test_'): v(); print('ok', k)

@@ -44,6 +44,7 @@ DEFAULTS = dict(
     p_obs=0.05, phi_rule=0.6, phi_story=0.6, p_tell=0.3, beta=5.0, fscale=10.0,
     hazard=0.025, amax=70, mig=0.02, agenda_years=5,
     p_dep=0.05, trace_life=1000.0, q_point=0.5,
+    q_name=1.0, mark_noise=0.0,   # P21b: share of marks that name a cue; share of naming marks that name a wrong cue
     mu_c=0.05, p_adopt=0.3, delta_c=0.02,
     decoy_period=28.0, rec=1)
 
@@ -136,7 +137,8 @@ def run(**kw):
     P = dict(DEFAULTS); P.update(kw)
     arm = P['arm']; assert arm in ARMS, arm
     fixed = P['slots'] == 'fixed'
-    rng = np.random.default_rng(P['seed'] * 1000 + (0 if fixed else 3))   # same stream in every arm (paired)
+    rng = np.random.default_rng(P['seed'] * 1000 + (0 if fixed else 3))
+    rng_m = np.random.default_rng(P['seed'] * 1000 + 555)   # P21b mark-content draws only   # same stream in every arm (paired)
     B, N, K, MEM = P['B'], P['N'], P['K'], P['MEM']; n = B * N; NREJ = 6
     L, M, V, Gm = P['L'], P['M'], P['V'], P['G_meet']; pbe = 1.0 / V
     need = schedule(P, rng); Y = len(need)
@@ -244,6 +246,9 @@ def run(**kw):
                     for d in rng.choice(np.where(led)[0], nd):
                         c = int(ledby[b][d]) if ledby[b][d] >= 0 else conv_off + int(conv[b])
                         if tr_decoy: c = int(rng.integers(M))
+                        if P['q_name'] < 1.0 or P['mark_noise'] > 0.0:   # P21b; own stream, so defaults reproduce P21
+                            if rng_m.random() >= P['q_name']: place_n += 1; continue     # says only "ate here"
+                            if rng_m.random() < P['mark_noise']: c = int(rng_m.integers(M))   # names a wrong cue
                         trace_c[c] = trace_c.get(c, 0) + 1
         else:
             if conv_on:
