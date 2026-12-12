@@ -1,0 +1,20 @@
+{
+ "_sources": "PYS volumes: Faulkner et al. 2021 PLoS ONE Table 1 (table read). PYS bead counts: d'Errico et al. 2020 JHE, submitted manuscript text only (L8-9 Conus 17, L10 1, L16 1). EOES: PLoS ONE 2026 e0338509 Table 1 (secondary compilation of Texier 2013 and Henshilwood 2014).",
+ "volume": [
+  {"name": "PYS shell beads, L15+L16 (67-62 ka) vs L8-9 rate", "k": 17, "e1": 3.41, "e2": 1.29, "obs": 1},
+  {"name": "PYS shell beads, L15 alone (62 ka) vs L8-9 rate", "k": 17, "e1": 3.41, "e2": 0.50, "obs": 0},
+  {"name": "PYS shell beads, L15+L16 vs L8-11 rate (48-25 ka)", "k": 18, "e1": 7.77, "e2": 1.29, "obs": 1},
+  {"name": "PYS shell beads, L10+L11 (48 ka) vs L8-9 rate", "k": 17, "e1": 3.41, "e2": 4.36, "obs": 1},
+  {"name": "PYS shell beads, L15+L16 vs L10+L11 rate", "k": 1, "e1": 4.36, "e2": 1.29, "obs": 1}
+ ],
+ "threshold": [
+  {"name": "L8-9 rate (17 in 3.41 m3)", "k": 17, "e1": 3.41},
+  {"name": "L8-11 rate (18 in 7.77 m3)", "k": 18, "e1": 7.77},
+  {"name": "L10-11 rate (1 in 4.36 m3)", "k": 1, "e1": 4.36}
+ ],
+ "fragment": [
+  {"name": "Klipdrift PCA (base) vs PAY-PBE", "k": 94, "n": 2208, "m": 282, "obs": 1},
+  {"name": "Diepkloof Early HP vs Intermediate+Late HP", "k": 241, "n": 15306, "m": 1359, "obs": 4},
+  {"name": "Apollo 11 HP vs Diepkloof all HP", "k": 249, "n": 17044, "m": 4081, "obs": 2}
+ ]
+}
