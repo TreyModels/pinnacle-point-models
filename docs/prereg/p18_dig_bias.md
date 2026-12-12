@@ -139,3 +139,14 @@ used layers), stratigraphic order, determinism by seed.
 ## Changes after seeing results
 
 None yet. Any change will go in a dated section here and will not alter the rules above.
+
+### Added 12 Dec 2026, after a 3 percent smoke run (changed after seeing results)
+
+The smoke run (tiny samples, not reported) showed the linear classifier near chance at every effort. I checked it was not a
+bug: feature means do differ between histories, but nuisance spread swamps them. Two analyses are **added**; no rule,
+range or measure above is changed, and the verdict still uses only P2 as defined above.
+
+1. A secondary classifier: the same L2 logistic regression on the features plus all pairwise products. Reported next to
+   the primary one. The 80 percent effort statement uses the better of the two, and says which.
+2. Five extreme-effort cells beyond the grid (up to 80 sites, 16 times volume, 400 layers per site, dating error down to
+   1 percent), to see whether 80 percent correct calls is reachable at all and which input limits it.
