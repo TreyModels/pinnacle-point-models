@@ -47,7 +47,7 @@ At S = 0.5 the bundle never wins either score.
 
 ## Verdict (pre-set, main setting, R of 45 or more)
 
-- Survival: **SUPPORTED** (13 winning cells, L* at or below 0.1 in all but none; the largest L* is 0.062).
+- Survival: **SUPPORTED** (13 winning cells, L* at or below 0.1 in every one; the largest L* is 0.062).
 - Food: **SUPPORTED** (17 winning cells).
 - Mild severity: supported (12 cells). **Capped severity: REJECTED** (0 cells). When the loss from a missed event is capped at 1.0 ln, almost every arm survives and there is nothing to gain.
 - Overhead: survival verdict holds at 0, 0.025 and 0.10 V (13 cells each). **At 0.20 V it is REJECTED (0 cells).** The practice must cost less than about the 0.10 V mark.
