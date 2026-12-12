@@ -201,4 +201,28 @@ for nm, kw in (('R0.1', dict(R_=0.1)), ('R0.5', dict(R_=0.5)), ('att2', dict(att
     if not ti: ti = {s: v for s, v in stable(cell('main', 'tides')).items() if s in sh}
     r1 = ratio_paired(sh, ti, mean)[0]; r2 = ratio_paired(sh, de, mean)[0] if de else float('nan')
     P('- %s: %.2f, %.2f' % (nm, r1, r2))
+# ---------------- diagnostics (server worlds only) and post-hoc ablation
+P('\n## Which problem carries the working count in the final 1,000 years (worlds with the diagnostic)\n')
+P('| world | cult | n | tide count rule | menses-type (M or A) by count | birth-type (P or Bx) by count |')
+P('|---|---|---|---|---|---|')
+for arm in ('tides', 'shared', 'decoupled'):
+    for cult in ('off', 'placebo', 'on'):
+        c = [o for o in cell('main', arm, 0.0, cult).values() if 'diag' in o]
+        if not c: continue
+        m1 = 'M' if arm == 'shared' else 'A'; m2 = 'P' if arm == 'shared' else 'Bx'
+        g = lambda k: mean([o['diag'].get(k, float('nan')) for o in c]) if arm != 'tides' or k == 'tide_count' else float('nan')
+        P('| %s | %s | %d | %.2f | %.2f | %.2f |' % (arm, cult, len(c), g('tide_count'), g(m1 + '_count'), g(m2 + '_count')))
+P('\n(Share of the final-1,000-year checks at which at least one living adult held that kind of working count, mean over worlds.)')
+abl = defaultdict(dict)
+for o in R:
+    if o['task']['cell'].startswith('abl'): abl[o['task']['cell']][o['task']['seed']] = o
+if abl:
+    P('\n## Post-hoc ablation (not pre-registered): shared world, nutrition 0, cult off\n')
+    base_sh = stable(cell('main', 'shared')); base_de = stable(cell('main', 'decoupled')); base_ti = stable(cell('main', 'tides'))
+    for nm, c in sorted(abl.items()):
+        st = stable(c); s_ = sorted(st)
+        P('- %s: stable count %s; same seeds: shared main %.2f, decoupled %.2f, tides %.2f; median gens to count forecaster %.1f; mean final-1,000 share %.2f; diag %s' %
+          (nm, fmt_share(int(sum(st.values())), len(st)), mean([base_sh[k] for k in s_ if k in base_sh]), mean([base_de[k] for k in s_ if k in base_de]),
+           mean([base_ti[k] for k in s_ if k in base_ti]), med(list(gen_first(c).values())), mean([o['stable_share'] for o in c.values()]),
+           {k: round(mean([o['diag'][k] for o in c.values()]), 2) for k in ('tide_count', 'M_count', 'P_count')}))
 print('\n'.join(out))
