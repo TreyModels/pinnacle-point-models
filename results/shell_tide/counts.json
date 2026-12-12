@@ -1,0 +1,17 @@
+{
+ "_note": "MNI exactly as tabulated. PP13B: Marean et al. 2007 Nature 449:905-908, Table 2 (table read); barnacles dropped per the frozen rule (molluscs, chitons, urchins only). Klasies: Wurz, Pickering and Mentzer 2022 Front. Earth Sci. 10:1001370, Table 3 (table read; incidentals already excluded by the authors). 'Diloma sinensis' kept under that name (see results file). Coast distance: text statements only.",
+ "layers": [
+  {"site": "PP13B", "layer": "LC-MSA Lower", "age": "164 +/- 12", "coast": "within 5 km (Marean 2010 text) / 5-10 km (Marean 2007 text)",
+   "taxa": {"Perna perna": 14, "Choromytilus meridionalis": 1, "Mytilidae": 1, "Donax spp.": 1, "Scutellastra argenvillei": 0, "Patellidae": 1, "Oxystele spp.": 1, "Turbo sarmaticus": 1, "Burnupena spp.": 1, "Whelk": 1, "Chiton": 1, "Turritellidae": 0, "Helcion sp.": 1, "Nodilittorina spp.": 1}},
+  {"site": "PP13B", "layer": "LC-MSA Middle", "age": "132 +/- 12", "coast": "5-10 km (Marean 2010 text)",
+   "taxa": {"Perna perna": 39, "Choromytilus meridionalis": 1, "Mytilidae": 1, "Donax spp.": 0, "Scutellastra argenvillei": 1, "Patellidae": 5, "Oxystele spp.": 0, "Turbo sarmaticus": 4, "Burnupena spp.": 1, "Whelk": 1, "Chiton": 1, "Turritellidae": 1, "Helcion sp.": 1, "Nodilittorina spp.": 4}},
+  {"site": "PP13B", "layer": "LC-MSA Upper", "age": "120 +/- 7", "coast": "MISSING (MIS 5e high stand, presumably near)",
+   "taxa": {"Perna perna": 20, "Patellidae": 1, "Burnupena spp.": 1, "Nodilittorina spp.": 1}},
+  {"site": "Klasies main", "layer": "SMONE", "age": "about 106-110 or younger (bracket)", "coast": "MISSING",
+   "taxa": {"Dinoplax gigas": 0, "Turbo sarmaticus": 94, "Cymbula oculus": 1, "Diloma sinensis": 1, "Donax serra": 1, "Perna perna": 82, "Haliotis midae": 4, "Scutellastra argenvillei": 2, "Burnupena limbosa": 10, "Scutellastra longicosta": 1, "Patella sp.": 1, "Other": 1}},
+  {"site": "Klasies main", "layer": "BOS", "age": "> 110", "coast": "MISSING",
+   "taxa": {"Dinoplax gigas": 4, "Turbo sarmaticus": 53, "Cymbula oculus": 4, "Diloma sinensis": 44, "Donax serra": 2, "Perna perna": 78, "Haliotis midae": 2, "Scutellastra argenvillei": 2, "Burnupena limbosa": 29, "Scutellastra longicosta": 2, "Patella sp.": 4, "Other": 5}},
+  {"site": "Klasies main", "layer": "SBLS", "age": "> 110", "coast": "MISSING",
+   "taxa": {"Dinoplax gigas": 2, "Turbo sarmaticus": 6, "Cymbula oculus": 3, "Diloma sinensis": 3, "Donax serra": 1, "Perna perna": 18, "Haliotis midae": 0, "Scutellastra argenvillei": 0, "Burnupena limbosa": 11, "Scutellastra longicosta": 1, "Patella sp.": 4, "Other": 1}}
+ ]
+}
