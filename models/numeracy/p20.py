@@ -517,15 +517,21 @@ def run(**kw):
             series.append([y, int(sign_fc), int(cnt_fc), int(work_cnt), float(tide_gain[so].mean()/Gstar) if so.any() else np.nan,
                            float(tide_gain[co].mean()/Gstar) if co.any() else np.nan,
                            float(tide_gain[adult].mean()/Gstar), int(cult.sum()), [int(x) for x in hold],
-                           int(sum(((xsol[j] > 0) & fert).sum() for j in probs))])
+                           int(sum(((xsol[j] > 0) & fert).sum() for j in probs)),
+                           # diagnostics (no random draws): adults holding a working tide count rule; per extra problem,
+                           # living holders of a count solution (>= 4) and of a sign solution
+                           int(sum(1 for i in cand if any(rule_L(r) >= 4 and ok_rule.get(int(r)) for r in keep[i] if r >= 0))),
+                           {j: [int(((xsol[j] == 2) & (xreq[j] >= 4) & adult).sum()), int(((xsol[j] == 1) & adult).sum())] for j in probs}])
     S = series; last = [r for r in S if r[0] >= Y - 1000]
+    diag = dict(tide_count=float(np.mean([r[10] > 0 for r in last])) if last else 0.0)
+    for j in probs: diag[j + '_count'] = float(np.mean([r[11][j][0] > 0 for r in last])) if last else 0.0
     stable = float(np.mean([r[3] > 0 for r in last])) if last else 0.0
     ts = sorted(tsolve.values())
     out = dict(params={k: (list(v) if isinstance(v, tuple) else v) for k, v in P.items()}, Gstar=Gstar,
                first=first, stable_share=stable, stable=bool(stable >= 0.9),
                lost_total=lost_total, lost_before=lost_before, inventions=inventions,
                tsolve=tsolve, t2=(ts[1]-ts[0]) if len(ts) >= 2 else None, t1=ts[0] if ts else None,
-               cult_events=cult_events, series=S[::10])
+               cult_events=cult_events, diag=diag, series=S[::10])
     # final frozen-wrong check: frozen canonical rule failing Away on the held-out year
     fw = []
     for e in cult_events:
