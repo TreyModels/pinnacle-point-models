@@ -10,7 +10,7 @@ def load(fn):
 def wilson(x, n, z=1.96):
     if n == 0: return (np.nan, np.nan)
     ph = x / n; d = 1 + z * z / n; c = (ph + z * z / (2 * n)) / d; h = z * np.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n)) / d
-    return (c - h, c + h)
+    return (max(0.0, c - h), min(1.0, c + h))
 
 def mci(v):
     v = np.asarray(v, float); m = v.mean(); b = [rng.choice(v, len(v)).mean() for _ in range(1000)]
