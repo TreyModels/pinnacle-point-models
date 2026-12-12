@@ -150,3 +150,12 @@ range or measure above is changed, and the verdict still uses only P2 as defined
    the primary one. The 80 percent effort statement uses the better of the two, and says which.
 2. Five extreme-effort cells beyond the grid (up to 80 sites, 16 times volume, 400 layers per site, dating error down to
    1 percent), to see whether 80 percent correct calls is reachable at all and which input limits it.
+
+### Added 12 Dec 2026, after the full run (changed after seeing results)
+
+At extreme effort, true flickers (c) rarely showed two gaps. Inspection showed why: a few layers that straddle a true
+gap carry a little use, huge volumes detect it, and dating scatter drops those positives inside the gap. One suspect
+was layers built across long empty spells. I added an **optional** `hiatus_break` parameter to `dig()` (default off, so
+every pre-registered number is unchanged) that forces a layer break at empty spells of 1 kyr or more, and reran the
+verdict and three discrimination cells with it (`robust_p18.py`, `results/p18_robust.json`). This is a robustness check
+only. The verdict rule and its inputs are unchanged.

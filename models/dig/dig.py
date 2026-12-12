@@ -216,7 +216,13 @@ def dig(history, params, rng):
             continue
         L = max(1, int(round(p['layers_med'] * np.exp(0.5 * rng.standard_normal()))))
         L = min(L, idx.size)
-        brk = np.sort(rng.choice(np.arange(1, idx.size), L - 1, replace=False)) if L > 1 else np.array([], int)
+        hb = p.get('hiatus_break')               # post-hoc option: always break at empty spells >= hb kyr
+        forced = np.flatnonzero(np.diff(idx) * DT >= hb) + 1 if hb else np.array([], int)
+        nfree = max(0, L - 1 - forced.size)
+        pool = np.setdiff1d(np.arange(1, idx.size), forced)
+        free = rng.choice(pool, min(nfree, pool.size), replace=False) if nfree > 0 and pool.size else np.array([], int)
+        brk = np.sort(np.concatenate([forced, free]).astype(int))
+        L = brk.size + 1
         starts = np.concatenate([[0], brk])
         n = np.diff(np.concatenate([starts, [idx.size]]))
         ta = np.add.reduceat(ages[idx], starts) / n
