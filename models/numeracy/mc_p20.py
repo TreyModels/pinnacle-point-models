@@ -47,6 +47,7 @@ if __name__ == '__main__':
     if os.environ.get('SHARD'):                      # e.g. SHARD=0/3 keeps seeds with seed % 3 == 0
         ks, m_ = os.environ['SHARD'].split('/'); ks = set(map(int, ks.split(','))); m_ = int(m_)
         T = [t for t in T if t['seed'] % m_ in ks]          # SHARD=1,2/3 keeps two thirds
+    if os.environ.get('CELLS'): T = [t for t in T if t['cell'] in os.environ['CELLS'].split(',')]   # e.g. CELLS=main
     if os.environ.get('MINSEED'): T = [t for t in T if t['seed'] >= int(os.environ['MINSEED'])]   # extra seeds only
     if os.environ.get('REVERSE'): T = T[::-1]            # highest seeds first (to meet another machine in the middle)
     print('tasks', len(T), 'already', len(done), flush=True)
