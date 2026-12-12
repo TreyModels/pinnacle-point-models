@@ -15,14 +15,23 @@ import numpy as np, json, sys, multiprocessing as mp
 DG={s:{k:np.array(v) for k,v in o.items()} for s,o in json.load(open('daily_gain.json')).items()}
 NY=9; YD=365
 
+EG={}
+def earned_yearly(s,payoff):
+    name={'earned':'earned_gain.json','earned0':'earned_gain_eye0.json'}[payoff]
+    if name not in EG: EG[name]=json.load(open(name))['series']
+    return {'e_'+k:np.array(v)[:NY*YD].reshape(NY,YD).mean(1) for k,v in EG[name][s].items()}
+
 def yearly(s):
     g=DG[s]; out={}
     for k,v in g.items(): out[k]=v[:NY*YD].reshape(NY,YD).mean(1)
     return out
 
 def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_decay=0.98,mix=0.05,n_init=2,delta=0.0,residence=False,q_shore=0.25,a_in=0.25,cm=0.05,I_in=1.0,sd_in=0.0,noshore=False,shock_R=0,shock_D=0,shock_cut=0.0,window=None,evolve=False,zpd=False,a0=0.5,W_ref=15.0,k_teach=3,c_lab=0.3,W_lo=4.0,W_hi=30.0,tribute=0.3,seed=1,log=None,B=10,Y=2000,K0=25,
-        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01):
+        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01,payoff='typed',legacy_secret_f0=False):
+    # payoff: 'typed' (default, the original 0.9/0.5 shares of the oracle) or 'earned' / 'earned0' (earned.py: best calendar
+    # rule scored on the tides with a 1-day / perfect moon reading). legacy_secret_f0=True restores the line-174 bug (review 10).
     rng=np.random.default_rng(seed); G=yearly(s)
+    if payoff!='typed': G.update(earned_yearly(s,payoff))
     rr=np.array(r,float)
     if not possible: rr[2:]=0.0
     f=min(0.95,f0*rit_mult) if ritual else f0
@@ -36,6 +45,9 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
     teacher_of={}
     def tier_gain(p,y):
         m,sh,se,dp=p
+        if payoff!='typed':
+            k='full' if (m and sh and se and dp) else 'ms' if (m and sh and se) else 'moonshift' if (m and sh) else 'moon' if m else 'shift' if sh else 'none'
+            return G['e_'+k][y]
         if m and sh and se and dp: q=0.9
         elif m and sh and se: q=0.5
         else: q=0.0
@@ -45,7 +57,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
         return q*G['perfect'][y]+(1-q)*base
     if residence:
         from res import Res
-        RS=Res(s,B,q=q_shore,a=a_in,cm=cm,I=I_in,sd=sd_in,noshore=noshore,seed=seed,Y=Y,shock_R=shock_R,shock_D=shock_D,shock_cut=shock_cut)
+        RS=Res(s,B,payoff=payoff,q=q_shore,a=a_in,cm=cm,I=I_in,sd=sd_in,noshore=noshore,seed=seed,Y=Y,shock_R=shock_R,shock_D=shock_D,shock_cut=shock_cut)
     def code(p):
         m,sh,se,dp=p
         return 'full' if (m and sh and se and dp) else 'ms' if (m and sh and se) else 'moon' if m else 'shift' if sh else 'none'
@@ -171,7 +183,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
             w=np.exp(beta*(st[mb]-st[mb].max())); w/=w.sum()
             T=rng.choice(mb,size=len(yb),p=w)
             if secret:
-                fm=np.where(ini[yb][:,None]&P[T].all(1)[:,None],fs,f0)*np.ones((1,4))
+                fm=np.where(ini[yb][:,None]&P[T].all(1)[:,None],fs,f0 if legacy_secret_f0 else f)*np.ones((1,4))   # was f0 (review 10)
                 # holders keep pieces 2-3 from non-initiates
                 block=(~ini[yb])[:,None]&P[T].all(1)[:,None]&(np.arange(4)[None,:]>=2)
                 cp=P[T]&(rng.random((len(yb),4))<fm)&~block
