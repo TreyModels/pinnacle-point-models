@@ -124,6 +124,8 @@ class World:
                     idx = np.where((self.band == b) & (self.age >= p['adult']))[0]
                     self.S[idx] = self.rng.integers(0, self.NP, (len(idx), p['K'])) if arm == 'tide' else -2
                     if secret: self.init[idx] = True
+        if not p.get('seed_rite', True):          # exploratory story-only arm: story seeded, rite and marks never exist
+            self.Rb_band[:] = False; self.Mb_band[:] = False
         self.t = 0
         self.log = dict(net=[], bandfc=[], cult=[], hollow=[], falseband=[], R=[], M=[], wrong=[], story_true=[])
 
