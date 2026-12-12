@@ -12,11 +12,15 @@ def wk(a): a=np.asarray(a,float); return a[:NW*7].reshape(NW,7).mean(1)
 PH=(LUN[3:NW*7:7]%15)//4          # moon phase bin of each week (0 ~ spring, 3 ~ late neap)
 SE=SEA[3:NW*7:7]
 class Res:
-    def __init__(s,ratio,B,q=0.25,a=0.25,cm=0.05,rng=None,I=1.0,sd=0.0,noshore=False,seed=0,Y=5000,shock_R=0,shock_D=0,shock_cut=0.0):
+    def __init__(s,ratio,B,q=0.25,a=0.25,cm=0.05,rng=None,I=1.0,sd=0.0,noshore=False,seed=0,Y=5000,shock_R=0,shock_D=0,shock_cut=0.0,payoff='typed'):
         g=D[ratio]; s.W0=wk(g['shore_live'])*(0 if noshore else 1)
         s.IN={'none':wk(g['in_live']),'shift':wk(g['in_yesterday']),'moon':wk(g['in_learned']),'ms':wk(g['in_learned']),
               'full':0.9*wk(g['in_perfect'])+0.1*wk(g['in_learned'])}
         s.IN['ms']=0.5*wk(g['in_perfect'])+0.5*wk(g['in_learned'])
+        if payoff!='typed':   # earned inland trip pay-offs (earned.py); same days as daily_res.json. prophet.code() has no
+            # moon+shift tier, so 'moon' here is the moon-only choice; the shore camp (watching the water) is unchanged.
+            E=json.load(open({'earned':'earned_gain.json','earnedcal':'earned_gain.json','earned0':'earned_gain_eye0.json'}[payoff]))['series'][ratio]
+            s.IN={'none':wk(E['none']),'shift':wk(E['shift']),'moon':wk(E['moon']),'ms':wk(E['ms']),'full':wk(E['full'])}
         if noshore: s.IN={k:0*v for k,v in s.IN.items()}
         r=np.random.default_rng(seed+77); s.shock=1+sd*r.standard_normal(max(Y,5000)+1)
         s.insh=np.zeros(len(s.shock),bool)
@@ -26,6 +30,7 @@ class Res:
                 s.insh[t0:t0+int(shock_D)]=True; t0+=int(shock_D)+int(r.exponential(shock_R))
             s.shock[s.insh]*=(1-shock_cut)   # yearly inland hunting/scavenging/plant shock, shared by all bands
         s.I=I
+        s.full_exact=payoff!='earnedcal'   # 'earnedcal': a full holder expects the shore week from moon phase and season, not the actual week
         s.sin=1+a*np.cos(2*np.pi*(SE-3.5)/6.0); s.q=q; s.cm=cm
         s.loc=np.zeros(B,int); s.last=np.full(B,s.W0.mean())   # 0 inland, 1 shore
         # what knowledge lets you expect (means over all weeks: a fair stand-in for years of watching)
@@ -38,7 +43,8 @@ class Res:
         tot=0.0
         for j in range(52):
             w=(y%NY)*52+j; sin=s.sin[w]*s.I*max(0.2,s.shock[s.t])
-            if code=='full': e0=s.W0[w]; e1=s.IN[code][w]
+            if code=='full' and s.full_exact: e0=s.W0[w]; e1=s.IN[code][w]
+            elif code=='full': e0=s.m_phse[(PH[w],SE[w])]; e1=s.in_ph[code][PH[w]]
             elif code=='ms': e0=s.m_phse[(PH[w],SE[w])]; e1=s.in_ph[code][PH[w]]
             elif code=='moon': e0=s.m_ph[PH[w]]; e1=s.in_ph[code][PH[w]]
             else: e0=s.last[b]; e1=s.in_ph[code][PH[w]]
