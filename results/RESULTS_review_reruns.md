@@ -1,6 +1,6 @@
 # Review reruns: P7 to P16 with the review's problems fixed (12 Dec 2026)
 
-Branch `review-fixes` (local, not pushed). Runs on AutoDL 745, 9 CPU cores. Raw output: `results/review/reruns.jsonl`
+Branch `review-fixes`. Run on a rented CPU server (9 to 14 cores). Raw output: `results/review/reruns.jsonl`
 (one line per world). All tables: `results/review/tables.md`, built by `models/prophet/review_tables.py`.
 The site and the published results files were not changed.
 
