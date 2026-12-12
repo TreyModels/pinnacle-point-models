@@ -22,7 +22,8 @@ drifting 28-day decoy cycle).
 Attention: K slots. A kept rule takes a slot. A candidate under test takes a slot for a year. A story about something not
 in use (a dormant story) takes a slot to be told. slots='fixed': dormant stories are told first, search gets what is left
 (P17). slots='priced': search for a problem the agent knows is open displaces dormant stories and idle rules; stories are
-told only with spare room. No arm gets a learning multiplier: a story or a mark only chooses which candidate is tested.
+told only with spare room. No arm gets a learning multiplier: a story or a mark only chooses which candidate is tested, and a search
+uses a story or mark with probability q_point (the same for both), else a random candidate.
 """
 import numpy as np, math, os, sys, json, time
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'numeracy'))
@@ -42,7 +43,7 @@ DEFAULTS = dict(
     M_O=256, rho_O=0.02, v_O=8.0, f_idle=0.1, f_story=0.2,
     p_obs=0.05, phi_rule=0.6, phi_story=0.6, p_tell=0.3, beta=5.0, fscale=10.0,
     hazard=0.025, amax=70, mig=0.02, agenda_years=5,
-    p_dep=0.05, trace_life=1000.0,
+    p_dep=0.05, trace_life=1000.0, q_point=0.5,
     mu_c=0.05, p_adopt=0.3, delta_c=0.02,
     decoy_period=28.0, rec=1)
 
@@ -297,10 +298,10 @@ def run(**kw):
         tc = -np.ones(nt, int); tsrc = -np.ones(nt, int)
         if lore and nt:
             sm = (sj[ti] == tj[:, None]) & (sc[ti] >= 0)
-            hs = sm.any(1); pick = np.argmax(sm * (rng.random((nt, MEM)) + 1e-9), 1)
+            hs = sm.any(1) & (rng.random(nt) < P['q_point']); pick = np.argmax(sm * (rng.random((nt, MEM)) + 1e-9), 1)
             tc[hs] = sc[ti[hs], pick[hs]]; tsrc[hs] = pick[hs]
         if trace_tot and nt:
-            q = np.where((tc < 0) & (tj == 0) & visited[band[ti]])[0]
+            q = np.where((tc < 0) & (tj == 0) & visited[band[ti]] & (rng.random(nt) < P['q_point']))[0]
             if len(q):
                 tkeys = np.fromiter(trace_c.keys(), int); tw = np.fromiter(trace_c.values(), float)
                 cd = tkeys[rng.choice(len(tkeys), len(q), p=tw / tw.sum())]
