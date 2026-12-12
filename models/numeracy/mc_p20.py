@@ -43,7 +43,8 @@ if __name__ == '__main__':
             except Exception: pass
     T = [t for t in tasks(ms, ss, Y) if json.dumps(t, sort_keys=True) not in done]
     if os.environ.get('SHARD'):                      # e.g. SHARD=0/3 keeps seeds with seed % 3 == 0
-        k, m_ = map(int, os.environ['SHARD'].split('/')); T = [t for t in T if t['seed'] % m_ == k]
+        ks, m_ = os.environ['SHARD'].split('/'); ks = set(map(int, ks.split(','))); m_ = int(m_)
+        T = [t for t in T if t['seed'] % m_ in ks]          # SHARD=1,2/3 keeps two thirds
     print('tasks', len(T), 'already', len(done), flush=True)
     with mp.Pool(npr) as pool, open(out, 'a') as f:
         for o in pool.imap(one, T, chunksize=1):
