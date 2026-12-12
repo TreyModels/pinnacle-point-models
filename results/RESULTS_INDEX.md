@@ -20,3 +20,6 @@ All model years are uncalibrated. See ASSUMPTIONS_for_review.md (in tide_abm/) f
 - `RESULTS_b3.md`: frontier with skill cap. Bow did not help spread; ate capacity (artefact of the cap).
 - `RESULTS_b4.md`: no cap. Bow assembled in 73/80 worlds, carried by frontier bands about 12% of the time; still cost about half a notch; no spread gain. Band size, encoding, learning cost, link reliability drive bow persistence.
 - `RESULTS_b5.md` (B5b, fixed): removing windfall −2.1 coastal notches, long window −1.0, graduation gate −1.0 (inland −1.1); markers' strength no effect; bands converged on adulthood at about 20–21; child death up to half of births harmless; bow still lowers the stack (traced to the +3% home benefit assumption). Spread into empty land failed in every version.
+
+## Sampling test (P18, 12 Dec 2026, branch p18-dig-bias)
+- `RESULTS_p18.md`: can archaeological sampling alone make flickers? **Fail for the flicker premise.** At mid digging effort (17 sites), a continuous trait shows 2+ apparent gaps of 5+ kyr in 70% of records, patchy-but-never-lost use in 84%, real flickers in 83%. No effort tried gives 80% correct calls (best about 67%); patchy use and real loss look the same. Verdict hangs most on layers per site. Reusable `dig()` in `models/dig/`. Prereg: `docs/prereg/p18_dig_bias.md`.
