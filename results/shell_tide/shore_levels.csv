@@ -1,0 +1,22 @@
+taxon,common_name,class_primary,in_strict,in_broad,evidence,source,how_read
+Scutellastra cochlear,pear limpet,LOW_ONLY,1,1,dense colonies on the lower shore; defines the 'cochlear zone' of the low shore,Wikipedia species page citing Branch et al. 2008 Two Oceans p.134; Baliwe et al. 2022 Front. Mar. Sci. 9:893260 (limpets common in lower zones),secondary (Wikipedia) + full text (Baliwe) for zone context only
+Scutellastra argenvillei,Argenville's limpet,LOW_ONLY,1,1,low intertidal and shallow subtidal; 'cochlear-argenvillei' zone,Wikipedia species page citing Branch et al. 2010 Two Oceans,secondary
+Scutellastra tabularis,giant limpet,LOW_ONLY,1,1,adults occupy subtidal Ralfsia patches; sparse and hard to find under water,UCT ecology paper (Branch) as quoted in web search summary,search summary only
+Scutellastra barbara,bearded limpet,LOW_ONLY,1,1,juveniles on abalone shells (abalone are low intertidal to subtidal); provisional,Wikipedia species page citing Kensley 1973 and Ridgway et al. 1999,secondary; weak
+Haliotis midae,perlemoen abalone,LOW_ONLY,1,1,rocky reefs from the low intertidal to about 10 m; most in 0-10 m,SeaLifeBase summary 83746; Tarr 1993 MSc thesis (UCT) as quoted in search summary,search summary only
+Dinoplax gigas,giant chiton,LOW_ONLY,1,1,subtidal to at least 5 m,Wikipedia species page citing Kilburn and Rippey 1982,secondary
+Turbo sarmaticus,alikreukel / giant periwinkle,LOW_ONLY,1,1,lower littoral and sublittoral to about 8 m; nearly always submerged; small young live higher,Loftus et al. 2019 post-review MS (NORA) citing Branch et al. 2007 and McLachlan and Lombard 1980; SeaLifeBase 0-8 m,full text (Loftus) + summary page (SeaLifeBase)
+Perna perna,brown mussel,LOW_MID,0,1,dominates the lower mussel zone; P. perna survives better lower on the shore; upper edge reachable on ordinary low tides,Branch et al. 2023 Front. Mar. Sci. 10:1190456 (full text); Rius and McQuaid 2006 and Bownes and McQuaid 2006 Mar. Biol. (abstracts),full text + abstracts
+Scutellastra longicosta,long-spined limpet,LOW_MID,0,1,mid-to-lower intertidal; territorial gardener on Ralfsia,Wikipedia species page,secondary
+Oxystele sinensis (incl. reports as Diloma sinensis),pink-lipped topshell,LOW_MID,0,1,small individuals intertidal; larger individuals migrate deeper,Wikipedia species page,secondary
+Cymbula oculus,goat's eye limpet,MID,0,0,rocky mid-shore zone,SANBI animal-of-the-week page; Wikipedia; Maneveldt et al. 2009 (mid-eulittoral; search summary),secondary
+Scutellastra granularis,granular limpet,MID_HIGH,0,0,settles low then migrates upshore; adults mid to top shore,Branch et al. 2023 Front. Mar. Sci. 10:1190456 Table 1,full text
+Donax serra,white mussel,SANDY,0,0,sandy beach swash zone; not a rocky-shore level; excluded from rocky-shore shares,general knowledge [M]; flagged,memory only; excluded from test
+Burnupena spp.,whelks,UNASSIGNED,0,0,no ecology source read,none,missing
+Helcion spp.,limpet,UNASSIGNED,0,0,no ecology source read,none,missing
+Scutellastra miniata,cinnabar limpet,UNASSIGNED,0,0,no ecology source read,none,missing
+Choromytilus meridionalis,black mussel,UNASSIGNED,0,0,no ecology source read (mainly west coast),none,missing
+Aulacomya atra,ribbed mussel,UNASSIGNED,0,0,intertidal beds to 40 m; spans all levels,Wikipedia species page,secondary
+Patellidae / Patella sp. / Scutellastra sp. indet.,limpets not identified to species,UNASSIGNED,0,0,cannot be placed,n/a,n/a
+Mytilidae indet.,mussel fragments,UNASSIGNED,0,0,cannot be placed (P. perna or C. meridionalis),n/a,n/a
+Other / rare taxa,various,UNASSIGNED,0,0,cannot be placed,n/a,n/a
