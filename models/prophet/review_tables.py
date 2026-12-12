@@ -8,9 +8,11 @@ PUB = {}
 for n in ('p7', 'p8', 'p9', 'p11', 'p12', 'p13', 'p14', 'p15'):
     PUB[n] = [(json.dumps(k), o) for k, o in json.load(open(os.path.join(RESD, n + '_mc.json')))]
 P10 = {i: o for i, q, o in json.load(open(os.path.join(RESD, 'p10_mc.json')))}
-RR = collections.defaultdict(list)
+RR = collections.defaultdict(list); SEEN = set()
 for l in open(os.path.join(RESD, 'review', 'reruns.jsonl')):
-    r = json.loads(l); RR[(r['tag'], r['mode'])].append((r['key'], r['out']))
+    r = json.loads(l); k = (r['tag'], r['mode'], json.dumps(r['key']))
+    if k in SEEN: continue           # a job finished twice (queue restarted) counts once
+    SEEN.add(k); RR[(r['tag'], r['mode'])].append((r['key'], r['out']))
 
 
 def rows(tag, mode, pre):

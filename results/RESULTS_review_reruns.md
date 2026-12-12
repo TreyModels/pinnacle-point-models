@@ -75,7 +75,30 @@ that way: the office stops selecting forecasters because the forecast is not wor
 
 ## P10 (random worlds)
 
-PENDING
+The run was cut short (see Not done), so this uses 234 of the 3,000 published draws: the same draws, the same seeds,
+in all three columns. Over these 234 draws the published regime shares are within 2 points of the full 3,000.
+
+| Regime (share of draws) | Published (bug) | Typed-in, bug fixed | Earned, bug fixed |
+|---|---|---|---|
+| No forecasting | 23% | 20% | 36% |
+| Lone prophet | 13% | 13% | 13% |
+| Lasting office (median food gain) | 50% (0.050) | 54% (0.051) | 27% (0.005) |
+| Common lore | 3% | 3% | 3% |
+| Entrenched | 20% | 19% | 55% |
+| Median food gain, all draws | 0.033 | 0.034 | 0.000 |
+
+Spearman correlation of copy fidelity with: prophet years +0.70 / +0.69 / +0.80; food gain +0.68 / +0.65 / +0.30;
+band size gain +0.56 / +0.50 / +0.11 (published / bug fixed / earned).
+
+- The secret-rite bug matters little. It moves the correlations for secret rite (-0.04 to +0.06) and ritual
+  (+0.17 to +0.25) a little. Regime shares change by 1 to 4 points.
+- With the earned pay-off, fidelity still decides who holds the calendar and leads (+0.80). It no longer decides food
+  or band size much, because the calendar is worth almost nothing.
+- The "lasting office" regime halves and its food gain falls from 0.050 to 0.005. "Entrenched" nearly triples.
+
+Verdicts: "teaching fidelity is the master variable" holds for forecasting, shrinks for food and band size.
+"Lasting office with competent leaders in half the worlds" shrinks to about a quarter and pays almost nothing.
+The P10 result "leaders' women have 1.23 times the births" was not recomputed.
 
 ## P16 sensitivity
 
@@ -135,4 +158,13 @@ and band size do not differ between media.
 
 ## Not done
 
-- PENDING
+- The queue on the server was stopped from outside at about 06:21 UTC. Another process (not started by this session)
+  then restarted the same queue with 14 workers on cores 2 to 15 in this folder, and that also stopped at about 06:24.
+  A separate session's P20 job now uses cores 3 to 11. I stopped my own restart and did not start again.
+  Finished before the stop: everything above. Not finished: P10 beyond 234 draws; P15 at teaching 0.1; P13 at 4.5x;
+  the perfect-reader version of P7 and P8. P11 was run at youth labour cost 0.3 only (the site setting).
+- The perfect-reader version was run for P9 and P14 only. The calendar-expectation version for P13 to P15 only.
+- P16 used 6 seeds per cell, not 12. The P16 marks and proof rungs were not swept under `sd_rule='eye'` with other
+  own-correction rates (talk, counting and proof only).
+- Not addressed here: weather draws, `demo`, `DEFAULT`, `q_shore` in P14 and P15, the Hidalgo and adolescence
+  wording, and the kcal source (review findings 4, 6, 7, 8, 12 and housekeeping).
