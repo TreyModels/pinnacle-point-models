@@ -72,6 +72,25 @@ def test_persistence_good_when_phi_high_bad_when_phi_low():
     assert hi > 0.5 and lo < 0.0
 
 
+def test_survival_layer():
+    out = p22.run_cell(10.0, 3.0, 2.0, 15, 80, 13, [0.5, 0.99])
+    names = out['surv_names']
+    al = out['alive'][0].mean(0)                 # main severity, mean over reps per arm
+    nm = {n: i for i, n in enumerate(names)}
+    assert al[nm['null']] < 0.2                  # unprepared hazards at R = 10 are lethal
+    assert al[nm['oracle']] > al[nm['null']]
+    assert al[nm['inst_k0.05_f0.99']] > al[nm['inst_k0.05_f0.5']]
+    # costs only reduce the institution's growth
+    g = out['growth'][0].mean(0)
+    assert g[nm['inst_k0.1_f0.99']] < g[nm['inst_k0.025_f0.99']]
+
+
+def test_survival_off_matches_on_for_payoff():
+    a = p22.run_cell(3.0, 1.0, 2.0, 15, 30, 2, [0.9], survival=True)
+    b = p22.run_cell(3.0, 1.0, 2.0, 15, 30, 2, [0.9], survival=False)
+    assert np.allclose(a['inst'], b['inst']) and np.allclose(a['solo'], b['solo'])
+
+
 if __name__ == '__main__':
     for k, v in list(globals().items()):
         if k.startswith('test_'): v(); print('ok', k)

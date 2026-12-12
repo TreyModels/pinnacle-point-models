@@ -32,12 +32,12 @@ noisy for one person to learn it in a productive life.
 | Institution arm | a ledger of every past event (counts and class means of the cue). Each generation (25 years) it keeps a share f of its weight (fidelity) and its class means take a random-walk step with variance (1 - f)^2. Steady drift error is about (1 - f) / 2 in cue-sd squared. Everyone acts on the ledger. Same learner, same prior, same decision rule. No learning multiplier | [A] |
 | Institution cost | kappa per person-year in units of V (time and food together, half each), paid every year whether the event comes or not, taken off the institution's net pay-off. Main kappa = 0.05 V | [A] |
 | Oracle | knows the cue rule. A reference, not an arm | |
-| Time | 900 years or 36 cycles, whichever is longer; the last 40% of events are scored (the institution has had at least 60% of the run to build its ledger). Same events and cues in every arm and every cell of a given R (paired) | |
+| Time | 1,400 years or 36 cycles, whichever is longer; the last 40% of events are scored (the institution has had at least 60% of the run to build its ledger). Same events and cues in every arm and every cell of a given R (paired) | |
 | Replicates | 400 per cell | |
 
 ## Grid
 
-R: 0.04, 0.5, 1, 2, 3, 5, 7, 10, 15, 25, 35, 50, 70, 100, 150, 300 years (16). S: 0.25, 0.5, 0.75, 1, 1.5, 2, 3, 5 (8).
+R: 0.04, 0.5, 1, 2, 3, 5, 7, 10, 15, 25, 35, 50, 70, 100, 150, 300, 600, 1000, 3000 years (19; the last three are added by Amendment 1 to look for a ceiling). S: 0.25, 0.5, 0.75, 1, 1.5, 2, 3, 5 (8).
 Fidelity f: 0.5, 0.7, 0.8, 0.9, 0.95, 0.99. Cost kappa (taken off after the run, so it costs nothing to sweep): 0.01, 0.025,
 0.05, 0.10, 0.20, 0.40.
 Main setting (the "realistic" point): f = 0.9, kappa = 0.05, tau = 2, learn age 15.
@@ -102,3 +102,40 @@ literature points on S.
 Unit tests and four timing cells at S = 1, 200 replicates, R = 0.04, 1, 10 and 300, f from 0.5 to 0.99. Seen:
 persistence near 0.97 at R = 0.04 (tau = 2), solo learners fast at R = 0.04 and not at 300, ledger close to oracle at
 f = 0.99. Nothing was changed after seeing them. None is in the production file.
+
+## Amendment 1 (13 December 2026, before any production run): survival score, descriptive thresholds, ceiling
+
+Added at the request of the coordinator and Trey. No production run had started; the model file was changed only to add
+the survival layer and the longer R values, and the unit tests were rerun. The mean-food rules above are unchanged.
+
+**A. Second score: survival.** Rare-disaster lore (for example the smong tradition on Simeulue) can pay on survival and
+not on average food. So every arm is also scored on a band's food stock over the last 1,000 years of each run (same events
+and decisions as the food score, so arms stay paired). The stock starts at ln = 0, grows 0.02 a year, and is capped at
+ln = +1 (storage). Per event, in ln units, with a = share of the band that acts (each of the 12 ages acts or not), and
+the annual stake ell_ann = 0.10 (ell = ell_ann * R / B, the same equal annual stake as the food score):
+loss ell * (1 - a) when the event is on; loss 0.5 * ell * a when it is off. The institution also pays kappa * ell_ann a
+year. The band is **wiped out (absorbing)** if ln stock falls below -1.5 (the starvation floor). Reported per arm and cell:
+survival probability over 1,000 years (alive at the end, 400 replicates), and the geometric growth rate (mean ln change per
+year, ignoring the cap and the floor). Institution survival is for kappa 0.025, 0.05, 0.10 and every f.
+Severity variants (all pre-set): main (ell_ann = 0.10), mild (0.03), capped (event loss never above 1.0 ln).
+The survival map uses the same definitions of win (advantage at least 0.01 in survival probability, lower 95% bound above
+0, against the best non-institutional arm by mean survival among null, persistence, solo) and the same pass and fail rules
+1 to 3, applied separately. The headline verdict stays the food verdict; the survival verdict is reported next to it.
+Built-in assumption: with an equal annual stake, a rare event is a very large loss (R = 100 means ln 33). Unprepared
+rare events are therefore almost always fatal in the main variant. That is the structure of the survival map, not a
+finding. The mild and capped variants show how far the result depends on it.
+
+**B. The thresholds are ours, not theory.** The win bar (0.01 V, lower bound above 0), the 80% solo-hard line, R of 45,
+S of 3 and the verdict labels are conventions set by us. They are used to give a verdict and are treated as descriptive.
+The results file reports the full graded map (advantage, 95% interval, best non-institutional arm) for every cell, and
+lists separately every cell where the institution has a real but sub-bar advantage (lower bound above 0 but advantage
+under 0.01 V) and every cell with a positive advantage whose interval includes 0.
+
+**C. Ceiling at very long R.** For R of 300, 600, 1,000 and 3,000, and each f, report the ledger's gross payoff as a share
+of the oracle's, and the institution's advantage and survival. A ceiling is read as present if, for some f, the advantage
+or survival gain is positive at some R and falls to no longer positive at a larger R, with the ledger share of the oracle
+falling. In this model fidelity f is lost weight per generation, so an event ledger kept at f decays by f^(R / 25) between
+events. The effect is built in. What the grid shows is where it bites for each f.
+
+Smoke runs after this amendment: unit tests and three timing cells (R = 0.04, 10, 3,000), S = 1; not in the production
+file; no change made after seeing them.

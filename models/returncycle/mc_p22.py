@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import p22
 
-RS = (0.04, 0.5, 1, 2, 3, 5, 7, 10, 15, 25, 35, 50, 70, 100, 150, 300)
+RS = (0.04, 0.5, 1, 2, 3, 5, 7, 10, 15, 25, 35, 50, 70, 100, 150, 300, 600, 1000, 3000)
 SS = (0.25, 0.5, 0.75, 1, 1.5, 2, 3, 5)
 FS = (0.5, 0.7, 0.8, 0.9, 0.95, 0.99)
 TAUS = (2.0, 0.5, 8.0)         # main first
@@ -32,10 +32,19 @@ def work(args):
     lines = []
     for S in todo:
         t0 = time.time()
-        o = p22.run_cell(R, S, tau, la, reps, SEED, FS, cell_id=cid)
+        surv = (tau == 2.0 and la == 15)
+        o = p22.run_cell(R, S, tau, la, reps, SEED, FS, cell_id=cid, survival=surv)
         d = dict(R=R, S=S, tau=tau, la=la, reps=reps, fs=list(FS), secs=round(time.time() - t0, 2))
         for k, v in o.items():
-            d[k] = np.round(v, 5).tolist()
+            if k == 'surv_names':
+                d[k] = v
+            elif k == 'alive':        # (variant, rep, arm) -> one 0/1 string per variant and arm
+                d[k] = [[''.join('1' if z else '0' for z in v[i, :, j]) for j in range(v.shape[2])] for i in range(v.shape[0])]
+            elif k == 'growth':       # per-rep for the main variant, means for the others
+                d['growth_main'] = np.round(v[0].T, 4).tolist()
+                d['growth_mean'] = np.round(v.mean(1), 5).tolist()
+            else:
+                d[k] = np.round(v, 5).tolist()
         lines.append(json.dumps(d))
     return lines
 
