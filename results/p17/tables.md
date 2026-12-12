@@ -296,6 +296,54 @@
 | 16 | open | 100 | 2.24 | 1.50 | 1.99 | 2.62 | 0.25 | 1.50 [0.93, 1.83] | 1.12 [0.78, 1.50] | SERIOUS FAIL (lore is a trap) | 0.00 | 0.00 | 0.00 |
 | 16 | cult | 100 | 2.24 | 1.75 | 1.75 | 2.12 | 0.25 | 1.29 [0.93, 1.67] | 1.29 [0.95, 2.00] | SERIOUS FAIL (lore is a trap) | 0.00 | 0.00 | 0.00 |
 
+### Test A, plow0.3: years from need returning to first adult passing Away and Moved (censored at 200 counted as 200)
+
+| K | telling | break (yr) | arm | n | median [95% CI] | IQR | censored | relit at first test | burn-in solved |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | open | 100 | nothing | 60 | 2.87 [2.37, 3.49] | 2.18-4.49 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | own | 60 | 7.85 [6.86, 9.97] | 4.18-14.77 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | scrambled | 60 | 2.37 [1.62, 3.12] | 1.50-4.11 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | scrsign | 60 | 5.11 [3.74, 7.48] | 2.68-9.47 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | full | 60 | 0.00 [0.00, 0.25] | 0.00-0.25 | 0.00 | 0.53 | 1.00 |
+
+#### Verdicts, plow0.3 (Own vs Nothing and vs Scrambled; ratio = median Own / median other, paired bootstrap 95% CI)
+
+| K | telling | break | Own | Nothing | Scrambled | Sign-scr. | Full | Own/Nothing | Own/Scrambled | verdict | worlds with a true story at return | share holding true story | share holding a false shore story |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | open | 100 | 7.85 | 2.87 | 2.37 | 5.11 | 0.00 | 2.74 [2.07, 3.77] | 3.32 [2.32, 5.21] | SERIOUS FAIL (lore is a trap) | 0.00 | 0.00 | 0.00 |
+
+### Test A, forget0.03: years from need returning to first adult passing Away and Moved (censored at 200 counted as 200)
+
+| K | telling | break (yr) | arm | n | median [95% CI] | IQR | censored | relit at first test | burn-in solved |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | open | 100 | nothing | 60 | 2.62 [2.24, 3.24] | 1.43-3.80 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | own | 60 | 6.61 [4.61, 9.97] | 2.93-14.27 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | scrambled | 60 | 2.99 [2.49, 3.99] | 1.75-5.30 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | scrsign | 60 | 3.99 [2.74, 5.11] | 1.93-6.23 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | full | 60 | 0.12 [0.00, 0.25] | 0.00-0.25 | 0.00 | 0.50 | 1.00 |
+
+#### Verdicts, forget0.03 (Own vs Nothing and vs Scrambled; ratio = median Own / median other, paired bootstrap 95% CI)
+
+| K | telling | break | Own | Nothing | Scrambled | Sign-scr. | Full | Own/Nothing | Own/Scrambled | verdict | worlds with a true story at return | share holding true story | share holding a false shore story |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | open | 100 | 6.61 | 2.62 | 2.99 | 3.99 | 0.12 | 2.52 [1.62, 3.91] | 2.21 [1.26, 3.83] | SERIOUS FAIL (lore is a trap) | 0.00 | 0.00 | 0.00 |
+
+### Test A, qstory0.2: years from need returning to first adult passing Away and Moved (censored at 200 counted as 200)
+
+| K | telling | break (yr) | arm | n | median [95% CI] | IQR | censored | relit at first test | burn-in solved |
+|---|---|---|---|---|---|---|---|---|---|
+| 4 | open | 100 | nothing | 60 | 2.74 [2.24, 3.74] | 1.75-5.36 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | own | 60 | 4.86 [3.24, 5.61] | 2.18-6.73 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | scrambled | 60 | 3.24 [2.62, 3.74] | 1.99-4.30 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | scrsign | 60 | 2.74 [2.49, 3.37] | 1.68-4.24 | 0.00 | 0.00 | 1.00 |
+| 4 | open | 100 | full | 60 | 0.25 [0.00, 0.25] | 0.00-0.25 | 0.00 | 0.47 | 1.00 |
+
+#### Verdicts, qstory0.2 (Own vs Nothing and vs Scrambled; ratio = median Own / median other, paired bootstrap 95% CI)
+
+| K | telling | break | Own | Nothing | Scrambled | Sign-scr. | Full | Own/Nothing | Own/Scrambled | verdict | worlds with a true story at return | share holding true story | share holding a false shore story |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | open | 100 | 4.86 | 2.74 | 3.24 | 2.74 | 0.25 | 1.77 [1.00, 2.39] | 1.50 [0.96, 1.91] | SERIOUS FAIL (lore is a trap) | 0.00 | 0.00 | 0.00 |
+
 ### Burn-in (150 years with the need on), main grid: median years to first solve, by arm and K (open and cult pooled, L=25 rows only)
 
 | K | nothing | own | scrambled | scrsign | full |
@@ -330,20 +378,20 @@
 
 | K | gamma | world | arm | naive median [95% CI] | after-shore median [95% CI] | speed-up naive/after [95% CI] | censored naive / after | shore solved (after) |
 |---|---|---|---|---|---|---|---|---|
-| 2 | 2 | real | nothing | 0.50 [0.25, 2.62] | 3.49 [2.37, 6.73] | 0.14 [0.05, 0.83] | 0.00 / 0.00 | 1.00 |
-| 2 | 2 | real | own | 2.24 [0.50, 3.12] | 8.48 [4.24, 13.97] | 0.26 [0.05, 0.55] | 0.00 / 0.00 | 1.00 |
-| 2 | 2 | twin | nothing | 2.24 [0.37, 2.62] | 4.36 [2.24, 6.73] | 0.51 [0.07, 1.11] | 0.00 / 0.00 | 1.00 |
-| 2 | 2 | twin | own | 2.24 [0.25, 2.74] | 11.09 [5.48, 22.31] | 0.20 [0.02, 0.42] | 0.00 / 0.00 | 1.00 |
-| 4 | 0 | real | nothing | 0.25 [0.25, 0.50] | 1.99 [1.75, 2.87] | 0.12 [0.11, 0.29] | 0.00 / 0.00 | 1.00 |
-| 4 | 0 | real | own | 0.50 [0.50, 0.75] | 4.11 [3.62, 5.48] | 0.12 [0.09, 0.18] | 0.00 / 0.00 | 1.00 |
-| 4 | 0 | twin | nothing | 0.50 [0.25, 0.50] | 2.37 [1.75, 3.99] | 0.21 [0.09, 0.29] | 0.00 / 0.00 | 1.00 |
-| 4 | 0 | twin | own | 0.50 [0.37, 0.62] | 2.99 [1.87, 6.48] | 0.17 [0.08, 0.27] | 0.00 / 0.00 | 1.00 |
-| 4 | 2 | real | nothing | 0.50 [0.25, 0.50] | 1.99 [1.75, 3.49] | 0.25 [0.12, 0.29] | 0.00 / 0.00 | 1.00 |
+| 2 | 2 | real | nothing | 0.50 [0.25, 2.62] | 3.49 [2.49, 6.73] | 0.14 [0.06, 0.82] | 0.00 / 0.00 | 1.00 |
+| 2 | 2 | real | own | 2.24 [0.50, 2.99] | 8.48 [4.24, 14.21] | 0.26 [0.05, 0.58] | 0.00 / 0.00 | 1.00 |
+| 2 | 2 | twin | nothing | 2.24 [0.37, 2.62] | 4.36 [2.24, 6.73] | 0.51 [0.08, 0.95] | 0.00 / 0.00 | 1.00 |
+| 2 | 2 | twin | own | 2.24 [0.25, 2.87] | 11.09 [5.48, 22.31] | 0.20 [0.02, 0.44] | 0.00 / 0.00 | 1.00 |
+| 4 | 0 | real | nothing | 0.25 [0.25, 0.50] | 1.99 [1.75, 2.62] | 0.12 [0.10, 0.29] | 0.00 / 0.00 | 1.00 |
+| 4 | 0 | real | own | 0.50 [0.50, 0.75] | 4.11 [3.62, 5.73] | 0.12 [0.09, 0.18] | 0.00 / 0.00 | 1.00 |
+| 4 | 0 | twin | nothing | 0.50 [0.25, 0.50] | 2.37 [1.75, 3.99] | 0.21 [0.10, 0.29] | 0.00 / 0.00 | 1.00 |
+| 4 | 0 | twin | own | 0.50 [0.37, 0.62] | 2.99 [1.87, 6.48] | 0.17 [0.07, 0.29] | 0.00 / 0.00 | 1.00 |
+| 4 | 2 | real | nothing | 0.50 [0.25, 0.50] | 1.99 [1.75, 3.49] | 0.25 [0.10, 0.29] | 0.00 / 0.00 | 1.00 |
 | 4 | 2 | real | own | 0.25 [0.25, 0.50] | 3.86 [2.24, 4.49] | 0.06 [0.06, 0.20] | 0.00 / 0.00 | 1.00 |
 | 4 | 2 | twin | nothing | 0.50 [0.50, 2.24] | 2.12 [1.75, 2.74] | 0.24 [0.18, 1.00] | 0.00 / 0.00 | 1.00 |
-| 4 | 2 | twin | own | 0.62 [0.50, 4.61] | 5.11 [3.49, 13.59] | 0.12 [0.04, 0.97] | 0.00 / 0.00 | 1.00 |
+| 4 | 2 | twin | own | 0.62 [0.50, 4.49] | 5.11 [3.49, 13.59] | 0.12 [0.05, 1.00] | 0.00 / 0.00 | 1.00 |
 | 8 | 2 | real | nothing | 0.50 [0.50, 0.50] | 1.50 [1.12, 1.75] | 0.33 [0.29, 0.50] | 0.00 / 0.00 | 1.00 |
-| 8 | 2 | real | own | 0.50 [0.37, 0.50] | 1.75 [1.50, 2.12] | 0.29 [0.20, 0.33] | 0.00 / 0.00 | 1.00 |
+| 8 | 2 | real | own | 0.50 [0.37, 0.50] | 1.75 [1.50, 2.12] | 0.29 [0.20, 0.36] | 0.00 / 0.00 | 1.00 |
 | 8 | 2 | twin | nothing | 0.50 [0.25, 0.50] | 1.75 [1.37, 1.75] | 0.29 [0.14, 0.33] | 0.00 / 0.00 | 1.00 |
 | 8 | 2 | twin | own | 0.50 [0.25, 0.50] | 2.49 [1.75, 3.49] | 0.20 [0.10, 0.29] | 0.00 / 0.00 | 1.00 |
 

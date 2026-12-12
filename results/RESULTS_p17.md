@@ -93,7 +93,14 @@ Night light is easy to find from scratch: it pays on many nights, and the night 
 About 30% of first solvers pass Away and Moved but fail Swapped. Their plan also shifts with the close decoy, or does not follow the moon cleanly. In the 400-pair world, only 25% of first solvers pass Swapped. So "first person who can do it" often has a mixed, partly decoy-based rule.
 
 ### Sensitivity rows (K = 4, open, break 100; not used for verdicts) [R]
-SENS_TABLE
+| Change | Own | Nothing | Scrambled | Own / Nothing [95% CI] | True story alive at return | Rule outcome |
+|---|---|---|---|---|---|---|
+| none (main) | 5.0 | 2.5 | 3.2 | 2.0 [1.6, 3.3] | 0 of 60 worlds | serious fail |
+| unneeded stories kept at 0.3 instead of 0.05 | 7.9 | 2.9 | 2.4 | 2.7 [2.1, 3.8] | 0 of 60 | serious fail |
+| story forgetting 3% instead of 10% per year | 6.6 | 2.6 | 3.0 | 2.5 [1.6, 3.9] | 0 of 60 | serious fail |
+| follow a story 0.2 instead of 0.5 | 4.9 | 2.7 | 3.2 | 1.8 [1.0, 2.4] | 0 of 60 | serious fail (interval touches 1) |
+
+Making stories easier to keep made Own *slower*, not faster. More lore about other problems survives, and it fills more attention. Following stories less often shrinks the trap.
 
 ### Physics used for the tests [T]
 - Good day: tide below -0.75 m in daylight at 8.5-9.5 h. Base rate 0.394. A perfect moon table picks good days 0.997 of the time. Away threshold 0.756.
@@ -111,7 +118,7 @@ SENS_TABLE
 
 ## 4. What is fragile
 - **The search problem is easy in the registered setting.** 25 adults x 4 slots = 100 slots for 100 pairs, so a band finds the question from scratch in about 1 to 3 years. Any ratchet has little to save. Stories still lost in the 400-pair world, and lost by more there, so the verdict does not hinge on this. But a setting where search is truly hard was not reached.
-- **Story survival depends on assumed memory values.** See the sensitivity rows. A world where shore stories survive the break might give a different answer. The 25-year rows hint at this: at K = 1 with open telling, Own (0.25 years) beat Scrambled (1.75 years) when some true stories were still alive. Own did not beat Nothing, though, because old holders were also alive.
+- **Story survival depends on assumed memory values.** Even with much gentler memory (sensitivity rows), no true shore story survived a 100-year break, because shore stories still compete with stories about live problems for 6 memory places. A world with a story store that does not compete (a fixed ritual canon, or a bigger memory) was not tested and might give a different answer. The 25-year rows hint at this: at K = 1 with open telling, Own (0.25 years) beat Scrambled (1.75 years) when some true stories were still alive. Own did not beat Nothing, though, because old holders were also alive.
 - **Test resolution.** Tests run every 91 days. Medians near 0 to 3 years are coarse.
 - **The day step uses Thompson sampling with a max over pairs.** This inflates hopes for people with many pairs. A different learning rule might change crowding.
 - **The concept tests are lenient on Swapped.** Away and Moved alone let through partly decoy-based rules (about 30%, and 75% in the 400-pair world).
