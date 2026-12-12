@@ -1,0 +1,170 @@
+{
+ "end_burnin": {
+  "nothing": {
+   "believed": 2.7891682785299805,
+   "empty": 0.015473887814313346,
+   "slots_shore": 0.8568665377176016,
+   "slots_night": 0.0,
+   "slots_fish": 0.9516441005802708,
+   "slots_honey": 0.8181818181818182,
+   "slots_rain": 1.3578336557059962,
+   "true_pair_tracked_share": 0.3114119922630561
+  },
+  "own": {
+   "believed": 3.640232108317215,
+   "empty": 0.013539651837524178,
+   "slots_shore": 0.7872340425531915,
+   "slots_night": 0.0,
+   "slots_fish": 0.8646034816247582,
+   "slots_honey": 0.33268858800773693,
+   "slots_rain": 2.001934235976789,
+   "true_pair_tracked_share": 0.6150870406189555
+  },
+  "scrambled": {
+   "believed": 2.8800773694390718,
+   "empty": 0.013539651837524178,
+   "slots_shore": 0.8278529980657641,
+   "slots_night": 0.0,
+   "slots_fish": 0.9148936170212766,
+   "slots_honey": 0.7311411992263056,
+   "slots_rain": 1.5125725338491296,
+   "true_pair_tracked_share": 0.30174081237911027
+  },
+  "full": {
+   "believed": 2.827852998065764,
+   "empty": 0.02321083172147002,
+   "slots_shore": 0.8800773694390716,
+   "slots_night": 0.0,
+   "slots_fish": 0.9226305609284333,
+   "slots_honey": 0.7988394584139265,
+   "slots_rain": 1.3752417794970986,
+   "true_pair_tracked_share": 0.33268858800773693
+  }
+ },
+ "return": {
+  "nothing": {
+   "believed": 3.1052631578947367,
+   "empty": 0.023391812865497075,
+   "slots_shore": 0.0,
+   "slots_night": 0.0,
+   "slots_fish": 1.1325536062378168,
+   "slots_honey": 1.0487329434697856,
+   "slots_rain": 1.7953216374269005,
+   "true_pair_tracked_share": 0.0
+  },
+  "own": {
+   "believed": 3.538011695906433,
+   "empty": 0.021442495126705652,
+   "slots_shore": 0.0,
+   "slots_night": 0.0,
+   "slots_fish": 1.0526315789473684,
+   "slots_honey": 0.6413255360623782,
+   "slots_rain": 2.284600389863548,
+   "true_pair_tracked_share": 0.0
+  },
+  "scrambled": {
+   "believed": 2.97270955165692,
+   "empty": 0.025341130604288498,
+   "slots_shore": 0.0,
+   "slots_night": 0.0,
+   "slots_fish": 1.1539961013645224,
+   "slots_honey": 1.0331384015594542,
+   "slots_rain": 1.7875243664717348,
+   "true_pair_tracked_share": 0.0
+  },
+  "full": {
+   "believed": 3.050682261208577,
+   "empty": 0.023391812865497075,
+   "slots_shore": 0.0,
+   "slots_night": 0.0,
+   "slots_fish": 1.165692007797271,
+   "slots_honey": 0.9883040935672515,
+   "slots_rain": 1.8226120857699806,
+   "true_pair_tracked_share": 0.0
+  }
+ },
+ "return+1y": {
+  "nothing": {
+   "believed": 2.9746588693957117,
+   "empty": 0.04093567251461988,
+   "slots_shore": 0.2787524366471735,
+   "slots_night": 0.0,
+   "slots_fish": 1.050682261208577,
+   "slots_honey": 0.9454191033138402,
+   "slots_rain": 1.6842105263157894,
+   "true_pair_tracked_share": 0.017543859649122806
+  },
+  "own": {
+   "believed": 3.5360623781676415,
+   "empty": 0.03898635477582846,
+   "slots_shore": 0.08187134502923976,
+   "slots_night": 0.0,
+   "slots_fish": 1.0389863547758285,
+   "slots_honey": 0.6159844054580896,
+   "slots_rain": 2.224171539961014,
+   "true_pair_tracked_share": 0.0
+  },
+  "scrambled": {
+   "believed": 2.9941520467836256,
+   "empty": 0.04093567251461988,
+   "slots_shore": 0.27680311890838205,
+   "slots_night": 0.0,
+   "slots_fish": 1.0545808966861598,
+   "slots_honey": 0.9805068226120858,
+   "slots_rain": 1.6471734892787524,
+   "true_pair_tracked_share": 0.025341130604288498
+  },
+  "full": {
+   "believed": 2.990253411306043,
+   "empty": 0.042884990253411304,
+   "slots_shore": 0.2573099415204678,
+   "slots_night": 0.0,
+   "slots_fish": 1.0662768031189085,
+   "slots_honey": 0.8908382066276803,
+   "slots_rain": 1.7426900584795322,
+   "true_pair_tracked_share": 0.003898635477582846
+  }
+ },
+ "return+5y": {
+  "nothing": {
+   "believed": 2.836852207293666,
+   "empty": 0.005758157389635317,
+   "slots_shore": 0.6084452975047985,
+   "slots_night": 0.0,
+   "slots_fish": 0.9788867562380038,
+   "slots_honey": 0.8061420345489443,
+   "slots_rain": 1.600767754318618,
+   "true_pair_tracked_share": 0.05566218809980806
+  },
+  "own": {
+   "believed": 3.4510556621880997,
+   "empty": 0.005758157389635317,
+   "slots_shore": 0.20153550863723607,
+   "slots_night": 0.0,
+   "slots_fish": 0.9750479846449136,
+   "slots_honey": 0.54510556621881,
+   "slots_rain": 2.272552783109405,
+   "true_pair_tracked_share": 0.011516314779270634
+  },
+  "scrambled": {
+   "believed": 2.7907869481765837,
+   "empty": 0.009596928982725527,
+   "slots_shore": 0.6621880998080614,
+   "slots_night": 0.0,
+   "slots_fish": 0.9213051823416507,
+   "slots_honey": 0.8752399232245681,
+   "slots_rain": 1.5316698656429943,
+   "true_pair_tracked_share": 0.08637236084452975
+  },
+  "full": {
+   "believed": 2.785028790786948,
+   "empty": 0.009596928982725527,
+   "slots_shore": 0.5662188099808061,
+   "slots_night": 0.0,
+   "slots_fish": 0.9980806142034548,
+   "slots_honey": 0.8138195777351248,
+   "slots_rain": 1.6122840690978886,
+   "true_pair_tracked_share": 0.04030710172744722
+  }
+ }
+}
