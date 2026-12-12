@@ -63,3 +63,11 @@ tau = 0.5, 8; mild and capped severity) are reported, with how many S rows chang
 - Survival at short and middle R is near 0 for every arm in the main severity, as in P22. That is the structure of that
   variant. Mild and capped variants show how far results depend on it.
 - Persistence is told the last event for free (generous to the null, as in P22).
+
+## Disclosure: ledger-decay fix taken from P22 (13 December 2026, before any E1 outcome run)
+
+The P22 worktree fixed a bug in `ledger_run`: the ledger decay and drift over the gap between events was applied after
+the decision instead of before it, so the ledger the decision used had not yet aged. The fix moves that block to the top of
+the event loop (with a new P22 unit test). It is uncommitted in the P22 worktree. E1 copies the fixed `p22.py` and
+`test_p22.py` unchanged, so E1 and P22 share one ledger. The smoke runs listed above used the unfixed code, and are
+not used.

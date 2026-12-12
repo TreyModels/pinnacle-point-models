@@ -91,6 +91,13 @@ def test_survival_off_matches_on_for_payoff():
     assert np.allclose(a['inst'], b['inst']) and np.allclose(a['solo'], b['solo'])
 
 
+def test_ledger_decays_over_the_gap_before_the_next_event():
+    # at very long R and f = 0.5 the previous event must be gone: no better than the prior
+    out = p22.run_cell(3000.0, 3.0, 2.0, 15, 60, 3, [0.5, 0.99])
+    assert out['inst'][:, 0].mean() < 0.05
+    assert out['inst'][:, 1].mean() > 0.2
+
+
 if __name__ == '__main__':
     for k, v in list(globals().items()):
         if k.startswith('test_'): v(); print('ok', k)

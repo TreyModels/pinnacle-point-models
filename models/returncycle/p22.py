@@ -126,6 +126,9 @@ def ledger_run(X, Y, R, fs, rng, k0, fixed_frac, kappas=KAPPAS, survival=True):
     for k in range(E):
         x = X[:, k, None]; y = Y[:, k, None]
         act = None
+        n1 *= d; n0 *= d
+        m1 += dsd * rng.standard_normal((reps, nf))
+        m0 += dsd * rng.standard_normal((reps, nf))
         if k >= k0 or (survival and k >= kw):
             act = decide(x, n1, n0, n1 * m1, n0 * m0)
         if k >= k0:
@@ -139,9 +142,6 @@ def ledger_run(X, Y, R, fs, rng, k0, fixed_frac, kappas=KAPPAS, survival=True):
             grow += dl
             lw = np.minimum(lw + dl, CAP)
             alive &= lw > FLOOR
-        n1 *= d; n0 *= d
-        m1 += dsd * rng.standard_normal((reps, nf))
-        m0 += dsd * rng.standard_normal((reps, nf))
         yy = y.astype(bool)
         n1 = n1 + yy; n0 = n0 + ~yy
         w1 = np.where(yy, 1.0 / np.maximum(n1, 1e-9), 0.0)
