@@ -119,3 +119,12 @@ Rules 1 to 3 are also reported for the other 11 sigma x switch cells as robustne
 ## What would change after results
 
 Nothing above. Any later analysis goes in a dated section headed "changed after seeing results".
+
+## Changed after seeing results (12 Dec 2026)
+
+The rules above are unchanged and the verdicts in RESULTS_p19.md use them as written. Added after seeing results:
+
+1. A diagnostic run showed the rite dies in every world within about 25 to 270 years, before any story holds a true pair. The pre-registered arms therefore mostly compare "a story seeded in three bands" against nothing. A switch `seed_rite` (default on, so pre-registered runs are unaffected) was added to make a story-only arm.
+2. Exploratory runs (`explore_p19.py`, results/p19_explore.jsonl) hold band practices fixed (no copying, no loss) so the cult cannot die, and compare it with contact-only and empty-cult replays, a story-only arm and no cult. Worlds: the default world, the default world with 8 seed bands, and a "hard" world (10 bands, contact x0.25, N_D x4) chosen after seeing the threshold grid because it is the only swept setting where plain contact does not saturate the main measure. These are not used for verdicts.
+3. Analysis: Wilson interval bounds are clipped to [0, 1] (cosmetic).
+4. A note arrived from a parent session warning against reusing `models/prophet/prophet.py`'s typed-in pay-off. P19 never used that code; food comes only from tide.py pair probabilities. No change made.
