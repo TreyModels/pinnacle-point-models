@@ -1,0 +1,37 @@
+site,layer,age_ka,taxon,mni,source,how_read
+KRM,SMONE,<106 (above hiatus),Dinoplax gigas,0,Wurz Pickering Mentzer 2022 Front. Earth Sci. 10:1001370 Table 3,table read (open PDF)
+KRM,SMONE,<106 (above hiatus),Turbo sarmaticus,94,Wurz et al. 2022 Table 3,table read
+KRM,SMONE,<106 (above hiatus),Cymbula oculus,1,Wurz et al. 2022 Table 3,table read
+KRM,SMONE,<106 (above hiatus),Oxystele sinensis (incl. reports as Diloma sinensis),1,Wurz et al. 2022 Table 3 (as Diloma sinensis),table read
+KRM,SMONE,<106 (above hiatus),Donax serra,1,Wurz et al. 2022 Table 3,table read
+KRM,SMONE,<106 (above hiatus),Perna perna,82,Wurz et al. 2022 Table 3 (as Perna),table read
+KRM,SMONE,<106 (above hiatus),Haliotis midae,4,Wurz et al. 2022 Table 3,table read
+KRM,SMONE,<106 (above hiatus),Scutellastra argenvillei,2,Wurz et al. 2022 Table 3,table read
+KRM,SMONE,<106 (above hiatus),Burnupena spp.,10,Wurz et al. 2022 Table 3 (B. limbosa),table read
+KRM,SMONE,<106 (above hiatus),Scutellastra longicosta,1,Wurz et al. 2022 Table 3,table read
+KRM,SMONE,<106 (above hiatus),Patellidae / Patella sp. / Scutellastra sp. indet.,1,Wurz et al. 2022 Table 3 (Patella sp.),table read
+KRM,SMONE,<106 (above hiatus),Other / rare taxa,1,Wurz et al. 2022 Table 3 (Other),table read
+KRM,BOS,>110,Dinoplax gigas,4,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Turbo sarmaticus,53,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Cymbula oculus,4,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Oxystele sinensis (incl. reports as Diloma sinensis),44,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Donax serra,2,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Perna perna,78,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Haliotis midae,2,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Scutellastra argenvillei,2,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Burnupena spp.,29,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Scutellastra longicosta,2,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Patellidae / Patella sp. / Scutellastra sp. indet.,4,Wurz et al. 2022 Table 3,table read
+KRM,BOS,>110,Other / rare taxa,5,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Dinoplax gigas,2,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Turbo sarmaticus,6,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Cymbula oculus,3,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Oxystele sinensis (incl. reports as Diloma sinensis),3,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Donax serra,1,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Perna perna,18,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Haliotis midae,0,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Scutellastra argenvillei,0,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Burnupena spp.,11,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Scutellastra longicosta,1,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Patellidae / Patella sp. / Scutellastra sp. indet.,4,Wurz et al. 2022 Table 3,table read
+KRM,SBLS,>110,Other / rare taxa,1,Wurz et al. 2022 Table 3,table read

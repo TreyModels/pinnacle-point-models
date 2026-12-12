@@ -1,0 +1,9 @@
+site,layer_or_age,distance_km,source,how_read
+PP13B,149 to 179 ka (1.5 kyr steps; 4.6 km at 167 ka to 89.1 km at 150.5 ka),see Marean 2007 SI Table 1,Marean et al. 2007 Nature SI Supplementary Table 1 (3D GIS model output),table read (open SI PDF)
+PP13B,LC-MSA (~164 ka),within a few km (from shell density) and about 5 to 10 km (sea-level model),Marean et al. 2007 SI text; review section 5.2,text read
+PP5-6,LBSR and ALBS (pre-Toba),relatively close to the site (no number given),Loftus et al. 2019 post-review MS citing Fisher et al. 2010,text read
+PP5-6,SADBS and later (74 to 71 ka on),more than 10 km,Loftus et al. 2019 post-review MS citing Fisher et al. 2010,text read
+KRM,MIS 5c-d (SMONE BOS SBLS),no number; shore 'in close proximity' in many low-sea-level periods,Wurz et al. 2022 text citing Van Andel 1989 and Langejans et al. 2017,text read
+KRM,MIS 3 average,about 6,Loftus et al. 2019 post-review MS,text read
+KRM,MIS 2 average,about 23,Loftus et al. 2019 post-review MS,text read
+Blombos,any MSA layer,missing,Fisher et al. 2010 QSR (closed; not read),not read
