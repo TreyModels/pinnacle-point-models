@@ -169,3 +169,13 @@ Rule 1 ratios within sweeps (shared/tides, shared/decoupled):
 - No run tested a decoupled control with a visible 23-day stream. That would separate "sharing a cycle" from "needing a shorter count".
 - No run let a woman's moon offset drift. That is the obvious next test of the main result.
 - The diagnostic of which problem carries the count exists only for server worlds (9 per cell).
+
+## Update, 12 Dec 2026: full grid
+
+The Mac resume finished all 473 missing worlds (322 main-cell, 151 sweep). `results/p20/tables.md` now reads all 1,040 planned worlds plus the post-hoc ablation (1,092 rows). No verdict changed. Main cells now have 40 seeds each.
+
+- Rule 1 (shared cycle): stable count beyond three in shared 40/40, tides-only 4/40, decoupled 0/40. Ratio shared/tides 10 (95% CI 5 to 40). PASS.
+- Rule 2 (floor rising): shared world median 30 years to a second problem; decoupled censored in 40 of 40. PASS by the letter, as before.
+- Rule 3 (nutrition): pooled shortening -42% (95% CI -89% to 18%). Does not matter. The shared-world-only figure that crossed 25% in the partial grid is now 22% and no longer does.
+- Rule 4 (cult): PASS, as before; the cult's effects are still typed in.
+- The post-hoc ablation (menses route removed) is unchanged and still undercuts rule 1.
