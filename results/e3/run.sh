@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Start with 1 worker; when no other model job runs, restart with 4 (resumable).
-cd /Users/treymenefee/pinnacle-point-models-e3/results/e3
+cd ./results/e3
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 busy() { ps -axo command | grep -E "^[^ ]*(Python|python).*(mc_p21b|mc_p22|e1)" | grep -v grep >/dev/null; }
 nw=1
