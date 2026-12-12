@@ -1,0 +1,161 @@
+todo 60900 done 0
+0 1
+500 17
+1000 29
+1500 40
+2000 49
+2500 59
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/process.py", line 315, in _bootstrap
+    self.run()
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/queues.py", line 378, in put
+    self._writer.send_bytes(obj)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/connection.py", line 416, in _send_bytes
+    self._send(header + buf)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/connection.py", line 373, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+todo 58360 done 2540
+0 1
+500 3
+1000 7
+1500 11
+2000 15
+2500 19
+3000 23
+3500 27
+4000 32
+4500 36
+5000 40
+5500 44
+6000 49
+6500 53
+7000 57
+7500 61
+8000 65
+8500 70
+9000 74
+9500 78
+10000 82
+10500 86
+11000 90
+11500 95
+12000 99
+12500 103
+13000 107
+13500 112
+14000 116
+14500 120
+15000 124
+15500 129
+16000 133
+16500 137
+17000 141
+17500 146
+18000 150
+18500 154
+19000 158
+19500 163
+20000 167
+20500 171
+21000 175
+21500 180
+22000 184
+22500 188
+23000 193
+23500 197
+24000 201
+24500 205
+25000 210
+25500 214
+26000 218
+26500 223
+27000 227
+27500 231
+28000 235
+28500 239
+29000 244
+29500 248
+30000 252
+30500 257
+31000 261
+31500 265
+32000 269
+32500 274
+33000 278
+33500 282
+34000 287
+34500 291
+35000 296
+35500 300
+36000 304
+36500 309
+37000 313
+37500 317
+38000 322
+38500 326
+39000 330
+39500 334
+40000 339
+40500 343
+41000 347
+41500 351
+42000 356
+42500 360
+43000 364
+43500 368
+44000 372
+44500 377
+45000 381
+45500 385
+46000 389
+46500 393
+47000 398
+47500 402
+48000 406
+48500 410
+49000 414
+49500 419
+50000 423
+50500 427
+51000 431
+51500 436
+52000 440
+52500 444
+53000 448
+53500 453
+54000 457
+54500 461
+55000 465
+55500 469
+56000 473
+56500 478
+57000 482
+57500 486
+58000 491
+FINISHED 493
+ALLDONE
