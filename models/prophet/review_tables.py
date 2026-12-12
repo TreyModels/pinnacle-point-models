@@ -139,8 +139,8 @@ for s in ('3.0', '4.5'):
     for q in (0.0, 0.05, 0.1, 0.15, 0.2, 0.3):
         for poss in (True, False):
             for f in ('shore_spring', 'shore_neap', 'shore_share', 'pop'):
-                B.append(['%s q=%.2f a=0 %s' % (s, q, 'learnable' if poss else 'not'), f] + cell('p13', [s, q, 0.0, poss], f, modes=('pub', 'earned'), fmt='%.2f'))
-T(['cell', 'measure', 'typed-in (published)', 'earned'], B)
+                B.append(['%s q=%.2f a=0 %s' % (s, q, 'learnable' if poss else 'not'), f] + cell('p13', [s, q, 0.0, poss], f, modes=('pub', 'earned', 'earnedcal'), fmt='%.2f'))
+T(['cell', 'measure', 'typed-in (published)', 'earned', 'earned, calendar expectation'], B)
 
 print('## P14 (band size; differences are paired by seed)\n')
 B = []
@@ -149,18 +149,19 @@ for s in ('1.5', '3.0'):
         for sd in (0.0, 0.2):
             for lab, A, Bm in (('calendar vs inland only', 'shore_calendar', 'inland_only'), ('no calendar vs inland only', 'shore_no_calendar', 'inland_only'),
                                ('calendar vs no calendar', 'shore_calendar', 'shore_no_calendar')):
-                B.append(['%s I=%.2f sd=%.1f' % (s, I, sd), lab] + [diff('p14', md, [s, I, sd, A], [s, I, sd, Bm], 'pop') for md in MODES])
-T(H, B)
+                B.append(['%s I=%.2f sd=%.1f' % (s, I, sd), lab] + [diff('p14', md, [s, I, sd, A], [s, I, sd, Bm], 'pop') for md in MODES + ('earnedcal',)])
+T(H + ['earned, calendar expectation for camp choice'], B)
 
 print('## P15 (teaching 0.05 unless noted; die-offs = band refoundings per world)\n')
 B = []
 for f0 in (0.05, 0.1):
     for sch in ('none', 'gap1500_dur200_cut30', 'gap1500_dur200_cut50', 'gap1500_dur1300_cut30', 'gap1500_dur1300_cut50', 'gap5000_dur1300_cut30', 'gap5000_dur1300_cut50'):
         for arm in ('inland_only', 'shore_no_calendar', 'shore_calendar'):
-            B.append(['%s %s %s' % (f0, sch, arm), 'die-offs'] + cell('p15', [f0, sch, arm], 'refounds', modes=('pub', 'earned'), fmt='%.2f'))
-        B.append(['%s %s' % (f0, sch), 'die-offs, calendar minus no calendar'] + [diff('p15', md, [f0, sch, 'shore_calendar'], [f0, sch, 'shore_no_calendar'], 'refounds') for md in ('pub', 'earned')])
-        B.append(['%s %s shore_calendar' % (f0, sch), 'lost >100 yrs after shock'] + cell('p15', [f0, sch, 'shore_calendar'], 'lost_after', modes=('pub', 'earned'), fmt='%.2f'))
-T(['cell', 'measure', 'typed-in (published)', 'earned'], B)
+            B.append(['%s %s %s' % (f0, sch, arm), 'die-offs'] + cell('p15', [f0, sch, arm], 'refounds', modes=('pub', 'earned', 'earnedcal'), fmt='%.2f'))
+        B.append(['%s %s' % (f0, sch), 'die-offs, calendar minus no calendar'] + [diff('p15', md, [f0, sch, 'shore_calendar'], [f0, sch, 'shore_no_calendar'], 'refounds') for md in ('pub', 'earned', 'earnedcal')])
+        B.append(['%s %s' % (f0, sch), 'die-offs, shore with calendar minus inland only'] + [diff('p15', md, [f0, sch, 'shore_calendar'], [f0, sch, 'inland_only'], 'refounds') for md in ('pub', 'earned', 'earnedcal')])
+        B.append(['%s %s shore_calendar' % (f0, sch), 'lost >100 yrs after shock'] + cell('p15', [f0, sch, 'shore_calendar'], 'lost_after', modes=('pub', 'earned', 'earnedcal'), fmt='%.2f'))
+T(['cell', 'measure', 'typed-in (published)', 'earned', 'earned, calendar expectation'], B)
 
 print('## P16\n')
 P16 = collections.defaultdict(list)
