@@ -27,14 +27,14 @@ if __name__ == '__main__':
     worlds = {
         'default': dict(n_d=N),
         'default_8seed': dict(n_d=N, n_seed=8),
-        'hard': dict(n_d=4 * N, B=20, contact_mult=0.25),
-        'hard_8seed': dict(n_d=4 * N, B=20, contact_mult=0.25, n_seed=8),
+        'hard': dict(n_d=4 * N, B=10, contact_mult=0.25),
+        'hard_allcoast': dict(n_d=4 * N, B=10, contact_mult=0.25, n_seed=4),
     }
     arms = ['none', 'story_only', 'fixed_tide', 'fixed_contact', 'fixed_empty', 'fixed_tide_nomarks', 'fixed_secret']
     specs = []
     for wn, wp in worlds.items():
         for arm in arms:
-            if wn.endswith('8seed') and arm in ('none', 'story_only'): continue
+            if (wn.endswith('8seed') or wn.endswith('allcoast')) and arm in ('none', 'story_only'): continue
             for seed in range(1, 41):
                 specs.append(dict(tag='explore', world=wn, xarm=arm, sigma=0.3, secret=False, must=True, seed=seed, **wp))
     with mp.Pool(4) as pool, open(os.path.join(OUT, 'p19_explore.jsonl'), 'w') as f:
