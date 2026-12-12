@@ -1,6 +1,7 @@
 """Review reruns (12 Dec 2026): the cells behind every published P7 to P16 claim, typed-in vs earned pay-off.
 One job queue in priority order; each finished job is appended to OUT as one JSON line, so a partial run is usable.
-Modes: 'typed' (original pay-off, f0 bug fixed), 'earned' (earned.py, 1-day moon-reading error), 'earned0' (perfect reader).
+Modes: 'typed' (original pay-off, f0 bug fixed), 'earned' (earned.py, 1-day moon-reading error), 'earned0' (perfect reader),
+'earnedcal' (earned, and in the residence model a full holder expects the shore week from moon phase and season).
 Usage: python3 review_reruns.py WORKERS OUT.jsonl [skip_done]"""
 import json, os, sys, time, itertools, multiprocessing as mp, warnings
 warnings.filterwarnings('ignore')
@@ -75,6 +76,8 @@ def queue():
     for own in (0.0, 0.03, 0.3): J += p16('own_counting_off', sd_rule='eye', own=own, rungs=('1', '2', '4'))
     # 6. perfect-reader version of the headline cells
     J += p9('earned0') + p14('earned0')
+    # 7b. residence models with the calendar expectation (no knowledge of the actual coming week)
+    J += p14('earnedcal') + p13('earnedcal') + p15('earnedcal')
     # 7. P10: first 600 of the 3,000 published draws, f0 bug fixed, typed and earned
     J += p10('typed', range(600)) + p10('earned', range(600))
     # 8. extras if time allows

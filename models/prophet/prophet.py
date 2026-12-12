@@ -17,7 +17,7 @@ NY=9; YD=365
 
 EG={}
 def earned_yearly(s,payoff):
-    name={'earned':'earned_gain.json','earned0':'earned_gain_eye0.json'}[payoff]
+    name={'earned':'earned_gain.json','earnedcal':'earned_gain.json','earned0':'earned_gain_eye0.json'}[payoff]
     if name not in EG: EG[name]=json.load(open(name))['series']
     return {'e_'+k:np.array(v)[:NY*YD].reshape(NY,YD).mean(1) for k,v in EG[name][s].items()}
 
