@@ -1,0 +1,24 @@
+case,unit,age_ka,trait_count,effort_count,effort_unit,source,how_read
+PYS shell beads (Conidae spires),Layer 16,67,1,0.79,m3 excavated,Faulkner et al. 2021 PLoS ONE 16:e0256761 Tables 1-2 (Conidae row; layer volume row),table read (Europe PMC XML)
+PYS shell beads (Conidae spires),Layer 15,62,0,0.5,m3 excavated,Faulkner et al. 2021 Tables 1-2,table read
+PYS shell beads (Conidae spires),Layer 11,48.5,1,2.06,m3 excavated,Faulkner et al. 2021 Tables 1-2,table read
+PYS shell beads (Conidae spires),Layer 10,~40,29,2.3,m3 excavated,Faulkner et al. 2021 Tables 1-2,table read
+PYS shell beads (Conidae spires),Layer 9,33,15,2.03,m3 excavated,Faulkner et al. 2021 Tables 1-2,table read
+PYS shell beads (Conidae spires),Layer 8,25,3,1.38,m3 excavated,Faulkner et al. 2021 Tables 1-2,table read
+PYS shell beads (Conidae spires),Layers 17-19,78 to 73,0,missing,m3 excavated,Faulkner et al. 2021 text ('no shell recorded for Layers 7 12-14 and 17-18'; marine shell 'absent in Layers 19-17'); volume not published in open sources,text read; volume missing
+PYS shell beads (Conidae spires),Layers 12-14,58 to 51,0,missing,m3 excavated,Faulkner et al. 2021 text,text read; volume missing
+PYS any marine shell (NISP),Layer 16,67,1,0.79,m3 excavated,Faulkner et al. 2021 Table 1 (marine classes),table read
+PYS any marine shell (NISP),Layer 15,62,3,0.5,m3 excavated,Faulkner et al. 2021 Table 1 (Saccostrea 1; Conus cf. geographus 1; Cypraea tigris 1),table read
+Engraved OES,Diepkloof Early HP,~65,4,1359,OES fragments,Earliest geometries 2026 PLoS ONE (PMC12893581) Table 1 compiling Texier et al.,table read (secondary compilation)
+Engraved OES,Diepkloof MSA-Jack,,4,>379,OES fragments (lower bound),same,table read (secondary compilation)
+Engraved OES,Diepkloof Intermediate HP,,129,>4767,OES fragments (lower bound),same,table read (secondary compilation)
+Engraved OES,Diepkloof Late HP,~61,112,10539,OES fragments,same,table read (secondary compilation)
+Engraved OES,Klipdrift PAY,,5,106,OES fragments,same (compiling Henshilwood et al. 2014),table read (secondary compilation)
+Engraved OES,Klipdrift PAZ,,15,187,OES fragments,same,table read (secondary compilation)
+Engraved OES,Klipdrift PBA/PBB,,22,1274,OES fragments,same,table read (secondary compilation)
+Engraved OES,Klipdrift PBC,,23,349,OES fragments,same,table read (secondary compilation)
+Engraved OES,Klipdrift PBD,,25,202,OES fragments,same,table read (secondary compilation)
+Engraved OES,Klipdrift PBE,,4,90,OES fragments,same,table read (secondary compilation)
+Engraved OES,Klipdrift PCA,,1,282,OES fragments,same,table read (secondary compilation)
+Engraved OES,Apollo 11 HP,63,2,4081,OES fragments,same,table read (secondary compilation)
+Engraved OES,post-HP layers at Diepkloof and Klipdrift,<60,0 (as claimed),missing,OES fragments,Texier et al. 2013 JAS and Henshilwood et al. 2014 JHE (not read),missing

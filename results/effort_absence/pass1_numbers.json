@@ -1,0 +1,75 @@
+{
+ "effort_absence": {
+  "beads, Layers 15-16 rate (1 in 1.29 m3)": {
+   "k": 1,
+   "m3": 1.29,
+   "rate_per_m3": 0.7751937984496123,
+   "breakeven_m3_p05": 8.214801266492197,
+   "p_zero_at_m3": {
+    "0.5": 0.6117937260517465,
+    "1.0": 0.4227964595710009,
+    "2.0": 0.24552217263207787,
+    "4.0": 0.12042067504039373
+   }
+  },
+  "beads, Layers 8-11 rate (48 in 7.77 m3)": {
+   "k": 48,
+   "m3": 7.77,
+   "rate_per_m3": 6.177606177606178,
+   "breakeven_m3_p05": 0.4950670199165615,
+   "p_zero_at_m3": {
+    "0.5": 0.0485738132252648,
+    "1.0": 0.0028179879623347276,
+    "2.0": 1.4980733268440542e-05,
+    "4.0": 1.7896205741832688e-09
+   }
+  },
+  "any marine shell, Layers 15-16 rate (4 NISP in 1.29 m3)": {
+   "k": 4,
+   "m3": 1.29,
+   "rate_per_m3": 3.1007751937984493,
+   "breakeven_m3_p05": 1.2201951556735415,
+   "p_zero_at_m3": {
+    "0.5": 0.2289892301020563,
+    "1.0": 0.07557776170833468,
+    "2.0": 0.01480035578732864,
+    "4.0": 0.0017462369444870749
+   }
+  },
+  "Apollo 11 HP vs Diepkloof Late HP": {
+   "observed": 2,
+   "fragments": 4081,
+   "ref_k": 112,
+   "ref_n": 10539,
+   "expected": 43.3695796565139,
+   "p_at_most_observed": 4.638269214649022e-14
+  },
+  "Apollo 11 HP vs Klipdrift all HP": {
+   "observed": 2,
+   "fragments": 4081,
+   "ref_k": 95,
+   "ref_n": 2490,
+   "expected": 155.7008032128514,
+   "p_at_most_observed": 3.4073256378249794e-38
+  },
+  "Diepkloof Early HP vs Diepkloof Late HP": {
+   "observed": 4,
+   "fragments": 1359,
+   "ref_k": 112,
+   "ref_n": 10539,
+   "expected": 14.442356959863364,
+   "p_at_most_observed": 0.0018949291383681052
+  },
+  "Klipdrift PCA vs Klipdrift layers above (PBE to PAY)": {
+   "observed": 1,
+   "fragments": 282,
+   "ref_k": 94,
+   "ref_n": 2208,
+   "expected": 12.005434782608695,
+   "p_at_most_observed": 0.00011210173363748556
+  },
+  "post-HP zero needs >= N OES fragments (Diepkloof Late HP rate)": 283,
+  "post-HP zero needs >= N OES fragments (Diepkloof Early HP rate)": 1284,
+  "post-HP zero needs >= N OES fragments (Klipdrift PCA rate)": 1795
+ }
+}
