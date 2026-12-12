@@ -37,14 +37,17 @@ if __name__ == '__main__':
     ms = int(sys.argv[3]) if len(sys.argv) > 3 else 40; ss = int(sys.argv[4]) if len(sys.argv) > 4 else 20
     Y = int(sys.argv[5]) if len(sys.argv) > 5 else 5000
     done = set()
-    if os.path.exists(out):
-        for line in open(out):
+    files = [out] + [f for f in os.environ.get('DONE_FILES', '').split(',') if f]   # also skip tasks finished elsewhere
+    for fn in files:
+        if not os.path.exists(fn): continue
+        for line in open(fn):
             try: done.add(json.dumps(json.loads(line)['task'], sort_keys=True))
             except Exception: pass
     T = [t for t in tasks(ms, ss, Y) if json.dumps(t, sort_keys=True) not in done]
     if os.environ.get('SHARD'):                      # e.g. SHARD=0/3 keeps seeds with seed % 3 == 0
         ks, m_ = os.environ['SHARD'].split('/'); ks = set(map(int, ks.split(','))); m_ = int(m_)
         T = [t for t in T if t['seed'] % m_ in ks]          # SHARD=1,2/3 keeps two thirds
+    if os.environ.get('REVERSE'): T = T[::-1]            # highest seeds first (to meet another machine in the middle)
     print('tasks', len(T), 'already', len(done), flush=True)
     with mp.Pool(npr) as pool, open(out, 'a') as f:
         for o in pool.imap(one, T, chunksize=1):
