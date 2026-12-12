@@ -1,5 +1,5 @@
 """P21 analysis: applies the pre-registered rules (docs/prereg/p21_niche.md) cell by cell.
-Usage: python analyze_p21.py results/p21/p21_runs.jsonl > results/p21/tables.md"""
+Usage: python analyze_p21.py results/p21/p21_runs.jsonl.gz > results/p21/tables.md"""
 import json, os, sys
 from collections import defaultdict
 import numpy as np
@@ -25,7 +25,9 @@ def vname(r):
 
 
 def load(path):
-    rows = [json.loads(l) for l in open(path)]
+    import gzip
+    fh = gzip.open(path, "rt") if path.endswith(".gz") else open(path)
+    rows = [json.loads(l) for l in fh]
     D = defaultdict(dict)    # (L,g,nn) -> variant -> seed -> row
     for r in rows:
         D[(r['L'], r['gmeet'], r['n_noise'])].setdefault(vname(r), {})[r['seed']] = r

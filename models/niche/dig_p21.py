@@ -30,16 +30,14 @@ def episodes(rng, near_mean=4000, far_mean=2000):
 
 
 def trips(since, curve, steady):
-    out = np.zeros(NU)
-    nearm = since >= 0
+    """Mean trips per band-year in each 50-year unit (0 when the coast is far)."""
     c = np.asarray(curve, float)
-    for i in np.where(nearm)[0]:
-        y0 = since[i]
-        # mean over the 50 years of this unit
-        ys = np.arange(y0, y0 + UNIT)
-        v = np.where(ys < len(c), c[np.minimum(ys, len(c) - 1)], steady)
-        out[i] = v.mean()
-    return out
+    ext = np.concatenate([c, np.full(2 * UNIT, steady)])
+    k = (since // UNIT).clip(min=0)
+    # unit k after a return covers years k*UNIT .. k*UNIT+49; past the curve it is steady
+    first = ext[:UNIT].mean(); second = ext[UNIT:2 * UNIT].mean()
+    out = np.where(k == 0, first, np.where(k == 1, second, steady))
+    return np.where(since >= 0, out, 0.0)
 
 
 def gaps(pos_years, span_end, min_gap=5000):
