@@ -92,7 +92,7 @@ for sl in SLOTS:
                 c['f_moon'] = boot_ratio(FO['moon'], FO['baseline'], 'mean')
                 # rules
                 c['rule1'] = c['r_trace'][0] <= 0.5 and c['r_decoy'][0] > 0.5
-                c['rule2_nofaster'] = c['r_trace_decoy'][1] <= 1.0
+                c['rule2_nofaster'] = c['r_trace_decoy'][2] >= 1.0   # upper 95% bound reaches 1: not shown faster
                 c['rule3'] = c['s_moon'][0] >= 2 and c['s_scr'][0] < 2
                 best_rel = min(c['med'].values()); best_sh = max(c['sh'].values()); best_fo = max(c['fo'].values())
                 c['within25'] = dict(rel=c['med']['baseline'] <= 1.25 * best_rel,
@@ -154,6 +154,15 @@ rv = count(lambda c: c['reverse'], lambda k, c: k[0] == 'priced' and k[2] == 163
 rvp = count(lambda c: c['r_lore_place'][0] < 1 and c['r_lore_place'][2] < 1, lambda k, c: k[0] == 'priced' and k[2] == 16384)
 P('Reverse check as pre-registered (priced slots, M = 16,384): lore faster than trace in %d of %d cells; lore faster than place marks in %d of %d.' % (rv + rvp))
 summ['reverse_check'] = dict(vs_trace=rv, vs_place=rvp)
+rvf = count(lambda c: c['reverse'], lambda k, c: k[0] == 'fixed' and k[2] == 16384)
+P()
+P('Post hoc (not pre-registered): the same check with fixed slots: lore faster than trace in %d of %d cells.' % rvf)
+summ['posthoc_reverse_fixed'] = rvf
+import collections
+P()
+for nm, key in (('relight', 'best_rel_arm'), ('shared days', 'best_sh_arm'), ('food', 'best_fo_arm')):
+    cc = collections.Counter(c[key] for c in cells.values() if c['realistic'])
+    P('Best arm on %s across the 32 realistic cells (ties go to the first arm listed): %s.' % (nm, ', '.join('%s %d' % kv for kv in cc.most_common())))
 r4 = [k for k, c in cells.items() if c['realistic'] and not c['rule4_cell']]
 P()
 P('Rule 4 fails in %d realistic cells. Which outcome breaks it (count of realistic cells where baseline is NOT within 25%%): relight %d, shared days %d, food %d.'
