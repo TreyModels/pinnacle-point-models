@@ -16,151 +16,151 @@
 
 | cell | measure | typed-in (published) | earned (1-day reading) | earned (perfect reader) |
 |---|---|---|---|---|
-| 3.0 rr=0.0005 f0=0.05 possible | prophet_share | 0.014 | 0.004 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | tenure | 15.139 | 5.081 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | succ_student | 0.351 | 0.139 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | gain | 0.004 | 0.001 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | full_holders | 0.001 | 0.000 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | prophet_birth | 0.082 | 0.033 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | other_birth | 0.064 | 0.064 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible | pop | 17.274 | 17.160 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | prophet_share | 0.657 | 0.353 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | tenure | 3.304 | 3.080 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | succ_student | 0.132 | 0.115 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | gain | 0.020 | -0.006 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | full_holders | 0.208 | 0.099 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | prophet_birth | 0.065 | 0.065 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | other_birth | 0.064 | 0.064 | not run |
-| 3.0 rr=0.0005 f0=0.05 possible_ritual | pop | 17.581 | 17.101 | not run |
-| 3.0 rr=0.0005 f0=0.05 | pop gain possible vs impossible | +0.08 [-0.06,+0.22] n=12 | +0.07 [-0.01,+0.15] n=12 | not run |
-| 3.0 rr=0.0005 f0=0.05 | food gain ritual vs possible | +0.02 [+0.01,+0.02] n=12 | -0.01 [-0.01,-0.01] n=12 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | prophet_share | 0.137 | 0.051 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | tenure | 11.806 | 4.496 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | succ_student | 0.257 | 0.159 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | gain | 0.012 | 0.002 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | full_holders | 0.011 | 0.006 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | prophet_birth | 0.072 | 0.066 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | other_birth | 0.064 | 0.064 | not run |
-| 3.0 rr=0.002 f0=0.05 possible | pop | 17.395 | 17.220 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | prophet_share | 0.879 | 0.703 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | tenure | 3.197 | 2.957 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | succ_student | 0.127 | 0.116 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | gain | 0.023 | -0.004 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | full_holders | 0.264 | 0.192 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | prophet_birth | 0.065 | 0.064 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | other_birth | 0.063 | 0.064 | not run |
-| 3.0 rr=0.002 f0=0.05 possible_ritual | pop | 17.746 | 16.989 | not run |
-| 3.0 rr=0.002 f0=0.05 | pop gain possible vs impossible | +0.20 [+0.03,+0.37] n=12 | +0.13 [+0.02,+0.25] n=12 | not run |
-| 3.0 rr=0.002 f0=0.05 | food gain ritual vs possible | +0.01 [+0.01,+0.01] n=12 | -0.01 [-0.01,-0.00] n=12 | not run |
-| 3.0 f0=0.15 rr=0.002 possible | full_holders | 0.464 | 0.439 | not run |
-| 3.0 f0=0.15 rr=0.002 possible | prophet_share | 0.941 | 0.923 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | prophet_share | 0.028 | 0.001 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | tenure | 11.884 | 2.143 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | succ_student | 0.299 | 0.042 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | gain | 0.048 | 0.042 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | full_holders | 0.003 | 0.001 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | prophet_birth | 0.088 | 0.085 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | other_birth | 0.064 | 0.064 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible | pop | 18.268 | 18.069 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | prophet_share | 0.740 | 0.137 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | tenure | 3.134 | 2.124 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | succ_student | 0.125 | 0.110 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | gain | 0.078 | 0.032 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | full_holders | 0.265 | 0.087 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | prophet_birth | 0.066 | 0.064 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | other_birth | 0.063 | 0.065 | not run |
-| 4.5 rr=0.0005 f0=0.05 possible_ritual | pop | 18.893 | 17.831 | not run |
-| 4.5 rr=0.0005 f0=0.05 | pop gain possible vs impossible | +0.16 [-0.02,+0.34] n=12 | +0.00 [+0.00,+0.00] n=12 | not run |
-| 4.5 rr=0.0005 f0=0.05 | food gain ritual vs possible | +0.03 [+0.03,+0.03] n=12 | -0.01 [-0.01,-0.01] n=12 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | prophet_share | 0.226 | 0.016 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | tenure | 10.149 | 2.267 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | succ_student | 0.241 | 0.167 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | gain | 0.063 | 0.042 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | full_holders | 0.022 | 0.007 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | prophet_birth | 0.084 | 0.070 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | other_birth | 0.064 | 0.064 | not run |
-| 4.5 rr=0.002 f0=0.05 possible | pop | 18.490 | 18.069 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | prophet_share | 0.917 | 0.302 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | tenure | 3.023 | 2.137 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | succ_student | 0.125 | 0.105 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | gain | 0.081 | 0.032 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | full_holders | 0.300 | 0.173 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | prophet_birth | 0.067 | 0.064 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | other_birth | 0.063 | 0.065 | not run |
-| 4.5 rr=0.002 f0=0.05 possible_ritual | pop | 18.874 | 17.831 | not run |
-| 4.5 rr=0.002 f0=0.05 | pop gain possible vs impossible | +0.38 [+0.19,+0.57] n=12 | +0.00 [+0.00,+0.00] n=12 | not run |
-| 4.5 rr=0.002 f0=0.05 | food gain ritual vs possible | +0.02 [+0.02,+0.02] n=12 | -0.01 [-0.01,-0.01] n=12 | not run |
-| 4.5 f0=0.15 rr=0.002 possible | full_holders | 0.474 | 0.433 | not run |
-| 4.5 f0=0.15 rr=0.002 possible | prophet_share | 0.949 | 0.705 | not run |
+| 3.0 rr=0.0005 f0=0.05 possible | prophet_share | 0.014 | 0.004 | 0.006 |
+| 3.0 rr=0.0005 f0=0.05 possible | tenure | 15.139 | 5.081 | 9.873 |
+| 3.0 rr=0.0005 f0=0.05 possible | succ_student | 0.351 | 0.139 | 0.106 |
+| 3.0 rr=0.0005 f0=0.05 possible | gain | 0.004 | 0.001 | 0.001 |
+| 3.0 rr=0.0005 f0=0.05 possible | full_holders | 0.001 | 0.000 | 0.000 |
+| 3.0 rr=0.0005 f0=0.05 possible | prophet_birth | 0.082 | 0.033 | 0.047 |
+| 3.0 rr=0.0005 f0=0.05 possible | other_birth | 0.064 | 0.064 | 0.064 |
+| 3.0 rr=0.0005 f0=0.05 possible | pop | 17.274 | 17.160 | 17.236 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | prophet_share | 0.657 | 0.353 | 0.500 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | tenure | 3.304 | 3.080 | 3.425 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | succ_student | 0.132 | 0.115 | 0.124 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | gain | 0.020 | -0.006 | -0.001 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | full_holders | 0.208 | 0.099 | 0.138 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | prophet_birth | 0.065 | 0.065 | 0.064 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | other_birth | 0.064 | 0.064 | 0.064 |
+| 3.0 rr=0.0005 f0=0.05 possible_ritual | pop | 17.581 | 17.101 | 17.263 |
+| 3.0 rr=0.0005 f0=0.05 | pop gain possible vs impossible | +0.08 [-0.06,+0.22] n=12 | +0.07 [-0.01,+0.15] n=12 | +0.15 [+0.04,+0.26] n=12 |
+| 3.0 rr=0.0005 f0=0.05 | food gain ritual vs possible | +0.02 [+0.01,+0.02] n=12 | -0.01 [-0.01,-0.01] n=12 | -0.00 [-0.00,-0.00] n=12 |
+| 3.0 rr=0.002 f0=0.05 possible | prophet_share | 0.137 | 0.051 | 0.077 |
+| 3.0 rr=0.002 f0=0.05 possible | tenure | 11.806 | 4.496 | 9.817 |
+| 3.0 rr=0.002 f0=0.05 possible | succ_student | 0.257 | 0.159 | 0.222 |
+| 3.0 rr=0.002 f0=0.05 possible | gain | 0.012 | 0.002 | 0.002 |
+| 3.0 rr=0.002 f0=0.05 possible | full_holders | 0.011 | 0.006 | 0.006 |
+| 3.0 rr=0.002 f0=0.05 possible | prophet_birth | 0.072 | 0.066 | 0.068 |
+| 3.0 rr=0.002 f0=0.05 possible | other_birth | 0.064 | 0.064 | 0.064 |
+| 3.0 rr=0.002 f0=0.05 possible | pop | 17.395 | 17.220 | 17.155 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | prophet_share | 0.879 | 0.703 | 0.822 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | tenure | 3.197 | 2.957 | 3.330 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | succ_student | 0.127 | 0.116 | 0.122 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | gain | 0.023 | -0.004 | 0.003 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | full_holders | 0.264 | 0.192 | 0.216 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | prophet_birth | 0.065 | 0.064 | 0.064 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | other_birth | 0.063 | 0.064 | 0.065 |
+| 3.0 rr=0.002 f0=0.05 possible_ritual | pop | 17.746 | 16.989 | 17.137 |
+| 3.0 rr=0.002 f0=0.05 | pop gain possible vs impossible | +0.20 [+0.03,+0.37] n=12 | +0.13 [+0.02,+0.25] n=12 | +0.07 [-0.06,+0.20] n=12 |
+| 3.0 rr=0.002 f0=0.05 | food gain ritual vs possible | +0.01 [+0.01,+0.01] n=12 | -0.01 [-0.01,-0.00] n=12 | +0.00 [+0.00,+0.00] n=12 |
+| 3.0 f0=0.15 rr=0.002 possible | full_holders | 0.464 | 0.439 | 0.448 |
+| 3.0 f0=0.15 rr=0.002 possible | prophet_share | 0.941 | 0.923 | 0.935 |
+| 4.5 rr=0.0005 f0=0.05 possible | prophet_share | 0.028 | 0.001 | 0.011 |
+| 4.5 rr=0.0005 f0=0.05 possible | tenure | 11.884 | 2.143 | 12.909 |
+| 4.5 rr=0.0005 f0=0.05 possible | succ_student | 0.299 | 0.042 | 0.243 |
+| 4.5 rr=0.0005 f0=0.05 possible | gain | 0.048 | 0.042 | 0.042 |
+| 4.5 rr=0.0005 f0=0.05 possible | full_holders | 0.003 | 0.001 | 0.001 |
+| 4.5 rr=0.0005 f0=0.05 possible | prophet_birth | 0.088 | 0.085 | 0.076 |
+| 4.5 rr=0.0005 f0=0.05 possible | other_birth | 0.064 | 0.064 | 0.064 |
+| 4.5 rr=0.0005 f0=0.05 possible | pop | 18.268 | 18.069 | 18.119 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | prophet_share | 0.740 | 0.137 | 0.561 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | tenure | 3.134 | 2.124 | 3.388 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | succ_student | 0.125 | 0.110 | 0.124 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | gain | 0.078 | 0.032 | 0.044 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | full_holders | 0.265 | 0.087 | 0.166 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | prophet_birth | 0.066 | 0.064 | 0.066 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | other_birth | 0.063 | 0.065 | 0.064 |
+| 4.5 rr=0.0005 f0=0.05 possible_ritual | pop | 18.893 | 17.831 | 18.154 |
+| 4.5 rr=0.0005 f0=0.05 | pop gain possible vs impossible | +0.16 [-0.02,+0.34] n=12 | +0.00 [+0.00,+0.00] n=12 | +0.05 [-0.08,+0.18] n=12 |
+| 4.5 rr=0.0005 f0=0.05 | food gain ritual vs possible | +0.03 [+0.03,+0.03] n=12 | -0.01 [-0.01,-0.01] n=12 | +0.00 [+0.00,+0.00] n=12 |
+| 4.5 rr=0.002 f0=0.05 possible | prophet_share | 0.226 | 0.016 | 0.101 |
+| 4.5 rr=0.002 f0=0.05 possible | tenure | 10.149 | 2.267 | 11.908 |
+| 4.5 rr=0.002 f0=0.05 possible | succ_student | 0.241 | 0.167 | 0.208 |
+| 4.5 rr=0.002 f0=0.05 possible | gain | 0.063 | 0.042 | 0.043 |
+| 4.5 rr=0.002 f0=0.05 possible | full_holders | 0.022 | 0.007 | 0.008 |
+| 4.5 rr=0.002 f0=0.05 possible | prophet_birth | 0.084 | 0.070 | 0.073 |
+| 4.5 rr=0.002 f0=0.05 possible | other_birth | 0.064 | 0.064 | 0.064 |
+| 4.5 rr=0.002 f0=0.05 possible | pop | 18.490 | 18.069 | 18.215 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | prophet_share | 0.917 | 0.302 | 0.872 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | tenure | 3.023 | 2.137 | 3.244 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | succ_student | 0.125 | 0.105 | 0.117 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | gain | 0.081 | 0.032 | 0.049 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | full_holders | 0.300 | 0.173 | 0.247 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | prophet_birth | 0.067 | 0.064 | 0.066 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | other_birth | 0.063 | 0.065 | 0.063 |
+| 4.5 rr=0.002 f0=0.05 possible_ritual | pop | 18.874 | 17.831 | 18.234 |
+| 4.5 rr=0.002 f0=0.05 | pop gain possible vs impossible | +0.38 [+0.19,+0.57] n=12 | +0.00 [+0.00,+0.00] n=12 | +0.15 [+0.02,+0.27] n=12 |
+| 4.5 rr=0.002 f0=0.05 | food gain ritual vs possible | +0.02 [+0.02,+0.02] n=12 | -0.01 [-0.01,-0.01] n=12 | +0.01 [+0.01,+0.01] n=12 |
+| 4.5 f0=0.15 rr=0.002 possible | full_holders | 0.474 | 0.433 | 0.456 |
+| 4.5 f0=0.15 rr=0.002 possible | prophet_share | 0.949 | 0.705 | 0.947 |
 
 ## P8 (typed column here = current code; published lore arms differ slightly)
 
 | cell | measure | published | typed rerun (current code) | earned | earned0 |
 |---|---|---|---|---|---|
-| 3.0 rr=0.0005 none | origins | 0.367 | 0.367 | 0.239 | not run |
-| 3.0 rr=0.0005 none | prophet_share | 0.014 | 0.014 | 0.004 | not run |
-| 3.0 rr=0.0005 none | tenure | 15.139 | 15.139 | 5.081 | not run |
-| 3.0 rr=0.0005 none | gain | 0.004 | 0.004 | 0.001 | not run |
-| 3.0 rr=0.0005 none+weaklore | origins | 0.539 | 0.539 | 0.267 | not run |
-| 3.0 rr=0.0005 none+weaklore | prophet_share | 0.023 | 0.023 | 0.004 | not run |
-| 3.0 rr=0.0005 none+weaklore | tenure | 12.321 | 12.321 | 4.977 | not run |
-| 3.0 rr=0.0005 none+weaklore | gain | 0.005 | 0.005 | 0.001 | not run |
-| 3.0 rr=0.0005 none+lore | origins | 1.656 | 1.656 | 0.533 | not run |
-| 3.0 rr=0.0005 none+lore | prophet_share | 0.139 | 0.139 | 0.019 | not run |
-| 3.0 rr=0.0005 none+lore | tenure | 6.973 | 6.973 | 4.697 | not run |
-| 3.0 rr=0.0005 none+lore | gain | 0.013 | 0.013 | 0.001 | not run |
-| 3.0 rr=0.0005 secret_rite | origins | 0.578 | 0.572 | 0.244 | not run |
-| 3.0 rr=0.0005 secret_rite | prophet_share | 0.019 | 0.022 | 0.003 | not run |
-| 3.0 rr=0.0005 secret_rite | tenure | 11.280 | 10.929 | 5.086 | not run |
-| 3.0 rr=0.0005 secret_rite | gain | 0.004 | 0.005 | 0.001 | not run |
-| 3.0 rr=0.002 none | origins | 2.272 | 2.272 | 2.200 | not run |
-| 3.0 rr=0.002 none | prophet_share | 0.137 | 0.137 | 0.051 | not run |
-| 3.0 rr=0.002 none | tenure | 11.806 | 11.806 | 4.496 | not run |
-| 3.0 rr=0.002 none | gain | 0.012 | 0.012 | 0.002 | not run |
-| 3.0 rr=0.002 none+weaklore | origins | 2.206 | 2.206 | 2.539 | not run |
-| 3.0 rr=0.002 none+weaklore | prophet_share | 0.310 | 0.310 | 0.109 | not run |
-| 3.0 rr=0.002 none+weaklore | tenure | 8.319 | 8.319 | 4.156 | not run |
-| 3.0 rr=0.002 none+weaklore | gain | 0.020 | 0.020 | 0.002 | not run |
-| 3.0 rr=0.002 none+lore | origins | 0.044 | 0.044 | 0.194 | not run |
-| 3.0 rr=0.002 none+lore | prophet_share | 0.827 | 0.827 | 0.593 | not run |
-| 3.0 rr=0.002 none+lore | tenure | 4.191 | 4.191 | 3.281 | not run |
-| 3.0 rr=0.002 none+lore | gain | 0.032 | 0.032 | 0.006 | not run |
-| 3.0 rr=0.002 secret_rite | origins | 2.278 | 2.278 | 2.194 | not run |
-| 3.0 rr=0.002 secret_rite | prophet_share | 0.130 | 0.136 | 0.050 | not run |
-| 3.0 rr=0.002 secret_rite | tenure | 10.193 | 9.302 | 4.350 | not run |
-| 3.0 rr=0.002 secret_rite | gain | 0.012 | 0.012 | 0.002 | not run |
-| 4.5 rr=0.0005 none | origins | 0.550 | 0.550 | 0.233 | not run |
-| 4.5 rr=0.0005 none | prophet_share | 0.028 | 0.028 | 0.001 | not run |
-| 4.5 rr=0.0005 none | tenure | 11.884 | 11.884 | 2.143 | not run |
-| 4.5 rr=0.0005 none | gain | 0.048 | 0.048 | 0.042 | not run |
-| 4.5 rr=0.0005 none+weaklore | origins | 0.822 | 0.822 | 0.211 | not run |
-| 4.5 rr=0.0005 none+weaklore | prophet_share | 0.065 | 0.065 | 0.002 | not run |
-| 4.5 rr=0.0005 none+weaklore | tenure | 8.857 | 8.857 | 2.178 | not run |
-| 4.5 rr=0.0005 none+weaklore | gain | 0.052 | 0.052 | 0.042 | not run |
-| 4.5 rr=0.0005 none+lore | origins | 1.422 | 1.422 | 0.256 | not run |
-| 4.5 rr=0.0005 none+lore | prophet_share | 0.451 | 0.451 | 0.002 | not run |
-| 4.5 rr=0.0005 none+lore | tenure | 5.785 | 5.785 | 2.058 | not run |
-| 4.5 rr=0.0005 none+lore | gain | 0.077 | 0.077 | 0.042 | not run |
-| 4.5 rr=0.0005 secret_rite | origins | 0.611 | 0.644 | 0.233 | not run |
-| 4.5 rr=0.0005 secret_rite | prophet_share | 0.064 | 0.058 | 0.001 | not run |
-| 4.5 rr=0.0005 secret_rite | tenure | 6.817 | 7.377 | 2.188 | not run |
-| 4.5 rr=0.0005 secret_rite | gain | 0.050 | 0.050 | 0.042 | not run |
-| 4.5 rr=0.002 none | origins | 2.306 | 2.306 | 1.889 | not run |
-| 4.5 rr=0.002 none | prophet_share | 0.226 | 0.226 | 0.016 | not run |
-| 4.5 rr=0.002 none | tenure | 10.149 | 10.149 | 2.267 | not run |
-| 4.5 rr=0.002 none | gain | 0.063 | 0.063 | 0.042 | not run |
-| 4.5 rr=0.002 none+weaklore | origins | 1.144 | 1.144 | 2.222 | not run |
-| 4.5 rr=0.002 none+weaklore | prophet_share | 0.551 | 0.551 | 0.025 | not run |
-| 4.5 rr=0.002 none+weaklore | tenure | 6.807 | 6.807 | 2.190 | not run |
-| 4.5 rr=0.002 none+weaklore | gain | 0.079 | 0.079 | 0.042 | not run |
-| 4.5 rr=0.002 none+lore | origins | 0.006 | 0.006 | 0.856 | not run |
-| 4.5 rr=0.002 none+lore | prophet_share | 0.897 | 0.897 | 0.183 | not run |
-| 4.5 rr=0.002 none+lore | tenure | 3.817 | 3.817 | 2.103 | not run |
-| 4.5 rr=0.002 none+lore | gain | 0.090 | 0.090 | 0.042 | not run |
-| 4.5 rr=0.002 secret_rite | origins | 1.611 | 1.706 | 1.817 | not run |
-| 4.5 rr=0.002 secret_rite | prophet_share | 0.410 | 0.385 | 0.016 | not run |
-| 4.5 rr=0.002 secret_rite | tenure | 4.244 | 4.465 | 2.253 | not run |
-| 4.5 rr=0.002 secret_rite | gain | 0.072 | 0.071 | 0.042 | not run |
+| 3.0 rr=0.0005 none | origins | 0.367 | 0.367 | 0.239 | 0.294 |
+| 3.0 rr=0.0005 none | prophet_share | 0.014 | 0.014 | 0.004 | 0.006 |
+| 3.0 rr=0.0005 none | tenure | 15.139 | 15.139 | 5.081 | 9.873 |
+| 3.0 rr=0.0005 none | gain | 0.004 | 0.004 | 0.001 | 0.001 |
+| 3.0 rr=0.0005 none+weaklore | origins | 0.539 | 0.539 | 0.267 | 0.294 |
+| 3.0 rr=0.0005 none+weaklore | prophet_share | 0.023 | 0.023 | 0.004 | 0.007 |
+| 3.0 rr=0.0005 none+weaklore | tenure | 12.321 | 12.321 | 4.977 | 9.154 |
+| 3.0 rr=0.0005 none+weaklore | gain | 0.005 | 0.005 | 0.001 | 0.001 |
+| 3.0 rr=0.0005 none+lore | origins | 1.656 | 1.656 | 0.533 | 0.589 |
+| 3.0 rr=0.0005 none+lore | prophet_share | 0.139 | 0.139 | 0.019 | 0.023 |
+| 3.0 rr=0.0005 none+lore | tenure | 6.973 | 6.973 | 4.697 | 8.379 |
+| 3.0 rr=0.0005 none+lore | gain | 0.013 | 0.013 | 0.001 | 0.002 |
+| 3.0 rr=0.0005 secret_rite | origins | 0.578 | 0.572 | 0.244 | 0.294 |
+| 3.0 rr=0.0005 secret_rite | prophet_share | 0.019 | 0.022 | 0.003 | 0.006 |
+| 3.0 rr=0.0005 secret_rite | tenure | 11.280 | 10.929 | 5.086 | 10.746 |
+| 3.0 rr=0.0005 secret_rite | gain | 0.004 | 0.005 | 0.001 | 0.001 |
+| 3.0 rr=0.002 none | origins | 2.272 | 2.272 | 2.200 | 2.206 |
+| 3.0 rr=0.002 none | prophet_share | 0.137 | 0.137 | 0.051 | 0.077 |
+| 3.0 rr=0.002 none | tenure | 11.806 | 11.806 | 4.496 | 9.817 |
+| 3.0 rr=0.002 none | gain | 0.012 | 0.012 | 0.002 | 0.002 |
+| 3.0 rr=0.002 none+weaklore | origins | 2.206 | 2.206 | 2.539 | 2.511 |
+| 3.0 rr=0.002 none+weaklore | prophet_share | 0.310 | 0.310 | 0.109 | 0.192 |
+| 3.0 rr=0.002 none+weaklore | tenure | 8.319 | 8.319 | 4.156 | 7.715 |
+| 3.0 rr=0.002 none+weaklore | gain | 0.020 | 0.020 | 0.002 | 0.004 |
+| 3.0 rr=0.002 none+lore | origins | 0.044 | 0.044 | 0.194 | 0.061 |
+| 3.0 rr=0.002 none+lore | prophet_share | 0.827 | 0.827 | 0.593 | 0.770 |
+| 3.0 rr=0.002 none+lore | tenure | 4.191 | 4.191 | 3.281 | 4.203 |
+| 3.0 rr=0.002 none+lore | gain | 0.032 | 0.032 | 0.006 | 0.012 |
+| 3.0 rr=0.002 secret_rite | origins | 2.278 | 2.278 | 2.194 | 2.122 |
+| 3.0 rr=0.002 secret_rite | prophet_share | 0.130 | 0.136 | 0.050 | 0.084 |
+| 3.0 rr=0.002 secret_rite | tenure | 10.193 | 9.302 | 4.350 | 8.873 |
+| 3.0 rr=0.002 secret_rite | gain | 0.012 | 0.012 | 0.002 | 0.002 |
+| 4.5 rr=0.0005 none | origins | 0.550 | 0.550 | 0.233 | 0.361 |
+| 4.5 rr=0.0005 none | prophet_share | 0.028 | 0.028 | 0.001 | 0.011 |
+| 4.5 rr=0.0005 none | tenure | 11.884 | 11.884 | 2.143 | 12.909 |
+| 4.5 rr=0.0005 none | gain | 0.048 | 0.048 | 0.042 | 0.042 |
+| 4.5 rr=0.0005 none+weaklore | origins | 0.822 | 0.822 | 0.211 | 0.378 |
+| 4.5 rr=0.0005 none+weaklore | prophet_share | 0.065 | 0.065 | 0.002 | 0.011 |
+| 4.5 rr=0.0005 none+weaklore | tenure | 8.857 | 8.857 | 2.178 | 11.052 |
+| 4.5 rr=0.0005 none+weaklore | gain | 0.052 | 0.052 | 0.042 | 0.042 |
+| 4.5 rr=0.0005 none+lore | origins | 1.422 | 1.422 | 0.256 | 0.756 |
+| 4.5 rr=0.0005 none+lore | prophet_share | 0.451 | 0.451 | 0.002 | 0.040 |
+| 4.5 rr=0.0005 none+lore | tenure | 5.785 | 5.785 | 2.058 | 9.586 |
+| 4.5 rr=0.0005 none+lore | gain | 0.077 | 0.077 | 0.042 | 0.042 |
+| 4.5 rr=0.0005 secret_rite | origins | 0.611 | 0.644 | 0.233 | 0.333 |
+| 4.5 rr=0.0005 secret_rite | prophet_share | 0.064 | 0.058 | 0.001 | 0.011 |
+| 4.5 rr=0.0005 secret_rite | tenure | 6.817 | 7.377 | 2.188 | 14.074 |
+| 4.5 rr=0.0005 secret_rite | gain | 0.050 | 0.050 | 0.042 | 0.042 |
+| 4.5 rr=0.002 none | origins | 2.306 | 2.306 | 1.889 | 2.156 |
+| 4.5 rr=0.002 none | prophet_share | 0.226 | 0.226 | 0.016 | 0.101 |
+| 4.5 rr=0.002 none | tenure | 10.149 | 10.149 | 2.267 | 11.908 |
+| 4.5 rr=0.002 none | gain | 0.063 | 0.063 | 0.042 | 0.043 |
+| 4.5 rr=0.002 none+weaklore | origins | 1.144 | 1.144 | 2.222 | 2.261 |
+| 4.5 rr=0.002 none+weaklore | prophet_share | 0.551 | 0.551 | 0.025 | 0.254 |
+| 4.5 rr=0.002 none+weaklore | tenure | 6.807 | 6.807 | 2.190 | 8.592 |
+| 4.5 rr=0.002 none+weaklore | gain | 0.079 | 0.079 | 0.042 | 0.047 |
+| 4.5 rr=0.002 none+lore | origins | 0.006 | 0.006 | 0.856 | 0.022 |
+| 4.5 rr=0.002 none+lore | prophet_share | 0.897 | 0.897 | 0.183 | 0.831 |
+| 4.5 rr=0.002 none+lore | tenure | 3.817 | 3.817 | 2.103 | 4.175 |
+| 4.5 rr=0.002 none+lore | gain | 0.090 | 0.090 | 0.042 | 0.058 |
+| 4.5 rr=0.002 secret_rite | origins | 1.611 | 1.706 | 1.817 | 2.278 |
+| 4.5 rr=0.002 secret_rite | prophet_share | 0.410 | 0.385 | 0.016 | 0.111 |
+| 4.5 rr=0.002 secret_rite | tenure | 4.244 | 4.465 | 2.253 | 9.101 |
+| 4.5 rr=0.002 secret_rite | gain | 0.072 | 0.071 | 0.042 | 0.044 |
 
 ## P9
 
@@ -373,27 +373,27 @@
 
 ## P10 (first 600 or more of the 3,000 published draws; the same draws in every column)
 
-Draws in common: 234
+Draws in common: 1200
 
 | regime | published (bug) | typed, bug fixed | earned, bug fixed |
 |---|---|---|---|
-| no forecasting | 23.1% (food gain 0.002) | 19.7% (food gain 0.003) | 35.9% (food gain 0.000) |
-| lone prophet | 13.2% (food gain 0.012) | 13.2% (food gain 0.013) | 13.2% (food gain 0.000) |
-| lasting office | 50.4% (food gain 0.050) | 53.8% (food gain 0.051) | 27.4% (food gain 0.005) |
-| common lore | 3.0% (food gain 0.035) | 3.0% (food gain 0.035) | 3.0% (food gain 0.006) |
-| entrenched | 20.1% (food gain 0.005) | 18.8% (food gain 0.006) | 55.1% (food gain 0.000) |
+| no forecasting | 23.8% (food gain 0.002) | 20.2% (food gain 0.003) | 35.8% (food gain 0.000) |
+| lone prophet | 11.7% (food gain 0.013) | 12.1% (food gain 0.015) | 12.7% (food gain 0.000) |
+| lasting office | 48.6% (food gain 0.049) | 51.4% (food gain 0.050) | 29.2% (food gain 0.006) |
+| common lore | 3.7% (food gain 0.048) | 3.8% (food gain 0.051) | 3.2% (food gain 0.003) |
+| entrenched | 20.7% (food gain 0.005) | 20.8% (food gain 0.006) | 55.3% (food gain 0.000) |
 
 | assumption | pub prophet | pub food | pub pop | typed prophet | typed food | typed pop | earned prophet | earned food | earned pop |
 |---|---|---|---|---|---|---|---|---|---|
-| f0 | +0.70 | +0.68 | +0.56 | +0.69 | +0.65 | +0.50 | +0.80 | +0.30 | +0.11 |
-| delta | +0.02 | +0.07 | +0.07 | -0.00 | +0.04 | +0.02 | +0.01 | +0.03 | -0.06 |
-| rr | +0.45 | +0.29 | +0.23 | +0.47 | +0.29 | +0.28 | +0.32 | +0.04 | +0.00 |
-| lore | +0.25 | +0.22 | +0.19 | +0.24 | +0.21 | +0.19 | +0.10 | +0.05 | -0.03 |
-| secret | -0.04 | -0.08 | -0.04 | +0.06 | +0.03 | +0.04 | +0.08 | +0.02 | -0.08 |
-| ritual | +0.17 | +0.17 | +0.15 | +0.25 | +0.27 | +0.22 | +0.24 | +0.08 | -0.10 |
-| tribute | +0.04 | -0.00 | +0.05 | +0.02 | -0.02 | +0.02 | +0.00 | -0.01 | -0.01 |
+| f0 | +0.74 | +0.71 | +0.57 | +0.73 | +0.69 | +0.54 | +0.81 | +0.28 | +0.08 |
+| delta | -0.03 | -0.00 | -0.04 | -0.04 | -0.01 | -0.05 | -0.00 | +0.01 | +0.02 |
+| rr | +0.45 | +0.23 | +0.16 | +0.45 | +0.20 | +0.14 | +0.36 | +0.15 | +0.07 |
+| lore | +0.21 | +0.17 | +0.12 | +0.20 | +0.15 | +0.10 | +0.14 | +0.11 | +0.07 |
+| secret | -0.07 | -0.11 | -0.10 | +0.01 | -0.01 | -0.03 | +0.04 | +0.03 | +0.03 |
+| ritual | +0.17 | +0.19 | +0.14 | +0.26 | +0.29 | +0.21 | +0.27 | +0.09 | +0.03 |
+| tribute | -0.06 | -0.05 | +0.01 | -0.07 | -0.05 | +0.03 | -0.06 | -0.05 | -0.03 |
 
-Median food gain over these draws: pub 0.0325, typed 0.0342, earned 0.0001
+Median food gain over these draws: pub 0.0338, typed 0.0344, earned 0.0001
 
 ## P11 (fixed window, no lifelong learning), youth labour cost 0.3
 
@@ -529,54 +529,54 @@ Median food gain over these draws: pub 0.0325, typed 0.0342, earned 0.0001
 | 3.0 q=0.30 a=0 not | shore_neap | 0.00 | 0.00 | 0.00 |
 | 3.0 q=0.30 a=0 not | shore_share | 0.00 | 0.00 | 0.00 |
 | 3.0 q=0.30 a=0 not | pop | 17.19 | 17.14 | 17.14 |
-| 4.5 q=0.00 a=0 learnable | shore_spring | 0.97 | not run | not run |
-| 4.5 q=0.00 a=0 learnable | shore_neap | 0.97 | not run | not run |
-| 4.5 q=0.00 a=0 learnable | shore_share | 0.97 | not run | not run |
-| 4.5 q=0.00 a=0 learnable | pop | 20.17 | not run | not run |
-| 4.5 q=0.00 a=0 not | shore_spring | 0.40 | not run | not run |
-| 4.5 q=0.00 a=0 not | shore_neap | 0.40 | not run | not run |
-| 4.5 q=0.00 a=0 not | shore_share | 0.40 | not run | not run |
-| 4.5 q=0.00 a=0 not | pop | 19.08 | not run | not run |
-| 4.5 q=0.05 a=0 learnable | shore_spring | 0.56 | not run | not run |
-| 4.5 q=0.05 a=0 learnable | shore_neap | 0.39 | not run | not run |
-| 4.5 q=0.05 a=0 learnable | shore_share | 0.44 | not run | not run |
-| 4.5 q=0.05 a=0 learnable | pop | 19.23 | not run | not run |
-| 4.5 q=0.05 a=0 not | shore_spring | 0.41 | not run | not run |
-| 4.5 q=0.05 a=0 not | shore_neap | 0.41 | not run | not run |
-| 4.5 q=0.05 a=0 not | shore_share | 0.41 | not run | not run |
-| 4.5 q=0.05 a=0 not | pop | 18.76 | not run | not run |
-| 4.5 q=0.10 a=0 learnable | shore_spring | 0.19 | not run | not run |
-| 4.5 q=0.10 a=0 learnable | shore_neap | 0.06 | not run | not run |
-| 4.5 q=0.10 a=0 learnable | shore_share | 0.09 | not run | not run |
-| 4.5 q=0.10 a=0 learnable | pop | 18.99 | not run | not run |
-| 4.5 q=0.10 a=0 not | shore_spring | 0.43 | not run | not run |
-| 4.5 q=0.10 a=0 not | shore_neap | 0.43 | not run | not run |
-| 4.5 q=0.10 a=0 not | shore_share | 0.43 | not run | not run |
-| 4.5 q=0.10 a=0 not | pop | 18.13 | not run | not run |
-| 4.5 q=0.15 a=0 learnable | shore_spring | 0.08 | not run | not run |
-| 4.5 q=0.15 a=0 learnable | shore_neap | 0.01 | not run | not run |
-| 4.5 q=0.15 a=0 learnable | shore_share | 0.03 | not run | not run |
-| 4.5 q=0.15 a=0 learnable | pop | 19.08 | not run | not run |
-| 4.5 q=0.15 a=0 not | shore_spring | 0.42 | not run | not run |
-| 4.5 q=0.15 a=0 not | shore_neap | 0.00 | not run | not run |
-| 4.5 q=0.15 a=0 not | shore_share | 0.11 | not run | not run |
-| 4.5 q=0.15 a=0 not | pop | 17.91 | not run | not run |
-| 4.5 q=0.20 a=0 learnable | shore_spring | 0.03 | not run | not run |
-| 4.5 q=0.20 a=0 learnable | shore_neap | 0.00 | not run | not run |
-| 4.5 q=0.20 a=0 learnable | shore_share | 0.01 | not run | not run |
-| 4.5 q=0.20 a=0 learnable | pop | 19.15 | not run | not run |
-| 4.5 q=0.20 a=0 not | shore_spring | 0.00 | not run | not run |
-| 4.5 q=0.20 a=0 not | shore_neap | 0.00 | not run | not run |
-| 4.5 q=0.20 a=0 not | shore_share | 0.00 | not run | not run |
-| 4.5 q=0.20 a=0 not | pop | 17.92 | not run | not run |
-| 4.5 q=0.30 a=0 learnable | shore_spring | 0.00 | not run | not run |
-| 4.5 q=0.30 a=0 learnable | shore_neap | 0.00 | not run | not run |
-| 4.5 q=0.30 a=0 learnable | shore_share | 0.00 | not run | not run |
-| 4.5 q=0.30 a=0 learnable | pop | 19.16 | not run | not run |
-| 4.5 q=0.30 a=0 not | shore_spring | 0.00 | not run | not run |
-| 4.5 q=0.30 a=0 not | shore_neap | 0.00 | not run | not run |
-| 4.5 q=0.30 a=0 not | shore_share | 0.00 | not run | not run |
-| 4.5 q=0.30 a=0 not | pop | 17.92 | not run | not run |
+| 4.5 q=0.00 a=0 learnable | shore_spring | 0.97 | 0.96 | not run |
+| 4.5 q=0.00 a=0 learnable | shore_neap | 0.97 | 0.96 | not run |
+| 4.5 q=0.00 a=0 learnable | shore_share | 0.97 | 0.96 | not run |
+| 4.5 q=0.00 a=0 learnable | pop | 20.17 | 20.31 | not run |
+| 4.5 q=0.00 a=0 not | shore_spring | 0.40 | 0.85 | not run |
+| 4.5 q=0.00 a=0 not | shore_neap | 0.40 | 0.85 | not run |
+| 4.5 q=0.00 a=0 not | shore_share | 0.40 | 0.85 | not run |
+| 4.5 q=0.00 a=0 not | pop | 19.08 | 20.11 | not run |
+| 4.5 q=0.05 a=0 learnable | shore_spring | 0.56 | 0.75 | not run |
+| 4.5 q=0.05 a=0 learnable | shore_neap | 0.39 | 0.55 | not run |
+| 4.5 q=0.05 a=0 learnable | shore_share | 0.44 | 0.61 | not run |
+| 4.5 q=0.05 a=0 learnable | pop | 19.23 | 19.21 | not run |
+| 4.5 q=0.05 a=0 not | shore_spring | 0.41 | 0.85 | not run |
+| 4.5 q=0.05 a=0 not | shore_neap | 0.41 | 0.85 | not run |
+| 4.5 q=0.05 a=0 not | shore_share | 0.41 | 0.85 | not run |
+| 4.5 q=0.05 a=0 not | pop | 18.76 | 19.15 | not run |
+| 4.5 q=0.10 a=0 learnable | shore_spring | 0.19 | 0.67 | not run |
+| 4.5 q=0.10 a=0 learnable | shore_neap | 0.06 | 0.44 | not run |
+| 4.5 q=0.10 a=0 learnable | shore_share | 0.09 | 0.50 | not run |
+| 4.5 q=0.10 a=0 learnable | pop | 18.99 | 18.62 | not run |
+| 4.5 q=0.10 a=0 not | shore_spring | 0.43 | 0.86 | not run |
+| 4.5 q=0.10 a=0 not | shore_neap | 0.43 | 0.86 | not run |
+| 4.5 q=0.10 a=0 not | shore_share | 0.43 | 0.86 | not run |
+| 4.5 q=0.10 a=0 not | pop | 18.13 | 18.27 | not run |
+| 4.5 q=0.15 a=0 learnable | shore_spring | 0.08 | 0.45 | not run |
+| 4.5 q=0.15 a=0 learnable | shore_neap | 0.01 | 0.16 | not run |
+| 4.5 q=0.15 a=0 learnable | shore_share | 0.03 | 0.24 | not run |
+| 4.5 q=0.15 a=0 learnable | pop | 19.08 | 18.19 | not run |
+| 4.5 q=0.15 a=0 not | shore_spring | 0.42 | 0.85 | not run |
+| 4.5 q=0.15 a=0 not | shore_neap | 0.00 | 0.00 | not run |
+| 4.5 q=0.15 a=0 not | shore_share | 0.11 | 0.23 | not run |
+| 4.5 q=0.15 a=0 not | pop | 17.91 | 17.66 | not run |
+| 4.5 q=0.20 a=0 learnable | shore_spring | 0.03 | 0.22 | not run |
+| 4.5 q=0.20 a=0 learnable | shore_neap | 0.00 | 0.05 | not run |
+| 4.5 q=0.20 a=0 learnable | shore_share | 0.01 | 0.10 | not run |
+| 4.5 q=0.20 a=0 learnable | pop | 19.15 | 18.10 | not run |
+| 4.5 q=0.20 a=0 not | shore_spring | 0.00 | 0.00 | not run |
+| 4.5 q=0.20 a=0 not | shore_neap | 0.00 | 0.00 | not run |
+| 4.5 q=0.20 a=0 not | shore_share | 0.00 | 0.00 | not run |
+| 4.5 q=0.20 a=0 not | pop | 17.92 | 17.75 | not run |
+| 4.5 q=0.30 a=0 learnable | shore_spring | 0.00 | 0.08 | not run |
+| 4.5 q=0.30 a=0 learnable | shore_neap | 0.00 | 0.02 | not run |
+| 4.5 q=0.30 a=0 learnable | shore_share | 0.00 | 0.03 | not run |
+| 4.5 q=0.30 a=0 learnable | pop | 19.16 | 18.05 | not run |
+| 4.5 q=0.30 a=0 not | shore_spring | 0.00 | 0.00 | not run |
+| 4.5 q=0.30 a=0 not | shore_neap | 0.00 | 0.00 | not run |
+| 4.5 q=0.30 a=0 not | shore_share | 0.00 | 0.00 | not run |
+| 4.5 q=0.30 a=0 not | pop | 17.92 | 17.75 | not run |
 
 ## P14 (band size; differences are paired by seed)
 
@@ -665,48 +665,48 @@ Median food gain over these draws: pub 0.0325, typed 0.0342, earned 0.0001
 | 0.05 gap5000_dur1300_cut50 | die-offs, calendar minus no calendar | -0.50 [-5.26,+4.26] n=8 | +0.50 [-3.84,+4.84] n=8 | +0.38 [-3.93,+4.68] n=8 |
 | 0.05 gap5000_dur1300_cut50 | die-offs, shore with calendar minus inland only | -1.12 [-4.10,+1.85] n=8 | -1.62 [-4.35,+1.10] n=8 | -1.75 [-4.23,+0.73] n=8 |
 | 0.05 gap5000_dur1300_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | 0.25 | 0.50 |
-| 0.1 none inland_only | die-offs | 1.25 | not run | not run |
-| 0.1 none shore_no_calendar | die-offs | 1.88 | not run | not run |
-| 0.1 none shore_calendar | die-offs | 1.88 | not run | not run |
-| 0.1 none | die-offs, calendar minus no calendar | +0.00 [-1.74,+1.74] n=8 | not run | not run |
-| 0.1 none | die-offs, shore with calendar minus inland only | +0.62 [-1.19,+2.44] n=8 | not run | not run |
-| 0.1 none shore_calendar | lost >100 yrs after shock | nan | not run | not run |
-| 0.1 gap1500_dur200_cut30 inland_only | die-offs | 3.50 | not run | not run |
-| 0.1 gap1500_dur200_cut30 shore_no_calendar | die-offs | 3.75 | not run | not run |
-| 0.1 gap1500_dur200_cut30 shore_calendar | die-offs | 3.38 | not run | not run |
-| 0.1 gap1500_dur200_cut30 | die-offs, calendar minus no calendar | -0.38 [-1.65,+0.90] n=8 | not run | not run |
-| 0.1 gap1500_dur200_cut30 | die-offs, shore with calendar minus inland only | -0.12 [-2.03,+1.78] n=8 | not run | not run |
-| 0.1 gap1500_dur200_cut30 shore_calendar | lost >100 yrs after shock | 0.00 | not run | not run |
-| 0.1 gap1500_dur200_cut50 inland_only | die-offs | 17.75 | not run | not run |
-| 0.1 gap1500_dur200_cut50 shore_no_calendar | die-offs | 15.12 | not run | not run |
-| 0.1 gap1500_dur200_cut50 shore_calendar | die-offs | 13.75 | not run | not run |
-| 0.1 gap1500_dur200_cut50 | die-offs, calendar minus no calendar | -1.38 [-5.33,+2.58] n=8 | not run | not run |
-| 0.1 gap1500_dur200_cut50 | die-offs, shore with calendar minus inland only | -4.00 [-8.32,+0.32] n=8 | not run | not run |
-| 0.1 gap1500_dur200_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | not run | not run |
-| 0.1 gap1500_dur1300_cut30 inland_only | die-offs | 9.75 | not run | not run |
-| 0.1 gap1500_dur1300_cut30 shore_no_calendar | die-offs | 7.62 | not run | not run |
-| 0.1 gap1500_dur1300_cut30 shore_calendar | die-offs | 7.12 | not run | not run |
-| 0.1 gap1500_dur1300_cut30 | die-offs, calendar minus no calendar | -0.50 [-4.24,+3.24] n=8 | not run | not run |
-| 0.1 gap1500_dur1300_cut30 | die-offs, shore with calendar minus inland only | -2.62 [-4.40,-0.85] n=8 | not run | not run |
-| 0.1 gap1500_dur1300_cut30 shore_calendar | lost >100 yrs after shock | 0.00 | not run | not run |
-| 0.1 gap1500_dur1300_cut50 inland_only | die-offs | 45.62 | not run | not run |
-| 0.1 gap1500_dur1300_cut50 shore_no_calendar | die-offs | 39.12 | not run | not run |
-| 0.1 gap1500_dur1300_cut50 shore_calendar | die-offs | 33.12 | not run | not run |
-| 0.1 gap1500_dur1300_cut50 | die-offs, calendar minus no calendar | -6.00 [-13.18,+1.18] n=8 | not run | not run |
-| 0.1 gap1500_dur1300_cut50 | die-offs, shore with calendar minus inland only | -12.50 [-20.76,-4.24] n=8 | not run | not run |
-| 0.1 gap1500_dur1300_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | not run | not run |
-| 0.1 gap5000_dur1300_cut30 inland_only | die-offs | 2.62 | not run | not run |
-| 0.1 gap5000_dur1300_cut30 shore_no_calendar | die-offs | 4.00 | not run | not run |
-| 0.1 gap5000_dur1300_cut30 shore_calendar | die-offs | 3.88 | not run | not run |
-| 0.1 gap5000_dur1300_cut30 | die-offs, calendar minus no calendar | -0.12 [-2.17,+1.92] n=8 | not run | not run |
-| 0.1 gap5000_dur1300_cut30 | die-offs, shore with calendar minus inland only | +1.25 [-0.17,+2.67] n=8 | not run | not run |
-| 0.1 gap5000_dur1300_cut30 shore_calendar | lost >100 yrs after shock | 0.00 | not run | not run |
-| 0.1 gap5000_dur1300_cut50 inland_only | die-offs | 12.38 | not run | not run |
-| 0.1 gap5000_dur1300_cut50 shore_no_calendar | die-offs | 11.88 | not run | not run |
-| 0.1 gap5000_dur1300_cut50 shore_calendar | die-offs | 10.62 | not run | not run |
-| 0.1 gap5000_dur1300_cut50 | die-offs, calendar minus no calendar | -1.25 [-3.94,+1.44] n=8 | not run | not run |
-| 0.1 gap5000_dur1300_cut50 | die-offs, shore with calendar minus inland only | -1.75 [-5.58,+2.08] n=8 | not run | not run |
-| 0.1 gap5000_dur1300_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | not run | not run |
+| 0.1 none inland_only | die-offs | 1.25 | 1.25 | not run |
+| 0.1 none shore_no_calendar | die-offs | 1.88 | 1.50 | not run |
+| 0.1 none shore_calendar | die-offs | 1.88 | 1.88 | not run |
+| 0.1 none | die-offs, calendar minus no calendar | +0.00 [-1.74,+1.74] n=8 | +0.38 [-0.45,+1.20] n=8 | not run |
+| 0.1 none | die-offs, shore with calendar minus inland only | +0.62 [-1.19,+2.44] n=8 | +0.62 [-0.71,+1.96] n=8 | not run |
+| 0.1 none shore_calendar | lost >100 yrs after shock | nan | nan | not run |
+| 0.1 gap1500_dur200_cut30 inland_only | die-offs | 3.50 | 3.50 | not run |
+| 0.1 gap1500_dur200_cut30 shore_no_calendar | die-offs | 3.75 | 4.25 | not run |
+| 0.1 gap1500_dur200_cut30 shore_calendar | die-offs | 3.38 | 2.88 | not run |
+| 0.1 gap1500_dur200_cut30 | die-offs, calendar minus no calendar | -0.38 [-1.65,+0.90] n=8 | -1.38 [-2.81,+0.06] n=8 | not run |
+| 0.1 gap1500_dur200_cut30 | die-offs, shore with calendar minus inland only | -0.12 [-2.03,+1.78] n=8 | -0.62 [-2.58,+1.33] n=8 | not run |
+| 0.1 gap1500_dur200_cut30 shore_calendar | lost >100 yrs after shock | 0.00 | 0.00 | not run |
+| 0.1 gap1500_dur200_cut50 inland_only | die-offs | 17.75 | 17.75 | not run |
+| 0.1 gap1500_dur200_cut50 shore_no_calendar | die-offs | 15.12 | 13.75 | not run |
+| 0.1 gap1500_dur200_cut50 shore_calendar | die-offs | 13.75 | 12.62 | not run |
+| 0.1 gap1500_dur200_cut50 | die-offs, calendar minus no calendar | -1.38 [-5.33,+2.58] n=8 | -1.12 [-5.39,+3.14] n=8 | not run |
+| 0.1 gap1500_dur200_cut50 | die-offs, shore with calendar minus inland only | -4.00 [-8.32,+0.32] n=8 | -5.12 [-10.07,-0.18] n=8 | not run |
+| 0.1 gap1500_dur200_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | 0.00 | not run |
+| 0.1 gap1500_dur1300_cut30 inland_only | die-offs | 9.75 | 9.75 | not run |
+| 0.1 gap1500_dur1300_cut30 shore_no_calendar | die-offs | 7.62 | 7.00 | not run |
+| 0.1 gap1500_dur1300_cut30 shore_calendar | die-offs | 7.12 | 8.12 | not run |
+| 0.1 gap1500_dur1300_cut30 | die-offs, calendar minus no calendar | -0.50 [-4.24,+3.24] n=8 | +1.12 [-1.68,+3.93] n=8 | not run |
+| 0.1 gap1500_dur1300_cut30 | die-offs, shore with calendar minus inland only | -2.62 [-4.40,-0.85] n=8 | -1.62 [-4.24,+0.99] n=8 | not run |
+| 0.1 gap1500_dur1300_cut30 shore_calendar | lost >100 yrs after shock | 0.00 | 0.00 | not run |
+| 0.1 gap1500_dur1300_cut50 inland_only | die-offs | 45.62 | 45.62 | not run |
+| 0.1 gap1500_dur1300_cut50 shore_no_calendar | die-offs | 39.12 | 38.00 | not run |
+| 0.1 gap1500_dur1300_cut50 shore_calendar | die-offs | 33.12 | 37.38 | not run |
+| 0.1 gap1500_dur1300_cut50 | die-offs, calendar minus no calendar | -6.00 [-13.18,+1.18] n=8 | -0.62 [-7.37,+6.12] n=8 | not run |
+| 0.1 gap1500_dur1300_cut50 | die-offs, shore with calendar minus inland only | -12.50 [-20.76,-4.24] n=8 | -8.25 [-16.71,+0.21] n=8 | not run |
+| 0.1 gap1500_dur1300_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | 0.00 | not run |
+| 0.1 gap5000_dur1300_cut30 inland_only | die-offs | 2.62 | 2.62 | not run |
+| 0.1 gap5000_dur1300_cut30 shore_no_calendar | die-offs | 4.00 | 4.12 | not run |
+| 0.1 gap5000_dur1300_cut30 shore_calendar | die-offs | 3.88 | 3.75 | not run |
+| 0.1 gap5000_dur1300_cut30 | die-offs, calendar minus no calendar | -0.12 [-2.17,+1.92] n=8 | -0.38 [-1.60,+0.85] n=8 | not run |
+| 0.1 gap5000_dur1300_cut30 | die-offs, shore with calendar minus inland only | +1.25 [-0.17,+2.67] n=8 | +1.12 [-0.42,+2.67] n=8 | not run |
+| 0.1 gap5000_dur1300_cut30 shore_calendar | lost >100 yrs after shock | 0.00 | 0.00 | not run |
+| 0.1 gap5000_dur1300_cut50 inland_only | die-offs | 12.38 | 12.38 | not run |
+| 0.1 gap5000_dur1300_cut50 shore_no_calendar | die-offs | 11.88 | 9.25 | not run |
+| 0.1 gap5000_dur1300_cut50 shore_calendar | die-offs | 10.62 | 9.88 | not run |
+| 0.1 gap5000_dur1300_cut50 | die-offs, calendar minus no calendar | -1.25 [-3.94,+1.44] n=8 | +0.62 [-1.86,+3.11] n=8 | not run |
+| 0.1 gap5000_dur1300_cut50 | die-offs, shore with calendar minus inland only | -1.75 [-5.58,+2.08] n=8 | -2.50 [-7.07,+2.07] n=8 | not run |
+| 0.1 gap5000_dur1300_cut50 shore_calendar | lost >100 yrs after shock | 0.00 | 0.00 | not run |
 
 ## P16
 
