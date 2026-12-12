@@ -8,14 +8,14 @@ Your job is to **run one script and hand back one zip file.** Everything is alre
 2. **Do not do any speed, profiling, porting or engine work.** Everything runs in JavaScript with Node. Nothing needs to be built or installed except Node 18 or newer.
 3. **Do not read the code to "understand" it before running.** Run the commands below in order.
 4. If a step prints `STOP`, do exactly what that line says. If it says to rerun, rerun the same command. Finished runs are kept and skipped.
-5. Don't interpret the results. Trey and Claude will do that.
+5. Don't interpret the results. The authors will do that.
 
 ## Step 1: go to the folder
 
 Open Terminal and go to the unzipped `release-capture-abm` folder, for example:
 
 ```
-cd ~/Downloads/release-capture-abm
+cd release-capture-abm
 ```
 
 ## Step 2: dry run (about 10 to 20 minutes)
@@ -28,7 +28,7 @@ It must end with a line starting `=== DRY RUN COMPLETE`.
 
 If it stops with `STOP` instead, follow that line. If it still fails, send Trey the last 40 lines of `results/run_rev6_quick.log` and stop.
 
-## Step 3: the real run (about 2.5 to 4.5 hours on an M1 MacBook Air)
+## Step 3: the real run (about 2.5 to 4.5 hours on a laptop)
 
 ```
 caffeinate -i bash run_rev6.sh

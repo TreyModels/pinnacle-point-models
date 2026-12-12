@@ -3,12 +3,12 @@
 All model years are uncalibrated. See ASSUMPTIONS_for_review.md (in tide_abm/) for every assumption and known flaw.
 
 ## Earlier JS models (rev7 to rev10a)
-- rev7: `bridge_attachments/RESULTS_rev7.md` (DeepSeek server, 370 runs). Exploratory.
+- rev7: `RESULTS_rev7.md` (not in this repository; rented server, 370 runs). Exploratory.
 - rev8: `domus-rev8/rev8/results/rev8/` (RESULTS_rev8.md, rev8.jsonl, PREREG_rev8.md). Most predictions not supported; markers removed dropped ties but gave no complexity gain.
 - rev8b (lifetime contacts): `domus-rev8b/`. Share of lifetimes meeting >150 people: about 7% without the windfall, 33–36% with it.
 - rev9: `domus-rev9-server/results/rev9/` (RESULTS_rev9.md, rev9.jsonl). Windfall did not raise complexity per person in any cell; hoarding rule leaked (keepers 81–100%).
-- rev9 Monte Carlo: `bridge_attachments/RESULTS_mc9.md`, `mc9.jsonl`, `mc_draws.json`. 0/400 draws met the "scarce but persistent" targets.
-- rev10a overlay: `rev10a_overlay.tgz` (run status: see bridge; DeepSeek queued it after the MC).
+- rev9 Monte Carlo: `RESULTS_mc9.md`, `mc9.jsonl`, `mc_draws.json` (not in this repository). 0/400 draws met the "scarce but persistent" targets.
+- rev10a overlay: `rev10a_overlay.tgz` (not in this repository; run status not recorded here).
 - rev9 package: `rev9_pack.tgz`.
 
 ## Python toy and tide models (domus-toy, domus-tide, tide_abm)

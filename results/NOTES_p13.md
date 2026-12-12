@@ -1,4 +1,4 @@
-# P13 residence (results on Mac: tide_abm/p10/RESULTS_p13.md)
+# P13 residence (the full results file is not in this repository)
 Weekly camp choice shore vs 1 h inland. q = inland food lost while camped on shore (unmeasured, decisive).
 With calendar learnable (good teaching): q=0 settle on shore (~97-100% of weeks); q=0.05 ~40-54% of weeks on shore, 10-13 moves/yr,
 tilted to spring tides (52-62% vs 36-51% at neap) and summer when inland food is seasonal (75% vs 43%); q=0.10 short coastal stays

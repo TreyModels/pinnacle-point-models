@@ -1,6 +1,6 @@
 import asyncio, time
 from playwright.async_api import async_playwright
-D='/tmp/claude-0/-home-claude/a557cbce-c6c0-58cf-984b-d523d473db31/scratchpad/abm/'
+import os; D=os.path.abspath(os.path.join(os.path.dirname(__file__), '..')) + '/'
 async def main():
     async with async_playwright() as pw:
         b = await pw.chromium.launch(executable_path='/opt/pw-browsers/chromium-1194/chrome-linux/chrome', args=['--no-sandbox'])

@@ -1,4 +1,4 @@
-"""Rev P2 learnability (Astra's run B). A learner gets n informative observations a year (a day's lunar
+"""Rev P2 learnability (outside review, run B). A learner gets n informative observations a year (a day's lunar
 phase, whether the shore was exposed in daylight, and the hour of the low), for Ytr years. It builds a rule
 with B phase bins (4 = spring/neap quarters, 12, 30 = day of lunar month), optionally updated by the most
 recent low (+50 min a day). The rule is scored on later, unseen years against the live report and the

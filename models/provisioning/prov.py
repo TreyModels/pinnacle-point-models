@@ -1,12 +1,12 @@
-"""Rev P1 provisioning model (Astra's first run, step 1). Daily decision: stay inland or walk to the shore.
+"""Rev P1 provisioning model (outside review, first run, step 1). Daily decision: stay inland or walk to the shore.
 Tide: Mossel Bay harmonic constants (M2 0.588, S2 0.298, K1 0.072, O1 0.019 m; published 40-year station
-analysis via Astra's review). N2, K2, P1, Sa scaled from standard ratios [A]. Phases use the same astronomical
+analysis via the outside review). N2, K2, P1, Sa scaled from standard ratios [A]. Phases use the same astronomical
 scheme as tide.py with spring lows at `slh` [A]. 10-minute resolution, daylight at 34.2 S, seasonal calm sea [A].
 Food units: one inland foraging hour = 1. Shore harvest pays `s` per exposed hour collected (De Vynck et al.
 measured ~1,492 kcal/h on site; the inland comparison is the open question, so s is swept). A day has 8
 foraging hours; walking (2 x one-way time) and waiting are taken from them. Collectors:
  inland      never go
- live        a free, instant report when exposure starts; leave then (Astra's 'act on live water level')
+ live        a free, instant report when exposure starts; leave then (the reviewer's 'act on live water level')
  yesterday   remember yesterday's daylight low: expect today's low ~50 min later, go if yesterday was exposed
  learned     table of exposure chance and low time by lunar day, built from k years of own observation
  perfect     knows today's tide exactly

@@ -1,4 +1,5 @@
-import sys, asyncio
+import sys, asyncio, os
+D=os.path.abspath(os.path.join(os.path.dirname(__file__), '..')) + '/'
 from playwright.async_api import async_playwright
 async def main():
     async with async_playwright() as pw:
@@ -9,9 +10,9 @@ async def main():
             logs=[]
             pg.on('console', lambda m: logs.append(m.type+': '+m.text))
             pg.on('pageerror', lambda e: logs.append('PAGEERROR: '+str(e)))
-            await pg.goto('file:///tmp/claude-0/-home-claude/a557cbce-c6c0-58cf-984b-d523d473db31/scratchpad/abm/test.html')
+            await pg.goto('file://' + D + 'test.html')
             await pg.wait_for_timeout(2500)
-            await pg.screenshot(path=f'/tmp/claude-0/-home-claude/a557cbce-c6c0-58cf-984b-d523d473db31/scratchpad/abm/s-{name}.png', full_page=True)
+            await pg.screenshot(path=D + f's-{name}.png', full_page=True)
             sw = await pg.evaluate('document.documentElement.scrollWidth')
             print(name,'scrollWidth',sw,'logs',logs[:8])
             await ctx.close()

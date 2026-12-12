@@ -1,4 +1,4 @@
-"""Rev P3: pay the package model what bands earn (Astra run C). Same draws and seeds in every arm.
+"""Rev P3: pay the package model what bands earn (outside review, run C). Same draws and seeds in every arm.
 Arms: none (no coastal food); subsidy (old constant +0.6, software regression); earned food from prov.py on the
 real Mossel Bay tide for collector policies (live report, learned calendar, perfect forecast) at shellfish/inland
 ratio 3.0 (optimistic) walk 0.5 h and 0 h, and ratio 1.5 (published reference) at the shore. Learners lose up to

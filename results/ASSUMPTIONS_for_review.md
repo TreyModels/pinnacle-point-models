@@ -1,6 +1,6 @@
 # Pinnacle Point to behavioral modernity: all assumptions, for review
 
-Prepared 9 Dec 2026 for an outside reviewer (Astra). Code and results are in `Downloads/tide_abm/` on Trey's Mac (also `~/domus-tide`). Each assumption below is marked:
+Prepared 9 Dec 2026 for an outside reviewer. Code and results are in this repository (`models/`, `results/`). Each assumption below is marked:
 
 - **[E]** supported by published evidence (source named)
 - **[H]** a hypothesis we are testing
@@ -47,7 +47,7 @@ Model years are not calibrated to real dates anywhere.
 | `tree3.py`, `tree4.py` / `mc_b3.py`, `mc_b4.py` | Frontier and bow; then no skill cap, with fading by disuse |
 | `tree5.py` / `mc_b5.py` | The package: learning window, graduation gate and markers, child death, reconstruction |
 
-Older: rev7 to rev10a (JS, `domus-rev*`), described in earlier bridge posts.
+Older: rev7 to rev10a (JS, `domus-rev*`), described in earlier project notes.
 
 ---
 
@@ -169,7 +169,7 @@ Older: rev7 to rev10a (JS, `domus-rev*`), described in earlier bridge posts.
 6. No prey classes, so no megafauna, overkill or bow-versus-spear-thrower logic.
 7. Priests, secrecy, coercion, tribute and debt are not in the current (B-series) models. They were in rev9 (JS) with a broken hoarding rule: insiders were any lineage holding a keeper, so the knowledge spread to everyone.
 8. No shocks.
-9. Climate and geography are not data-driven. To-do on the bridge: Beyer et al. 2020, Krapp et al. 2021, Timmermann & Friedrich 2016; sea level from Spratt & Lisiecki 2016.
+9. Climate and geography are not data-driven. To-do: Beyer et al. 2020, Krapp et al. 2021, Timmermann & Friedrich 2016; sea level from Spratt & Lisiecki 2016.
 
 ---
 
