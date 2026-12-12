@@ -109,3 +109,8 @@ p_low = 0.3; story forgetting 3% per year; q_story = 0.2.
 - Whether stories survive a break depends mostly on p_low, M, forgetting and the cult switch, which are all assumed. The model can measure what follows from these values. It cannot say what the real values were.
 - Test B's speed-up, if any, can come only from the general salience term (gamma). gamma = 0 is run as the control.
 - The Full-rule arm puts the rule back into one person. It is an upper limit for "the answer survives", not a model of how it could survive.
+
+## 13. Calibration result and one added extension (12 Dec 2026, after calibration, before any story arm or arm comparison was run)
+- Calibration (section 10): with eps = 0.01, all 24 of 24 Nothing-arm worlds were solved within 150 years. Median first pass is about 1 year from scratch. eps stays at 0.01. Nothing else changed.
+- What this shows: with 25 adults x K = 4 slots, the band's combined attention (100 slots) matches the number of pairs (100). The question is cheap to find from scratch. This is a property of the registered setting, and it is left unchanged.
+- **Added extension (exploratory, not used for verdicts):** a larger space of 400 pairs (80 signs: the same 20, plus 60 smooth decoy cycles with periods log-spaced from 6 to 300 days, skipping 26-33 days). K = 1, 4, 16; open and cult; L = 100; 60 worlds per cell. All other values as registered. The same rules are applied and reported, labelled exploratory.

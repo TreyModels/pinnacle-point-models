@@ -108,13 +108,28 @@ DEFAULTS = dict(
     N=30, K=4, M=6, n0=2.0, cost=0.35, eps=0.01, n_min=5, T_eval=2.0, lam=0.9,
     walk=1.0, q_story=0.5, gamma=2.0, p_int=0.5, p_low=0.05, p_cult=1.0, f_year=0.10,
     hear=2, v_teach=0.5, w_teach=0.5, d_adult=0.035, d_youth=0.01,
-    p_honey=0.25, cult=False, twin=False,
+    p_honey=0.25, cult=False, twin=False, nsign=20,
 )
 ARM_NAMES = ['nothing', 'own', 'scrambled', 'scrsign', 'full']
 STORY_ARMS = (1, 2, 3)
 
 
-def make_perms(rng):
+def periods_for(nsign):
+    """Periods of the signs. The first 20 are fixed; extra decoys (larger-space extension) are log-spaced
+    from 6 to 300 days, skipping 26-33 days so the 28-day sign stays the only close decoy."""
+    if nsign <= 20:
+        return PERIODS[:nsign]
+    extra = []
+    k = nsign - 20
+    cand = np.exp(np.linspace(np.log(6), np.log(300), k + 20))
+    cand = [c for c in cand if not (26 <= c <= 33)]
+    idx = np.linspace(0, len(cand) - 1, k).round().astype(int)
+    extra = [cand[i] * 1.013 for i in idx]   # small offset so no extra period equals an existing one
+    return np.concatenate([PERIODS, np.array(extra)])
+
+
+def make_perms(rng, S=S):
+    NP = S * R
     """Main null: full random permutation of the 100 pairs with the true (moon, tide) label moved.
     Secondary null: keep each label's result, shuffle the sign within that result."""
     while True:
@@ -153,10 +168,13 @@ class Sim:
         self.rng = np.random.default_rng(s_beh)
         rperm = np.random.default_rng(s_perm)
         self.off = self.renv.integers(0, NDAY, W)
-        self.phi = self.renv.random((W, S))
-        self.perm = np.tile(np.arange(NP), (AW, 1))
+        self.S = p.get('nsign', S)
+        self.NP = self.S * R
+        self.periods = periods_for(self.S)
+        self.phi = self.renv.random((W, self.S))
+        self.perm = np.tile(np.arange(self.NP), (AW, 1))
         for w in range(W):
-            pi, psg = make_perms(rperm)
+            pi, psg = make_perms(rperm, self.S)
             for i in np.where(self.world == w)[0]:
                 if self.arm[i] == 2:
                     self.perm[i] = pi
@@ -184,7 +202,7 @@ class Sim:
     def phases_at(self, t):
         """(W,S) sign phases on absolute day t (array or scalar)."""
         c = (t + self.off) % NDAY
-        ph = (t / np.where(np.isnan(PERIODS), 1, PERIODS)[None, :] + self.phi) % 1.0
+        ph = (t / np.where(np.isnan(self.periods), 1, self.periods)[None, :] + self.phi) % 1.0
         ph[:, MOON] = self.cal['elong'][c] / 360.0
         ph[:, SEASON] = self.cal['seas'][c]
         return ph, c
@@ -193,7 +211,7 @@ class Sim:
         """(W,len(days),S) phases and (W,len(days)) calendar indices for absolute days."""
         days = np.asarray(days)
         c = (days[None, :] + self.off[:, None]) % NDAY
-        per = np.where(np.isnan(PERIODS), 1, PERIODS)
+        per = np.where(np.isnan(self.periods), 1, self.periods)
         ph = (days[None, :, None] / per[None, None, :] + self.phi[:, None, :]) % 1.0
         ph[:, :, MOON] = self.cal['elong'][c] / 360.0
         ph[:, :, SEASON] = self.cal['seas'][c]
@@ -374,6 +392,7 @@ class Sim:
         if not has_empty.any():
             return
         psi = np.clip(self.ps, 0, None).astype(np.int64)
+        S, NP = self.S, self.NP
         tracked = np.zeros((AW, N, NP), bool)
         ii, nn, kk = np.nonzero(self.ps >= 0)
         tracked[ii, nn, psi[ii, nn, kk]] = True

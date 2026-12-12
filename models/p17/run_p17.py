@@ -162,6 +162,15 @@ def job_calib(args):
     return dict(eps=eps, solved=float(np.mean(~np.isnan(T))), T=[None if np.isnan(x) else float(x) for x in T])
 
 
+def _call(fa):
+    f, a = fa
+    try:
+        return f(a)
+    except Exception as e:  # keep the pool alive; report the failure
+        import traceback
+        return 'FAILED %r: %s' % (a, traceback.format_exc()), 0
+
+
 if __name__ == '__main__':
     what = sys.argv[1]
     if what == 'calib':
@@ -178,10 +187,22 @@ if __name__ == '__main__':
                [(4, False, b, dict(f_year=0.03), 'forget0.03') for b in range(BATCHES_A)] + \
                [(4, False, b, dict(q_story=0.2), 'qstory0.2') for b in range(BATCHES_A)]
         fn = job_A
+    elif what == 'big':
+        jobs = [(K, c, b, dict(nsign=80), 'pairs400') for K in (16, 4, 1) for c in (False, True) for b in range(BATCHES_A)]
+        fn = job_A
     elif what == 'B':
         jobs = [(K, g, tw, cond, 0) for (K, g) in [(4, 2.0), (2, 2.0), (8, 2.0), (4, 0.0)] for tw in (False, True) for cond in ('after', 'naive')]
         fn = job_B
+    if what == 'all':
+        jobs = [(job_A, (K, c, b, {}, 'main')) for K in sorted(KS, reverse=True) for c in (False, True) for b in range(BATCHES_A)]
+        jobs += [(job_A, (K, c, b, dict(nsign=80), 'pairs400')) for K in (16, 4, 1) for c in (False, True) for b in range(BATCHES_A)]
+        jobs += [(job_B, (K, g, tw, cond, 0)) for (K, g) in [(4, 2.0), (2, 2.0), (8, 2.0), (4, 0.0)] for tw in (False, True) for cond in ('after', 'naive')]
+        jobs += [(job_A, a) for a in [(4, False, b, dict(p_low=0.3), 'plow0.3') for b in range(BATCHES_A)] +
+                 [(4, False, b, dict(f_year=0.03), 'forget0.03') for b in range(BATCHES_A)] +
+                 [(4, False, b, dict(q_story=0.2), 'qstory0.2') for b in range(BATCHES_A)]]
+    else:
+        jobs = [(fn, a) for a in jobs]
     procs = int(os.environ.get('P17_PROCS', '4'))
     with Pool(procs) as pool:
-        for out, secs in pool.imap_unordered(fn, jobs):
+        for out, secs in pool.imap_unordered(_call, jobs):
             print(out, round(secs), flush=True)
