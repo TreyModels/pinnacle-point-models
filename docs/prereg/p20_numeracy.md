@@ -137,3 +137,13 @@ Every value in the tables above that the brief did not give is my call. The main
 - 200 years, shared arm, seed 1: timing only (1.4 s).
 - 1,500 years, decoupled, shared and tides arms, seed 3, cult on, with invention rates ten times those above (1e-3, 5e-4, 2e-4, 1e-4) and Away at 2 x base and 20% recall. Seen outputs: a count past three appeared within 20 to 50 years in all three arms and nearly everyone held all four parts by year 1,400; every frozen rule was scored "wrong" because a single rule cannot reach 20% recall. Changes made because of this run, before any production run: invention rates cut tenfold (the brief asks for rare inventors and many generations, and a model at its ceiling cannot separate arms) and swept x0.3 and x3; Away set at 1.5 x base and 15% recall (2 x base is above what the weather allows: a full-moon sign scored 0.65 against a base of 0.30); frozen-wrong judged with the single-rule criterion. Arm-by-arm differences in that run were not used for any choice.
 - Unit tests (`models/numeracy/test_p20.py`) also run 120-year worlds of each arm.
+
+## Changed or added after runs began (dated 12 December 2026)
+
+No pass or fail rule, value or arm was changed. What happened during the runs:
+
+- 05:31 UTC: the Mac began a third of the grid (seeds with seed mod 3 = 0) with the committed code. The server was busy with another agent's jobs.
+- About 05:45 the first Mac results (two seeds per cell) were looked at to check the analysis script ran. Nothing was changed because of them.
+- About 05:55, before the server started: an output-only diagnostic was added (`c223731`): which problem carries each working count. It makes no random draws; a 600-year check gave identical outputs otherwise. Server worlds have it; Mac worlds from the first third do not.
+- 06:22 to 06:48: the server run was paused by the coordinator (other jobs had priority) and then resumed on 14 cores. Five more server workers took the same seeds in reverse order; duplicates are dropped in the analysis.
+- 06:55, after reading the whole Mac third (13 seeds per main cell): a **post-hoc ablation, not pre-registered**, was added (`models/numeracy/posthoc_p20.py`, switches `m_moon` and `m_sign`, defaults unchanged). It asks whether the shared-world result comes from menses being solvable by a short count from a moon sign. Its results are reported separately and do not change any verdict.

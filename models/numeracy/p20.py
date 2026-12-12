@@ -174,7 +174,7 @@ DEFAULTS = dict(
     p_inv=(1e-4, 5e-5, 2e-5, 1e-5), inv_mult=1.0, f_unused=0.2, phi_part=0.8, phi_unused=0.2, phi_rule=0.6,
     p_adult_learn=0.02, p_obs=0.05, v_parent=0.5, beta=5.0, sel=3.0,
     marry_f=0.6, marry_m=0.1,
-    arm='tides', R_M=0.25, R_P=0.25, sigma_c=1.5, acc_P=0.6,
+    arm='tides', m_sign=True, m_moon=True, R_M=0.25, R_P=0.25, sigma_c=1.5, acc_P=0.6,
     nut=0.0, cult='off', p_form=0.1, p_freeze=0.5, c_cult=0.05, p_cult_end=0.005, phi_cult=0.95,
     gen=25.0, seed=1)
 
@@ -314,8 +314,8 @@ def run(**kw):
                 j = probs[xhyp[i]]; c = int(xanc_try[i]); L = int(xL_try[i]); meth = int(xm_try[i])
                 ok = False
                 if j == 'M':
-                    ok = (meth == 1 and c == S_MOON) or (meth == 2 and c == OWN and 28 <= L <= 30) or \
-                         (meth == 2 and c == S_MOON and abs(L - phase[i]) <= 1)
+                    ok = (P['m_sign'] and meth == 1 and c == S_MOON) or (meth == 2 and c == OWN and 28 <= L <= 30) or \
+                         (P['m_moon'] and meth == 2 and c == S_MOON and abs(L - phase[i]) <= 1)
                 elif j == 'P': ok = meth == 2 and c == S_MOON and L in (9, 10)
                 elif j == 'A': ok = meth == 2 and c == OWN and 22 <= L <= 24
                 elif j == 'Bx': ok = meth == 2 and c == S_X37 and L in (7, 8)
