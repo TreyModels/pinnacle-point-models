@@ -6,7 +6,7 @@ def wilson(x, n, z=1.96):
     if n == 0: return (float('nan'),) * 3
     p = x / n; d = 1 + z * z / n
     c = (p + z * z / (2 * n)) / d; h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
-    return p, c - h, c + h
+    return p, max(0.0, c - h), min(1.0, c + h)
 
 def newcombe(x1, n1, x2, n2):
     """95% interval for p1 - p2 (Newcombe hybrid score)."""
