@@ -67,3 +67,11 @@ payoffs are typed in, not derived. Teaching is free and perfect. Everything in E
 
 A few single-seed runs of 6 worlds each at m = 2, bow k = 4, 5, 6, to time the code: with n = 0 and b = 0 the bow died in all 6 worlds;
 with b = 2 or n = 3 it persisted in all 6. Also 90 stored E3 cells re-run: identical. No parameter was changed after these.
+
+## Amendment (15 December 2026, after about 7,000 cascade and order worlds were run, before any main-grid world)
+
+The machine was shared with a heavy job (load average above 70), so the full grid would have taken about 4 hours. The grid was cut before any
+main-grid result existed. Main grid: m in {1, 1.5, 2, 3, 3.3, 5, 10, 30, 100}; b in {0, 0.5, 1, 2, 5}; 30 worlds per cell (seeds 1 to 30);
+other products n in {0, 1, 2, 3}; bow k in {4, 5, 6, 8}. The f = 0 and f = 4 grid is cut to k in {4, 5, 6}, n in {0, 3}, b in {0, 1, 2}.
+Cascade and order runs stay at 100 worlds. In the order runs the "every year" persist rule cannot apply from an empty start
+(nobody holds anything in year 0), so for them the table reports the share of worlds where half the band holds the product on average in years 501 to 1000.

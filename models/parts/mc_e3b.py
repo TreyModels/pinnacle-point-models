@@ -4,10 +4,10 @@ import sys, os, json, time, multiprocessing as mp
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import e3b
 
-MS = (1, 1.5, 2, 2.5, 3, 3.3, 4, 5, 6, 8, 10, 15, 30, 100)
+MS = (1, 1.5, 2, 3, 3.3, 5, 10, 30, 100)
 KB = (4, 5, 6, 8)
 NO = (0, 1, 2, 3)
-BC = (0.0, 0.25, 0.5, 1.0, 2.0, 5.0, 10.0)
+BC = (0.0, 0.5, 1.0, 2.0, 5.0)
 BC_F = (0.0, 1.0, 2.0)
 
 
@@ -28,8 +28,8 @@ def tasks(nw, ncas):
                         T.append(dict(tag='main', kb=kb, n=n, b=b, m=float(m), f=1.0, seed=s))
     for s in range(1, nw + 1):
         for f in (0.0, 4.0):
-            for kb in KB:
-                for n in NO:
+            for kb in (4, 5, 6):
+                for n in (0, 3):
                     for b in BC_F:
                         for m in MS:
                             T.append(dict(tag='fsens', kb=kb, n=n, b=b, m=float(m), f=f, seed=s))
@@ -56,7 +56,7 @@ def one(t):
 
 if __name__ == '__main__':
     out, nproc = sys.argv[1], int(sys.argv[2])
-    nw = int(sys.argv[3]) if len(sys.argv) > 3 else 60
+    nw = int(sys.argv[3]) if len(sys.argv) > 3 else 30
     ncas = int(sys.argv[4]) if len(sys.argv) > 4 else 100
     done = set()
     if os.path.exists(out):
