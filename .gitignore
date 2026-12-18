@@ -1,2 +1,3 @@
 __pycache__/
 results/p17/raw/
+results/river_coast/*.jsonl

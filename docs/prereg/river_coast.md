@@ -75,3 +75,40 @@ Unit tests, and 6-seed pilots of 1,500 years in each regime (m = 2, s = 0 and 0.
 the top level reached 10 in every world while almost nobody held more than level 1, because learners chase a top held by
 one innovator. I chose r = 0.0005 (the lower E3c sensitivity value) for that reason. I looked at the pilot regime
 differences (small) and changed nothing else.
+
+## AMENDMENT 1 (18 December 2026): the Nile is now the main model. Written before any outcome of any run was read.
+
+Trey asked for the river side to be a proper Nile model, with the coast as the comparison. At this point the generic
+run (the design above, 16,200 worlds, "run 1") had been started but its outputs had not been opened. Run 1 is kept
+and reported as **the generic line (no flood series)**, a control. The Nile model is run 2 and is the main deliverable.
+Anything not listed here is post hoc.
+
+Added (code: `rc.py` new options, all off by default so run 1 reproduces; `timing.py`; `mc_nile.py`; `analyze_nile.py`):
+
+1. **Flood clock.** Each year a basin-wide flood height H (lognormal, mean 1, SD of log = flood_sd, lag-1 persistence 0.3),
+   plus local noise per band (share of variance common = 0.9). flood_sd in {0.30, 0.50} (0.15 gave almost no bad floods at the 0.5 line in a pilot). These are stand-ins:
+   the Roda nilometer (AD 622 onward) is the classic long record, but I did not read it, and a web search for its
+   coefficient of variation and autocorrelation returned only spectral papers (De Putter et al. 1998, GRL; abstract level).
+   The Roda record is a stand-in for Pleistocene variability. It is not a measurement of it. [A]
+2. **Earned windfall.** Fish supply = H^1.5 (more flooded margin, more catfish spawning area), tuber supply = H^0.3
+   (steadier). Food = 0.6 fish x timing efficiency + 0.4 tuber, each scaled to mean 1. Support: Wadi Kubbaniya
+   (Late Palaeolithic, about 20 to 12 ka, not Middle Stone Age) shows catfish (Clarias, about 90% of fish bone in one summary) taken at
+   the floodplain edge as the flood rises, and charred nut-grass (Cyperus rotundus) tubers eaten in the dry months
+   (search-result summaries only, not read in full; stranding in drying pools was NOT confirmed by what I read).
+   The mapping from flood height to yield is typed in. [A]
+3. **Bad floods are the shocks.** If a band's food falls below 0.5 of normal (first tried 0.8 in a 6-seed pilot: bad floods in 26% of years even with the best cue, too many to be shocks), each person dies that year with chance
+   0.6 x (shortfall share). "Nowhere to go": no migration. Dead slots refill as novices at 10% a year. [A]
+4. **Contact earned from the flood.** Neighbour contact chance = c_riv x (1 + c_pulse x (food of the two bands - 1)), with
+   c_pulse in {0, 1}. Good floods mean shared pools and more meetings. [A]
+5. **Timing cue** (`timing.py`, then fed into the chain model as an efficiency and a cost): river (see the water rise,
+   error SD 2 days), Sirius rising (calendar, so it inherits the flood's onset jitter of 10 days), moon counting (same
+   jitter plus counting drift 3 days), none. Window half-width 7 days. At the coast the spring-tide cue is compared:
+   local tide watching (1 day notice, 2 day walk) against moon counting. All numbers typed in. [A]
+6. **Coast comparison with the same flood noise** ("coast_var"): same flood_sd, but bands' noise is independent (common share 0.1),
+   so bad years are local, not basin-wide. Run 1's coast (no flood noise) stays as the pure contact comparison.
+7. Run 2 design: Nile arm: m {1, 2, 3.3} x s {0, 0.4} x inv {1, 3} x c_riv {0.1, 0.4, 0.9} x cue {river, star, moon, none} x
+   flood_sd {0.30, 0.50} x c_pulse {0, 1}, 20 seeds. Coast_var arm: m, s, inv as above x c_low {0.05, 0.3} x g_freq {0.1, 0.5, 2} x
+   G {3, 10} x flood_sd {0.30, 0.50}, moon cue, no isolation shocks, 20 seeds. Same outcomes as above plus the share of years
+   with a bad flood and mean population. Same 80% crash at year 1000.
+8. Question 5 (extra, directional prediction stated now): counting (moon or star) does not pay at the Nile, because the river
+   itself is a better, free cue; it does pay at the spring-tide coast because the walk needs lead time.

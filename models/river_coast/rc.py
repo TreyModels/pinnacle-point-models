@@ -20,7 +20,8 @@ K2 = 1 << 20
 def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2, g_freq=0.5, G=5,
         shock_rate=0.0, iso_len=20, years=1500, crash_year=1000, crash=0.8, revive=0.1, seed=1,
         V=5, A=12.0, Bpay=20.0, c_step=0.1, f=1.0, W=5.0, cap=3, Kmax=10, g=0.2, r_inn=0.0005, c_inv=0.2,
-        decay=0.05, p_make=0.5, c_trace=2.0, Fbar=2.0, walk=3.0, neighbor_only=False):
+        decay=0.05, p_make=0.5, c_trace=2.0, Fbar=2.0, walk=3.0, neighbor_only=False,
+        flood_sd=0.0, flood_rho=0.3, flood_corr=0.9, kappa=0.6, fish_share=0.6, eff=1.0, cue_cost=0.0, c_pulse=0.0, food_floor=0.5):
     N = B * S
     rng = np.random.default_rng(seed); rng2 = np.random.default_rng([seed, 7])
     rng3 = np.random.default_rng([seed, 11]); rngs = np.random.default_rng([seed, 13]); rngc = np.random.default_rng([seed, 17])
@@ -39,6 +40,10 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
     first = np.full(maxtag, -1); last = np.full(maxtag, -1); ntag = 1
     kh = np.zeros(years, int); kt = np.zeros(years, int); nm = np.zeros(years, int); net = np.zeros(years)
     iso_left = 0; iso_years = 0
+    rngf = np.random.default_rng([seed, 19]); zc = 0.0; bad_years = 0
+    if flood_sd > 0:   # normalisers so mean fish and tuber supply are 1
+        zz = np.random.default_rng(99).standard_normal(200000) * flood_sd; Hz = np.exp(zz - flood_sd ** 2 / 2)
+        nf_fish = (Hz ** 1.5).mean(); nf_tub = (Hz ** 0.3).mean()
     for y in range(years):
         if y == crash_year and crash > 0:
             ids = np.flatnonzero(active); nk = int(round(crash * len(ids)))
@@ -49,13 +54,29 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
                 active[rv] = True; age[rv] = 15; L[rv] = 0; T[rv] = 0; ban[rv] = Kmax + 1; tg[rv] = 0
                 effort[rv] = 0; cost[rv] = 0; quit_[rv] = False; Sprev[rv] = 1.0; need[rv] = 0
                 u[rv] = rngs.random(nr); used_u[rv] = False
+        foodb = np.ones(B)
+        if flood_sd > 0:
+            zc = flood_rho * zc + np.sqrt(1 - flood_rho ** 2) * rngf.standard_normal()
+            zb = np.sqrt(flood_corr) * zc + np.sqrt(1 - flood_corr) * rngf.standard_normal(B)
+            Hb = np.exp(flood_sd * zb - flood_sd ** 2 / 2)
+            fish = Hb ** 1.5 / nf_fish * eff; tub = Hb ** 0.3 / nf_tub
+            foodb = fish_share * fish + (1 - fish_share) * tub
+            defi = np.maximum(0.0, food_floor - foodb) / food_floor
+            if kappa > 0 and defi.any():
+                dk = active & (rngf.random(N) < kappa * defi[band])
+                if dk.any():
+                    active[dk] = False; L[dk] = 0; T[dk] = 0; tg[dk] = 0; effort[dk] = 0; cost[dk] = 0
+                    quit_[dk] = False; Sprev[dk] = 1.0; need[dk] = 0
+            bad_years += int(defi.mean() > 0.05)
         # contact
         if iso_left > 0: iso_left -= 1; iso_years += 1
         elif shock_rate > 0 and rngc.random() < shock_rate: iso_left = iso_len
         P = eye.copy(); attend = np.zeros(B, bool)
         if iso_left == 0:
             if regime == 'river':
-                e = rngc.random(B - 1) < c_riv
+                ce = c_riv
+                if c_pulse > 0 and flood_sd > 0: ce = np.clip(c_riv * (1 + c_pulse * (0.5 * (foodb[:-1] + foodb[1:]) - 1)), 0, 1)
+                e = rngc.random(B - 1) < ce
                 for i in np.flatnonzero(e): P[i, i + 1] = P[i + 1, i] = True
             else:
                 pp = c_low / (B - 1)
@@ -156,7 +177,8 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
         # food accounting
         # Windfall is booked at its expected value (Fbar per person per year) in both regimes, so food is equal by construction.
         # Coast gatherings would pay R - walk per visit, sized so the mean is Fbar. Food does not change learning.
-        flood = Fbar * na
+        flood = Fbar * na * (foodb[band][active].mean() if flood_sd > 0 and na else 1.0)
+        extra += cue_cost * na
         net[y] = ((Bv - spent)[active].sum() + flood - extra) / na if na else 0.0
         # metrics
         if na:
@@ -177,7 +199,7 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
             age[dead] = 15; L[dead] = 0; T[dead] = 0; ban[dead] = Kmax + 1; tg[dead] = 0
             effort[dead] = 0; cost[dead] = 0; quit_[dead] = False; Sprev[dead] = 1.0; need[dead] = 0
             u[dead] = rng.random(nd); used_u[dead] = False
-    return summarize(kh, kt, nm, net, first, last, ntag, years, crash_year if crash > 0 else None, iso_years)
+    return summarize(kh, kt, nm, net, first, last, ntag, years, crash_year if crash > 0 else None, iso_years, bad_years)
 
 
 def _kept(kh, win=100):
@@ -185,14 +207,14 @@ def _kept(kh, win=100):
     return int(np.lib.stride_tricks.sliding_window_view(kh, win).min(axis=1).max())
 
 
-def summarize(kh, kt, nm, net, first, last, ntag, years, cy, iso_years):
+def summarize(kh, kt, nm, net, first, last, ntag, years, cy, iso_years, bad_years=0):
     pre = slice(300, cy if cy else years)
     seg_t = kt[pre]; seg_h = kh[pre]
     out = dict(kept=_kept(kh[:cy] if cy else kh), peak=int(kt[:cy if cy else years].max()),
                sd_kt=float(seg_t.std()), sd_kh=float(seg_h.std()),
                drops=float((np.diff(seg_t) < 0).sum() / len(seg_t) * 1000), mean_kh=float(seg_h.mean()),
                mean_kt=float(seg_t.mean()), meth_mean=float(nm[pre].mean()), meth_max=int(nm[pre].max()),
-               iso_frac=iso_years / years, net=float(net[300:].mean()), net_pre=float(net[pre].mean()))
+               iso_frac=iso_years / years, bad_flood_frac=bad_years / years, net=float(net[300:].mean()), net_pre=float(net[pre].mean()))
     ever = np.flatnonzero((first[:ntag] >= 0))
     ever = ever[ever > 0]
     life = (last[ever] - first[ever] + 1) if len(ever) else np.array([0])
