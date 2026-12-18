@@ -24,3 +24,6 @@ All model years are uncalibrated. See ASSUMPTIONS_for_review.md (in tide_abm/) f
 
 ## Sampling test (P18, 12 Dec 2026, branch p18-dig-bias)
 - `RESULTS_p18.md`: can archaeological sampling alone make flickers? **Fail for the flicker premise.** At mid digging effort (17 sites), a continuous trait shows 2+ apparent gaps of 5+ kyr in 70% of records, patchy-but-never-lost use in 84%, real flickers in 83%. No effort tried gives 80% correct calls (best about 67%); patchy use and real loss look the same. Verdict hangs most on layers per site. Reusable `dig()` in `models/dig/`. Prereg: `docs/prereg/p18_dig_bias.md`.
+
+## River vs coast / Nile model (18 Dec 2026, branch river-coast)
+- `RESULTS_river_coast.md`: can contact structure alone make a stable Nile and a flickering coast? **No stasis anywhere** (methods turn over every 40 to 60 model years). Nile beats coast on fidelity (level held by half 1.54 vs 0.69; method life 84 vs 61 y; crash recovery 76 vs 126 y). **Flicker prediction failed**: the coast flickers less (SD 0.47 vs 0.59). Coast peak higher by 0.3 of 10. Counting loses to the free river-rise cue on the Nile and pays at the spring-tide coast (typed-in cue errors). Prereg plus Amendment 1: `docs/prereg/river_coast.md`.
