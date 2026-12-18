@@ -112,3 +112,53 @@ Added (code: `rc.py` new options, all off by default so run 1 reproduces; `timin
    with a bad flood and mean population. Same 80% crash at year 1000.
 8. Question 5 (extra, directional prediction stated now): counting (moon or star) does not pay at the Nile, because the river
    itself is a better, free cue; it does pay at the spring-tide coast because the walk needs lead time.
+
+## AMENDMENT 2 (18 December 2026): run 3, learner rules, a drying what-if and a stasis arm. DESCRIPTIVE. Written before any run 3 outcome.
+
+Context: Rose and others 2026 (Science, DOI 10.1126/science.aeg9511), read only as a news summary: Nubian groups in Dhofar
+at about 109 to 95 ka. Around 95 ka the rains failed, springs dried one by one, groups retreated to water refuges and were
+cut off from newcomers. The Nubian method then vanished and the Mudayyan replaced it with no intermediate form across 272 sites.
+Stringer's alternative (as reported): small survivor groups were absorbed into later waves at levels genetics cannot detect.
+Huw Groucutt's public criticisms of Rose and others (as relayed to me, not read): the Nubian Levallois pieces may not belong with the OSL dates
+(most are surface finds); Nubian Levallois could be an independent local invention (convergence); Nubian technology recurs across many regions over hundreds of
+thousands of years. Step 3 below tests the last two in the model. **The drying scenario is a what-if test of rigid against predictive ways of life
+under drying. It is not a model of the known Oman event.** Runs 1 and 2 found that more mixing hurt and isolation helped, probably because learners
+chase the top level in their pool. Thresholds here are descriptive. Effect sizes and near-misses are reported. 20 seeds a cell.
+Code: new options in `rc.py`, all off by default (runs 1 and 2 reproduce), driver `mc_run3.py`, analysis `analyze_run3.py`.
+
+**Step 1: learner rules.** Rule `top` (runs 1 and 2). Rule `prestige`: a learner who needs a target draws a teacher level from the pool,
+with chance proportional to (people at that level in the pool) x exp(0.5 x level), and aims at that level if it is above its own.
+Rule `gap`: aim at the pool top as before, but the teaching boost falls with the distance to learn, m_eff = 1 + (m - 1) x 0.6^(gap - 1),
+gap = target minus own level. [A] Lean design: rule {top, prestige, gap} x m {2, 3.3} x s {0, 0.4}, inv 1, flood SD 0.3, Nile (river cue)
+at c_riv 0.1 and 0.9, coast (flood noise, moon cue) at low mixing (c_low 0.05, 0.1 gatherings a year, 3 bands) and high mixing
+(c_low 0.3, 2 gatherings a year, 10 bands), and Nile and coast each with isolation shocks 0.03 a year. 1,440 worlds. 1,500 years, no crash.
+Questions: (i) fidelity, Nile above coast in level held; (ii) flicker, coast below Nile in SD of the top level; (iii) mixing hurts, high
+mixing below low mixing in level held. Report which rule turns each around. The rule used in step 2 is chosen after seeing these results:
+the one where Nile against coast and the mixing effect are least extreme, and I will say why. That choice is post hoc by nature. [PH]
+
+**Step 2: Oman-style drying what-if.** Aridity a rises linearly from 0 at year 400 to 1 at year 400 + D (D = 300 or 1,000), then stays. Runs last D + 900 years, no crash.
+With a: the share of patches abandoned rises to dry_loss, bands in abandoned patches are removed and not refilled (people
+retreat to refuges, extra people are not modelled); contact chances fall by (1 - 0.9a); mean food falls by (1 - dry_food x a);
+flood variance rises by (1 + a); the famine rule (food below half of normal kills) is as in run 2. Moderate (dry_loss 0.5, food 0.3) and
+severe (0.8, 0.5), plus a no-drying control. [A] Ways of life: **rigid-faithful**: river contact (c_riv 0.4), free river cue (efficiency
+0.96, cost 0.3), no marks, teaching boost 3.3, innovation x0.25. **Predictive**: coast contact (c_low 0.05, 0.5 gatherings, 5 bands), moon counting cue
+(efficiency 0.89, cost 0.5), marks s = 0.4, teaching boost 2, innovation x1. Cross arms: rigid-faithful on coast contact and predictive on river contact
+(to separate contact from way of life). Outcomes: P(population survives to the end); P(the old method survives), where a method is live
+with 3 or more holders at level 2 or more, taken in the year before drying and again at the end; years from the drying start until
+the old method falls below 3 holders; longest chain kept in the last 300 years; P(a new lineage replaces the old one): population survives, old
+method gone, a new method live. That is the Mudayyan-like break (no intermediate form is modelled, so "break" only means "different lineage").
+**Stringer arm (cheap):** after drying, at year 400 + D + 200, a new wave of people at level 4 with a new lineage tag refills the abandoned
+patches. 200 years later I report the share of level-2-or-more holders on the old lineage and the old lineage's top level against its top level at arrival. [A]
+
+**Step 3: stasis, with convergence.** 6,000 years, no crash, everyone starts holding level 4 with lineage 0, style N (the "Nubian-like" style). Arms: opaque or
+transparent (ladder: learners climb one step at a time); innovation x1, x0.1, x0.02; Nile (river cue, c_riv 0.4, flood SD 0.3) and coast_var (low mixing); m = 2, s = 0.
+Convergence: each band-year, with chance 0.0005 (independent invention rate) one random person invents a level-4 method from nothing as a new lineage, style N with a
+style-attractor probability p_attr in {0.1, 0.5, 0.9}, otherwise another style. Innovation steps (level up) make a new lineage inheriting its parent's style with chance 1 - 0.1 and
+a random style otherwise [A]. Outcomes: P(level 4 still held by half of people at the end), first year it falls below half, years style N is live (3 or more holders at level 2 or more); of those years, the
+share where the original lineage 0 is live (unbroken) and the share carried only by lineages that began later (repeated reinvention).
+**Surface sampling (cheap, does not reuse `dig()`, which is built for coastal sea-level histories):** from each world's style-N person-years, draw 60 pieces. 10% are buried and dated to
+their year (8 pieces at most); 90% are surface finds with no usable date. Report whether the buried dates (largest gap, coverage) separate worlds that are
+mostly unbroken (share at least 0.8) from worlds that are mostly reinvention (share below 0.5), as an area under the ROC curve with a bootstrap interval, and whether the style
+appears in the surface sample at all. [A]
+
+**Load rule.** Up to 6 workers when the 1-minute load is below 40, else 3. Cuts to the grid for load are recorded here as amendments.
