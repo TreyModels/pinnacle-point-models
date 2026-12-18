@@ -50,7 +50,7 @@ if __name__ == '__main__':
     jobs = [(c, kw, s) for c, kw, n in cells() for s in range(n) if (c, s) not in done]
     print(f'{len(jobs)} jobs to run, {len(done)} done', flush=True)
     os.nice(10)
-    with Pool(workers, initializer=lambda: os.nice(0)) as pool, open(path, 'a') as f:
+    with Pool(workers) as pool, open(path, 'a') as f:
         for i, r in enumerate(pool.imap_unordered(work, jobs, chunksize=4)):
             f.write(json.dumps(r) + '\n'); f.flush()
             if i % 200 == 0: print(i, flush=True)
