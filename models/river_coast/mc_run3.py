@@ -41,6 +41,15 @@ def s2(rule):
     return T
 
 
+def s2w(rule):
+    # post hoc (Amendment 3): the wave arrives at the end of the drying ramp, while the old lineage may still exist
+    T = []
+    for x in s2(rule):
+        if x['wave'] and x['env'] != 'control':
+            x = dict(x); x['tag'] = 's2w'; x['wave_year'] = 400 + x['D']; T.append(x)
+    return T
+
+
 def s3(rule):
     T = []
     for sd in range(1, 21):
@@ -59,7 +68,7 @@ def key(t): return json.dumps(t, sort_keys=True)
 def one(t):
     kw = {a: b for a, b in t.items() if a not in ('tag', 'cell', 'way', 'env', 'D', 'wave') or a in ()}
     kw = {a: b for a, b in kw.items()}
-    if t['tag'] == 's2': kw['wave_year'] = t.get('wave_year') if t['wave'] else None
+    if t['tag'] in ('s2', 's2w'): kw['wave_year'] = t.get('wave_year') if t['wave'] else None
     kw.pop('env', None)
     return dict(t=t, r=rc.run(**kw))
 
@@ -67,7 +76,7 @@ def one(t):
 if __name__ == '__main__':
     stage, out, nproc = sys.argv[1], sys.argv[2], int(sys.argv[3])
     rule = sys.argv[4] if len(sys.argv) > 4 else 'top'
-    allt = {'s1': s1, 's2': lambda: s2(rule), 's3': lambda: s3(rule)}[stage]()
+    allt = {'s1': s1, 's2': lambda: s2(rule), 's2w': lambda: s2w(rule), 's3': lambda: s3(rule)}[stage]()
     done = set()
     if os.path.exists(out):
         for l in open(out):

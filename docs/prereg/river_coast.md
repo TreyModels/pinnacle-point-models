@@ -162,3 +162,9 @@ mostly unbroken (share at least 0.8) from worlds that are mostly reinvention (sh
 appears in the surface sample at all. [A]
 
 **Load rule.** Up to 6 workers when the 1-minute load is below 40, else 3. Cuts to the grid for load are recorded here as amendments.
+
+## AMENDMENT 3 (18 December 2026): read after step 1 and step 2 outcomes. [PH]
+
+- Step 1 outcomes were read before step 2 and 3 ran. I chose `prestige` for steps 2 and 3 (Nile against coast and mixing effects least extreme there; the pool-top chase is gone). That choice was the one pre-registered as post hoc.
+- Step 2 as pre-registered gave almost no worlds in which the old lineage still existed when the wave arrived (200 years after the drying ends). So I added the Stringer arm with the wave arriving **at the end of the drying ramp** (D after the start), 320 worlds. This is post hoc. The pre-registered timing is also reported.
+- In step 2 the control world (no drying) already loses the old lineage in most rigid worlds (lineages turn over), so "old method survives" is reported with the control beside it.
