@@ -41,7 +41,7 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
     levs = np.arange(Kmax + 2)
     maxtag = years * B * 2 + 10
     first = np.full(maxtag, -1); last = np.full(maxtag, -1); ntag = 1
-    sty = np.zeros(maxtag, bool); sty[0] = True
+    sty = np.zeros(maxtag, bool); sty[0] = True; root = np.zeros(maxtag, int)
     rngd = np.random.default_rng([seed, 23]); rnga = np.random.default_rng([seed, 29])
     napop = np.zeros(years, int); oldcnt = np.zeros(years, int); oldmax = np.zeros(years, int)
     hold2 = np.zeros(years, int); liveN = np.zeros(years, int); nN = np.zeros(years, int); tag0live = np.zeros(years, bool)
@@ -69,7 +69,7 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
             arrived = True
             emp = np.flatnonzero(~active & (band >= B - int(round(dry_loss * B))))
             if len(emp):
-                active[emp] = True; L[emp] = wave_level; tg[emp] = ntag; sty[ntag] = False; ntag += 1; age[emp] = 15 + rng.exponential(45.0, len(emp))
+                active[emp] = True; L[emp] = wave_level; tg[emp] = ntag; sty[ntag] = False; root[ntag] = ntag; ntag += 1; age[emp] = 15 + rng.exponential(45.0, len(emp))
                 T[emp] = 0; effort[emp] = 0; cost[emp] = 0; quit_[emp] = False; Sprev[emp] = 1.0; need[emp] = 0; ban[emp] = Kmax + 1
         if y == crash_year and crash > 0:
             ids = np.flatnonzero(active); nk = int(round(crash * len(ids)))
@@ -204,14 +204,14 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
                 par = tg[i]; L[i] += 1; tg[i] = ntag
                 if style_keep < 1.0 or p_attr != 0.5: sty[ntag] = sty[par] if rnga.random() < style_keep else (rnga.random() < p_attr)
                 else: sty[ntag] = sty[par]
-                ntag += 1
+                root[ntag] = root[par]; ntag += 1
                 extra += (V + 1) / 2.0 * L[i] * c_step * (1.0 + f)
         if r_ind > 0:
             for b in range(nh):
                 if rnga.random() < r_ind:
                     ids = np.flatnonzero(active & (band == b) & (L < start_level))
                     if len(ids):
-                        i = int(rnga.choice(ids)); L[i] = start_level; tg[i] = ntag; sty[ntag] = rnga.random() < p_attr; ntag += 1
+                        i = int(rnga.choice(ids)); L[i] = start_level; tg[i] = ntag; sty[ntag] = rnga.random() < p_attr; root[ntag] = ntag; ntag += 1
         if marks_on:
             Lm2 = np.where(active, L, 0).reshape(B, S); lt = Lm2.max(1)
             cand_m = (levs[None, :] >= 1) & (levs[None, :] <= lt[:, None]) & ~present
@@ -247,7 +247,7 @@ def run(regime='river', B=10, S=10, m=2.0, s=0.0, inv=1.0, c_riv=0.6, c_low=0.2,
             if selt.any():
                 ct = np.bincount(tg[selt], minlength=ntag); hold2[y] = int(selt.sum())
                 stn = sty[:ntag]
-                nN[y] = int(ct[stn].sum()); liveN[y] = int(((ct >= 3) & stn).sum()); tag0live[y] = bool(ct[0] >= 3)
+                nN[y] = int(ct[stn].sum()); liveN[y] = int(((ct >= 3) & stn).sum()); tag0live[y] = bool(((ct >= 3) & stn & (root[:ntag] == 0)).any())
                 if dry_start is not None and y >= dry_start:
                     om = oldmask[:ntag]; oldcnt[y] = int(ct[om].sum())
                     if oldcnt[y]:

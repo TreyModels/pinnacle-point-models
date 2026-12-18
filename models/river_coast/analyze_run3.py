@@ -85,14 +85,14 @@ def s3(rows, out):
     out.append('# Run 3, step 3: stasis and convergence (generated)\n')
     G = collections.defaultdict(list)
     for t, r in rows: G[(t['env'], t['ladder'], t['inv'], t['p_attr'], t['r_ind'])].append(r)
-    out.append('6,000 model years. Everyone starts at level 4, style N, lineage 0. "Unbroken" = share of style-N years in which lineage 0 is still live. "Reinvented" = style N carried only by later lineages.\n')
-    out.append('| env | method | innovation | independent invention | p_attr | P(level 4 or more still held at end) | first year below (those that fell) | style N live (share of years) | unbroken share | reinvented share | lineages that were style N |'); out.append('|---|---|---|---|---|---|---|---|---|---|---|')
+    out.append('6,000 model years. Everyone starts at level 4, style N, lineage 0. "Unbroken" = share of style-N years in which some descendant of the original lineage still carries style N. "Reinvented" = style N carried only by lineages with an independent origin (new invention, not descent).\n')
+    out.append('| env | method | innovation | independent invention | p_attr | P(level 4 or more still held at end) | first year below (those that fell) | style N live (share of years) | unbroken share | reinvented share | lineages that were style N | top level at end |'); out.append('|---|---|---|---|---|---|---|---|---|---|---|---|')
     for k in sorted(G):
         R = G[k]; env, lad, inv, pa, ri = k; n = len(R)
         he = wil(sum(r['held_end'] for r in R), n)
         fb = [r['first_below'] for r in R if r['first_below'] >= 0]
         ub = [r['unbroken_share'] for r in R if not np.isnan(r['unbroken_share'])]; rn = [r['reinvent_share'] for r in R if not np.isnan(r['reinvent_share'])]
-        out.append(f'| {env} | {"transparent" if lad else "opaque"} | x{inv:g} | {"yes" if ri else "no"} | {pa} | {fw(he)} | ' + (f'{np.mean(fb):.0f} (n={len(fb)})' if fb else 'none') + f' | {A.f(bs([r["styleN_years"] for r in R]))} | {A.f(bs(ub)) if ub else "n/a"} | {A.f(bs(rn)) if rn else "n/a"} | {np.mean([r["lineages_N"] for r in R]):.1f} |')
+        out.append(f'| {env} | {"transparent" if lad else "opaque"} | x{inv:g} | {"yes" if ri else "no"} | {pa} | {fw(he)} | ' + (f'{np.mean(fb):.0f} (n={len(fb)})' if fb else 'none') + f' | {A.f(bs([r["styleN_years"] for r in R]))} | {A.f(bs(ub)) if ub else "n/a"} | {A.f(bs(rn)) if rn else "n/a"} | {np.mean([r["lineages_N"] for r in R]):.1f} | {np.mean([r["kt_end200"] for r in R]):.1f} |')
     # surface sampling: can buried dates tell unbroken from reinvented?
     out.append('\n### Surface sampling (60 pieces, about 10% buried and dated). Can the buried dates tell mostly-unbroken worlds (unbroken share at least 0.8) from mostly-reinvented worlds (below 0.5)?\n')
     allr = [r for t, r in rows if r.get('buried') is not None and not np.isnan(r['unbroken_share']) and r['styleN_years'] > 0.3]
