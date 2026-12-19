@@ -1,0 +1,1537 @@
+id,site,region,age_ka,raw_pu,start,pool,assembly,b_mid,b_mean,b_q05,b_q95,direct
+0,Lomekwi 3,Africa,3270.0,2,empty,global,0,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,empty,global,0,2,2,2.0,2.0,3
+2,OGS7,Africa,2550.0,3,empty,global,0,2,2,2.0,2.0,3
+3,EG12,Africa,2550.0,3,empty,global,0,2,2,2.0,2.0,3
+4,Lokalalei 2c,Africa,2340.0,4,empty,global,0,2,2,2.0,2.0,4
+5,Kanjera,Africa,2125.0,4,empty,global,0,2,2,2.0,2.0,4
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,global,0,3,2.525,2.0,3.0,7
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,global,0,2,2,2.0,2.0,5
+8,Garba Ivd,Africa,1688.0,7,empty,global,0,2,2,2.0,2.0,7
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,global,0,2,2,2.0,2.0,6
+10, Canteen Koppie,Africa,950.0,6,empty,global,0,2,2,2.0,2.0,6
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,global,0,2,2,2.0,2.0,4
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,global,0,2,2,2.0,2.0,5
+13,Olorgesailie,Africa,675.0,5,empty,global,0,2,2,2.0,2.0,5
+14,Kathu Pan 1,Africa,573.0,11,empty,global,0,3,3,3.0,3.0,11
+15,Hugub KK51,Africa,550.0,5,empty,global,0,2,2,2.0,2.0,5
+16,Boxgrove,western Eurasia,501.0,10,empty,global,0,3,3.12,3.0,4.0,10
+17,Kapthurin LHA FS,Africa,396.5,7,empty,global,0,2,2,2.0,2.0,7
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,global,0,2,2,2.0,2.0,10
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,global,0,2,2,2.0,2.0,5
+20,Jebel Irhoud,Africa,315.0,8,empty,global,0,2,2,2.0,2.0,8
+21,Qesem Cave,western Eurasia,307.0,11,empty,global,0,4,4,4.0,4.0,11
+22,Tabun IX D,western Eurasia,257.0,9,empty,global,0,2,2,2.0,2.0,9
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,global,0,2,2,2.0,2.0,8
+24,Koilomot locus 2,Africa,225.0,7,empty,global,0,2,2,2.0,2.0,7
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,global,0,2,2,2.0,2.0,10
+26,Hollow Rockshelter,Africa,76.0,11,empty,global,0,3,2.765,2.0,3.0,11
+27,Porc epic,Africa,70.0,10,empty,global,0,2,2,2.0,2.0,10
+28,Porc epic,Africa,70.0,8,empty,global,0,2,2,2.0,2.0,8
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,global,0,2,2,2.0,2.0,10
+30,Champ Grande,western Eurasia,60.5,10,empty,global,0,2,2,2.0,2.0,10
+31,Ein Qashish,western Eurasia,60.0,13,empty,global,0,2,2,2.0,2.0,13
+32,Tor Faraj,western Eurasia,60.0,8,empty,global,0,2,2,2.0,2.0,8
+33,Rocourt,western Eurasia,60.0,11,empty,global,0,2,2,2.0,2.0,11
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,global,0,2,2,2.0,2.0,9
+35,Quincay cave,western Eurasia,42.5,12,empty,global,0,2,2,2.0,2.0,12
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,global,0,2,2,2.0,2.0,10
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,global,0,2,2,2.0,2.0,14
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,global,0,2,2,2.0,2.0,13
+39,La Farressie level J,western Eurasia,27.7,12,empty,global,0,2,2,2.0,2.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,global,0,2,2,2.0,2.0,9
+41,Maitreaux ,western Eurasia,20.0,13,empty,global,0,2,2,2.0,2.0,13
+42,Munzingen,western Eurasia,19.0,9,empty,global,0,2,2,2.0,2.0,9
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,global,0,2,2,2.0,2.0,13
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,global,0,2,2,2.0,2.0,17
+45,Starr Carr,western Eurasia,10.55,12,empty,global,0,2,2,2.0,2.0,12
+46,Sujula,western Eurasia,10.1,18,empty,global,0,2,2,2.0,2.0,18
+47,Amakomanak,Americas,9.5,14,empty,global,0,2,2,2.0,2.0,14
+48,High River,Americas,8.5,15,empty,global,0,2,2,2.0,2.0,15
+49,Eel Point early,Americas,8.25,9,empty,global,0,2,2,2.0,2.0,9
+50,Willaumez Peninsula,Oceania,4.75,10,empty,global,0,2,2,2.0,2.0,10
+51,Willaumez Peninsula,Oceania,4.75,13,empty,global,0,2,2,2.0,2.0,13
+52,Itinnera,Americas,3.7,12,empty,global,0,2,2,2.0,2.0,12
+53,GFJ,Oceania,3.35,6,empty,global,0,2,2,2.0,2.0,6
+54,GAC Layers 1-3,Oceania,3.2,7,empty,global,0,2,2,2.0,2.0,7
+55,WKO013A,Oceania,2.575,10,empty,global,0,2,2,2.0,2.0,10
+56,GhGk-63,Americas,1.85,16,empty,global,0,2,2,2.0,2.0,16
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,global,0,2,2,2.0,2.0,10
+58,Shag River Mouth,Oceania,0.65,10,empty,global,0,2,2,2.0,2.0,10
+59,Su'ena,Oceania,0.525,8,empty,global,0,2,2,2.0,2.0,8
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,global,0,2,2,2.0,2.0,9
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,global,0,2,2,2.0,2.0,8
+62,China Harbor,Americas,0.45,11,empty,global,0,2,2,2.0,2.0,11
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,global,0,2,2,2.0,2.0,11
+0,Lomekwi 3,Africa,3270.0,2,empty,global,1,3,3,3.0,3.0,3
+1,Bokol Dora 1,Africa,2595.0,3,empty,global,1,3,3,3.0,3.0,4
+2,OGS7,Africa,2550.0,3,empty,global,1,3,3,3.0,3.0,4
+3,EG12,Africa,2550.0,3,empty,global,1,3,3,3.0,3.0,4
+4,Lokalalei 2c,Africa,2340.0,4,empty,global,1,3,3,3.0,3.0,5
+5,Kanjera,Africa,2125.0,4,empty,global,1,3,3,3.0,3.0,5
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,global,1,4,3.525,3.0,4.0,8
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,global,1,3,3,3.0,3.0,6
+8,Garba Ivd,Africa,1688.0,7,empty,global,1,3,3,3.0,3.0,8
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,global,1,3,3,3.0,3.0,7
+10, Canteen Koppie,Africa,950.0,6,empty,global,1,3,3,3.0,3.0,7
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,global,1,3,3,3.0,3.0,5
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,global,1,3,3,3.0,3.0,6
+13,Olorgesailie,Africa,675.0,5,empty,global,1,3,3,3.0,3.0,6
+14,Kathu Pan 1,Africa,573.0,11,empty,global,1,4,4,4.0,4.0,12
+15,Hugub KK51,Africa,550.0,5,empty,global,1,3,3,3.0,3.0,6
+16,Boxgrove,western Eurasia,501.0,10,empty,global,1,4,4.12,4.0,5.0,11
+17,Kapthurin LHA FS,Africa,396.5,7,empty,global,1,3,3,3.0,3.0,8
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,global,1,3,3,3.0,3.0,11
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,global,1,3,3,3.0,3.0,6
+20,Jebel Irhoud,Africa,315.0,8,empty,global,1,3,3,3.0,3.0,9
+21,Qesem Cave,western Eurasia,307.0,11,empty,global,1,5,5,5.0,5.0,12
+22,Tabun IX D,western Eurasia,257.0,9,empty,global,1,3,3,3.0,3.0,10
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,global,1,3,3,3.0,3.0,9
+24,Koilomot locus 2,Africa,225.0,7,empty,global,1,3,3,3.0,3.0,8
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,global,1,3,3,3.0,3.0,11
+26,Hollow Rockshelter,Africa,76.0,11,empty,global,1,4,3.765,3.0,4.0,12
+27,Porc epic,Africa,70.0,10,empty,global,1,3,3,3.0,3.0,11
+28,Porc epic,Africa,70.0,8,empty,global,1,3,3,3.0,3.0,9
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,global,1,3,3,3.0,3.0,11
+30,Champ Grande,western Eurasia,60.5,10,empty,global,1,3,3,3.0,3.0,11
+31,Ein Qashish,western Eurasia,60.0,13,empty,global,1,3,3,3.0,3.0,14
+32,Tor Faraj,western Eurasia,60.0,8,empty,global,1,3,3,3.0,3.0,9
+33,Rocourt,western Eurasia,60.0,11,empty,global,1,3,3,3.0,3.0,12
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,global,1,3,3,3.0,3.0,10
+35,Quincay cave,western Eurasia,42.5,12,empty,global,1,3,3,3.0,3.0,13
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,global,1,3,3,3.0,3.0,11
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,global,1,3,3,3.0,3.0,15
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,global,1,3,3,3.0,3.0,14
+39,La Farressie level J,western Eurasia,27.7,12,empty,global,1,3,3,3.0,3.0,13
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,global,1,3,3,3.0,3.0,10
+41,Maitreaux ,western Eurasia,20.0,13,empty,global,1,3,3,3.0,3.0,14
+42,Munzingen,western Eurasia,19.0,9,empty,global,1,3,3,3.0,3.0,10
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,global,1,3,3,3.0,3.0,14
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,global,1,3,3,3.0,3.0,18
+45,Starr Carr,western Eurasia,10.55,12,empty,global,1,3,3,3.0,3.0,13
+46,Sujula,western Eurasia,10.1,18,empty,global,1,3,3,3.0,3.0,19
+47,Amakomanak,Americas,9.5,14,empty,global,1,3,3,3.0,3.0,15
+48,High River,Americas,8.5,15,empty,global,1,3,3,3.0,3.0,16
+49,Eel Point early,Americas,8.25,9,empty,global,1,3,3,3.0,3.0,10
+50,Willaumez Peninsula,Oceania,4.75,10,empty,global,1,3,3,3.0,3.0,11
+51,Willaumez Peninsula,Oceania,4.75,13,empty,global,1,3,3,3.0,3.0,14
+52,Itinnera,Americas,3.7,12,empty,global,1,3,3,3.0,3.0,13
+53,GFJ,Oceania,3.35,6,empty,global,1,3,3,3.0,3.0,7
+54,GAC Layers 1-3,Oceania,3.2,7,empty,global,1,3,3,3.0,3.0,8
+55,WKO013A,Oceania,2.575,10,empty,global,1,3,3,3.0,3.0,11
+56,GhGk-63,Americas,1.85,16,empty,global,1,3,3,3.0,3.0,17
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,global,1,3,3,3.0,3.0,11
+58,Shag River Mouth,Oceania,0.65,10,empty,global,1,3,3,3.0,3.0,11
+59,Su'ena,Oceania,0.525,8,empty,global,1,3,3,3.0,3.0,9
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,global,1,3,3,3.0,3.0,10
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,global,1,3,3,3.0,3.0,9
+62,China Harbor,Americas,0.45,11,empty,global,1,3,3,3.0,3.0,12
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,global,1,3,3,3.0,3.0,12
+0,Lomekwi 3,Africa,3270.0,2,empty,regional,0,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,empty,regional,0,2,2,2.0,2.0,3
+2,OGS7,Africa,2550.0,3,empty,regional,0,2,2,2.0,2.0,3
+3,EG12,Africa,2550.0,3,empty,regional,0,2,2,2.0,2.0,3
+4,Lokalalei 2c,Africa,2340.0,4,empty,regional,0,2,2,2.0,2.0,4
+5,Kanjera,Africa,2125.0,4,empty,regional,0,2,2,2.0,2.0,4
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,regional,0,3,2.525,2.0,3.0,7
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,regional,0,2,2,2.0,2.0,5
+8,Garba Ivd,Africa,1688.0,7,empty,regional,0,2,2,2.0,2.0,7
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,regional,0,2,2,2.0,2.0,6
+10, Canteen Koppie,Africa,950.0,6,empty,regional,0,2,2,2.0,2.0,6
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,regional,0,4,4,4.0,4.0,4
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,regional,0,5,4.49,4.0,5.0,5
+13,Olorgesailie,Africa,675.0,5,empty,regional,0,2,2,2.0,2.0,5
+14,Kathu Pan 1,Africa,573.0,11,empty,regional,0,3,3,3.0,3.0,11
+15,Hugub KK51,Africa,550.0,5,empty,regional,0,2,2,2.0,2.0,5
+16,Boxgrove,western Eurasia,501.0,10,empty,regional,0,6,6,6.0,6.0,10
+17,Kapthurin LHA FS,Africa,396.5,7,empty,regional,0,2,2,2.0,2.0,7
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,regional,0,6,5.72,5.0,6.0,10
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,regional,0,4,4,4.0,4.0,5
+20,Jebel Irhoud,Africa,315.0,8,empty,regional,0,2,2,2.0,2.0,8
+21,Qesem Cave,western Eurasia,307.0,11,empty,regional,0,5,4.97,4.0,6.0,11
+22,Tabun IX D,western Eurasia,257.0,9,empty,regional,0,4,4,4.0,4.0,9
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,regional,0,4,4,4.0,4.0,8
+24,Koilomot locus 2,Africa,225.0,7,empty,regional,0,2,2,2.0,2.0,7
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,regional,0,4,4,4.0,4.0,10
+26,Hollow Rockshelter,Africa,76.0,11,empty,regional,0,4,3.42,2.0,4.0,11
+27,Porc epic,Africa,70.0,10,empty,regional,0,2,2,2.0,2.0,10
+28,Porc epic,Africa,70.0,8,empty,regional,0,2,2,2.0,2.0,8
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,regional,0,2,2,2.0,2.0,10
+30,Champ Grande,western Eurasia,60.5,10,empty,regional,0,4,4,4.0,4.0,10
+31,Ein Qashish,western Eurasia,60.0,13,empty,regional,0,4,4,4.0,4.0,13
+32,Tor Faraj,western Eurasia,60.0,8,empty,regional,0,4,4,4.0,4.0,8
+33,Rocourt,western Eurasia,60.0,11,empty,regional,0,4,4,4.0,4.0,11
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,regional,0,2,2,2.0,2.0,9
+35,Quincay cave,western Eurasia,42.5,12,empty,regional,0,4,4,4.0,4.0,12
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,regional,0,4,4,4.0,4.0,10
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,regional,0,4,4,4.0,4.0,14
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,regional,0,4,4,4.0,4.0,13
+39,La Farressie level J,western Eurasia,27.7,12,empty,regional,0,4,4,4.0,4.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,regional,0,4,4,4.0,4.0,9
+41,Maitreaux ,western Eurasia,20.0,13,empty,regional,0,4,4,4.0,4.0,13
+42,Munzingen,western Eurasia,19.0,9,empty,regional,0,4,4,4.0,4.0,9
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,regional,0,4,4,4.0,4.0,13
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,regional,0,4,4,4.0,4.0,17
+45,Starr Carr,western Eurasia,10.55,12,empty,regional,0,4,4,4.0,4.0,12
+46,Sujula,western Eurasia,10.1,18,empty,regional,0,4,4,4.0,4.0,18
+47,Amakomanak,Americas,9.5,14,empty,regional,0,14,14,14.0,14.0,14
+48,High River,Americas,8.5,15,empty,regional,0,14,12.675,9.0,14.0,15
+49,Eel Point early,Americas,8.25,9,empty,regional,0,9,9,9.0,9.0,9
+50,Willaumez Peninsula,Oceania,4.75,10,empty,regional,0,10,9.245,6.0,10.0,10
+51,Willaumez Peninsula,Oceania,4.75,13,empty,regional,0,13,10.81,6.0,13.0,13
+52,Itinnera,Americas,3.7,12,empty,regional,0,9,9,9.0,9.0,12
+53,GFJ,Oceania,3.35,6,empty,regional,0,6,6,6.0,6.0,6
+54,GAC Layers 1-3,Oceania,3.2,7,empty,regional,0,6,6.42,6.0,7.0,7
+55,WKO013A,Oceania,2.575,10,empty,regional,0,6,6.395,6.0,10.0,10
+56,GhGk-63,Americas,1.85,16,empty,regional,0,9,9,9.0,9.0,16
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,regional,0,9,9,9.0,9.0,10
+58,Shag River Mouth,Oceania,0.65,10,empty,regional,0,6,6,6.0,6.0,10
+59,Su'ena,Oceania,0.525,8,empty,regional,0,6,6,6.0,6.0,8
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,regional,0,6,6,6.0,6.0,9
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,regional,0,6,6,6.0,6.0,8
+62,China Harbor,Americas,0.45,11,empty,regional,0,9,9,9.0,9.0,11
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,regional,0,6,6,6.0,6.0,11
+0,Lomekwi 3,Africa,3270.0,2,empty,regional,1,3,3,3.0,3.0,3
+1,Bokol Dora 1,Africa,2595.0,3,empty,regional,1,3,3,3.0,3.0,4
+2,OGS7,Africa,2550.0,3,empty,regional,1,3,3,3.0,3.0,4
+3,EG12,Africa,2550.0,3,empty,regional,1,3,3,3.0,3.0,4
+4,Lokalalei 2c,Africa,2340.0,4,empty,regional,1,3,3,3.0,3.0,5
+5,Kanjera,Africa,2125.0,4,empty,regional,1,3,3,3.0,3.0,5
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,regional,1,4,3.525,3.0,4.0,8
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,regional,1,3,3,3.0,3.0,6
+8,Garba Ivd,Africa,1688.0,7,empty,regional,1,3,3,3.0,3.0,8
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,regional,1,3,3,3.0,3.0,7
+10, Canteen Koppie,Africa,950.0,6,empty,regional,1,3,3,3.0,3.0,7
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,regional,1,5,5,5.0,5.0,5
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,regional,1,6,5.49,5.0,6.0,6
+13,Olorgesailie,Africa,675.0,5,empty,regional,1,3,3,3.0,3.0,6
+14,Kathu Pan 1,Africa,573.0,11,empty,regional,1,4,4,4.0,4.0,12
+15,Hugub KK51,Africa,550.0,5,empty,regional,1,3,3,3.0,3.0,6
+16,Boxgrove,western Eurasia,501.0,10,empty,regional,1,7,7,7.0,7.0,11
+17,Kapthurin LHA FS,Africa,396.5,7,empty,regional,1,3,3,3.0,3.0,8
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,regional,1,7,6.72,6.0,7.0,11
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,regional,1,5,5,5.0,5.0,6
+20,Jebel Irhoud,Africa,315.0,8,empty,regional,1,3,3,3.0,3.0,9
+21,Qesem Cave,western Eurasia,307.0,11,empty,regional,1,6,5.97,5.0,7.0,12
+22,Tabun IX D,western Eurasia,257.0,9,empty,regional,1,5,5,5.0,5.0,10
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,regional,1,5,5,5.0,5.0,9
+24,Koilomot locus 2,Africa,225.0,7,empty,regional,1,3,3,3.0,3.0,8
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,regional,1,5,5,5.0,5.0,11
+26,Hollow Rockshelter,Africa,76.0,11,empty,regional,1,5,4.42,3.0,5.0,12
+27,Porc epic,Africa,70.0,10,empty,regional,1,3,3,3.0,3.0,11
+28,Porc epic,Africa,70.0,8,empty,regional,1,3,3,3.0,3.0,9
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,regional,1,3,3,3.0,3.0,11
+30,Champ Grande,western Eurasia,60.5,10,empty,regional,1,5,5,5.0,5.0,11
+31,Ein Qashish,western Eurasia,60.0,13,empty,regional,1,5,5,5.0,5.0,14
+32,Tor Faraj,western Eurasia,60.0,8,empty,regional,1,5,5,5.0,5.0,9
+33,Rocourt,western Eurasia,60.0,11,empty,regional,1,5,5,5.0,5.0,12
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,regional,1,3,3,3.0,3.0,10
+35,Quincay cave,western Eurasia,42.5,12,empty,regional,1,5,5,5.0,5.0,13
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,regional,1,5,5,5.0,5.0,11
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,regional,1,5,5,5.0,5.0,15
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,regional,1,5,5,5.0,5.0,14
+39,La Farressie level J,western Eurasia,27.7,12,empty,regional,1,5,5,5.0,5.0,13
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,regional,1,5,5,5.0,5.0,10
+41,Maitreaux ,western Eurasia,20.0,13,empty,regional,1,5,5,5.0,5.0,14
+42,Munzingen,western Eurasia,19.0,9,empty,regional,1,5,5,5.0,5.0,10
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,regional,1,5,5,5.0,5.0,14
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,regional,1,5,5,5.0,5.0,18
+45,Starr Carr,western Eurasia,10.55,12,empty,regional,1,5,5,5.0,5.0,13
+46,Sujula,western Eurasia,10.1,18,empty,regional,1,5,5,5.0,5.0,19
+47,Amakomanak,Americas,9.5,14,empty,regional,1,15,15,15.0,15.0,15
+48,High River,Americas,8.5,15,empty,regional,1,15,13.675,10.0,15.0,16
+49,Eel Point early,Americas,8.25,9,empty,regional,1,10,10,10.0,10.0,10
+50,Willaumez Peninsula,Oceania,4.75,10,empty,regional,1,11,10.245,7.0,11.0,11
+51,Willaumez Peninsula,Oceania,4.75,13,empty,regional,1,14,11.81,7.0,14.0,14
+52,Itinnera,Americas,3.7,12,empty,regional,1,10,10,10.0,10.0,13
+53,GFJ,Oceania,3.35,6,empty,regional,1,7,7,7.0,7.0,7
+54,GAC Layers 1-3,Oceania,3.2,7,empty,regional,1,7,7.42,7.0,8.0,8
+55,WKO013A,Oceania,2.575,10,empty,regional,1,7,7.395,7.0,11.0,11
+56,GhGk-63,Americas,1.85,16,empty,regional,1,10,10,10.0,10.0,17
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,regional,1,10,10,10.0,10.0,11
+58,Shag River Mouth,Oceania,0.65,10,empty,regional,1,7,7,7.0,7.0,11
+59,Su'ena,Oceania,0.525,8,empty,regional,1,7,7,7.0,7.0,9
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,regional,1,7,7,7.0,7.0,10
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,regional,1,7,7,7.0,7.0,9
+62,China Harbor,Americas,0.45,11,empty,regional,1,10,10,10.0,10.0,12
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,regional,1,7,7,7.0,7.0,12
+0,Lomekwi 3,Africa,3270.0,2,empty,regional100,0,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,empty,regional100,0,3,3,3.0,3.0,3
+2,OGS7,Africa,2550.0,3,empty,regional100,0,3,3,3.0,3.0,3
+3,EG12,Africa,2550.0,3,empty,regional100,0,3,3,3.0,3.0,3
+4,Lokalalei 2c,Africa,2340.0,4,empty,regional100,0,4,4,4.0,4.0,4
+5,Kanjera,Africa,2125.0,4,empty,regional100,0,4,4,4.0,4.0,4
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,regional100,0,7,6.535,4.0,7.0,7
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,regional100,0,5,5,5.0,5.0,5
+8,Garba Ivd,Africa,1688.0,7,empty,regional100,0,5,6.495,5.0,7.0,7
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,regional100,0,6,6,6.0,6.0,6
+10, Canteen Koppie,Africa,950.0,6,empty,regional100,0,6,6,6.0,6.0,6
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,regional100,0,4,4,4.0,4.0,4
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,regional100,0,5,4.49,4.0,5.0,5
+13,Olorgesailie,Africa,675.0,5,empty,regional100,0,5,5,5.0,5.0,5
+14,Kathu Pan 1,Africa,573.0,11,empty,regional100,0,11,7.525,6.0,11.0,11
+15,Hugub KK51,Africa,550.0,5,empty,regional100,0,5,5,5.0,5.0,5
+16,Boxgrove,western Eurasia,501.0,10,empty,regional100,0,10,10,10.0,10.0,10
+17,Kapthurin LHA FS,Africa,396.5,7,empty,regional100,0,7,6.47,5.0,7.0,7
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,regional100,0,10,8.6,5.0,10.0,10
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,regional100,0,5,5,5.0,5.0,5
+20,Jebel Irhoud,Africa,315.0,8,empty,regional100,0,7,7.515,7.0,8.0,8
+21,Qesem Cave,western Eurasia,307.0,11,empty,regional100,0,5,7.285,5.0,11.0,11
+22,Tabun IX D,western Eurasia,257.0,9,empty,regional100,0,5,5.785,5.0,8.0,9
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,regional100,0,5,5.555,5.0,8.0,8
+24,Koilomot locus 2,Africa,225.0,7,empty,regional100,0,7,7,7.0,7.0,7
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,regional100,0,10,10,10.0,10.0,10
+26,Hollow Rockshelter,Africa,76.0,11,empty,regional100,0,11,10.03,8.0,11.0,11
+27,Porc epic,Africa,70.0,10,empty,regional100,0,10,9.02,8.0,10.0,10
+28,Porc epic,Africa,70.0,8,empty,regional100,0,8,8,8.0,8.0,8
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,regional100,0,8,8.135,8.0,9.0,10
+30,Champ Grande,western Eurasia,60.5,10,empty,regional100,0,10,9.09,8.0,10.0,10
+31,Ein Qashish,western Eurasia,60.0,13,empty,regional100,0,10,8.98,8.0,10.0,13
+32,Tor Faraj,western Eurasia,60.0,8,empty,regional100,0,8,8,8.0,8.0,8
+33,Rocourt,western Eurasia,60.0,11,empty,regional100,0,10,9.03,8.0,10.0,11
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,regional100,0,8,8.265,8.0,9.0,9
+35,Quincay cave,western Eurasia,42.5,12,empty,regional100,0,8,8,8.0,8.0,12
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,regional100,0,8,8,8.0,8.0,10
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,regional100,0,8,8,8.0,8.0,14
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,regional100,0,8,8,8.0,8.0,13
+39,La Farressie level J,western Eurasia,27.7,12,empty,regional100,0,8,8,8.0,8.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,regional100,0,8,8,8.0,8.0,9
+41,Maitreaux ,western Eurasia,20.0,13,empty,regional100,0,8,8,8.0,8.0,13
+42,Munzingen,western Eurasia,19.0,9,empty,regional100,0,8,8,8.0,8.0,9
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,regional100,0,8,8,8.0,8.0,13
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,regional100,0,8,8,8.0,8.0,17
+45,Starr Carr,western Eurasia,10.55,12,empty,regional100,0,8,8,8.0,8.0,12
+46,Sujula,western Eurasia,10.1,18,empty,regional100,0,8,8,8.0,8.0,18
+47,Amakomanak,Americas,9.5,14,empty,regional100,0,14,14,14.0,14.0,14
+48,High River,Americas,8.5,15,empty,regional100,0,14,12.675,9.0,14.0,15
+49,Eel Point early,Americas,8.25,9,empty,regional100,0,9,9,9.0,9.0,9
+50,Willaumez Peninsula,Oceania,4.75,10,empty,regional100,0,10,9.245,6.0,10.0,10
+51,Willaumez Peninsula,Oceania,4.75,13,empty,regional100,0,13,10.81,6.0,13.0,13
+52,Itinnera,Americas,3.7,12,empty,regional100,0,9,9,9.0,9.0,12
+53,GFJ,Oceania,3.35,6,empty,regional100,0,6,6,6.0,6.0,6
+54,GAC Layers 1-3,Oceania,3.2,7,empty,regional100,0,6,6.42,6.0,7.0,7
+55,WKO013A,Oceania,2.575,10,empty,regional100,0,6,6.395,6.0,10.0,10
+56,GhGk-63,Americas,1.85,16,empty,regional100,0,9,9,9.0,9.0,16
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,regional100,0,9,9,9.0,9.0,10
+58,Shag River Mouth,Oceania,0.65,10,empty,regional100,0,6,6,6.0,6.0,10
+59,Su'ena,Oceania,0.525,8,empty,regional100,0,6,6,6.0,6.0,8
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,regional100,0,6,6,6.0,6.0,9
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,regional100,0,6,6,6.0,6.0,8
+62,China Harbor,Americas,0.45,11,empty,regional100,0,9,9,9.0,9.0,11
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,regional100,0,6,6,6.0,6.0,11
+0,Lomekwi 3,Africa,3270.0,2,empty,regional100,1,3,3,3.0,3.0,3
+1,Bokol Dora 1,Africa,2595.0,3,empty,regional100,1,4,4,4.0,4.0,4
+2,OGS7,Africa,2550.0,3,empty,regional100,1,4,4,4.0,4.0,4
+3,EG12,Africa,2550.0,3,empty,regional100,1,4,4,4.0,4.0,4
+4,Lokalalei 2c,Africa,2340.0,4,empty,regional100,1,5,5,5.0,5.0,5
+5,Kanjera,Africa,2125.0,4,empty,regional100,1,5,5,5.0,5.0,5
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,regional100,1,8,7.535,5.0,8.0,8
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,regional100,1,6,6,6.0,6.0,6
+8,Garba Ivd,Africa,1688.0,7,empty,regional100,1,6,7.495,6.0,8.0,8
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,regional100,1,7,7,7.0,7.0,7
+10, Canteen Koppie,Africa,950.0,6,empty,regional100,1,7,7,7.0,7.0,7
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,regional100,1,5,5,5.0,5.0,5
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,regional100,1,6,5.49,5.0,6.0,6
+13,Olorgesailie,Africa,675.0,5,empty,regional100,1,6,6,6.0,6.0,6
+14,Kathu Pan 1,Africa,573.0,11,empty,regional100,1,12,8.525,7.0,12.0,12
+15,Hugub KK51,Africa,550.0,5,empty,regional100,1,6,6,6.0,6.0,6
+16,Boxgrove,western Eurasia,501.0,10,empty,regional100,1,11,11,11.0,11.0,11
+17,Kapthurin LHA FS,Africa,396.5,7,empty,regional100,1,8,7.47,6.0,8.0,8
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,regional100,1,11,9.6,6.0,11.0,11
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,regional100,1,6,6,6.0,6.0,6
+20,Jebel Irhoud,Africa,315.0,8,empty,regional100,1,8,8.515,8.0,9.0,9
+21,Qesem Cave,western Eurasia,307.0,11,empty,regional100,1,6,8.285,6.0,12.0,12
+22,Tabun IX D,western Eurasia,257.0,9,empty,regional100,1,6,6.785,6.0,9.0,10
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,regional100,1,6,6.555,6.0,9.0,9
+24,Koilomot locus 2,Africa,225.0,7,empty,regional100,1,8,8,8.0,8.0,8
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,regional100,1,11,11,11.0,11.0,11
+26,Hollow Rockshelter,Africa,76.0,11,empty,regional100,1,12,11.03,9.0,12.0,12
+27,Porc epic,Africa,70.0,10,empty,regional100,1,11,10.02,9.0,11.0,11
+28,Porc epic,Africa,70.0,8,empty,regional100,1,9,9,9.0,9.0,9
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,regional100,1,9,9.135,9.0,10.0,11
+30,Champ Grande,western Eurasia,60.5,10,empty,regional100,1,11,10.09,9.0,11.0,11
+31,Ein Qashish,western Eurasia,60.0,13,empty,regional100,1,11,9.98,9.0,11.0,14
+32,Tor Faraj,western Eurasia,60.0,8,empty,regional100,1,9,9,9.0,9.0,9
+33,Rocourt,western Eurasia,60.0,11,empty,regional100,1,11,10.03,9.0,11.0,12
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,regional100,1,9,9.265,9.0,10.0,10
+35,Quincay cave,western Eurasia,42.5,12,empty,regional100,1,9,9,9.0,9.0,13
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,regional100,1,9,9,9.0,9.0,11
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,regional100,1,9,9,9.0,9.0,15
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,regional100,1,9,9,9.0,9.0,14
+39,La Farressie level J,western Eurasia,27.7,12,empty,regional100,1,9,9,9.0,9.0,13
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,regional100,1,9,9,9.0,9.0,10
+41,Maitreaux ,western Eurasia,20.0,13,empty,regional100,1,9,9,9.0,9.0,14
+42,Munzingen,western Eurasia,19.0,9,empty,regional100,1,9,9,9.0,9.0,10
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,regional100,1,9,9,9.0,9.0,14
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,regional100,1,9,9,9.0,9.0,18
+45,Starr Carr,western Eurasia,10.55,12,empty,regional100,1,9,9,9.0,9.0,13
+46,Sujula,western Eurasia,10.1,18,empty,regional100,1,9,9,9.0,9.0,19
+47,Amakomanak,Americas,9.5,14,empty,regional100,1,15,15,15.0,15.0,15
+48,High River,Americas,8.5,15,empty,regional100,1,15,13.675,10.0,15.0,16
+49,Eel Point early,Americas,8.25,9,empty,regional100,1,10,10,10.0,10.0,10
+50,Willaumez Peninsula,Oceania,4.75,10,empty,regional100,1,11,10.245,7.0,11.0,11
+51,Willaumez Peninsula,Oceania,4.75,13,empty,regional100,1,14,11.81,7.0,14.0,14
+52,Itinnera,Americas,3.7,12,empty,regional100,1,10,10,10.0,10.0,13
+53,GFJ,Oceania,3.35,6,empty,regional100,1,7,7,7.0,7.0,7
+54,GAC Layers 1-3,Oceania,3.2,7,empty,regional100,1,7,7.42,7.0,8.0,8
+55,WKO013A,Oceania,2.575,10,empty,regional100,1,7,7.395,7.0,11.0,11
+56,GhGk-63,Americas,1.85,16,empty,regional100,1,10,10,10.0,10.0,17
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,regional100,1,10,10,10.0,10.0,11
+58,Shag River Mouth,Oceania,0.65,10,empty,regional100,1,7,7,7.0,7.0,11
+59,Su'ena,Oceania,0.525,8,empty,regional100,1,7,7,7.0,7.0,9
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,regional100,1,7,7,7.0,7.0,10
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,regional100,1,7,7,7.0,7.0,9
+62,China Harbor,Americas,0.45,11,empty,regional100,1,10,10,10.0,10.0,12
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,regional100,1,7,7,7.0,7.0,12
+0,Lomekwi 3,Africa,3270.0,2,empty,regional500,0,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,empty,regional500,0,3,3,3.0,3.0,3
+2,OGS7,Africa,2550.0,3,empty,regional500,0,3,3,3.0,3.0,3
+3,EG12,Africa,2550.0,3,empty,regional500,0,3,3,3.0,3.0,3
+4,Lokalalei 2c,Africa,2340.0,4,empty,regional500,0,3,3,3.0,3.0,4
+5,Kanjera,Africa,2125.0,4,empty,regional500,0,3,3.225,3.0,4.0,4
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,regional500,0,4,4.24,4.0,5.0,7
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,regional500,0,4,4.245,4.0,5.0,5
+8,Garba Ivd,Africa,1688.0,7,empty,regional500,0,4,4.405,4.0,5.0,7
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,regional500,0,5,5.31,5.0,6.0,6
+10, Canteen Koppie,Africa,950.0,6,empty,regional500,0,6,6,6.0,6.0,6
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,regional500,0,4,4,4.0,4.0,4
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,regional500,0,5,4.49,4.0,5.0,5
+13,Olorgesailie,Africa,675.0,5,empty,regional500,0,5,5,5.0,5.0,5
+14,Kathu Pan 1,Africa,573.0,11,empty,regional500,0,5,5.21,5.0,6.0,11
+15,Hugub KK51,Africa,550.0,5,empty,regional500,0,5,5,5.0,5.0,5
+16,Boxgrove,western Eurasia,501.0,10,empty,regional500,0,6,6,6.0,6.0,10
+17,Kapthurin LHA FS,Africa,396.5,7,empty,regional500,0,5,5,5.0,5.0,7
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,regional500,0,6,5.74,5.0,6.0,10
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,regional500,0,4,4.18,4.0,5.0,5
+20,Jebel Irhoud,Africa,315.0,8,empty,regional500,0,5,5,5.0,5.0,8
+21,Qesem Cave,western Eurasia,307.0,11,empty,regional500,0,5,5.285,5.0,6.0,11
+22,Tabun IX D,western Eurasia,257.0,9,empty,regional500,0,5,4.945,4.0,5.0,9
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,regional500,0,5,4.985,5.0,5.0,8
+24,Koilomot locus 2,Africa,225.0,7,empty,regional500,0,5,5,5.0,5.0,7
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,regional500,0,5,5,5.0,5.0,10
+26,Hollow Rockshelter,Africa,76.0,11,empty,regional500,0,5,5.43,5.0,7.0,11
+27,Porc epic,Africa,70.0,10,empty,regional500,0,5,5.49,5.0,7.0,10
+28,Porc epic,Africa,70.0,8,empty,regional500,0,5,5.54,5.0,7.0,8
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,regional500,0,5,5.79,5.0,7.0,10
+30,Champ Grande,western Eurasia,60.5,10,empty,regional500,0,5,5,5.0,5.0,10
+31,Ein Qashish,western Eurasia,60.0,13,empty,regional500,0,5,5,5.0,5.0,13
+32,Tor Faraj,western Eurasia,60.0,8,empty,regional500,0,5,5,5.0,5.0,8
+33,Rocourt,western Eurasia,60.0,11,empty,regional500,0,5,5,5.0,5.0,11
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,regional500,0,5,5.83,5.0,7.0,9
+35,Quincay cave,western Eurasia,42.5,12,empty,regional500,0,5,5,5.0,5.0,12
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,regional500,0,5,5,5.0,5.0,10
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,regional500,0,5,5,5.0,5.0,14
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,regional500,0,5,5,5.0,5.0,13
+39,La Farressie level J,western Eurasia,27.7,12,empty,regional500,0,5,5,5.0,5.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,regional500,0,5,5,5.0,5.0,9
+41,Maitreaux ,western Eurasia,20.0,13,empty,regional500,0,5,5,5.0,5.0,13
+42,Munzingen,western Eurasia,19.0,9,empty,regional500,0,5,5,5.0,5.0,9
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,regional500,0,5,5,5.0,5.0,13
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,regional500,0,5,5,5.0,5.0,17
+45,Starr Carr,western Eurasia,10.55,12,empty,regional500,0,5,5,5.0,5.0,12
+46,Sujula,western Eurasia,10.1,18,empty,regional500,0,5,5,5.0,5.0,18
+47,Amakomanak,Americas,9.5,14,empty,regional500,0,14,14,14.0,14.0,14
+48,High River,Americas,8.5,15,empty,regional500,0,14,12.675,9.0,14.0,15
+49,Eel Point early,Americas,8.25,9,empty,regional500,0,9,9,9.0,9.0,9
+50,Willaumez Peninsula,Oceania,4.75,10,empty,regional500,0,10,9.245,6.0,10.0,10
+51,Willaumez Peninsula,Oceania,4.75,13,empty,regional500,0,13,10.81,6.0,13.0,13
+52,Itinnera,Americas,3.7,12,empty,regional500,0,9,9,9.0,9.0,12
+53,GFJ,Oceania,3.35,6,empty,regional500,0,6,6,6.0,6.0,6
+54,GAC Layers 1-3,Oceania,3.2,7,empty,regional500,0,6,6.42,6.0,7.0,7
+55,WKO013A,Oceania,2.575,10,empty,regional500,0,6,6.395,6.0,10.0,10
+56,GhGk-63,Americas,1.85,16,empty,regional500,0,9,9,9.0,9.0,16
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,regional500,0,9,9,9.0,9.0,10
+58,Shag River Mouth,Oceania,0.65,10,empty,regional500,0,6,6,6.0,6.0,10
+59,Su'ena,Oceania,0.525,8,empty,regional500,0,6,6,6.0,6.0,8
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,regional500,0,6,6,6.0,6.0,9
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,regional500,0,6,6,6.0,6.0,8
+62,China Harbor,Americas,0.45,11,empty,regional500,0,9,9,9.0,9.0,11
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,regional500,0,6,6,6.0,6.0,11
+0,Lomekwi 3,Africa,3270.0,2,empty,regional500,1,3,3,3.0,3.0,3
+1,Bokol Dora 1,Africa,2595.0,3,empty,regional500,1,4,4,4.0,4.0,4
+2,OGS7,Africa,2550.0,3,empty,regional500,1,4,4,4.0,4.0,4
+3,EG12,Africa,2550.0,3,empty,regional500,1,4,4,4.0,4.0,4
+4,Lokalalei 2c,Africa,2340.0,4,empty,regional500,1,4,4,4.0,4.0,5
+5,Kanjera,Africa,2125.0,4,empty,regional500,1,4,4.225,4.0,5.0,5
+6,NY 18 Nyabusosi,Africa,1750.0,7,empty,regional500,1,5,5.24,5.0,6.0,8
+7,Olduvai Bed II BK,Africa,1725.0,5,empty,regional500,1,5,5.245,5.0,6.0,6
+8,Garba Ivd,Africa,1688.0,7,empty,regional500,1,5,5.405,5.0,6.0,8
+9,RHS-Mugulud Peninj,Africa,1300.0,6,empty,regional500,1,6,6.31,6.0,7.0,7
+10, Canteen Koppie,Africa,950.0,6,empty,regional500,1,7,7,7.0,7.0,7
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,empty,regional500,1,5,5,5.0,5.0,5
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,empty,regional500,1,6,5.49,5.0,6.0,6
+13,Olorgesailie,Africa,675.0,5,empty,regional500,1,6,6,6.0,6.0,6
+14,Kathu Pan 1,Africa,573.0,11,empty,regional500,1,6,6.21,6.0,7.0,12
+15,Hugub KK51,Africa,550.0,5,empty,regional500,1,6,6,6.0,6.0,6
+16,Boxgrove,western Eurasia,501.0,10,empty,regional500,1,7,7,7.0,7.0,11
+17,Kapthurin LHA FS,Africa,396.5,7,empty,regional500,1,6,6,6.0,6.0,8
+18,Nor Geghi 1,western Eurasia,369.5,10,empty,regional500,1,7,6.74,6.0,7.0,11
+19,Torre in Pietra level M,western Eurasia,345.0,5,empty,regional500,1,5,5.18,5.0,6.0,6
+20,Jebel Irhoud,Africa,315.0,8,empty,regional500,1,6,6,6.0,6.0,9
+21,Qesem Cave,western Eurasia,307.0,11,empty,regional500,1,6,6.285,6.0,7.0,12
+22,Tabun IX D,western Eurasia,257.0,9,empty,regional500,1,6,5.945,5.0,6.0,10
+23,Torre in Pietra level D,western Eurasia,255.0,8,empty,regional500,1,6,5.985,6.0,6.0,9
+24,Koilomot locus 2,Africa,225.0,7,empty,regional500,1,6,6,6.0,6.0,8
+25,Wallertheim West Concentration,western Eurasia,98.5,10,empty,regional500,1,6,6,6.0,6.0,11
+26,Hollow Rockshelter,Africa,76.0,11,empty,regional500,1,6,6.43,6.0,8.0,12
+27,Porc epic,Africa,70.0,10,empty,regional500,1,6,6.49,6.0,8.0,11
+28,Porc epic,Africa,70.0,8,empty,regional500,1,6,6.54,6.0,8.0,9
+29,Klasies cave 1A lower HP,Africa,60.55,10,empty,regional500,1,6,6.79,6.0,8.0,11
+30,Champ Grande,western Eurasia,60.5,10,empty,regional500,1,6,6,6.0,6.0,11
+31,Ein Qashish,western Eurasia,60.0,13,empty,regional500,1,6,6,6.0,6.0,14
+32,Tor Faraj,western Eurasia,60.0,8,empty,regional500,1,6,6,6.0,6.0,9
+33,Rocourt,western Eurasia,60.0,11,empty,regional500,1,6,6,6.0,6.0,12
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,empty,regional500,1,6,6.83,6.0,8.0,10
+35,Quincay cave,western Eurasia,42.5,12,empty,regional500,1,6,6,6.0,6.0,13
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,empty,regional500,1,6,6,6.0,6.0,11
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,empty,regional500,1,6,6,6.0,6.0,15
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,empty,regional500,1,6,6,6.0,6.0,14
+39,La Farressie level J,western Eurasia,27.7,12,empty,regional500,1,6,6,6.0,6.0,13
+40,Hayonim cave level D. ,western Eurasia,25.5,9,empty,regional500,1,6,6,6.0,6.0,10
+41,Maitreaux ,western Eurasia,20.0,13,empty,regional500,1,6,6,6.0,6.0,14
+42,Munzingen,western Eurasia,19.0,9,empty,regional500,1,6,6,6.0,6.0,10
+43,Nahal Sekher VI,western Eurasia,12.7,13,empty,regional500,1,6,6,6.0,6.0,14
+44,Kfar HaHoresh,western Eurasia,11.6,17,empty,regional500,1,6,6,6.0,6.0,18
+45,Starr Carr,western Eurasia,10.55,12,empty,regional500,1,6,6,6.0,6.0,13
+46,Sujula,western Eurasia,10.1,18,empty,regional500,1,6,6,6.0,6.0,19
+47,Amakomanak,Americas,9.5,14,empty,regional500,1,15,15,15.0,15.0,15
+48,High River,Americas,8.5,15,empty,regional500,1,15,13.675,10.0,15.0,16
+49,Eel Point early,Americas,8.25,9,empty,regional500,1,10,10,10.0,10.0,10
+50,Willaumez Peninsula,Oceania,4.75,10,empty,regional500,1,11,10.245,7.0,11.0,11
+51,Willaumez Peninsula,Oceania,4.75,13,empty,regional500,1,14,11.81,7.0,14.0,14
+52,Itinnera,Americas,3.7,12,empty,regional500,1,10,10,10.0,10.0,13
+53,GFJ,Oceania,3.35,6,empty,regional500,1,7,7,7.0,7.0,7
+54,GAC Layers 1-3,Oceania,3.2,7,empty,regional500,1,7,7.42,7.0,8.0,8
+55,WKO013A,Oceania,2.575,10,empty,regional500,1,7,7.395,7.0,11.0,11
+56,GhGk-63,Americas,1.85,16,empty,regional500,1,10,10,10.0,10.0,17
+57,Reeve Ruin bb:11:26,Americas,0.65,10,empty,regional500,1,10,10,10.0,10.0,11
+58,Shag River Mouth,Oceania,0.65,10,empty,regional500,1,7,7,7.0,7.0,11
+59,Su'ena,Oceania,0.525,8,empty,regional500,1,7,7,7.0,7.0,9
+60,Georgina River Bridge Site,Oceania,0.5005,9,empty,regional500,1,7,7,7.0,7.0,10
+61,Georgina River Bridge Site,Oceania,0.5005,8,empty,regional500,1,7,7,7.0,7.0,9
+62,China Harbor,Americas,0.45,11,empty,regional500,1,10,10,10.0,10.0,12
+63,Hawaiian adze reconstruction,Oceania,0.4,11,empty,regional500,1,7,7,7.0,7.0,12
+0,Lomekwi 3,Africa,3270.0,2,baseline,global,0,0,0,0.0,0.0,0
+1,Bokol Dora 1,Africa,2595.0,3,baseline,global,0,0,0,0.0,0.0,0
+2,OGS7,Africa,2550.0,3,baseline,global,0,0,0,0.0,0.0,0
+3,EG12,Africa,2550.0,3,baseline,global,0,0,0,0.0,0.0,0
+4,Lokalalei 2c,Africa,2340.0,4,baseline,global,0,1,1,1.0,1.0,1
+5,Kanjera,Africa,2125.0,4,baseline,global,0,0,0,0.0,0.0,0
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,global,0,2,1.525,1.0,2.0,2
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,global,0,1,1,1.0,1.0,1
+8,Garba Ivd,Africa,1688.0,7,baseline,global,0,1,1,1.0,1.0,2
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,global,0,1,1,1.0,1.0,2
+10, Canteen Koppie,Africa,950.0,6,baseline,global,0,1,1,1.0,1.0,1
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,global,0,1,1,1.0,1.0,1
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,global,0,1,1,1.0,1.0,2
+13,Olorgesailie,Africa,675.0,5,baseline,global,0,1,1,1.0,1.0,1
+14,Kathu Pan 1,Africa,573.0,11,baseline,global,0,3,3,3.0,3.0,6
+15,Hugub KK51,Africa,550.0,5,baseline,global,0,1,1,1.0,1.0,1
+16,Boxgrove,western Eurasia,501.0,10,baseline,global,0,3,3.12,3.0,4.0,6
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,global,0,1,1,1.0,1.0,2
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,global,0,2,1.88,1.0,2.0,5
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,global,0,1,1,1.0,1.0,1
+20,Jebel Irhoud,Africa,315.0,8,baseline,global,0,1,1,1.0,1.0,3
+21,Qesem Cave,western Eurasia,307.0,11,baseline,global,0,4,4,4.0,4.0,7
+22,Tabun IX D,western Eurasia,257.0,9,baseline,global,0,1,1,1.0,1.0,5
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,global,0,1,1,1.0,1.0,3
+24,Koilomot locus 2,Africa,225.0,7,baseline,global,0,1,1,1.0,1.0,3
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,global,0,2,2,2.0,2.0,6
+26,Hollow Rockshelter,Africa,76.0,11,baseline,global,0,3,2.765,2.0,3.0,8
+27,Porc epic,Africa,70.0,10,baseline,global,0,2,1.905,1.0,2.0,5
+28,Porc epic,Africa,70.0,8,baseline,global,0,1,1,1.0,1.0,4
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,global,0,1,1,1.0,1.0,6
+30,Champ Grande,western Eurasia,60.5,10,baseline,global,0,1,1.495,1.0,2.0,6
+31,Ein Qashish,western Eurasia,60.0,13,baseline,global,0,1,1.525,1.0,2.0,9
+32,Tor Faraj,western Eurasia,60.0,8,baseline,global,0,1,1,1.0,1.0,4
+33,Rocourt,western Eurasia,60.0,11,baseline,global,0,1,1.56,1.0,2.0,7
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,global,0,1,1,1.0,1.0,5
+35,Quincay cave,western Eurasia,42.5,12,baseline,global,0,1,1,1.0,1.0,8
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,global,0,1,1,1.0,1.0,6
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,global,0,1,1,1.0,1.0,10
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,global,0,1,1,1.0,1.0,9
+39,La Farressie level J,western Eurasia,27.7,12,baseline,global,0,1,1,1.0,1.0,9
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,global,0,1,1,1.0,1.0,5
+41,Maitreaux ,western Eurasia,20.0,13,baseline,global,0,1,1,1.0,1.0,9
+42,Munzingen,western Eurasia,19.0,9,baseline,global,0,1,1,1.0,1.0,5
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,global,0,1,1,1.0,1.0,8
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,global,0,1,1,1.0,1.0,13
+45,Starr Carr,western Eurasia,10.55,12,baseline,global,0,1,1,1.0,1.0,8
+46,Sujula,western Eurasia,10.1,18,baseline,global,0,1,1,1.0,1.0,14
+47,Amakomanak,Americas,9.5,14,baseline,global,0,1,1,1.0,1.0,9
+48,High River,Americas,8.5,15,baseline,global,0,1,1,1.0,1.0,10
+49,Eel Point early,Americas,8.25,9,baseline,global,0,1,1,1.0,1.0,5
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,global,0,1,1,1.0,1.0,6
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,global,0,1,1,1.0,1.0,9
+52,Itinnera,Americas,3.7,12,baseline,global,0,1,1,1.0,1.0,8
+53,GFJ,Oceania,3.35,6,baseline,global,0,1,1,1.0,1.0,3
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,global,0,1,1,1.0,1.0,4
+55,WKO013A,Oceania,2.575,10,baseline,global,0,1,1,1.0,1.0,6
+56,GhGk-63,Americas,1.85,16,baseline,global,0,1,1,1.0,1.0,12
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,global,0,1,1,1.0,1.0,5
+58,Shag River Mouth,Oceania,0.65,10,baseline,global,0,1,1,1.0,1.0,6
+59,Su'ena,Oceania,0.525,8,baseline,global,0,1,1,1.0,1.0,4
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,global,0,1,1,1.0,1.0,5
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,global,0,1,1,1.0,1.0,4
+62,China Harbor,Americas,0.45,11,baseline,global,0,1,1,1.0,1.0,7
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,global,0,1,1,1.0,1.0,6
+0,Lomekwi 3,Africa,3270.0,2,baseline,global,1,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,baseline,global,1,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,baseline,global,1,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,baseline,global,1,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,baseline,global,1,2,2,2.0,2.0,2
+5,Kanjera,Africa,2125.0,4,baseline,global,1,1,1,1.0,1.0,1
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,global,1,3,2.525,2.0,3.0,3
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,global,1,2,2,2.0,2.0,2
+8,Garba Ivd,Africa,1688.0,7,baseline,global,1,2,2,2.0,2.0,3
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,global,1,2,2,2.0,2.0,3
+10, Canteen Koppie,Africa,950.0,6,baseline,global,1,2,2,2.0,2.0,2
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,global,1,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,global,1,2,2,2.0,2.0,3
+13,Olorgesailie,Africa,675.0,5,baseline,global,1,2,2,2.0,2.0,2
+14,Kathu Pan 1,Africa,573.0,11,baseline,global,1,4,4,4.0,4.0,7
+15,Hugub KK51,Africa,550.0,5,baseline,global,1,2,2,2.0,2.0,2
+16,Boxgrove,western Eurasia,501.0,10,baseline,global,1,4,4.12,4.0,5.0,7
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,global,1,2,2,2.0,2.0,3
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,global,1,3,2.88,2.0,3.0,6
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,global,1,2,2,2.0,2.0,2
+20,Jebel Irhoud,Africa,315.0,8,baseline,global,1,2,2,2.0,2.0,4
+21,Qesem Cave,western Eurasia,307.0,11,baseline,global,1,5,5,5.0,5.0,8
+22,Tabun IX D,western Eurasia,257.0,9,baseline,global,1,2,2,2.0,2.0,6
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,global,1,2,2,2.0,2.0,4
+24,Koilomot locus 2,Africa,225.0,7,baseline,global,1,2,2,2.0,2.0,4
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,global,1,3,3,3.0,3.0,7
+26,Hollow Rockshelter,Africa,76.0,11,baseline,global,1,4,3.765,3.0,4.0,9
+27,Porc epic,Africa,70.0,10,baseline,global,1,3,2.905,2.0,3.0,6
+28,Porc epic,Africa,70.0,8,baseline,global,1,2,2,2.0,2.0,5
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,global,1,2,2,2.0,2.0,7
+30,Champ Grande,western Eurasia,60.5,10,baseline,global,1,2,2.495,2.0,3.0,7
+31,Ein Qashish,western Eurasia,60.0,13,baseline,global,1,2,2.525,2.0,3.0,10
+32,Tor Faraj,western Eurasia,60.0,8,baseline,global,1,2,2,2.0,2.0,5
+33,Rocourt,western Eurasia,60.0,11,baseline,global,1,2,2.56,2.0,3.0,8
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,global,1,2,2,2.0,2.0,6
+35,Quincay cave,western Eurasia,42.5,12,baseline,global,1,2,2,2.0,2.0,9
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,global,1,2,2,2.0,2.0,7
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,global,1,2,2,2.0,2.0,11
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,global,1,2,2,2.0,2.0,10
+39,La Farressie level J,western Eurasia,27.7,12,baseline,global,1,2,2,2.0,2.0,10
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,global,1,2,2,2.0,2.0,6
+41,Maitreaux ,western Eurasia,20.0,13,baseline,global,1,2,2,2.0,2.0,10
+42,Munzingen,western Eurasia,19.0,9,baseline,global,1,2,2,2.0,2.0,6
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,global,1,2,2,2.0,2.0,9
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,global,1,2,2,2.0,2.0,14
+45,Starr Carr,western Eurasia,10.55,12,baseline,global,1,2,2,2.0,2.0,9
+46,Sujula,western Eurasia,10.1,18,baseline,global,1,2,2,2.0,2.0,15
+47,Amakomanak,Americas,9.5,14,baseline,global,1,2,2,2.0,2.0,10
+48,High River,Americas,8.5,15,baseline,global,1,2,2,2.0,2.0,11
+49,Eel Point early,Americas,8.25,9,baseline,global,1,2,2,2.0,2.0,6
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,global,1,2,2,2.0,2.0,7
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,global,1,2,2,2.0,2.0,10
+52,Itinnera,Americas,3.7,12,baseline,global,1,2,2,2.0,2.0,9
+53,GFJ,Oceania,3.35,6,baseline,global,1,2,2,2.0,2.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,global,1,2,2,2.0,2.0,5
+55,WKO013A,Oceania,2.575,10,baseline,global,1,2,2,2.0,2.0,7
+56,GhGk-63,Americas,1.85,16,baseline,global,1,2,2,2.0,2.0,13
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,global,1,2,2,2.0,2.0,6
+58,Shag River Mouth,Oceania,0.65,10,baseline,global,1,2,2,2.0,2.0,7
+59,Su'ena,Oceania,0.525,8,baseline,global,1,2,2,2.0,2.0,5
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,global,1,2,2,2.0,2.0,6
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,global,1,2,2,2.0,2.0,5
+62,China Harbor,Americas,0.45,11,baseline,global,1,2,2,2.0,2.0,8
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,global,1,2,2,2.0,2.0,7
+0,Lomekwi 3,Africa,3270.0,2,baseline,regional,0,0,0,0.0,0.0,0
+1,Bokol Dora 1,Africa,2595.0,3,baseline,regional,0,0,0,0.0,0.0,0
+2,OGS7,Africa,2550.0,3,baseline,regional,0,0,0,0.0,0.0,0
+3,EG12,Africa,2550.0,3,baseline,regional,0,0,0,0.0,0.0,0
+4,Lokalalei 2c,Africa,2340.0,4,baseline,regional,0,1,1,1.0,1.0,1
+5,Kanjera,Africa,2125.0,4,baseline,regional,0,0,0,0.0,0.0,0
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,regional,0,2,1.525,1.0,2.0,2
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,regional,0,1,1,1.0,1.0,1
+8,Garba Ivd,Africa,1688.0,7,baseline,regional,0,1,1,1.0,1.0,2
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,regional,0,1,1,1.0,1.0,2
+10, Canteen Koppie,Africa,950.0,6,baseline,regional,0,1,1,1.0,1.0,1
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,regional,0,1,1,1.0,1.0,1
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,regional,0,2,1.49,1.0,2.0,2
+13,Olorgesailie,Africa,675.0,5,baseline,regional,0,1,1,1.0,1.0,1
+14,Kathu Pan 1,Africa,573.0,11,baseline,regional,0,3,3,3.0,3.0,6
+15,Hugub KK51,Africa,550.0,5,baseline,regional,0,1,1,1.0,1.0,1
+16,Boxgrove,western Eurasia,501.0,10,baseline,regional,0,5,5,5.0,5.0,6
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,regional,0,1,1,1.0,1.0,2
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,regional,0,4,4,4.0,4.0,5
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,regional,0,1,1,1.0,1.0,1
+20,Jebel Irhoud,Africa,315.0,8,baseline,regional,0,1,1,1.0,1.0,3
+21,Qesem Cave,western Eurasia,307.0,11,baseline,regional,0,4,4.185,4.0,5.0,7
+22,Tabun IX D,western Eurasia,257.0,9,baseline,regional,0,4,3.03,2.0,4.0,5
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,regional,0,2,2,2.0,2.0,3
+24,Koilomot locus 2,Africa,225.0,7,baseline,regional,0,1,1,1.0,1.0,3
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,regional,0,2,2,2.0,2.0,6
+26,Hollow Rockshelter,Africa,76.0,11,baseline,regional,0,4,3.42,2.0,4.0,8
+27,Porc epic,Africa,70.0,10,baseline,regional,0,2,2,2.0,2.0,5
+28,Porc epic,Africa,70.0,8,baseline,regional,0,2,2,2.0,2.0,4
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,regional,0,2,2,2.0,2.0,6
+30,Champ Grande,western Eurasia,60.5,10,baseline,regional,0,2,2,2.0,2.0,6
+31,Ein Qashish,western Eurasia,60.0,13,baseline,regional,0,2,2,2.0,2.0,9
+32,Tor Faraj,western Eurasia,60.0,8,baseline,regional,0,2,2,2.0,2.0,4
+33,Rocourt,western Eurasia,60.0,11,baseline,regional,0,2,2,2.0,2.0,7
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,regional,0,2,2,2.0,2.0,5
+35,Quincay cave,western Eurasia,42.5,12,baseline,regional,0,2,2,2.0,2.0,8
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,regional,0,2,2,2.0,2.0,6
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,regional,0,2,2,2.0,2.0,10
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,regional,0,2,2,2.0,2.0,9
+39,La Farressie level J,western Eurasia,27.7,12,baseline,regional,0,2,2,2.0,2.0,9
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,regional,0,2,2,2.0,2.0,5
+41,Maitreaux ,western Eurasia,20.0,13,baseline,regional,0,2,2,2.0,2.0,9
+42,Munzingen,western Eurasia,19.0,9,baseline,regional,0,2,2,2.0,2.0,5
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,regional,0,2,2,2.0,2.0,8
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,regional,0,2,2,2.0,2.0,13
+45,Starr Carr,western Eurasia,10.55,12,baseline,regional,0,2,2,2.0,2.0,8
+46,Sujula,western Eurasia,10.1,18,baseline,regional,0,2,2,2.0,2.0,14
+47,Amakomanak,Americas,9.5,14,baseline,regional,0,9,9,9.0,9.0,9
+48,High River,Americas,8.5,15,baseline,regional,0,9,8.47,7.0,9.0,10
+49,Eel Point early,Americas,8.25,9,baseline,regional,0,5,5,5.0,5.0,5
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,regional,0,6,5.61,4.0,6.0,6
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,regional,0,9,7.14,4.0,9.0,9
+52,Itinnera,Americas,3.7,12,baseline,regional,0,5,5,5.0,5.0,8
+53,GFJ,Oceania,3.35,6,baseline,regional,0,3,3,3.0,3.0,3
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,regional,0,3,3.42,3.0,4.0,4
+55,WKO013A,Oceania,2.575,10,baseline,regional,0,4,4.12,4.0,6.0,6
+56,GhGk-63,Americas,1.85,16,baseline,regional,0,5,5,5.0,5.0,12
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,regional,0,5,5,5.0,5.0,5
+58,Shag River Mouth,Oceania,0.65,10,baseline,regional,0,4,3.42,3.0,4.0,6
+59,Su'ena,Oceania,0.525,8,baseline,regional,0,3,3,3.0,3.0,4
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,regional,0,3,3,3.0,3.0,5
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,regional,0,3,3,3.0,3.0,4
+62,China Harbor,Americas,0.45,11,baseline,regional,0,5,5,5.0,5.0,7
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,regional,0,3,3.17,3.0,4.0,6
+0,Lomekwi 3,Africa,3270.0,2,baseline,regional,1,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,baseline,regional,1,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,baseline,regional,1,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,baseline,regional,1,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,baseline,regional,1,2,2,2.0,2.0,2
+5,Kanjera,Africa,2125.0,4,baseline,regional,1,1,1,1.0,1.0,1
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,regional,1,3,2.525,2.0,3.0,3
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,regional,1,2,2,2.0,2.0,2
+8,Garba Ivd,Africa,1688.0,7,baseline,regional,1,2,2,2.0,2.0,3
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,regional,1,2,2,2.0,2.0,3
+10, Canteen Koppie,Africa,950.0,6,baseline,regional,1,2,2,2.0,2.0,2
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,regional,1,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,regional,1,3,2.49,2.0,3.0,3
+13,Olorgesailie,Africa,675.0,5,baseline,regional,1,2,2,2.0,2.0,2
+14,Kathu Pan 1,Africa,573.0,11,baseline,regional,1,4,4,4.0,4.0,7
+15,Hugub KK51,Africa,550.0,5,baseline,regional,1,2,2,2.0,2.0,2
+16,Boxgrove,western Eurasia,501.0,10,baseline,regional,1,6,6,6.0,6.0,7
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,regional,1,2,2,2.0,2.0,3
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,regional,1,5,5,5.0,5.0,6
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,regional,1,2,2,2.0,2.0,2
+20,Jebel Irhoud,Africa,315.0,8,baseline,regional,1,2,2,2.0,2.0,4
+21,Qesem Cave,western Eurasia,307.0,11,baseline,regional,1,5,5.185,5.0,6.0,8
+22,Tabun IX D,western Eurasia,257.0,9,baseline,regional,1,5,4.03,3.0,5.0,6
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,regional,1,3,3,3.0,3.0,4
+24,Koilomot locus 2,Africa,225.0,7,baseline,regional,1,2,2,2.0,2.0,4
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,regional,1,3,3,3.0,3.0,7
+26,Hollow Rockshelter,Africa,76.0,11,baseline,regional,1,5,4.42,3.0,5.0,9
+27,Porc epic,Africa,70.0,10,baseline,regional,1,3,3,3.0,3.0,6
+28,Porc epic,Africa,70.0,8,baseline,regional,1,3,3,3.0,3.0,5
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,regional,1,3,3,3.0,3.0,7
+30,Champ Grande,western Eurasia,60.5,10,baseline,regional,1,3,3,3.0,3.0,7
+31,Ein Qashish,western Eurasia,60.0,13,baseline,regional,1,3,3,3.0,3.0,10
+32,Tor Faraj,western Eurasia,60.0,8,baseline,regional,1,3,3,3.0,3.0,5
+33,Rocourt,western Eurasia,60.0,11,baseline,regional,1,3,3,3.0,3.0,8
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,regional,1,3,3,3.0,3.0,6
+35,Quincay cave,western Eurasia,42.5,12,baseline,regional,1,3,3,3.0,3.0,9
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,regional,1,3,3,3.0,3.0,7
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,regional,1,3,3,3.0,3.0,11
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,regional,1,3,3,3.0,3.0,10
+39,La Farressie level J,western Eurasia,27.7,12,baseline,regional,1,3,3,3.0,3.0,10
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,regional,1,3,3,3.0,3.0,6
+41,Maitreaux ,western Eurasia,20.0,13,baseline,regional,1,3,3,3.0,3.0,10
+42,Munzingen,western Eurasia,19.0,9,baseline,regional,1,3,3,3.0,3.0,6
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,regional,1,3,3,3.0,3.0,9
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,regional,1,3,3,3.0,3.0,14
+45,Starr Carr,western Eurasia,10.55,12,baseline,regional,1,3,3,3.0,3.0,9
+46,Sujula,western Eurasia,10.1,18,baseline,regional,1,3,3,3.0,3.0,15
+47,Amakomanak,Americas,9.5,14,baseline,regional,1,10,10,10.0,10.0,10
+48,High River,Americas,8.5,15,baseline,regional,1,10,9.47,8.0,10.0,11
+49,Eel Point early,Americas,8.25,9,baseline,regional,1,6,6,6.0,6.0,6
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,regional,1,7,6.61,5.0,7.0,7
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,regional,1,10,8.14,5.0,10.0,10
+52,Itinnera,Americas,3.7,12,baseline,regional,1,6,6,6.0,6.0,9
+53,GFJ,Oceania,3.35,6,baseline,regional,1,4,4,4.0,4.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,regional,1,4,4.42,4.0,5.0,5
+55,WKO013A,Oceania,2.575,10,baseline,regional,1,5,5.12,5.0,7.0,7
+56,GhGk-63,Americas,1.85,16,baseline,regional,1,6,6,6.0,6.0,13
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,regional,1,6,6,6.0,6.0,6
+58,Shag River Mouth,Oceania,0.65,10,baseline,regional,1,5,4.42,4.0,5.0,7
+59,Su'ena,Oceania,0.525,8,baseline,regional,1,4,4,4.0,4.0,5
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,regional,1,4,4,4.0,4.0,6
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,regional,1,4,4,4.0,4.0,5
+62,China Harbor,Americas,0.45,11,baseline,regional,1,6,6,6.0,6.0,8
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,regional,1,4,4.17,4.0,5.0,7
+0,Lomekwi 3,Africa,3270.0,2,baseline,regional100,0,0,0,0.0,0.0,0
+1,Bokol Dora 1,Africa,2595.0,3,baseline,regional100,0,0,0,0.0,0.0,0
+2,OGS7,Africa,2550.0,3,baseline,regional100,0,0,0,0.0,0.0,0
+3,EG12,Africa,2550.0,3,baseline,regional100,0,0,0,0.0,0.0,0
+4,Lokalalei 2c,Africa,2340.0,4,baseline,regional100,0,1,1,1.0,1.0,1
+5,Kanjera,Africa,2125.0,4,baseline,regional100,0,0,0,0.0,0.0,0
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,regional100,0,2,1.85,1.0,2.0,2
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,regional100,0,1,1,1.0,1.0,1
+8,Garba Ivd,Africa,1688.0,7,baseline,regional100,0,1,1.77,1.0,2.0,2
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,regional100,0,2,2,2.0,2.0,2
+10, Canteen Koppie,Africa,950.0,6,baseline,regional100,0,1,1,1.0,1.0,1
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,regional100,0,1,1,1.0,1.0,1
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,regional100,0,2,1.49,1.0,2.0,2
+13,Olorgesailie,Africa,675.0,5,baseline,regional100,0,1,1,1.0,1.0,1
+14,Kathu Pan 1,Africa,573.0,11,baseline,regional100,0,6,5.305,5.0,6.0,6
+15,Hugub KK51,Africa,550.0,5,baseline,regional100,0,1,1,1.0,1.0,1
+16,Boxgrove,western Eurasia,501.0,10,baseline,regional100,0,6,6,6.0,6.0,6
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,regional100,0,2,1.735,1.0,2.0,2
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,regional100,0,5,4.72,4.0,5.0,5
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,regional100,0,1,1,1.0,1.0,1
+20,Jebel Irhoud,Africa,315.0,8,baseline,regional100,0,2,2.515,2.0,3.0,3
+21,Qesem Cave,western Eurasia,307.0,11,baseline,regional100,0,4,4.785,4.0,7.0,7
+22,Tabun IX D,western Eurasia,257.0,9,baseline,regional100,0,4,3.28,2.0,4.0,5
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,regional100,0,2,2.185,2.0,3.0,3
+24,Koilomot locus 2,Africa,225.0,7,baseline,regional100,0,3,2.87,2.0,3.0,3
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,regional100,0,6,6,6.0,6.0,6
+26,Hollow Rockshelter,Africa,76.0,11,baseline,regional100,0,8,6.78,4.0,8.0,8
+27,Porc epic,Africa,70.0,10,baseline,regional100,0,5,4.57,4.0,5.0,5
+28,Porc epic,Africa,70.0,8,baseline,regional100,0,4,4,4.0,4.0,4
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,regional100,0,4,4.095,4.0,5.0,6
+30,Champ Grande,western Eurasia,60.5,10,baseline,regional100,0,6,5.09,4.0,6.0,6
+31,Ein Qashish,western Eurasia,60.0,13,baseline,regional100,0,6,4.98,4.0,6.0,9
+32,Tor Faraj,western Eurasia,60.0,8,baseline,regional100,0,4,4,4.0,4.0,4
+33,Rocourt,western Eurasia,60.0,11,baseline,regional100,0,6,5.03,4.0,6.0,7
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,regional100,0,4,4.265,4.0,5.0,5
+35,Quincay cave,western Eurasia,42.5,12,baseline,regional100,0,4,4,4.0,4.0,8
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,regional100,0,4,4,4.0,4.0,6
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,regional100,0,4,4,4.0,4.0,10
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,regional100,0,4,4,4.0,4.0,9
+39,La Farressie level J,western Eurasia,27.7,12,baseline,regional100,0,4,4,4.0,4.0,9
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,regional100,0,4,4,4.0,4.0,5
+41,Maitreaux ,western Eurasia,20.0,13,baseline,regional100,0,4,4,4.0,4.0,9
+42,Munzingen,western Eurasia,19.0,9,baseline,regional100,0,4,4,4.0,4.0,5
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,regional100,0,4,4,4.0,4.0,8
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,regional100,0,4,4,4.0,4.0,13
+45,Starr Carr,western Eurasia,10.55,12,baseline,regional100,0,4,4,4.0,4.0,8
+46,Sujula,western Eurasia,10.1,18,baseline,regional100,0,4,4,4.0,4.0,14
+47,Amakomanak,Americas,9.5,14,baseline,regional100,0,9,9,9.0,9.0,9
+48,High River,Americas,8.5,15,baseline,regional100,0,9,8.47,7.0,9.0,10
+49,Eel Point early,Americas,8.25,9,baseline,regional100,0,5,5,5.0,5.0,5
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,regional100,0,6,5.61,4.0,6.0,6
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,regional100,0,9,7.14,4.0,9.0,9
+52,Itinnera,Americas,3.7,12,baseline,regional100,0,5,5,5.0,5.0,8
+53,GFJ,Oceania,3.35,6,baseline,regional100,0,3,3,3.0,3.0,3
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,regional100,0,3,3.42,3.0,4.0,4
+55,WKO013A,Oceania,2.575,10,baseline,regional100,0,4,4.12,4.0,6.0,6
+56,GhGk-63,Americas,1.85,16,baseline,regional100,0,5,5,5.0,5.0,12
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,regional100,0,5,5,5.0,5.0,5
+58,Shag River Mouth,Oceania,0.65,10,baseline,regional100,0,4,3.42,3.0,4.0,6
+59,Su'ena,Oceania,0.525,8,baseline,regional100,0,3,3,3.0,3.0,4
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,regional100,0,3,3,3.0,3.0,5
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,regional100,0,3,3,3.0,3.0,4
+62,China Harbor,Americas,0.45,11,baseline,regional100,0,5,5,5.0,5.0,7
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,regional100,0,3,3.17,3.0,4.0,6
+0,Lomekwi 3,Africa,3270.0,2,baseline,regional100,1,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,baseline,regional100,1,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,baseline,regional100,1,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,baseline,regional100,1,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,baseline,regional100,1,2,2,2.0,2.0,2
+5,Kanjera,Africa,2125.0,4,baseline,regional100,1,1,1,1.0,1.0,1
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,regional100,1,3,2.85,2.0,3.0,3
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,regional100,1,2,2,2.0,2.0,2
+8,Garba Ivd,Africa,1688.0,7,baseline,regional100,1,2,2.77,2.0,3.0,3
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,regional100,1,3,3,3.0,3.0,3
+10, Canteen Koppie,Africa,950.0,6,baseline,regional100,1,2,2,2.0,2.0,2
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,regional100,1,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,regional100,1,3,2.49,2.0,3.0,3
+13,Olorgesailie,Africa,675.0,5,baseline,regional100,1,2,2,2.0,2.0,2
+14,Kathu Pan 1,Africa,573.0,11,baseline,regional100,1,7,6.305,6.0,7.0,7
+15,Hugub KK51,Africa,550.0,5,baseline,regional100,1,2,2,2.0,2.0,2
+16,Boxgrove,western Eurasia,501.0,10,baseline,regional100,1,7,7,7.0,7.0,7
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,regional100,1,3,2.735,2.0,3.0,3
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,regional100,1,6,5.72,5.0,6.0,6
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,regional100,1,2,2,2.0,2.0,2
+20,Jebel Irhoud,Africa,315.0,8,baseline,regional100,1,3,3.515,3.0,4.0,4
+21,Qesem Cave,western Eurasia,307.0,11,baseline,regional100,1,5,5.785,5.0,8.0,8
+22,Tabun IX D,western Eurasia,257.0,9,baseline,regional100,1,5,4.28,3.0,5.0,6
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,regional100,1,3,3.185,3.0,4.0,4
+24,Koilomot locus 2,Africa,225.0,7,baseline,regional100,1,4,3.87,3.0,4.0,4
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,regional100,1,7,7,7.0,7.0,7
+26,Hollow Rockshelter,Africa,76.0,11,baseline,regional100,1,9,7.78,5.0,9.0,9
+27,Porc epic,Africa,70.0,10,baseline,regional100,1,6,5.57,5.0,6.0,6
+28,Porc epic,Africa,70.0,8,baseline,regional100,1,5,5,5.0,5.0,5
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,regional100,1,5,5.095,5.0,6.0,7
+30,Champ Grande,western Eurasia,60.5,10,baseline,regional100,1,7,6.09,5.0,7.0,7
+31,Ein Qashish,western Eurasia,60.0,13,baseline,regional100,1,7,5.98,5.0,7.0,10
+32,Tor Faraj,western Eurasia,60.0,8,baseline,regional100,1,5,5,5.0,5.0,5
+33,Rocourt,western Eurasia,60.0,11,baseline,regional100,1,7,6.03,5.0,7.0,8
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,regional100,1,5,5.265,5.0,6.0,6
+35,Quincay cave,western Eurasia,42.5,12,baseline,regional100,1,5,5,5.0,5.0,9
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,regional100,1,5,5,5.0,5.0,7
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,regional100,1,5,5,5.0,5.0,11
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,regional100,1,5,5,5.0,5.0,10
+39,La Farressie level J,western Eurasia,27.7,12,baseline,regional100,1,5,5,5.0,5.0,10
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,regional100,1,5,5,5.0,5.0,6
+41,Maitreaux ,western Eurasia,20.0,13,baseline,regional100,1,5,5,5.0,5.0,10
+42,Munzingen,western Eurasia,19.0,9,baseline,regional100,1,5,5,5.0,5.0,6
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,regional100,1,5,5,5.0,5.0,9
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,regional100,1,5,5,5.0,5.0,14
+45,Starr Carr,western Eurasia,10.55,12,baseline,regional100,1,5,5,5.0,5.0,9
+46,Sujula,western Eurasia,10.1,18,baseline,regional100,1,5,5,5.0,5.0,15
+47,Amakomanak,Americas,9.5,14,baseline,regional100,1,10,10,10.0,10.0,10
+48,High River,Americas,8.5,15,baseline,regional100,1,10,9.47,8.0,10.0,11
+49,Eel Point early,Americas,8.25,9,baseline,regional100,1,6,6,6.0,6.0,6
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,regional100,1,7,6.61,5.0,7.0,7
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,regional100,1,10,8.14,5.0,10.0,10
+52,Itinnera,Americas,3.7,12,baseline,regional100,1,6,6,6.0,6.0,9
+53,GFJ,Oceania,3.35,6,baseline,regional100,1,4,4,4.0,4.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,regional100,1,4,4.42,4.0,5.0,5
+55,WKO013A,Oceania,2.575,10,baseline,regional100,1,5,5.12,5.0,7.0,7
+56,GhGk-63,Americas,1.85,16,baseline,regional100,1,6,6,6.0,6.0,13
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,regional100,1,6,6,6.0,6.0,6
+58,Shag River Mouth,Oceania,0.65,10,baseline,regional100,1,5,4.42,4.0,5.0,7
+59,Su'ena,Oceania,0.525,8,baseline,regional100,1,4,4,4.0,4.0,5
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,regional100,1,4,4,4.0,4.0,6
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,regional100,1,4,4,4.0,4.0,5
+62,China Harbor,Americas,0.45,11,baseline,regional100,1,6,6,6.0,6.0,8
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,regional100,1,4,4.17,4.0,5.0,7
+0,Lomekwi 3,Africa,3270.0,2,baseline,regional500,0,0,0,0.0,0.0,0
+1,Bokol Dora 1,Africa,2595.0,3,baseline,regional500,0,0,0,0.0,0.0,0
+2,OGS7,Africa,2550.0,3,baseline,regional500,0,0,0,0.0,0.0,0
+3,EG12,Africa,2550.0,3,baseline,regional500,0,0,0,0.0,0.0,0
+4,Lokalalei 2c,Africa,2340.0,4,baseline,regional500,0,1,1,1.0,1.0,1
+5,Kanjera,Africa,2125.0,4,baseline,regional500,0,0,0,0.0,0.0,0
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,regional500,0,2,1.59,1.0,2.0,2
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,regional500,0,1,1,1.0,1.0,1
+8,Garba Ivd,Africa,1688.0,7,baseline,regional500,0,1,1.235,1.0,2.0,2
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,regional500,0,1,1.31,1.0,2.0,2
+10, Canteen Koppie,Africa,950.0,6,baseline,regional500,0,1,1,1.0,1.0,1
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,regional500,0,1,1,1.0,1.0,1
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,regional500,0,2,1.49,1.0,2.0,2
+13,Olorgesailie,Africa,675.0,5,baseline,regional500,0,1,1,1.0,1.0,1
+14,Kathu Pan 1,Africa,573.0,11,baseline,regional500,0,4,4.205,4.0,5.0,6
+15,Hugub KK51,Africa,550.0,5,baseline,regional500,0,1,1,1.0,1.0,1
+16,Boxgrove,western Eurasia,501.0,10,baseline,regional500,0,5,5,5.0,5.0,6
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,regional500,0,1,1,1.0,1.0,2
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,regional500,0,4,4.005,4.0,4.0,5
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,regional500,0,1,1,1.0,1.0,1
+20,Jebel Irhoud,Africa,315.0,8,baseline,regional500,0,1,1.11,1.0,2.0,3
+21,Qesem Cave,western Eurasia,307.0,11,baseline,regional500,0,4,4.185,4.0,5.0,7
+22,Tabun IX D,western Eurasia,257.0,9,baseline,regional500,0,4,3.03,2.0,4.0,5
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,regional500,0,2,2,2.0,2.0,3
+24,Koilomot locus 2,Africa,225.0,7,baseline,regional500,0,2,2,2.0,2.0,3
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,regional500,0,2,2,2.0,2.0,6
+26,Hollow Rockshelter,Africa,76.0,11,baseline,regional500,0,4,3.85,2.0,5.0,8
+27,Porc epic,Africa,70.0,10,baseline,regional500,0,2,2,2.0,2.0,5
+28,Porc epic,Africa,70.0,8,baseline,regional500,0,2,2,2.0,2.0,4
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,regional500,0,2,2,2.0,2.0,6
+30,Champ Grande,western Eurasia,60.5,10,baseline,regional500,0,2,2,2.0,2.0,6
+31,Ein Qashish,western Eurasia,60.0,13,baseline,regional500,0,2,2,2.0,2.0,9
+32,Tor Faraj,western Eurasia,60.0,8,baseline,regional500,0,2,2,2.0,2.0,4
+33,Rocourt,western Eurasia,60.0,11,baseline,regional500,0,2,2,2.0,2.0,7
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,regional500,0,2,2,2.0,2.0,5
+35,Quincay cave,western Eurasia,42.5,12,baseline,regional500,0,2,2,2.0,2.0,8
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,regional500,0,2,2,2.0,2.0,6
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,regional500,0,2,2,2.0,2.0,10
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,regional500,0,2,2,2.0,2.0,9
+39,La Farressie level J,western Eurasia,27.7,12,baseline,regional500,0,2,2,2.0,2.0,9
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,regional500,0,2,2,2.0,2.0,5
+41,Maitreaux ,western Eurasia,20.0,13,baseline,regional500,0,2,2,2.0,2.0,9
+42,Munzingen,western Eurasia,19.0,9,baseline,regional500,0,2,2,2.0,2.0,5
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,regional500,0,2,2,2.0,2.0,8
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,regional500,0,2,2,2.0,2.0,13
+45,Starr Carr,western Eurasia,10.55,12,baseline,regional500,0,2,2,2.0,2.0,8
+46,Sujula,western Eurasia,10.1,18,baseline,regional500,0,2,2,2.0,2.0,14
+47,Amakomanak,Americas,9.5,14,baseline,regional500,0,9,9,9.0,9.0,9
+48,High River,Americas,8.5,15,baseline,regional500,0,9,8.47,7.0,9.0,10
+49,Eel Point early,Americas,8.25,9,baseline,regional500,0,5,5,5.0,5.0,5
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,regional500,0,6,5.61,4.0,6.0,6
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,regional500,0,9,7.14,4.0,9.0,9
+52,Itinnera,Americas,3.7,12,baseline,regional500,0,5,5,5.0,5.0,8
+53,GFJ,Oceania,3.35,6,baseline,regional500,0,3,3,3.0,3.0,3
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,regional500,0,3,3.42,3.0,4.0,4
+55,WKO013A,Oceania,2.575,10,baseline,regional500,0,4,4.12,4.0,6.0,6
+56,GhGk-63,Americas,1.85,16,baseline,regional500,0,5,5,5.0,5.0,12
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,regional500,0,5,5,5.0,5.0,5
+58,Shag River Mouth,Oceania,0.65,10,baseline,regional500,0,4,3.42,3.0,4.0,6
+59,Su'ena,Oceania,0.525,8,baseline,regional500,0,3,3,3.0,3.0,4
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,regional500,0,3,3,3.0,3.0,5
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,regional500,0,3,3,3.0,3.0,4
+62,China Harbor,Americas,0.45,11,baseline,regional500,0,5,5,5.0,5.0,7
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,regional500,0,3,3.17,3.0,4.0,6
+0,Lomekwi 3,Africa,3270.0,2,baseline,regional500,1,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,baseline,regional500,1,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,baseline,regional500,1,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,baseline,regional500,1,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,baseline,regional500,1,2,2,2.0,2.0,2
+5,Kanjera,Africa,2125.0,4,baseline,regional500,1,1,1,1.0,1.0,1
+6,NY 18 Nyabusosi,Africa,1750.0,7,baseline,regional500,1,3,2.59,2.0,3.0,3
+7,Olduvai Bed II BK,Africa,1725.0,5,baseline,regional500,1,2,2,2.0,2.0,2
+8,Garba Ivd,Africa,1688.0,7,baseline,regional500,1,2,2.235,2.0,3.0,3
+9,RHS-Mugulud Peninj,Africa,1300.0,6,baseline,regional500,1,2,2.31,2.0,3.0,3
+10, Canteen Koppie,Africa,950.0,6,baseline,regional500,1,2,2,2.0,2.0,2
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,baseline,regional500,1,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,baseline,regional500,1,3,2.49,2.0,3.0,3
+13,Olorgesailie,Africa,675.0,5,baseline,regional500,1,2,2,2.0,2.0,2
+14,Kathu Pan 1,Africa,573.0,11,baseline,regional500,1,5,5.205,5.0,6.0,7
+15,Hugub KK51,Africa,550.0,5,baseline,regional500,1,2,2,2.0,2.0,2
+16,Boxgrove,western Eurasia,501.0,10,baseline,regional500,1,6,6,6.0,6.0,7
+17,Kapthurin LHA FS,Africa,396.5,7,baseline,regional500,1,2,2,2.0,2.0,3
+18,Nor Geghi 1,western Eurasia,369.5,10,baseline,regional500,1,5,5.005,5.0,5.0,6
+19,Torre in Pietra level M,western Eurasia,345.0,5,baseline,regional500,1,2,2,2.0,2.0,2
+20,Jebel Irhoud,Africa,315.0,8,baseline,regional500,1,2,2.11,2.0,3.0,4
+21,Qesem Cave,western Eurasia,307.0,11,baseline,regional500,1,5,5.185,5.0,6.0,8
+22,Tabun IX D,western Eurasia,257.0,9,baseline,regional500,1,5,4.03,3.0,5.0,6
+23,Torre in Pietra level D,western Eurasia,255.0,8,baseline,regional500,1,3,3,3.0,3.0,4
+24,Koilomot locus 2,Africa,225.0,7,baseline,regional500,1,3,3,3.0,3.0,4
+25,Wallertheim West Concentration,western Eurasia,98.5,10,baseline,regional500,1,3,3,3.0,3.0,7
+26,Hollow Rockshelter,Africa,76.0,11,baseline,regional500,1,5,4.85,3.0,6.0,9
+27,Porc epic,Africa,70.0,10,baseline,regional500,1,3,3,3.0,3.0,6
+28,Porc epic,Africa,70.0,8,baseline,regional500,1,3,3,3.0,3.0,5
+29,Klasies cave 1A lower HP,Africa,60.55,10,baseline,regional500,1,3,3,3.0,3.0,7
+30,Champ Grande,western Eurasia,60.5,10,baseline,regional500,1,3,3,3.0,3.0,7
+31,Ein Qashish,western Eurasia,60.0,13,baseline,regional500,1,3,3,3.0,3.0,10
+32,Tor Faraj,western Eurasia,60.0,8,baseline,regional500,1,3,3,3.0,3.0,5
+33,Rocourt,western Eurasia,60.0,11,baseline,regional500,1,3,3,3.0,3.0,8
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,baseline,regional500,1,3,3,3.0,3.0,6
+35,Quincay cave,western Eurasia,42.5,12,baseline,regional500,1,3,3,3.0,3.0,9
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,baseline,regional500,1,3,3,3.0,3.0,7
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,baseline,regional500,1,3,3,3.0,3.0,11
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,baseline,regional500,1,3,3,3.0,3.0,10
+39,La Farressie level J,western Eurasia,27.7,12,baseline,regional500,1,3,3,3.0,3.0,10
+40,Hayonim cave level D. ,western Eurasia,25.5,9,baseline,regional500,1,3,3,3.0,3.0,6
+41,Maitreaux ,western Eurasia,20.0,13,baseline,regional500,1,3,3,3.0,3.0,10
+42,Munzingen,western Eurasia,19.0,9,baseline,regional500,1,3,3,3.0,3.0,6
+43,Nahal Sekher VI,western Eurasia,12.7,13,baseline,regional500,1,3,3,3.0,3.0,9
+44,Kfar HaHoresh,western Eurasia,11.6,17,baseline,regional500,1,3,3,3.0,3.0,14
+45,Starr Carr,western Eurasia,10.55,12,baseline,regional500,1,3,3,3.0,3.0,9
+46,Sujula,western Eurasia,10.1,18,baseline,regional500,1,3,3,3.0,3.0,15
+47,Amakomanak,Americas,9.5,14,baseline,regional500,1,10,10,10.0,10.0,10
+48,High River,Americas,8.5,15,baseline,regional500,1,10,9.47,8.0,10.0,11
+49,Eel Point early,Americas,8.25,9,baseline,regional500,1,6,6,6.0,6.0,6
+50,Willaumez Peninsula,Oceania,4.75,10,baseline,regional500,1,7,6.61,5.0,7.0,7
+51,Willaumez Peninsula,Oceania,4.75,13,baseline,regional500,1,10,8.14,5.0,10.0,10
+52,Itinnera,Americas,3.7,12,baseline,regional500,1,6,6,6.0,6.0,9
+53,GFJ,Oceania,3.35,6,baseline,regional500,1,4,4,4.0,4.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,baseline,regional500,1,4,4.42,4.0,5.0,5
+55,WKO013A,Oceania,2.575,10,baseline,regional500,1,5,5.12,5.0,7.0,7
+56,GhGk-63,Americas,1.85,16,baseline,regional500,1,6,6,6.0,6.0,13
+57,Reeve Ruin bb:11:26,Americas,0.65,10,baseline,regional500,1,6,6,6.0,6.0,6
+58,Shag River Mouth,Oceania,0.65,10,baseline,regional500,1,5,4.42,4.0,5.0,7
+59,Su'ena,Oceania,0.525,8,baseline,regional500,1,4,4,4.0,4.0,5
+60,Georgina River Bridge Site,Oceania,0.5005,9,baseline,regional500,1,4,4,4.0,4.0,6
+61,Georgina River Bridge Site,Oceania,0.5005,8,baseline,regional500,1,4,4,4.0,4.0,5
+62,China Harbor,Americas,0.45,11,baseline,regional500,1,6,6,6.0,6.0,8
+63,Hawaiian adze reconstruction,Oceania,0.4,11,baseline,regional500,1,4,4.17,4.0,5.0,7
+0,Lomekwi 3,Africa,3270.0,2,oldowan,global,0,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,global,0,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,oldowan,global,0,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,oldowan,global,0,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,global,0,1,1,1.0,1.0,2
+5,Kanjera,Africa,2125.0,4,oldowan,global,0,1,1,1.0,1.0,2
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,global,0,3,2.275,1.0,3.0,5
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,global,0,1,1,1.0,1.0,3
+8,Garba Ivd,Africa,1688.0,7,oldowan,global,0,1,1.38,1.0,2.0,5
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,global,0,1,1,1.0,1.0,4
+10, Canteen Koppie,Africa,950.0,6,oldowan,global,0,1,1,1.0,1.0,4
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,global,0,1,1,1.0,1.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,global,0,1,1,1.0,1.0,3
+13,Olorgesailie,Africa,675.0,5,oldowan,global,0,1,1,1.0,1.0,3
+14,Kathu Pan 1,Africa,573.0,11,oldowan,global,0,3,3,3.0,3.0,9
+15,Hugub KK51,Africa,550.0,5,oldowan,global,0,1,1,1.0,1.0,3
+16,Boxgrove,western Eurasia,501.0,10,oldowan,global,0,3,3.12,3.0,4.0,8
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,global,0,1,1,1.0,1.0,5
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,global,0,2,1.88,1.0,2.0,8
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,global,0,1,1,1.0,1.0,3
+20,Jebel Irhoud,Africa,315.0,8,oldowan,global,0,1,1,1.0,1.0,6
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,global,0,4,4,4.0,4.0,9
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,global,0,1,1,1.0,1.0,7
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,global,0,1,1,1.0,1.0,6
+24,Koilomot locus 2,Africa,225.0,7,oldowan,global,0,1,1,1.0,1.0,5
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,global,0,2,2,2.0,2.0,8
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,global,0,3,2.765,2.0,3.0,9
+27,Porc epic,Africa,70.0,10,oldowan,global,0,2,1.905,1.0,2.0,8
+28,Porc epic,Africa,70.0,8,oldowan,global,0,1,1,1.0,1.0,6
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,global,0,1,1,1.0,1.0,9
+30,Champ Grande,western Eurasia,60.5,10,oldowan,global,0,1,1.495,1.0,2.0,8
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,global,0,1,1.525,1.0,2.0,11
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,global,0,1,1,1.0,1.0,6
+33,Rocourt,western Eurasia,60.0,11,oldowan,global,0,1,1.56,1.0,2.0,9
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,global,0,1,1,1.0,1.0,7
+35,Quincay cave,western Eurasia,42.5,12,oldowan,global,0,1,1,1.0,1.0,10
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,global,0,1,1,1.0,1.0,8
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,global,0,1,1,1.0,1.0,12
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,global,0,1,1,1.0,1.0,11
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,global,0,1,1,1.0,1.0,11
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,global,0,1,1,1.0,1.0,7
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,global,0,1,1,1.0,1.0,11
+42,Munzingen,western Eurasia,19.0,9,oldowan,global,0,1,1,1.0,1.0,7
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,global,0,1,1,1.0,1.0,11
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,global,0,1,1,1.0,1.0,15
+45,Starr Carr,western Eurasia,10.55,12,oldowan,global,0,1,1,1.0,1.0,10
+46,Sujula,western Eurasia,10.1,18,oldowan,global,0,1,1,1.0,1.0,17
+47,Amakomanak,Americas,9.5,14,oldowan,global,0,1,1,1.0,1.0,12
+48,High River,Americas,8.5,15,oldowan,global,0,1,1,1.0,1.0,13
+49,Eel Point early,Americas,8.25,9,oldowan,global,0,1,1,1.0,1.0,7
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,global,0,1,1,1.0,1.0,8
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,global,0,1,1,1.0,1.0,11
+52,Itinnera,Americas,3.7,12,oldowan,global,0,1,1,1.0,1.0,10
+53,GFJ,Oceania,3.35,6,oldowan,global,0,1,1,1.0,1.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,global,0,1,1,1.0,1.0,5
+55,WKO013A,Oceania,2.575,10,oldowan,global,0,1,1,1.0,1.0,8
+56,GhGk-63,Americas,1.85,16,oldowan,global,0,1,1,1.0,1.0,14
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,global,0,1,1,1.0,1.0,8
+58,Shag River Mouth,Oceania,0.65,10,oldowan,global,0,1,1,1.0,1.0,8
+59,Su'ena,Oceania,0.525,8,oldowan,global,0,1,1,1.0,1.0,6
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,global,0,1,1,1.0,1.0,7
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,global,0,1,1,1.0,1.0,6
+62,China Harbor,Americas,0.45,11,oldowan,global,0,1,1,1.0,1.0,9
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,global,0,1,1,1.0,1.0,9
+0,Lomekwi 3,Africa,3270.0,2,oldowan,global,1,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,global,1,2,2,2.0,2.0,2
+2,OGS7,Africa,2550.0,3,oldowan,global,1,2,2,2.0,2.0,2
+3,EG12,Africa,2550.0,3,oldowan,global,1,2,2,2.0,2.0,2
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,global,1,2,2,2.0,2.0,3
+5,Kanjera,Africa,2125.0,4,oldowan,global,1,2,2,2.0,2.0,3
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,global,1,4,3.275,2.0,4.0,6
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,global,1,2,2,2.0,2.0,4
+8,Garba Ivd,Africa,1688.0,7,oldowan,global,1,2,2.38,2.0,3.0,6
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,global,1,2,2,2.0,2.0,5
+10, Canteen Koppie,Africa,950.0,6,oldowan,global,1,2,2,2.0,2.0,5
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,global,1,2,2,2.0,2.0,3
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,global,1,2,2,2.0,2.0,4
+13,Olorgesailie,Africa,675.0,5,oldowan,global,1,2,2,2.0,2.0,4
+14,Kathu Pan 1,Africa,573.0,11,oldowan,global,1,4,4,4.0,4.0,10
+15,Hugub KK51,Africa,550.0,5,oldowan,global,1,2,2,2.0,2.0,4
+16,Boxgrove,western Eurasia,501.0,10,oldowan,global,1,4,4.12,4.0,5.0,9
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,global,1,2,2,2.0,2.0,6
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,global,1,3,2.88,2.0,3.0,9
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,global,1,2,2,2.0,2.0,4
+20,Jebel Irhoud,Africa,315.0,8,oldowan,global,1,2,2,2.0,2.0,7
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,global,1,5,5,5.0,5.0,10
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,global,1,2,2,2.0,2.0,8
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,global,1,2,2,2.0,2.0,7
+24,Koilomot locus 2,Africa,225.0,7,oldowan,global,1,2,2,2.0,2.0,6
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,global,1,3,3,3.0,3.0,9
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,global,1,4,3.765,3.0,4.0,10
+27,Porc epic,Africa,70.0,10,oldowan,global,1,3,2.905,2.0,3.0,9
+28,Porc epic,Africa,70.0,8,oldowan,global,1,2,2,2.0,2.0,7
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,global,1,2,2,2.0,2.0,10
+30,Champ Grande,western Eurasia,60.5,10,oldowan,global,1,2,2.495,2.0,3.0,9
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,global,1,2,2.525,2.0,3.0,12
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,global,1,2,2,2.0,2.0,7
+33,Rocourt,western Eurasia,60.0,11,oldowan,global,1,2,2.56,2.0,3.0,10
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,global,1,2,2,2.0,2.0,8
+35,Quincay cave,western Eurasia,42.5,12,oldowan,global,1,2,2,2.0,2.0,11
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,global,1,2,2,2.0,2.0,9
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,global,1,2,2,2.0,2.0,13
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,global,1,2,2,2.0,2.0,12
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,global,1,2,2,2.0,2.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,global,1,2,2,2.0,2.0,8
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,global,1,2,2,2.0,2.0,12
+42,Munzingen,western Eurasia,19.0,9,oldowan,global,1,2,2,2.0,2.0,8
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,global,1,2,2,2.0,2.0,12
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,global,1,2,2,2.0,2.0,16
+45,Starr Carr,western Eurasia,10.55,12,oldowan,global,1,2,2,2.0,2.0,11
+46,Sujula,western Eurasia,10.1,18,oldowan,global,1,2,2,2.0,2.0,18
+47,Amakomanak,Americas,9.5,14,oldowan,global,1,2,2,2.0,2.0,13
+48,High River,Americas,8.5,15,oldowan,global,1,2,2,2.0,2.0,14
+49,Eel Point early,Americas,8.25,9,oldowan,global,1,2,2,2.0,2.0,8
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,global,1,2,2,2.0,2.0,9
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,global,1,2,2,2.0,2.0,12
+52,Itinnera,Americas,3.7,12,oldowan,global,1,2,2,2.0,2.0,11
+53,GFJ,Oceania,3.35,6,oldowan,global,1,2,2,2.0,2.0,5
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,global,1,2,2,2.0,2.0,6
+55,WKO013A,Oceania,2.575,10,oldowan,global,1,2,2,2.0,2.0,9
+56,GhGk-63,Americas,1.85,16,oldowan,global,1,2,2,2.0,2.0,15
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,global,1,2,2,2.0,2.0,9
+58,Shag River Mouth,Oceania,0.65,10,oldowan,global,1,2,2,2.0,2.0,9
+59,Su'ena,Oceania,0.525,8,oldowan,global,1,2,2,2.0,2.0,7
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,global,1,2,2,2.0,2.0,8
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,global,1,2,2,2.0,2.0,7
+62,China Harbor,Americas,0.45,11,oldowan,global,1,2,2,2.0,2.0,10
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,global,1,2,2,2.0,2.0,10
+0,Lomekwi 3,Africa,3270.0,2,oldowan,regional,0,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,regional,0,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,oldowan,regional,0,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,oldowan,regional,0,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,regional,0,1,1,1.0,1.0,2
+5,Kanjera,Africa,2125.0,4,oldowan,regional,0,1,1,1.0,1.0,2
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,regional,0,3,2.275,1.0,3.0,5
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,regional,0,1,1,1.0,1.0,3
+8,Garba Ivd,Africa,1688.0,7,oldowan,regional,0,1,1.38,1.0,2.0,5
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,regional,0,1,1,1.0,1.0,4
+10, Canteen Koppie,Africa,950.0,6,oldowan,regional,0,1,1,1.0,1.0,4
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,regional,0,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,regional,0,3,2.49,2.0,3.0,3
+13,Olorgesailie,Africa,675.0,5,oldowan,regional,0,1,1,1.0,1.0,3
+14,Kathu Pan 1,Africa,573.0,11,oldowan,regional,0,3,3,3.0,3.0,9
+15,Hugub KK51,Africa,550.0,5,oldowan,regional,0,1,1,1.0,1.0,3
+16,Boxgrove,western Eurasia,501.0,10,oldowan,regional,0,6,6,6.0,6.0,8
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,regional,0,1,1,1.0,1.0,5
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,regional,0,6,5.72,5.0,6.0,8
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,regional,0,2,2,2.0,2.0,3
+20,Jebel Irhoud,Africa,315.0,8,oldowan,regional,0,1,1,1.0,1.0,6
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,regional,0,5,4.97,4.0,6.0,9
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,regional,0,4,3.515,3.0,4.0,7
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,regional,0,3,3,3.0,3.0,6
+24,Koilomot locus 2,Africa,225.0,7,oldowan,regional,0,1,1,1.0,1.0,5
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,regional,0,3,3,3.0,3.0,8
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,regional,0,4,3.42,2.0,4.0,9
+27,Porc epic,Africa,70.0,10,oldowan,regional,0,2,2,2.0,2.0,8
+28,Porc epic,Africa,70.0,8,oldowan,regional,0,2,2,2.0,2.0,6
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,regional,0,2,2,2.0,2.0,9
+30,Champ Grande,western Eurasia,60.5,10,oldowan,regional,0,3,3,3.0,3.0,8
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,regional,0,3,3,3.0,3.0,11
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,regional,0,3,3,3.0,3.0,6
+33,Rocourt,western Eurasia,60.0,11,oldowan,regional,0,3,3,3.0,3.0,9
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,regional,0,2,2,2.0,2.0,7
+35,Quincay cave,western Eurasia,42.5,12,oldowan,regional,0,3,3,3.0,3.0,10
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,regional,0,3,3,3.0,3.0,8
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,regional,0,3,3,3.0,3.0,12
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,regional,0,3,3,3.0,3.0,11
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,regional,0,3,3,3.0,3.0,11
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,regional,0,3,3,3.0,3.0,7
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,regional,0,3,3,3.0,3.0,11
+42,Munzingen,western Eurasia,19.0,9,oldowan,regional,0,3,3,3.0,3.0,7
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,regional,0,3,3,3.0,3.0,11
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,regional,0,3,3,3.0,3.0,15
+45,Starr Carr,western Eurasia,10.55,12,oldowan,regional,0,3,3,3.0,3.0,10
+46,Sujula,western Eurasia,10.1,18,oldowan,regional,0,3,3,3.0,3.0,17
+47,Amakomanak,Americas,9.5,14,oldowan,regional,0,12,12,12.0,12.0,12
+48,High River,Americas,8.5,15,oldowan,regional,0,12,10.94,8.0,12.0,13
+49,Eel Point early,Americas,8.25,9,oldowan,regional,0,7,7,7.0,7.0,7
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,regional,0,8,7.415,5.0,8.0,8
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,regional,0,11,8.975,5.0,11.0,11
+52,Itinnera,Americas,3.7,12,oldowan,regional,0,7,7,7.0,7.0,10
+53,GFJ,Oceania,3.35,6,oldowan,regional,0,4,4,4.0,4.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,regional,0,4,4.42,4.0,5.0,5
+55,WKO013A,Oceania,2.575,10,oldowan,regional,0,5,5.18,5.0,8.0,8
+56,GhGk-63,Americas,1.85,16,oldowan,regional,0,7,7,7.0,7.0,14
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,regional,0,7,7,7.0,7.0,8
+58,Shag River Mouth,Oceania,0.65,10,oldowan,regional,0,5,4.41,4.0,5.0,8
+59,Su'ena,Oceania,0.525,8,oldowan,regional,0,4,4,4.0,4.0,6
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,regional,0,4,4,4.0,4.0,7
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,regional,0,4,4,4.0,4.0,6
+62,China Harbor,Americas,0.45,11,oldowan,regional,0,7,7,7.0,7.0,9
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,regional,0,4,4.055,4.0,5.0,9
+0,Lomekwi 3,Africa,3270.0,2,oldowan,regional,1,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,regional,1,2,2,2.0,2.0,2
+2,OGS7,Africa,2550.0,3,oldowan,regional,1,2,2,2.0,2.0,2
+3,EG12,Africa,2550.0,3,oldowan,regional,1,2,2,2.0,2.0,2
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,regional,1,2,2,2.0,2.0,3
+5,Kanjera,Africa,2125.0,4,oldowan,regional,1,2,2,2.0,2.0,3
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,regional,1,4,3.275,2.0,4.0,6
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,regional,1,2,2,2.0,2.0,4
+8,Garba Ivd,Africa,1688.0,7,oldowan,regional,1,2,2.38,2.0,3.0,6
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,regional,1,2,2,2.0,2.0,5
+10, Canteen Koppie,Africa,950.0,6,oldowan,regional,1,2,2,2.0,2.0,5
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,regional,1,3,3,3.0,3.0,3
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,regional,1,4,3.49,3.0,4.0,4
+13,Olorgesailie,Africa,675.0,5,oldowan,regional,1,2,2,2.0,2.0,4
+14,Kathu Pan 1,Africa,573.0,11,oldowan,regional,1,4,4,4.0,4.0,10
+15,Hugub KK51,Africa,550.0,5,oldowan,regional,1,2,2,2.0,2.0,4
+16,Boxgrove,western Eurasia,501.0,10,oldowan,regional,1,7,7,7.0,7.0,9
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,regional,1,2,2,2.0,2.0,6
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,regional,1,7,6.72,6.0,7.0,9
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,regional,1,3,3,3.0,3.0,4
+20,Jebel Irhoud,Africa,315.0,8,oldowan,regional,1,2,2,2.0,2.0,7
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,regional,1,6,5.97,5.0,7.0,10
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,regional,1,5,4.515,4.0,5.0,8
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,regional,1,4,4,4.0,4.0,7
+24,Koilomot locus 2,Africa,225.0,7,oldowan,regional,1,2,2,2.0,2.0,6
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,regional,1,4,4,4.0,4.0,9
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,regional,1,5,4.42,3.0,5.0,10
+27,Porc epic,Africa,70.0,10,oldowan,regional,1,3,3,3.0,3.0,9
+28,Porc epic,Africa,70.0,8,oldowan,regional,1,3,3,3.0,3.0,7
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,regional,1,3,3,3.0,3.0,10
+30,Champ Grande,western Eurasia,60.5,10,oldowan,regional,1,4,4,4.0,4.0,9
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,regional,1,4,4,4.0,4.0,12
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,regional,1,4,4,4.0,4.0,7
+33,Rocourt,western Eurasia,60.0,11,oldowan,regional,1,4,4,4.0,4.0,10
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,regional,1,3,3,3.0,3.0,8
+35,Quincay cave,western Eurasia,42.5,12,oldowan,regional,1,4,4,4.0,4.0,11
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,regional,1,4,4,4.0,4.0,9
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,regional,1,4,4,4.0,4.0,13
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,regional,1,4,4,4.0,4.0,12
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,regional,1,4,4,4.0,4.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,regional,1,4,4,4.0,4.0,8
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,regional,1,4,4,4.0,4.0,12
+42,Munzingen,western Eurasia,19.0,9,oldowan,regional,1,4,4,4.0,4.0,8
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,regional,1,4,4,4.0,4.0,12
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,regional,1,4,4,4.0,4.0,16
+45,Starr Carr,western Eurasia,10.55,12,oldowan,regional,1,4,4,4.0,4.0,11
+46,Sujula,western Eurasia,10.1,18,oldowan,regional,1,4,4,4.0,4.0,18
+47,Amakomanak,Americas,9.5,14,oldowan,regional,1,13,13,13.0,13.0,13
+48,High River,Americas,8.5,15,oldowan,regional,1,13,11.94,9.0,13.0,14
+49,Eel Point early,Americas,8.25,9,oldowan,regional,1,8,8,8.0,8.0,8
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,regional,1,9,8.415,6.0,9.0,9
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,regional,1,12,9.975,6.0,12.0,12
+52,Itinnera,Americas,3.7,12,oldowan,regional,1,8,8,8.0,8.0,11
+53,GFJ,Oceania,3.35,6,oldowan,regional,1,5,5,5.0,5.0,5
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,regional,1,5,5.42,5.0,6.0,6
+55,WKO013A,Oceania,2.575,10,oldowan,regional,1,6,6.18,6.0,9.0,9
+56,GhGk-63,Americas,1.85,16,oldowan,regional,1,8,8,8.0,8.0,15
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,regional,1,8,8,8.0,8.0,9
+58,Shag River Mouth,Oceania,0.65,10,oldowan,regional,1,6,5.41,5.0,6.0,9
+59,Su'ena,Oceania,0.525,8,oldowan,regional,1,5,5,5.0,5.0,7
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,regional,1,5,5,5.0,5.0,8
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,regional,1,5,5,5.0,5.0,7
+62,China Harbor,Americas,0.45,11,oldowan,regional,1,8,8,8.0,8.0,10
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,regional,1,5,5.055,5.0,6.0,10
+0,Lomekwi 3,Africa,3270.0,2,oldowan,regional100,0,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,regional100,0,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,oldowan,regional100,0,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,oldowan,regional100,0,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,regional100,0,2,2,2.0,2.0,2
+5,Kanjera,Africa,2125.0,4,oldowan,regional100,0,2,2,2.0,2.0,2
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,regional100,0,5,4.59,3.0,5.0,5
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,regional100,0,3,3,3.0,3.0,3
+8,Garba Ivd,Africa,1688.0,7,oldowan,regional100,0,3,4.51,3.0,5.0,5
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,regional100,0,4,4,4.0,4.0,4
+10, Canteen Koppie,Africa,950.0,6,oldowan,regional100,0,4,4,4.0,4.0,4
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,regional100,0,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,regional100,0,3,2.49,2.0,3.0,3
+13,Olorgesailie,Africa,675.0,5,oldowan,regional100,0,3,3,3.0,3.0,3
+14,Kathu Pan 1,Africa,573.0,11,oldowan,regional100,0,9,6.915,6.0,9.0,9
+15,Hugub KK51,Africa,550.0,5,oldowan,regional100,0,3,3,3.0,3.0,3
+16,Boxgrove,western Eurasia,501.0,10,oldowan,regional100,0,8,8,8.0,8.0,8
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,regional100,0,5,4.47,3.0,5.0,5
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,regional100,0,8,7.16,5.0,8.0,8
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,regional100,0,3,3,3.0,3.0,3
+20,Jebel Irhoud,Africa,315.0,8,oldowan,regional100,0,5,5.515,5.0,6.0,6
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,regional100,0,5,6.18,4.0,9.0,9
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,regional100,0,4,4.265,3.0,6.0,7
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,regional100,0,3,3.555,3.0,6.0,6
+24,Koilomot locus 2,Africa,225.0,7,oldowan,regional100,0,5,5,5.0,5.0,5
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,regional100,0,8,8,8.0,8.0,8
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,regional100,0,9,8.15,6.0,9.0,9
+27,Porc epic,Africa,70.0,10,oldowan,regional100,0,8,7.02,6.0,8.0,8
+28,Porc epic,Africa,70.0,8,oldowan,regional100,0,6,6,6.0,6.0,6
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,regional100,0,6,6.135,6.0,7.0,9
+30,Champ Grande,western Eurasia,60.5,10,oldowan,regional100,0,8,7.09,6.0,8.0,8
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,regional100,0,8,6.98,6.0,8.0,11
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,regional100,0,6,6,6.0,6.0,6
+33,Rocourt,western Eurasia,60.0,11,oldowan,regional100,0,8,7.03,6.0,8.0,9
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,regional100,0,6,6.265,6.0,7.0,7
+35,Quincay cave,western Eurasia,42.5,12,oldowan,regional100,0,6,6,6.0,6.0,10
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,regional100,0,6,6,6.0,6.0,8
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,regional100,0,6,6,6.0,6.0,12
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,regional100,0,6,6,6.0,6.0,11
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,regional100,0,6,6,6.0,6.0,11
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,regional100,0,6,6,6.0,6.0,7
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,regional100,0,6,6,6.0,6.0,11
+42,Munzingen,western Eurasia,19.0,9,oldowan,regional100,0,6,6,6.0,6.0,7
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,regional100,0,6,6,6.0,6.0,11
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,regional100,0,6,6,6.0,6.0,15
+45,Starr Carr,western Eurasia,10.55,12,oldowan,regional100,0,6,6,6.0,6.0,10
+46,Sujula,western Eurasia,10.1,18,oldowan,regional100,0,6,6,6.0,6.0,17
+47,Amakomanak,Americas,9.5,14,oldowan,regional100,0,12,12,12.0,12.0,12
+48,High River,Americas,8.5,15,oldowan,regional100,0,12,10.94,8.0,12.0,13
+49,Eel Point early,Americas,8.25,9,oldowan,regional100,0,7,7,7.0,7.0,7
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,regional100,0,8,7.415,5.0,8.0,8
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,regional100,0,11,8.975,5.0,11.0,11
+52,Itinnera,Americas,3.7,12,oldowan,regional100,0,7,7,7.0,7.0,10
+53,GFJ,Oceania,3.35,6,oldowan,regional100,0,4,4,4.0,4.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,regional100,0,4,4.42,4.0,5.0,5
+55,WKO013A,Oceania,2.575,10,oldowan,regional100,0,5,5.18,5.0,8.0,8
+56,GhGk-63,Americas,1.85,16,oldowan,regional100,0,7,7,7.0,7.0,14
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,regional100,0,7,7,7.0,7.0,8
+58,Shag River Mouth,Oceania,0.65,10,oldowan,regional100,0,5,4.41,4.0,5.0,8
+59,Su'ena,Oceania,0.525,8,oldowan,regional100,0,4,4,4.0,4.0,6
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,regional100,0,4,4,4.0,4.0,7
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,regional100,0,4,4,4.0,4.0,6
+62,China Harbor,Americas,0.45,11,oldowan,regional100,0,7,7,7.0,7.0,9
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,regional100,0,4,4.055,4.0,5.0,9
+0,Lomekwi 3,Africa,3270.0,2,oldowan,regional100,1,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,regional100,1,2,2,2.0,2.0,2
+2,OGS7,Africa,2550.0,3,oldowan,regional100,1,2,2,2.0,2.0,2
+3,EG12,Africa,2550.0,3,oldowan,regional100,1,2,2,2.0,2.0,2
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,regional100,1,3,3,3.0,3.0,3
+5,Kanjera,Africa,2125.0,4,oldowan,regional100,1,3,3,3.0,3.0,3
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,regional100,1,6,5.59,4.0,6.0,6
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,regional100,1,4,4,4.0,4.0,4
+8,Garba Ivd,Africa,1688.0,7,oldowan,regional100,1,4,5.51,4.0,6.0,6
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,regional100,1,5,5,5.0,5.0,5
+10, Canteen Koppie,Africa,950.0,6,oldowan,regional100,1,5,5,5.0,5.0,5
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,regional100,1,3,3,3.0,3.0,3
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,regional100,1,4,3.49,3.0,4.0,4
+13,Olorgesailie,Africa,675.0,5,oldowan,regional100,1,4,4,4.0,4.0,4
+14,Kathu Pan 1,Africa,573.0,11,oldowan,regional100,1,10,7.915,7.0,10.0,10
+15,Hugub KK51,Africa,550.0,5,oldowan,regional100,1,4,4,4.0,4.0,4
+16,Boxgrove,western Eurasia,501.0,10,oldowan,regional100,1,9,9,9.0,9.0,9
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,regional100,1,6,5.47,4.0,6.0,6
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,regional100,1,9,8.16,6.0,9.0,9
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,regional100,1,4,4,4.0,4.0,4
+20,Jebel Irhoud,Africa,315.0,8,oldowan,regional100,1,6,6.515,6.0,7.0,7
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,regional100,1,6,7.18,5.0,10.0,10
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,regional100,1,5,5.265,4.0,7.0,8
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,regional100,1,4,4.555,4.0,7.0,7
+24,Koilomot locus 2,Africa,225.0,7,oldowan,regional100,1,6,6,6.0,6.0,6
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,regional100,1,9,9,9.0,9.0,9
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,regional100,1,10,9.15,7.0,10.0,10
+27,Porc epic,Africa,70.0,10,oldowan,regional100,1,9,8.02,7.0,9.0,9
+28,Porc epic,Africa,70.0,8,oldowan,regional100,1,7,7,7.0,7.0,7
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,regional100,1,7,7.135,7.0,8.0,10
+30,Champ Grande,western Eurasia,60.5,10,oldowan,regional100,1,9,8.09,7.0,9.0,9
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,regional100,1,9,7.98,7.0,9.0,12
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,regional100,1,7,7,7.0,7.0,7
+33,Rocourt,western Eurasia,60.0,11,oldowan,regional100,1,9,8.03,7.0,9.0,10
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,regional100,1,7,7.265,7.0,8.0,8
+35,Quincay cave,western Eurasia,42.5,12,oldowan,regional100,1,7,7,7.0,7.0,11
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,regional100,1,7,7,7.0,7.0,9
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,regional100,1,7,7,7.0,7.0,13
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,regional100,1,7,7,7.0,7.0,12
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,regional100,1,7,7,7.0,7.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,regional100,1,7,7,7.0,7.0,8
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,regional100,1,7,7,7.0,7.0,12
+42,Munzingen,western Eurasia,19.0,9,oldowan,regional100,1,7,7,7.0,7.0,8
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,regional100,1,7,7,7.0,7.0,12
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,regional100,1,7,7,7.0,7.0,16
+45,Starr Carr,western Eurasia,10.55,12,oldowan,regional100,1,7,7,7.0,7.0,11
+46,Sujula,western Eurasia,10.1,18,oldowan,regional100,1,7,7,7.0,7.0,18
+47,Amakomanak,Americas,9.5,14,oldowan,regional100,1,13,13,13.0,13.0,13
+48,High River,Americas,8.5,15,oldowan,regional100,1,13,11.94,9.0,13.0,14
+49,Eel Point early,Americas,8.25,9,oldowan,regional100,1,8,8,8.0,8.0,8
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,regional100,1,9,8.415,6.0,9.0,9
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,regional100,1,12,9.975,6.0,12.0,12
+52,Itinnera,Americas,3.7,12,oldowan,regional100,1,8,8,8.0,8.0,11
+53,GFJ,Oceania,3.35,6,oldowan,regional100,1,5,5,5.0,5.0,5
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,regional100,1,5,5.42,5.0,6.0,6
+55,WKO013A,Oceania,2.575,10,oldowan,regional100,1,6,6.18,6.0,9.0,9
+56,GhGk-63,Americas,1.85,16,oldowan,regional100,1,8,8,8.0,8.0,15
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,regional100,1,8,8,8.0,8.0,9
+58,Shag River Mouth,Oceania,0.65,10,oldowan,regional100,1,6,5.41,5.0,6.0,9
+59,Su'ena,Oceania,0.525,8,oldowan,regional100,1,5,5,5.0,5.0,7
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,regional100,1,5,5,5.0,5.0,8
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,regional100,1,5,5,5.0,5.0,7
+62,China Harbor,Americas,0.45,11,oldowan,regional100,1,8,8,8.0,8.0,10
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,regional100,1,5,5.055,5.0,6.0,10
+0,Lomekwi 3,Africa,3270.0,2,oldowan,regional500,0,1,1,1.0,1.0,1
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,regional500,0,1,1,1.0,1.0,1
+2,OGS7,Africa,2550.0,3,oldowan,regional500,0,1,1,1.0,1.0,1
+3,EG12,Africa,2550.0,3,oldowan,regional500,0,1,1,1.0,1.0,1
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,regional500,0,1,1,1.0,1.0,2
+5,Kanjera,Africa,2125.0,4,oldowan,regional500,0,1,1.225,1.0,2.0,2
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,regional500,0,3,2.83,2.0,3.0,5
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,regional500,0,2,2.245,2.0,3.0,3
+8,Garba Ivd,Africa,1688.0,7,oldowan,regional500,0,2,2.625,2.0,3.0,5
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,regional500,0,3,3.31,3.0,4.0,4
+10, Canteen Koppie,Africa,950.0,6,oldowan,regional500,0,4,4,4.0,4.0,4
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,regional500,0,2,2,2.0,2.0,2
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,regional500,0,3,2.49,2.0,3.0,3
+13,Olorgesailie,Africa,675.0,5,oldowan,regional500,0,3,3,3.0,3.0,3
+14,Kathu Pan 1,Africa,573.0,11,oldowan,regional500,0,4,4.325,4.0,6.0,9
+15,Hugub KK51,Africa,550.0,5,oldowan,regional500,0,3,3,3.0,3.0,3
+16,Boxgrove,western Eurasia,501.0,10,oldowan,regional500,0,6,6,6.0,6.0,8
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,regional500,0,3,3,3.0,3.0,5
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,regional500,0,6,5.73,5.0,6.0,8
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,regional500,0,2,2.18,2.0,3.0,3
+20,Jebel Irhoud,Africa,315.0,8,oldowan,regional500,0,3,3,3.0,3.0,6
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,regional500,0,5,4.97,4.0,6.0,9
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,regional500,0,4,3.515,3.0,4.0,7
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,regional500,0,3,3,3.0,3.0,6
+24,Koilomot locus 2,Africa,225.0,7,oldowan,regional500,0,3,3,3.0,3.0,5
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,regional500,0,3,3,3.0,3.0,8
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,regional500,0,4,4.21,3.0,5.0,9
+27,Porc epic,Africa,70.0,10,oldowan,regional500,0,3,3.49,3.0,5.0,8
+28,Porc epic,Africa,70.0,8,oldowan,regional500,0,3,3.54,3.0,5.0,6
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,regional500,0,3,3.79,3.0,5.0,9
+30,Champ Grande,western Eurasia,60.5,10,oldowan,regional500,0,3,3,3.0,3.0,8
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,regional500,0,3,3,3.0,3.0,11
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,regional500,0,3,3,3.0,3.0,6
+33,Rocourt,western Eurasia,60.0,11,oldowan,regional500,0,3,3,3.0,3.0,9
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,regional500,0,3,3.83,3.0,5.0,7
+35,Quincay cave,western Eurasia,42.5,12,oldowan,regional500,0,3,3,3.0,3.0,10
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,regional500,0,3,3,3.0,3.0,8
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,regional500,0,3,3,3.0,3.0,12
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,regional500,0,3,3,3.0,3.0,11
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,regional500,0,3,3,3.0,3.0,11
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,regional500,0,3,3,3.0,3.0,7
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,regional500,0,3,3,3.0,3.0,11
+42,Munzingen,western Eurasia,19.0,9,oldowan,regional500,0,3,3,3.0,3.0,7
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,regional500,0,3,3,3.0,3.0,11
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,regional500,0,3,3,3.0,3.0,15
+45,Starr Carr,western Eurasia,10.55,12,oldowan,regional500,0,3,3,3.0,3.0,10
+46,Sujula,western Eurasia,10.1,18,oldowan,regional500,0,3,3,3.0,3.0,17
+47,Amakomanak,Americas,9.5,14,oldowan,regional500,0,12,12,12.0,12.0,12
+48,High River,Americas,8.5,15,oldowan,regional500,0,12,10.94,8.0,12.0,13
+49,Eel Point early,Americas,8.25,9,oldowan,regional500,0,7,7,7.0,7.0,7
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,regional500,0,8,7.415,5.0,8.0,8
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,regional500,0,11,8.975,5.0,11.0,11
+52,Itinnera,Americas,3.7,12,oldowan,regional500,0,7,7,7.0,7.0,10
+53,GFJ,Oceania,3.35,6,oldowan,regional500,0,4,4,4.0,4.0,4
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,regional500,0,4,4.42,4.0,5.0,5
+55,WKO013A,Oceania,2.575,10,oldowan,regional500,0,5,5.18,5.0,8.0,8
+56,GhGk-63,Americas,1.85,16,oldowan,regional500,0,7,7,7.0,7.0,14
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,regional500,0,7,7,7.0,7.0,8
+58,Shag River Mouth,Oceania,0.65,10,oldowan,regional500,0,5,4.41,4.0,5.0,8
+59,Su'ena,Oceania,0.525,8,oldowan,regional500,0,4,4,4.0,4.0,6
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,regional500,0,4,4,4.0,4.0,7
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,regional500,0,4,4,4.0,4.0,6
+62,China Harbor,Americas,0.45,11,oldowan,regional500,0,7,7,7.0,7.0,9
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,regional500,0,4,4.055,4.0,5.0,9
+0,Lomekwi 3,Africa,3270.0,2,oldowan,regional500,1,2,2,2.0,2.0,2
+1,Bokol Dora 1,Africa,2595.0,3,oldowan,regional500,1,2,2,2.0,2.0,2
+2,OGS7,Africa,2550.0,3,oldowan,regional500,1,2,2,2.0,2.0,2
+3,EG12,Africa,2550.0,3,oldowan,regional500,1,2,2,2.0,2.0,2
+4,Lokalalei 2c,Africa,2340.0,4,oldowan,regional500,1,2,2,2.0,2.0,3
+5,Kanjera,Africa,2125.0,4,oldowan,regional500,1,2,2.225,2.0,3.0,3
+6,NY 18 Nyabusosi,Africa,1750.0,7,oldowan,regional500,1,4,3.83,3.0,4.0,6
+7,Olduvai Bed II BK,Africa,1725.0,5,oldowan,regional500,1,3,3.245,3.0,4.0,4
+8,Garba Ivd,Africa,1688.0,7,oldowan,regional500,1,3,3.625,3.0,4.0,6
+9,RHS-Mugulud Peninj,Africa,1300.0,6,oldowan,regional500,1,4,4.31,4.0,5.0,5
+10, Canteen Koppie,Africa,950.0,6,oldowan,regional500,1,5,5,5.0,5.0,5
+11,Gesher Benot Ya'aqov,western Eurasia,810.0,4,oldowan,regional500,1,3,3,3.0,3.0,3
+12,Gesher Benot Ya'aqov,western Eurasia,810.0,5,oldowan,regional500,1,4,3.49,3.0,4.0,4
+13,Olorgesailie,Africa,675.0,5,oldowan,regional500,1,4,4,4.0,4.0,4
+14,Kathu Pan 1,Africa,573.0,11,oldowan,regional500,1,5,5.325,5.0,7.0,10
+15,Hugub KK51,Africa,550.0,5,oldowan,regional500,1,4,4,4.0,4.0,4
+16,Boxgrove,western Eurasia,501.0,10,oldowan,regional500,1,7,7,7.0,7.0,9
+17,Kapthurin LHA FS,Africa,396.5,7,oldowan,regional500,1,4,4,4.0,4.0,6
+18,Nor Geghi 1,western Eurasia,369.5,10,oldowan,regional500,1,7,6.73,6.0,7.0,9
+19,Torre in Pietra level M,western Eurasia,345.0,5,oldowan,regional500,1,3,3.18,3.0,4.0,4
+20,Jebel Irhoud,Africa,315.0,8,oldowan,regional500,1,4,4,4.0,4.0,7
+21,Qesem Cave,western Eurasia,307.0,11,oldowan,regional500,1,6,5.97,5.0,7.0,10
+22,Tabun IX D,western Eurasia,257.0,9,oldowan,regional500,1,5,4.515,4.0,5.0,8
+23,Torre in Pietra level D,western Eurasia,255.0,8,oldowan,regional500,1,4,4,4.0,4.0,7
+24,Koilomot locus 2,Africa,225.0,7,oldowan,regional500,1,4,4,4.0,4.0,6
+25,Wallertheim West Concentration,western Eurasia,98.5,10,oldowan,regional500,1,4,4,4.0,4.0,9
+26,Hollow Rockshelter,Africa,76.0,11,oldowan,regional500,1,5,5.21,4.0,6.0,10
+27,Porc epic,Africa,70.0,10,oldowan,regional500,1,4,4.49,4.0,6.0,9
+28,Porc epic,Africa,70.0,8,oldowan,regional500,1,4,4.54,4.0,6.0,7
+29,Klasies cave 1A lower HP,Africa,60.55,10,oldowan,regional500,1,4,4.79,4.0,6.0,10
+30,Champ Grande,western Eurasia,60.5,10,oldowan,regional500,1,4,4,4.0,4.0,9
+31,Ein Qashish,western Eurasia,60.0,13,oldowan,regional500,1,4,4,4.0,4.0,12
+32,Tor Faraj,western Eurasia,60.0,8,oldowan,regional500,1,4,4,4.0,4.0,7
+33,Rocourt,western Eurasia,60.0,11,oldowan,regional500,1,4,4,4.0,4.0,10
+34,Jebel Gharbi SJ-00-58A,Africa,56.0,9,oldowan,regional500,1,4,4.83,4.0,6.0,8
+35,Quincay cave,western Eurasia,42.5,12,oldowan,regional500,1,4,4,4.0,4.0,11
+36,Geissenklosterle Cave Aurignacian,western Eurasia,40.2,10,oldowan,regional500,1,4,4,4.0,4.0,9
+37,Cueva Morin levels 9-10,western Eurasia,36.5,14,oldowan,regional500,1,4,4,4.0,4.0,13
+38,Geissenklosterle Cave Gravettian,western Eurasia,29.0,13,oldowan,regional500,1,4,4,4.0,4.0,12
+39,La Farressie level J,western Eurasia,27.7,12,oldowan,regional500,1,4,4,4.0,4.0,12
+40,Hayonim cave level D. ,western Eurasia,25.5,9,oldowan,regional500,1,4,4,4.0,4.0,8
+41,Maitreaux ,western Eurasia,20.0,13,oldowan,regional500,1,4,4,4.0,4.0,12
+42,Munzingen,western Eurasia,19.0,9,oldowan,regional500,1,4,4,4.0,4.0,8
+43,Nahal Sekher VI,western Eurasia,12.7,13,oldowan,regional500,1,4,4,4.0,4.0,12
+44,Kfar HaHoresh,western Eurasia,11.6,17,oldowan,regional500,1,4,4,4.0,4.0,16
+45,Starr Carr,western Eurasia,10.55,12,oldowan,regional500,1,4,4,4.0,4.0,11
+46,Sujula,western Eurasia,10.1,18,oldowan,regional500,1,4,4,4.0,4.0,18
+47,Amakomanak,Americas,9.5,14,oldowan,regional500,1,13,13,13.0,13.0,13
+48,High River,Americas,8.5,15,oldowan,regional500,1,13,11.94,9.0,13.0,14
+49,Eel Point early,Americas,8.25,9,oldowan,regional500,1,8,8,8.0,8.0,8
+50,Willaumez Peninsula,Oceania,4.75,10,oldowan,regional500,1,9,8.415,6.0,9.0,9
+51,Willaumez Peninsula,Oceania,4.75,13,oldowan,regional500,1,12,9.975,6.0,12.0,12
+52,Itinnera,Americas,3.7,12,oldowan,regional500,1,8,8,8.0,8.0,11
+53,GFJ,Oceania,3.35,6,oldowan,regional500,1,5,5,5.0,5.0,5
+54,GAC Layers 1-3,Oceania,3.2,7,oldowan,regional500,1,5,5.42,5.0,6.0,6
+55,WKO013A,Oceania,2.575,10,oldowan,regional500,1,6,6.18,6.0,9.0,9
+56,GhGk-63,Americas,1.85,16,oldowan,regional500,1,8,8,8.0,8.0,15
+57,Reeve Ruin bb:11:26,Americas,0.65,10,oldowan,regional500,1,8,8,8.0,8.0,9
+58,Shag River Mouth,Oceania,0.65,10,oldowan,regional500,1,6,5.41,5.0,6.0,9
+59,Su'ena,Oceania,0.525,8,oldowan,regional500,1,5,5,5.0,5.0,7
+60,Georgina River Bridge Site,Oceania,0.5005,9,oldowan,regional500,1,5,5,5.0,5.0,8
+61,Georgina River Bridge Site,Oceania,0.5005,8,oldowan,regional500,1,5,5,5.0,5.0,7
+62,China Harbor,Americas,0.45,11,oldowan,regional500,1,8,8,8.0,8.0,10
+63,Hawaiian adze reconstruction,Oceania,0.4,11,oldowan,regional500,1,5,5.055,5.0,6.0,10
