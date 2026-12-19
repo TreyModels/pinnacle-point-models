@@ -27,7 +27,7 @@ def yearly(s):
     return out
 
 def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_decay=0.98,mix=0.05,n_init=2,delta=0.0,residence=False,q_shore=0.25,a_in=0.25,cm=0.05,I_in=1.0,sd_in=0.0,noshore=False,shock_R=0,shock_D=0,shock_cut=0.0,window=None,evolve=False,zpd=False,a0=0.5,W_ref=15.0,k_teach=3,c_lab=0.3,W_lo=4.0,W_hi=30.0,tribute=0.3,seed=1,log=None,B=10,Y=2000,K0=25,
-        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01,payoff='typed',legacy_secret_f0=False):
+        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01,payoff='typed',legacy_secret_f0=False,discovery_scale=1.0,exposure_gate=False,refound=True,coast_shock=0.0):
     # payoff: 'typed' (default, the original 0.9/0.5 shares of the oracle) or 'earned' / 'earned0' (earned.py: best calendar
     # rule scored on the tides with a 1-day / perfect moon reading). legacy_secret_f0=True restores the line-174 bug (review 10).
     rng=np.random.default_rng(seed); G=yearly(s)
@@ -57,7 +57,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
         return q*G['perfect'][y]+(1-q)*base
     if residence:
         from res import Res
-        RS=Res(s,B,payoff=payoff,q=q_shore,a=a_in,cm=cm,I=I_in,sd=sd_in,noshore=noshore,seed=seed,Y=Y,shock_R=shock_R,shock_D=shock_D,shock_cut=shock_cut)
+        RS=Res(s,B,payoff=payoff,q=q_shore,a=a_in,cm=cm,I=I_in,sd=sd_in,noshore=noshore,seed=seed,Y=Y,shock_R=shock_R,shock_D=shock_D,shock_cut=shock_cut,coast_shock=coast_shock)
     def code(p):
         m,sh,se,dp=p
         return 'full' if (m and sh and se and dp) else 'ms' if (m and sh and se) else 'moon' if m else 'shift' if sh else 'none'
@@ -65,9 +65,9 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
     popwin=np.zeros(B); Whist=[]
     PRE=np.array([[0,0,0,0],[0,0,0,0],[1,0,0,0],[1,0,1,0]],bool)   # season needs moon count; depth needs moon count + season
     def reach(PP): return ~(PRE[None,:,:]&~PP[:,None,:]).any(2)     # piece j within reach if its prerequisites are held
-    ts=[]; nfull_t=[0]; refounds=[0]
+    ts=[]; nfull_t=[0]; refounds=[0]; empty_band_years=0
     for t in range(Y):
-        if residence: RS.t=t
+        if residence: RS.t=t; RS.exposure.fill(0.0)
         y=rng.integers(NY)
         # forecasts checked against the tide -> standing
         tg=np.array([tier_gain(P[i],y) for i in range(len(age))])
@@ -144,7 +144,8 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
         n=len(age); ad=age>=15
         L*=lore_decay; L+=mix*(L.mean()-L); lore_hist.append(L.mean())
         boost=(1+lam*L[band]) if lore else np.ones(n)
-        disc=(rng.random((n,4))<np.minimum(1,rr[None,:]*boost[:,None]))&ad[:,None]
+        exposure = RS.exposure[band] if exposure_gate and residence else np.ones(n)
+        disc=(rng.random((n,4))<np.minimum(1,rr[None,:]*boost[:,None]*discovery_scale*exposure[:,None]))&ad[:,None]
         if zpd: disc&=reach(P)
         P|=disc
         young=np.flatnonzero((age>=8)&(age<(8+Wb[band] if window is not None else 25)))
@@ -201,7 +202,8 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
             popwin[:]=0
         # extinct bands refounded from the largest band (fission)
         nb_arr=np.bincount(band,minlength=B)
-        for b in np.flatnonzero(nb_arr<3):
+        empty_band_years += int((nb_arr == 0).sum())
+        for b in np.flatnonzero(nb_arr<3) if refound else []:
             refounds[0]+=1
             src=np.argmax(nb_arr); mv=np.flatnonzero(band==src); mv=mv[rng.random(len(mv))<0.5]; band[mv]=b; nb_arr=np.bincount(band,minlength=B)
         if log is not None:
@@ -223,7 +225,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
             if e<burn: continue
             k=np.flatnonzero(T[e:min(len(T),e+1000),2]>0); rec.append(int(k[0]) if len(k) else 1000)
         extra.update(recovery=float(np.mean(rec)) if rec else float('nan'),lost_after=float(np.mean([x>=100 for x in rec])) if rec else float('nan'))
-    return dict(**extra,W=float(np.mean(Whist)) if Whist else float('nan'),W_end=float(Wb.mean()),leader_birth=float(np.nanmean(stats.get('lead_kids',[np.nan]))),nonleader_birth=float(np.nanmean(stats.get('nonlead_kids',[np.nan]))),office_tenure=float(np.mean(ltens)) if ltens else float(Y),stuck=stuck[0]/max(1,stuck[1]),origins=origins*1000.0/(B*(Y-Y//4)),lore=float(np.mean(lore_hist[Y//4:])),pop=float(np.mean(stats['pop'])),prophet_share=stats['prophet_years']/max(1,stats['band_years']),
+    return dict(**extra,empty_band_year_share=empty_band_years/(B*Y),W=float(np.mean(Whist)) if Whist else float('nan'),W_end=float(Wb.mean()),leader_birth=float(np.nanmean(stats.get('lead_kids',[np.nan]))),nonleader_birth=float(np.nanmean(stats.get('nonlead_kids',[np.nan]))),office_tenure=float(np.mean(ltens)) if ltens else float(Y),stuck=stuck[0]/max(1,stuck[1]),origins=origins*1000.0/(B*(Y-Y//4)),lore=float(np.mean(lore_hist[Y//4:])),pop=float(np.mean(stats['pop'])),prophet_share=stats['prophet_years']/max(1,stats['band_years']),
                 tenure=float(np.mean(stats['tenures'])) if stats['tenures'] else 0.0,
                 succ_student=stats['succ_student']/max(1,stats['succ_total']),
                 gain=float(np.mean(stats['gain'][Y//4:])),full_holders=float(np.mean(stats['holders_full'])),

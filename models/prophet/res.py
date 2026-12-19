@@ -12,7 +12,7 @@ def wk(a): a=np.asarray(a,float); return a[:NW*7].reshape(NW,7).mean(1)
 PH=(LUN[3:NW*7:7]%15)//4          # moon phase bin of each week (0 ~ spring, 3 ~ late neap)
 SE=SEA[3:NW*7:7]
 class Res:
-    def __init__(s,ratio,B,q=0.25,a=0.25,cm=0.05,rng=None,I=1.0,sd=0.0,noshore=False,seed=0,Y=5000,shock_R=0,shock_D=0,shock_cut=0.0,payoff='typed'):
+    def __init__(s,ratio,B,q=0.25,a=0.25,cm=0.05,rng=None,I=1.0,sd=0.0,noshore=False,seed=0,Y=5000,shock_R=0,shock_D=0,shock_cut=0.0,payoff='typed',coast_shock=0.0):
         g=D[ratio]; s.W0=wk(g['shore_live'])*(0 if noshore else 1)
         s.IN={'none':wk(g['in_live']),'shift':wk(g['in_yesterday']),'moon':wk(g['in_learned']),'ms':wk(g['in_learned']),
               'full':0.9*wk(g['in_perfect'])+0.1*wk(g['in_learned'])}
@@ -29,6 +29,8 @@ class Res:
             while t0<len(s.shock):
                 s.insh[t0:t0+int(shock_D)]=True; t0+=int(shock_D)+int(r.exponential(shock_R))
             s.shock[s.insh]*=(1-shock_cut)   # yearly inland hunting/scavenging/plant shock, shared by all bands
+        s.coast_shock=coast_shock
+        s.exposure=np.zeros(B)
         s.I=I
         s.full_exact=payoff!='earnedcal'   # 'earnedcal': a full holder expects the shore week from moon phase and season, not the actual week
         s.sin=1+a*np.cos(2*np.pi*(SE-3.5)/6.0); s.q=q; s.cm=cm
@@ -48,15 +50,18 @@ class Res:
             elif code=='ms': e0=s.m_phse[(PH[w],SE[w])]; e1=s.in_ph[code][PH[w]]
             elif code=='moon': e0=s.m_ph[PH[w]]; e1=s.in_ph[code][PH[w]]
             else: e0=s.last[b]; e1=s.in_ph[code][PH[w]]
-            v_sh=(1-s.q)*sin+e0; v_in=sin+e1
+            coast_factor=1-s.coast_shock*int(s.insh[s.t])
+            v_sh=(1-s.q)*sin+e0*coast_factor; v_in=sin+e1*coast_factor
             want=1 if v_sh>v_in else 0
             if want!=s.loc[b]:
                 gain_sw=abs(v_sh-v_in)
                 if gain_sw>s.cm: s.loc[b]=want; tot-=s.cm; s.moves+=1
             if s.loc[b]==1:
-                f=(1-s.q)*sin+s.W0[w]; s.last[b]=s.W0[w]
+                f=(1-s.q)*sin+s.W0[w]*coast_factor; s.last[b]=s.W0[w]
+                if s.W0[w]*coast_factor>0: s.exposure[b]+=1/52
             else:
-                f=sin+s.IN[code][w]
+                f=sin+s.IN[code][w]*coast_factor
+                if s.IN[code][w]*coast_factor>0: s.exposure[b]+=1/52
             tot+=f-1.0
             s.weeks+=1; s.shore+=s.loc[b]
             sp=PH[w]==0; (s.sp if sp else s.np_)[0]+=s.loc[b]; (s.sp if sp else s.np_)[1]+=1
