@@ -83,11 +83,15 @@ def main():
             t=o['task']; r=o['result']
             if t['family']!=family: continue
             a=np.asarray(r['inst']); solo=np.asarray(r['solo']); persist=np.asarray(r['persist']); cost=.05
+            comparators={'null':np.zeros_like(solo),'solo':solo,'persist':persist}
             if family=='p22':
-                gains=[stat(a[:,i]-cost-np.maximum(solo,persist)) for i in range(a.shape[1])]
+                best=max(comparators,key=lambda k:comparators[k].mean())
+                gains=[stat(a[:,i]-cost-comparators[best]) for i in range(a.shape[1])]
             else:
-                gains=[stat(a[:,7+i]-cost-np.maximum(solo,persist)) for i in range(7)]
-            report[family].append(dict(cell=t,gain_over_best_individual=gains))
+                comparators['unbundled']=a[:,7]-cost
+                best=max(comparators,key=lambda k:comparators[k].mean())
+                gains=[stat(a[:,7+i]-.10-comparators[best]) for i in range(7)]
+            report[family].append(dict(cell=t,best=best,gain_over_best_comparator=gains))
     if (OUT/'prophet.jsonl').exists():
         p=read('prophet.jsonl')
         for family in ('standing','returns','shock','medium'):
