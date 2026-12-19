@@ -91,7 +91,19 @@ def main():
                 comparators['unbundled']=a[:,7]-cost
                 best=max(comparators,key=lambda k:comparators[k].mean())
                 gains=[stat(a[:,7+i]-.10-comparators[best]) for i in range(7)]
-            report[family].append(dict(cell=t,best=best,gain_over_best_comparator=gains))
+            survival=np.asarray(r['alive'],float)
+            surv_gains=[]
+            for variant in range(survival.shape[0]):
+                ar=survival[variant]
+                comps={'null':ar[:,0],'persist':ar[:,1],'solo':ar[:,3]}
+                if family=='p22':
+                    indexes=[r['surv_names'].index(f'inst_k0.05_f{faith}') for faith in (.8,.9,.95,.99)]
+                else:
+                    comps['unbundled']=ar[:,4+7]
+                    indexes=[4+2*14+7+i for i in range(7)]
+                best_surv=max(comps,key=lambda key:comps[key].mean())
+                surv_gains.append(dict(best=best_surv,advantage=[stat(ar[:,i]-comps[best_surv]) for i in indexes]))
+            report[family].append(dict(cell=t,best=best,gain_over_best_comparator=gains,survival=surv_gains))
     if (OUT/'prophet.jsonl').exists():
         p=read('prophet.jsonl')
         for family in ('standing','returns','shock','shock_followup','medium'):
