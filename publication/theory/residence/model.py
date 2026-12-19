@@ -67,7 +67,7 @@ def trace_control(d,a,g,decay,u0,u1,paths,cycles,seed):
 
 @njit(cache=True)
 def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, strength, portability,
-             sites, dwell, away, irregular, automatic, staged, initial_traces, renewal_after, protect, budget_years):
+             sites, dwell, away, irregular, automatic, staged, initial_traces, renewal_after, protect, budget_years, target_rule):
     state=np.empty(6,np.uint64)
     for i in range(6): state[i]=np.uint64(seed)*np.uint64(11400714819323198485)+np.uint64(i+1)*np.uint64(65537)
     L=np.full(N,initial,np.int64); target=np.zeros(N,np.int64); banned=np.full(N,cap+1,np.int64)
@@ -140,6 +140,14 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
             if stopped[i]:continue
             if target[i]==0 or target[i]>desired or target[i]>=banned[i] or target[i]<=L[i]:
                 target[i]=0
+                if target_rule and nested:
+                    while t>L[i]+1:
+                        h=pfx[t]-pfx[L[i]]
+                        if staged:h=min(1.,h)
+                        reward=20*(1+.2*(t-1))
+                        budget_attempts=A*m*(math.floor(budget_years*reward/(A*t*.2))+1)
+                        if .5*math.exp(h*math.log(V))<=budget_attempts:break
+                        t-=1
                 if t>L[i]:
                     target[i]=t;progress[i]=0.;cost[i]=0.
                     h=pfx[t]-pfx[L[i]]
@@ -212,7 +220,7 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
 
 
 def run(c, diagnostic=False):
-    defaults=dict(N=25,years=2400,k=5,cap=5,nested=False,initial=5,m=2.,V=5.,A=12.,rho=.5,decay=.05,strength=.5,portability=0.,sites=2,dwell=10,away=20,irregular=False,automatic=False,staged=False,initial_traces=False,renewal_after=-1,protect=True,budget_years=5.)
+    defaults=dict(N=25,years=2400,k=5,cap=5,nested=False,initial=5,m=2.,V=5.,A=12.,rho=.5,decay=.05,strength=.5,portability=0.,sites=2,dwell=10,away=20,irregular=False,automatic=False,staged=False,initial_traces=False,renewal_after=-1,protect=True,budget_years=5.,target_rule=False)
     params={**defaults,**c}; kw={k:params[k] for k in ('seed',*defaults)}
     out=simulate(**kw); skilled,held,top,trace,dep,site,vis,new,innov,loss,lost=out
     y=len(held);late=max(1,y//5);v=vis[vis[:,0]==0]
