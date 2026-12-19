@@ -16,6 +16,10 @@ def tasks():
         for exposure,refound,coast in ((False,True,0.),(True,True,0.),(True,False,0.),(True,False,.5)):
             for arm in ('inland','no_calendar','calendar'):
                 yield dict(tag='shock',seed=seed,s='3.0',Y=1500,residence=True,payoff='earnedcal',q_shore=.1,a_in=.25,secret=True,lore=True,lam=1.,delta=.02,f0=.05,shock_R=250,shock_D=100,shock_cut=.5,noshore=arm=='inland',possible=arm=='calendar',exposure_gate=exposure,refound=refound,coast_shock=coast)
+        # Separate shoreline opportunity from fission and shared-food shock. A positive exposure floor is a proxy for exploratory visits.
+        for exposure,floor,refound,coast in ((False,0.,False,0.),(False,0.,False,.5),(True,.02,False,0.),(True,.02,False,.5),(True,.10,False,0.),(True,.10,False,.5)):
+            for arm in ('no_calendar','calendar'):
+                yield dict(tag='shock_followup',seed=seed,s='3.0',Y=1500,residence=True,payoff='earnedcal',q_shore=.1,a_in=.25,secret=True,lore=True,lam=1.,delta=.02,f0=.05,shock_R=250,shock_D=100,shock_cut=.5,noshore=False,possible=arm=='calendar',exposure_gate=exposure,exposure_floor=floor,refound=refound,coast_shock=coast)
         for noise in (.003,.01,.03,.1):
             yield dict(tag='medium',seed=seed,noise=noise,rung='3',d=1.,s=3.,Y=1500)
 

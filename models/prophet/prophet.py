@@ -27,7 +27,7 @@ def yearly(s):
     return out
 
 def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_decay=0.98,mix=0.05,n_init=2,delta=0.0,residence=False,q_shore=0.25,a_in=0.25,cm=0.05,I_in=1.0,sd_in=0.0,noshore=False,shock_R=0,shock_D=0,shock_cut=0.0,window=None,evolve=False,zpd=False,a0=0.5,W_ref=15.0,k_teach=3,c_lab=0.3,W_lo=4.0,W_hi=30.0,tribute=0.3,seed=1,log=None,B=10,Y=2000,K0=25,
-        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01,payoff='typed',legacy_secret_f0=False,discovery_scale=1.0,exposure_gate=False,refound=True,coast_shock=0.0):
+        r=(0.02,0.03,0.002,0.002),f0=0.15,rit_mult=2.0,c_rit=0.01,beta=40.0,noise=0.01,payoff='typed',legacy_secret_f0=False,discovery_scale=1.0,exposure_gate=False,refound=True,coast_shock=0.0,exposure_floor=0.0):
     # payoff: 'typed' (default, the original 0.9/0.5 shares of the oracle) or 'earned' / 'earned0' (earned.py: best calendar
     # rule scored on the tides with a 1-day / perfect moon reading). legacy_secret_f0=True restores the line-174 bug (review 10).
     rng=np.random.default_rng(seed); G=yearly(s)
@@ -144,7 +144,7 @@ def run(s='4.5',possible=True,ritual=False,secret=False,lore=False,lam=5.0,lore_
         n=len(age); ad=age>=15
         L*=lore_decay; L+=mix*(L.mean()-L); lore_hist.append(L.mean())
         boost=(1+lam*L[band]) if lore else np.ones(n)
-        exposure = RS.exposure[band] if exposure_gate and residence else np.ones(n)
+        exposure = np.maximum(RS.exposure[band], exposure_floor if not noshore else 0.0) if exposure_gate and residence else np.ones(n)
         disc=(rng.random((n,4))<np.minimum(1,rr[None,:]*boost[:,None]*discovery_scale*exposure[:,None]))&ad[:,None]
         if zpd: disc&=reach(P)
         P|=disc
