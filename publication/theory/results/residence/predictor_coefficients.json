@@ -1,0 +1,122 @@
+[
+  {
+    "model": "constant",
+    "features": [],
+    "intercept": 0.18721154187830577,
+    "coefficients": []
+  },
+  {
+    "model": "teaching",
+    "features": [
+      "m"
+    ],
+    "intercept": -0.5475436290219404,
+    "coefficients": [
+      0.584272259445806
+    ]
+  },
+  {
+    "model": "N",
+    "features": [
+      "N"
+    ],
+    "intercept": -0.5500123431805743,
+    "coefficients": [
+      0.1452880878840937
+    ]
+  },
+  {
+    "model": "dwell",
+    "features": [
+      "dwell"
+    ],
+    "intercept": -0.49281895792852887,
+    "coefficients": [
+      0.23650179752221404
+    ]
+  },
+  {
+    "model": "strength",
+    "features": [
+      "s"
+    ],
+    "intercept": -2.1371910513625663,
+    "coefficients": [
+      5.332331162321022
+    ]
+  },
+  {
+    "model": "predicted_trace",
+    "features": [
+      "trace"
+    ],
+    "intercept": -0.9432373600656048,
+    "coefficients": [
+      2.386596741240823
+    ]
+  },
+  {
+    "model": "rank_burden",
+    "features": [
+      "D"
+    ],
+    "intercept": 2.682914573273538,
+    "coefficients": [
+      -1.3261722210106477
+    ]
+  },
+  {
+    "model": "rank_N",
+    "features": [
+      "D",
+      "N"
+    ],
+    "intercept": 1.8199428026447901,
+    "coefficients": [
+      -1.3402615324637965,
+      0.17467258743977732
+    ]
+  },
+  {
+    "model": "additive",
+    "features": [
+      "m",
+      "N",
+      "dwell",
+      "s",
+      "decay",
+      "renew",
+      "port",
+      "sites"
+    ],
+    "intercept": -6.377261187917596,
+    "coefficients": [
+      0.8855242224891902,
+      0.14313372221263237,
+      0.3139464063175284,
+      6.752899350479922,
+      -0.5524495651019351,
+      3.3404852175173856,
+      1.0792594897870047,
+      -0.19153497160112726
+    ]
+  },
+  {
+    "model": "rank_plus",
+    "features": [
+      "D",
+      "N",
+      "renew",
+      "dwell",
+      "sites"
+    ],
+    "intercept": 1.4051301120873896,
+    "coefficients": [
+      -1.3371400742251638,
+      0.17719860700835185,
+      0.27994125856809743,
+      0.20962921506250357,
+      -0.0909424180981129
+    ]
+  }
+]
