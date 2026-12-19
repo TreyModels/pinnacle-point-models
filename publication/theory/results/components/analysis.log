@@ -1,0 +1,41 @@
+          model  rmse   mae   bias
+        nominal 0.361 0.311 -0.195
+        overlap 0.358 0.320 -0.133
+          entry 0.289 0.231 -0.002
+       additive 0.228 0.182 -0.084
+     bottleneck 0.166 0.097  0.034
+bottleneck_plus 0.166 0.115  0.051
+                           a                           b    delta       lo       hi
+(legacy_tiny, none, minrank) (exact_tiny, none, minrank) 0.938601 0.934677 0.942302
+ (zero_fixed, none, minrank) (exact_tiny, none, minrank) 0.951346 0.947430 0.955007
+     (zero, shared, minrank)   (zero, disjoint, minrank) 0.890796 0.887430 0.894094
+        (zero, shared, rate)      (zero, disjoint, rate) 0.893915 0.890332 0.897335
+policy      bayes   hard  mixed  uniform
+config                                  
+named_q0.2  0.032  0.030  0.032    0.032
+named_q0.4  0.154  0.154  0.106    0.038
+named_q0.6  0.366  0.366  0.230    0.034
+named_q0.8  0.678  0.678  0.406    0.030
+named_q1.0  1.000  1.000  0.606    0.024
+             config  entropy  posterior_expected_rank  acquisition
+         named_q0.2    9.288                  313.000        0.032
+         named_q0.4    8.986                  215.500        0.154
+         named_q0.6    8.186                  133.000        0.366
+         named_q0.8    6.888                   65.500        0.678
+         named_q1.0    4.644                   13.000        1.000
+               none    9.288                  313.000        0.032
+        exact2_q0.5    7.585                   80.500        0.296
+       subset4_q0.5    8.000                  128.500        0.120
+        exact2_q0.8    6.078                   33.460        0.700
+       subset4_q0.8    6.888                   48.820        0.488
+        exact2_q1.0    4.000                    8.500        1.000
+       subset4_q1.0    4.000                    8.500        1.000
+           conflict    6.888                   65.500        0.648
+     conflict_equal    5.808                   31.809        0.662
+          eliminate    9.076                  225.951        0.072
+         place_only    9.288                  313.000        0.032
+           small_k3    4.029                    6.980        0.996
+           large_k5    9.927                  425.500        0.090
+      misleading_q0    8.644                  200.500        0.050
+     misleading_q05    9.017                  230.031        0.046
+conflict_misleading    6.760                   56.483        0.648

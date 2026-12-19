@@ -1,0 +1,5 @@
+a,b,delta,lo,hi
+"('legacy_tiny', 'none', 'minrank')","('exact_tiny', 'none', 'minrank')",0.9386008000000001,0.93467678,0.9423016200000001
+"('zero_fixed', 'none', 'minrank')","('exact_tiny', 'none', 'minrank')",0.9513456000000001,0.9474295600000001,0.95500722
+"('zero', 'shared', 'minrank')","('zero', 'disjoint', 'minrank')",0.8907960000000001,0.88742952,0.89409362
+"('zero', 'shared', 'rate')","('zero', 'disjoint', 'rate')",0.8939152000000001,0.8903319600000003,0.8973352
