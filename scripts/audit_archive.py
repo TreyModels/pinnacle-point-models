@@ -65,7 +65,7 @@ def replay():
       ('festival2',['models/festival/analyze_festival2.py',str(fest),str(d/'festival2.md')],[('festival2/tables.md','festival2.md')]),
       ('p18',['models/dig/tables_p18.py'],[]),
       ('p19',['models/cult_network/analyze_p19.py'],[('p19_tables.md','p19.stdout.txt')]),
-      ('p20',['models/numeracy/analyze_p20.py'],[('p20/tables.md','p20.stdout.txt')]),
+      ('p20',['models/numeracy/analyze_p20.py',*[str(p) for p in sorted((ROOT/'results/p20').glob('*.jsonl'))]],[('p20/tables.md','p20.stdout.txt')]),
       # P17 analyser writes summary into the isolated worktree; capture comparison before/after.
       ('p17',['models/p17/analyse_p17.py'],[('p17/tables.md','p17.stdout.txt')]),
     ]

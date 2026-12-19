@@ -19,3 +19,7 @@ The audit will (1) verify tracked raw files and existing automated tests; (2) re
 4. Ecology and movement: river-coast contact versus food-correlation confound, no-innovation stasis control, extinction/absorption and convergence sensitivity; OOA chronology/strategy strata, alternative lithic summary (site weighting/volume proxy/yield/task value). Original OOA route runs can additionally be checked against the independent data snapshots already present on Mac, but earliest-wave ancestry is outside this first-arrival engine.
 
 Use four CPU workers at most concurrently for production until load permits more; all datasets/output paths are version-specific. Periodically persist finished rows so work can resume after interruption.
+
+### Fixed fresh-world supplement
+
+`fresh_robustness.py` enumerates independent seeds 201–208, a deliberately small stress grid rather than a power calculation. It crosses opacity with teaching, component carry-over with reward, trace renewal/decay with mobility and transparency, river contact with independent flood correlation, zero innovation with transparency, and P21 search-space size/trace life. The sampling study uses 480 records per design with independent train/test seed blocks; P22/E1 use 160 common-event repeats per cell. These are exploratory robustness checks alongside the original larger archived ensembles. Models and parameters are maintained at their archived versions for direct checks.
