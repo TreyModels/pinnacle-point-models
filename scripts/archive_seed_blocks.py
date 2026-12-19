@@ -57,7 +57,7 @@ def source_records():
     for name in ('p21','p21b'):
         yield name,nested(load(f'results/{name}/{name}_worlds.jsonl'),'task',None,('relight','food_ret','shared_ret','prac_share_ss','lit_pre'))
     for name in ('p19_main','p19_thresh','p19_robust','p19_explore'):
-        yield name,flat(load(f'results/{name}.jsonl'),('tag','arm','sigma','secret','must','B','contact_mult','n_d','nd_mult'),('held90','bandfc','wrong_lock','false_by','cult_alive'))
+        yield name,flat(load(f'results/{name}.jsonl'),('tag','arm','xarm','world','sigma','secret','must','B','contact_mult','n_d','nd_mult'),('held90','bandfc','wrong_lock','false_by','cult_alive'))
     for stage in ('A','B','C'):
         yield 'e2'+stage,flat(load(f'results/e2/stage{stage}.jsonl'),('stage','arm','regime','T','d','q','s_buf'),('enc_rv','enc','held90','bandfc','surv40','wrong_lock'))
     for name in ('e1','p22'):
