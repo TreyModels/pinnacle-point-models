@@ -12,7 +12,7 @@
 
 Cells: median; in brackets mean difference from no coastal food, same draw and seed [95% interval].
 
-Provenance fix: 1,492 kcal/h was Meriam reef flat (Bliege Bird 2002), not De Vynck. De Vynck 2016 peak ~4,500 kcal/h, ideal conditions, no mean. Ratio swept 1.5-4.5 (rerun_s.json, series2.json).
+Provenance correction (19 Dec 2026): De Vynck et al. (2016), JHE 92:101–115, reported an overall sample return of 1,492 kcal/h ([DOI](https://doi.org/10.1016/j.jhevol.2016.01.008)). The later Cape resource-resilience study cites best-condition rates of approximately 3,400 kcal/h for men and 1,900 for women ([DOI](https://doi.org/10.1016/j.quascirev.2019.106041)). The simulated ratio swept 1.5–4.5 (rerun_s.json, series2.json); those multipliers are assumptions about inland relative return.
 Daily food (share), 1 h walk, ratio 4.5: perfect +9.8%, yesterday-rule +4.2%, learned table +2.8%, live +2.7%. Ratio 3: perfect +3.8%, others ~0.
 Band model, 16 draws: all notch effects within noise (+0.0 to +0.5). Headcount: shore live 3x +3.3, 4.5x +4.1; 1 h inland at 4.5x: perfect +3.3 (= shore), yesterday +1.6, learned +1.1, live -0.3.
 Reading: a perfect forecaster gives an inland band the same headcount as living on the beach; learnable rules get a third to half of it. Notch gains need the 2x-net scale of food (P5: +1.3).
