@@ -1,0 +1,20 @@
+{
+  "code_commit": "3eb98ec",
+  "prospective_spec_commit": "36189a3",
+  "heldout_prediction_commit": "a740d01",
+  "refinement_spec_commit": "a35fae7",
+  "model_versions": {"1.0": "original independent E3 extension; later code adds partial feedback without changing earlier policies", "1.1": "partial feedback and refinement"},
+  "phases": {
+    "screen": {"classification": "prospectively designed screening after looking at archived experiments", "seed_start":210000,"seed_end":210023,"cells":160,"runs":3840,"path":"results/acquisition/screen.jsonl"},
+    "holdout": {"classification": "held-out validation, predictions sealed before runs", "seed_start":220000,"seed_end":220023,"cells":80,"runs":1920,"path":"results/acquisition/holdout.jsonl"},
+    "focal": {"classification": "prospective focused comparison", "seed_start":230000,"seed_end":230099,"cells":30,"runs":3000,"path":"results/acquisition/focal.jsonl"},
+    "policies": {"classification": "prospective alternative mechanisms", "seed_start":240000,"seed_end":240049,"cells":144,"runs":7200,"path":"results/acquisition/policies.jsonl"},
+    "reuse": {"classification": "prospective equivalent speed and reuse controls", "seed_start":250000,"seed_end":250049,"cells":48,"runs":2400,"path":"results/acquisition/reuse.jsonl"},
+    "refine": {"classification": "new specified adaptive refinement informed by earlier focal results", "seed_start":260000,"seed_end":260199,"cells":49,"runs":9800,"path":"results/acquisition/refine.jsonl"},
+    "feedback": {"classification": "new specified partial feedback contrast informed by earlier policy findings", "seed_start":270000,"seed_end":270049,"cells":48,"runs":2400,"path":"results/acquisition/feedback.jsonl"},
+    "archive": {"classification": "independent retrospective reproduction", "seed_start":280000,"seed_end":280099,"cells":8,"runs":800,"path":"results/acquisition/archive.jsonl"}
+  },
+  "isolated": {"classification":"analytical validation with independent learner trials","cells":21,"trials_per_cell":100000,"summary":"results/acquisition/isolated_validation.csv"},
+  "status": "all planned phases complete",
+  "raw_row_schema": "Each JSONL row contains phase, cell, seed, version, seconds, config and result. First zero year equals horizon+1 when no zero-holder year occurred and is right-censored."
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "file": "results/acquisition/amendment_design.json",
+    "bytes": 30592,
+    "sha256": "ebfd6a6e6f40a9177f9d3c134d2df424f384ce32e641535e23b863351d913bac",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/archive.jsonl",
+    "bytes": 407724,
+    "sha256": "bcc6798d24f7f26931e888261ee02f085fa6f5aacd8aad840240ddded3ade178",
+    "rows": 800
+  },
+  {
+    "file": "results/acquisition/archive_comparison.csv",
+    "bytes": 1576,
+    "sha256": "d36967463773c850cfef1d01ee05e63adc01b123ffe654bb21f75c406424299f",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/calibration.csv",
+    "bytes": 1838,
+    "sha256": "48d254e81f9ab762c2c576f7cc941862b5dcdc4e615fff44d94e4c3bbe3df541",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/design.json",
+    "bytes": 122159,
+    "sha256": "ccc5b7899b2a430cb55913fbd4cc76ccdf9d292a22f3bdefc0a119523c94b26c",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/feedback.jsonl",
+    "bytes": 1221071,
+    "sha256": "a781bd43b0665e7576b8330f3654b29309ba370b6d52d6e91f675ee22d93d5ff",
+    "rows": 2400
+  },
+  {
+    "file": "results/acquisition/feedback_summary.csv",
+    "bytes": 5060,
+    "sha256": "8ee9be9487c6baa07034e92cb71ced1ef099aabb975fb1434957ed658f3de325",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/focal.jsonl",
+    "bytes": 1700732,
+    "sha256": "e845cbd2f1919412cb10f041924e5d028c3ded6a73776a71a2cb59eda562608a",
+    "rows": 3000
+  },
+  {
+    "file": "results/acquisition/focal_summary.csv",
+    "bytes": 4865,
+    "sha256": "52367bdb26b168005298099a295c21a772801ea275ca95d1a7bac8dca1059b05",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/heldout_predictions.csv",
+    "bytes": 28115,
+    "sha256": "ac6c059d4c6583dd1412b4c2b3b62ca92da55d1d10e1c53b3297b4c1423b50b7",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/heldout_scored.csv",
+    "bytes": 34542,
+    "sha256": "a9a9128490fc6b66bf812827485b7659c79f4eac99f66db1196c01a925dc5e1d",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/holdout.jsonl",
+    "bytes": 968284,
+    "sha256": "8342ed9d328768b81f0630a5f322f7f3271697ed96e09f97f9f5634e960fa76a",
+    "rows": 1920
+  },
+  {
+    "file": "results/acquisition/isolated_validation.csv",
+    "bytes": 2284,
+    "sha256": "fbbc92e339149b5b9a41366282160fb4c2459d3d522481afad3fa176b12ab0fe",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/paired_policy_contrasts.csv",
+    "bytes": 2002,
+    "sha256": "9371f9fe01590daf62932f837f79a43b5a54196f9c7e1451ae893f20fa09877e",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/policies.jsonl",
+    "bytes": 3701220,
+    "sha256": "63582f7ee761fc7fc8d1cb14c92875f16f7165a8ceab102f0a69e23dae759a70",
+    "rows": 7200
+  },
+  {
+    "file": "results/acquisition/policy_summary.csv",
+    "bytes": 15676,
+    "sha256": "b9a55eb86a649df48839a9375feb899c418fb486b131c4e17d0e801ab82fe1e7",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/prediction_metrics.csv",
+    "bytes": 1219,
+    "sha256": "29c6d030334cc580e8c4c1716291ec07a7ea006abe3bc047b6b055a5ac656123",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/prediction_model.json",
+    "bytes": 2129,
+    "sha256": "c76424199aec2673d3bb6beb1d017b0371c2d76cfd1c121004ab4639ff561420",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/refine.jsonl",
+    "bytes": 5617547,
+    "sha256": "830462209faea108a0ecea228586d87c3e66126c36b5b1d280add512308a0f21",
+    "rows": 9800
+  },
+  {
+    "file": "results/acquisition/refinement_summary.csv",
+    "bytes": 9904,
+    "sha256": "b85a0c6d15666b973256c2737195a343164193d7d8cefbc1c48a717a736ad28f",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/reuse.jsonl",
+    "bytes": 1277106,
+    "sha256": "fa869a4de7c659d59198a1e443900aec138f2293a9149235eb13b5e2f01827ba",
+    "rows": 2400
+  },
+  {
+    "file": "results/acquisition/reuse_summary.csv",
+    "bytes": 6351,
+    "sha256": "b4921f600f0e593adb28e384f8c23921a8d77b8e07882c500fa1e74ef7fc09e6",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/screen.jsonl",
+    "bytes": 1928872,
+    "sha256": "07560d6440d5460953350205c7f7d9ec2b3cd85477ea7e3c3d1425fd56a6510b",
+    "rows": 3840
+  },
+  {
+    "file": "results/acquisition/thresholds.csv",
+    "bytes": 1218,
+    "sha256": "873d6f6f4eb375508cff11d4d97cb8743b9c967acbde9b7601a29460eebf4a36",
+    "rows": null
+  },
+  {
+    "file": "results/acquisition/training_predictions.csv",
+    "bytes": 69513,
+    "sha256": "2a46333073b911fd4efa94a003639df934bcaff0a4aa38cc5c830a2e3c319829",
+    "rows": null
+  }
+]
