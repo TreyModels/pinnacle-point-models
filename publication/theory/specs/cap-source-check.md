@@ -1,0 +1,3 @@
+# Source implementation ceiling check
+
+19 December 2026. Post-primary follow-up prompted by independent nested model's nonmonotonic cap response (larger cap can lower mean held level). Before opening original E3c extension results: use unmodified E3c ratchet model for 20 new seeds 85001–85020 at s=.8, m=2, caps 10,20,40,80,160 and 5000 years, plus caps 10,40 at s=.5. Record archive-defined last200, max held 100, top max, means of last four 250-year bins. Compare cap 20 versus larger caps as a check of structural target selection and maintenance burden. This is a deliberately smaller independent implementation sensitivity; the main F grid supplies 50 seeds per cell and longer horizons. Do not infer open-ended growth from reaching a cap.
