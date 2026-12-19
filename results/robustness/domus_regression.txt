@@ -1,0 +1,24 @@
+Variant: domus-rev8
+{} seed 11 IDENTICAL
+{} seed 12 IDENTICAL
+{"devShare":0.9,"dispersal":0.3} seed 11 IDENTICAL
+{"devShare":0.9,"dispersal":0.3} seed 12 IDENTICAL
+{"herit":1,"fertBeta":0.5,"novelRegimes":1,"regimePeriod":100,"redisc":1} seed 11 IDENTICAL
+{"herit":1,"fertBeta":0.5,"novelRegimes":1,"regimePeriod":100,"redisc":1} seed 12 IDENTICAL
+REGRESSION PASS
+Variant: domus-rev8b
+{} seed 11 IDENTICAL
+{} seed 12 IDENTICAL
+{"devShare":0.9,"dispersal":0.3} seed 11 IDENTICAL
+{"devShare":0.9,"dispersal":0.3} seed 12 IDENTICAL
+{"herit":1,"fertBeta":0.5,"novelRegimes":1,"regimePeriod":100,"redisc":1} seed 11 IDENTICAL
+{"herit":1,"fertBeta":0.5,"novelRegimes":1,"regimePeriod":100,"redisc":1} seed 12 IDENTICAL
+REGRESSION PASS
+Variant: domus-rev9
+{} seed 11 IDENTICAL
+{} seed 12 IDENTICAL
+{"devShare":0.9,"dispersal":0.3} seed 11 IDENTICAL
+{"devShare":0.9,"dispersal":0.3} seed 12 IDENTICAL
+{"herit":1,"fertBeta":0.5,"novelRegimes":1,"regimePeriod":100,"redisc":1} seed 11 IDENTICAL
+{"herit":1,"fertBeta":0.5,"novelRegimes":1,"regimePeriod":100,"redisc":1} seed 12 IDENTICAL
+REGRESSION PASS

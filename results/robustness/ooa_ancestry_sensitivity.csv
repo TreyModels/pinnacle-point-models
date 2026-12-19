@@ -1,0 +1,487 @@
+pair,population,archived_median_cells,multiplier,goal,compatible_per_cell_admixture
+coastal>coastal,New Guinea (Papuans),363,0.5,0.01,5.5372218161098274e-05
+coastal>coastal,New Guinea (Papuans),363,0.5,0.02,0.00011130348749732732
+coastal>coastal,New Guinea (Papuans),363,0.5,0.05,0.00028256775278645563
+coastal>coastal,New Guinea (Papuans),363,1.0,0.01,2.7686492351519654e-05
+coastal>coastal,New Guinea (Papuans),363,1.0,0.02,5.56532923932096e-05
+coastal>coastal,New Guinea (Papuans),363,1.0,0.05,0.0001412938583704726
+coastal>coastal,New Guinea (Papuans),363,2.0,0.01,1.3843341994834724e-05
+coastal>coastal,New Guinea (Papuans),363,2.0,0.02,2.7827033368454934e-05
+coastal>coastal,New Guinea (Papuans),363,2.0,0.05,7.06494248557954e-05
+coastal>coastal,N Australia (Aboriginal),309,0.5,0.01,6.504860174638694e-05
+coastal>coastal,N Australia (Aboriginal),309,0.5,0.02,0.00013075331070100393
+coastal>coastal,N Australia (Aboriginal),309,0.5,0.05,0.0003319403285436673
+coastal>coastal,N Australia (Aboriginal),309,1.0,0.01,3.2524829805424815e-05
+coastal>coastal,N Australia (Aboriginal),309,1.0,0.02,6.537879254375767e-05
+coastal>coastal,N Australia (Aboriginal),309,1.0,0.05,0.0001659839396059848
+coastal>coastal,N Australia (Aboriginal),309,2.0,0.01,1.626254713793518e-05
+coastal>coastal,N Australia (Aboriginal),309,2.0,0.02,3.268993058769265e-05
+coastal>coastal,N Australia (Aboriginal),309,2.0,0.05,8.299541392231546e-05
+coastal>coastal,Luzon (Ayta),315,0.5,0.01,6.380962029228776e-05
+coastal>coastal,Luzon (Ayta),315,0.5,0.02,0.00012826293117840226
+coastal>coastal,Luzon (Ayta),315,0.5,0.05,0.0003256186851221532
+coastal>coastal,Luzon (Ayta),315,1.0,0.01,3.190531912078409e-05
+coastal>coastal,Luzon (Ayta),315,1.0,0.02,6.413352214351686e-05
+coastal>coastal,Luzon (Ayta),315,1.0,0.05,0.00016282259816025046
+coastal>coastal,Luzon (Ayta),315,2.0,0.01,1.5952786806106012e-05
+coastal>coastal,Luzon (Ayta),315,2.0,0.02,3.206727522686581e-05
+coastal>coastal,Luzon (Ayta),315,2.0,0.05,8.141461324973065e-05
+coastal>coastal,Andamans (Onge),161,0.5,0.01,0.0001248410992914506
+coastal>coastal,Andamans (Onge),161,0.5,0.02,0.0002509338191334365
+coastal>coastal,Andamans (Onge),161,0.5,0.05,0.0006369808227358886
+coastal>coastal,Andamans (Onge),161,1.0,0.01,6.242249792987042e-05
+coastal>coastal,Andamans (Onge),161,1.0,0.02,0.0001254747815271351
+coastal>coastal,Andamans (Onge),161,1.0,0.05,0.00031854114559859426
+coastal>coastal,Andamans (Onge),161,2.0,0.01,3.1211736051139916e-05
+coastal>coastal,Andamans (Onge),161,2.0,0.02,6.273935887712856e-05
+coastal>coastal,Andamans (Onge),161,2.0,0.05,0.00015928325837755164
+coastal>coastal,South India (AASI),71,0.5,0.01,0.00028306798090826923
+coastal>coastal,South India (AASI),71,0.5,0.02,0.000568928445774497
+coastal>coastal,South India (AASI),71,0.5,0.05,0.001443838193283642
+coastal>coastal,South India (AASI),71,1.0,0.01,0.00014154400780719278
+coastal>coastal,South India (AASI),71,1.0,0.02,0.0002845046943478202
+coastal>coastal,South India (AASI),71,1.0,0.05,0.0007221798685230763
+coastal>coastal,South India (AASI),71,2.0,0.01,7.077450841908028e-05
+coastal>coastal,South India (AASI),71,2.0,0.02,0.00014226246647852658
+coastal>coastal,South India (AASI),71,2.0,0.05,0.0003611551507830546
+coastal>coastal,North China (Tianyuan),269,0.5,0.01,7.472089489801714e-05
+coastal>coastal,North China (Tianyuan),269,0.5,0.02,0.000150194722003949
+coastal>coastal,North China (Tianyuan),269,0.5,0.05,0.0003812900740074454
+coastal>coastal,North China (Tianyuan),269,1.0,0.01,3.736114537655766e-05
+coastal>coastal,North China (Tianyuan),269,1.0,0.02,7.510018102052651e-05
+coastal>coastal,North China (Tianyuan),269,1.0,0.05,0.00019066321323413238
+coastal>coastal,North China (Tianyuan),269,2.0,0.01,1.8680747173482892e-05
+coastal>coastal,North China (Tianyuan),269,2.0,0.02,3.7550795541463344e-05
+coastal>coastal,North China (Tianyuan),269,2.0,0.05,9.533615110790539e-05
+coastal>terrestrial,New Guinea (Papuans),211,0.5,0.01,9.525930949638717e-05
+coastal>terrestrial,New Guinea (Papuans),211,0.5,0.02,0.00019147652212059274
+coastal>terrestrial,New Guinea (Papuans),211,0.5,0.05,0.00048607419150792364
+coastal>terrestrial,New Guinea (Papuans),211,1.0,0.01,4.76307890941996e-05
+coastal>terrestrial,New Guinea (Papuans),211,1.0,0.02,9.574284440638792e-05
+coastal>terrestrial,New Guinea (Papuans),211,1.0,0.05,0.00024306663644890758
+coastal>terrestrial,New Guinea (Papuans),211,2.0,0.01,2.3815678140359786e-05
+coastal>terrestrial,New Guinea (Papuans),211,2.0,0.02,4.787256809457574e-05
+coastal>terrestrial,New Guinea (Papuans),211,2.0,0.05,0.00012154070429581942
+coastal>terrestrial,N Australia (Aboriginal),197,0.5,0.01,0.00010202866125508248
+coastal>terrestrial,N Australia (Aboriginal),197,0.5,0.02,0.00020508259527796113
+coastal>terrestrial,N Australia (Aboriginal),197,0.5,0.05,0.0005206085417780448
+coastal>terrestrial,N Australia (Aboriginal),197,1.0,0.01,5.1015631924888893e-05
+coastal>terrestrial,N Australia (Aboriginal),197,1.0,0.02,0.00010254655553698644
+coastal>terrestrial,N Australia (Aboriginal),197,1.0,0.05,0.00026033815886750133
+coastal>terrestrial,N Australia (Aboriginal),197,2.0,0.01,2.5508141295094156e-05
+coastal>terrestrial,N Australia (Aboriginal),197,2.0,0.02,5.127459231035747e-05
+coastal>terrestrial,N Australia (Aboriginal),197,2.0,0.05,0.00013017755253130758
+coastal>terrestrial,Luzon (Ayta),168,0.5,0.01,0.00011963969799932972
+coastal>terrestrial,Luzon (Ayta),168,0.5,0.02,0.00024047950061500956
+coastal>terrestrial,Luzon (Ayta),168,0.5,0.05,0.00061044805771715
+coastal>terrestrial,Luzon (Ayta),168,1.0,0.01,5.982163831386167e-05
+coastal>terrestrial,Luzon (Ayta),168,1.0,0.02,0.0001202469799755912
+coastal>terrestrial,Luzon (Ayta),168,1.0,0.05,0.000305270623935483
+coastal>terrestrial,Luzon (Ayta),168,2.0,0.01,2.9911266498872102e-05
+coastal>terrestrial,Luzon (Ayta),168,2.0,0.02,6.012529751353579e-05
+coastal>terrestrial,Luzon (Ayta),168,2.0,0.05,0.00015264696251537924
+coastal>terrestrial,Andamans (Onge),103,0.5,0.01,0.00019513311155250346
+coastal>terrestrial,Andamans (Onge),103,0.5,0.02,0.0003922086450536266
+coastal>terrestrial,Andamans (Onge),103,0.5,0.05,0.000995490469060556
+coastal>terrestrial,Andamans (Onge),103,1.0,0.01,9.757131585708123e-05
+coastal>terrestrial,Andamans (Onge),103,1.0,0.02,0.00019612355475118193
+coastal>terrestrial,Andamans (Onge),103,1.0,0.05,0.0004978691713861672
+coastal>terrestrial,Andamans (Onge),103,2.0,0.01,4.878684800679878e-05
+coastal>terrestrial,Andamans (Onge),103,2.0,0.02,9.806658590316708e-05
+coastal>terrestrial,Andamans (Onge),103,2.0,0.05,0.0002489655776225508
+coastal>terrestrial,South India (AASI),57,0.5,0.01,0.0003525811919182775
+coastal>terrestrial,South India (AASI),57,0.5,0.02,0.0007086157366203993
+coastal>terrestrial,South India (AASI),57,0.5,0.05,0.001798146110019161
+coastal>terrestrial,South India (AASI),57,1.0,0.01,0.0001763061378862174
+coastal>terrestrial,South India (AASI),57,1.0,0.02,0.00035437065759169606
+coastal>terrestrial,South India (AASI),57,1.0,0.05,0.0008994775849725523
+coastal>terrestrial,South India (AASI),57,2.0,0.01,8.815695476749319e-05
+coastal>terrestrial,South India (AASI),57,2.0,0.02,0.00017720102889817735
+coastal>terrestrial,South India (AASI),57,2.0,0.05,0.00044983997048575475
+coastal>terrestrial,North China (Tianyuan),116,0.5,0.01,0.00017326664024819305
+coastal>terrestrial,North China (Tianyuan),116,0.5,0.02,0.0003482618827043149
+coastal>terrestrial,North China (Tianyuan),116,0.5,0.05,0.0008839762072422319
+coastal>terrestrial,North China (Tianyuan),116,1.0,0.01,8.663707311529212e-05
+coastal>terrestrial,North China (Tianyuan),116,1.0,0.02,0.00017414610478505566
+coastal>terrestrial,North China (Tianyuan),116,1.0,0.05,0.0004420858235588687
+coastal>terrestrial,North China (Tianyuan),116,2.0,0.01,4.331947484614851e-05
+coastal>terrestrial,North China (Tianyuan),116,2.0,0.02,8.707684358089107e-05
+coastal>terrestrial,North China (Tianyuan),116,2.0,0.05,0.00022106734716542675
+coastal>mixed,New Guinea (Papuans),259,0.5,0.01,7.760575958670746e-05
+coastal>mixed,New Guinea (Papuans),259,0.5,0.02,0.00015599329369209158
+coastal>mixed,New Guinea (Papuans),259,0.5,0.05,0.00039600878316248256
+coastal>mixed,New Guinea (Papuans),259,1.0,0.01,3.8803632654293985e-05
+coastal>mixed,New Guinea (Papuans),259,1.0,0.02,7.799968882171715e-05
+coastal>mixed,New Guinea (Papuans),259,1.0,0.05,0.00019802399833324102
+coastal>mixed,New Guinea (Papuans),259,2.0,0.01,1.9402004546087426e-05
+coastal>mixed,New Guinea (Papuans),259,2.0,0.02,3.9000604934447125e-05
+coastal>mixed,New Guinea (Papuans),259,2.0,0.05,9.901690133995444e-05
+coastal>mixed,N Australia (Aboriginal),243,0.5,0.01,8.271539250237492e-05
+coastal>mixed,N Australia (Aboriginal),243,0.5,0.02,0.00016626360315652455
+coastal>mixed,N Australia (Aboriginal),243,0.5,0.05,0.00042207793203363764
+coastal>mixed,N Australia (Aboriginal),243,1.0,0.01,4.1358551516101905e-05
+coastal>mixed,N Australia (Aboriginal),243,1.0,0.02,8.313525731373783e-05
+coastal>mixed,N Australia (Aboriginal),243,1.0,0.05,0.00021106123944025779
+coastal>mixed,N Australia (Aboriginal),243,2.0,0.01,2.067948957862331e-05
+coastal>mixed,N Australia (Aboriginal),243,2.0,0.02,4.156849262670903e-05
+coastal>mixed,N Australia (Aboriginal),243,2.0,0.05,0.00010553618866371295
+coastal>mixed,Luzon (Ayta),197,0.5,0.01,0.00010202866125508248
+coastal>mixed,Luzon (Ayta),197,0.5,0.02,0.00020508259527796113
+coastal>mixed,Luzon (Ayta),197,0.5,0.05,0.0005206085417780448
+coastal>mixed,Luzon (Ayta),197,1.0,0.01,5.1015631924888893e-05
+coastal>mixed,Luzon (Ayta),197,1.0,0.02,0.00010254655553698644
+coastal>mixed,Luzon (Ayta),197,1.0,0.05,0.00026033815886750133
+coastal>mixed,Luzon (Ayta),197,2.0,0.01,2.5508141295094156e-05
+coastal>mixed,Luzon (Ayta),197,2.0,0.02,5.127459231035747e-05
+coastal>mixed,Luzon (Ayta),197,2.0,0.05,0.00013017755253130758
+coastal>mixed,Andamans (Onge),120,0.5,0.01,0.00016749156927908793
+coastal>mixed,Andamans (Onge),120,0.5,0.02,0.00033665510757296957
+coastal>mixed,Andamans (Onge),120,0.5,0.05,0.0008545229269492083
+coastal>mixed,Andamans (Onge),120,1.0,0.01,8.374929161147904e-05
+coastal>mixed,Andamans (Onge),120,1.0,0.02,0.00016834172325430607
+coastal>mixed,Andamans (Onge),120,1.0,0.05,0.00042735277867334
+coastal>mixed,Andamans (Onge),120,2.0,0.01,4.18755225853884e-05
+coastal>mixed,Andamans (Onge),120,2.0,0.02,8.417440429231426e-05
+coastal>mixed,Andamans (Onge),120,2.0,0.05,0.0002136992230156176
+coastal>mixed,South India (AASI),68,0.5,0.01,0.00029555442852047253
+coastal>mixed,South India (AASI),68,0.5,0.02,0.0005940207738048819
+coastal>mixed,South India (AASI),68,0.5,0.05,0.0015074889008961367
+coastal>mixed,South India (AASI),68,1.0,0.01,0.00014778813492666298
+coastal>mixed,South India (AASI),68,1.0,0.02,0.0002970545075926534
+coastal>mixed,South India (AASI),68,1.0,0.05,0.0007540287301109894
+coastal>mixed,South India (AASI),68,2.0,0.01,7.389679783165182e-05
+coastal>mixed,South India (AASI),68,2.0,0.02,0.00014853828560745796
+coastal>mixed,South India (AASI),68,2.0,0.05,0.0003770854617781705
+coastal>mixed,North China (Tianyuan),166,0.5,0.01,0.00012108105287467197
+coastal>mixed,North China (Tianyuan),166,0.5,0.02,0.00024337649139483108
+coastal>mixed,North China (Tianyuan),166,0.5,0.05,0.0006178005812295106
+coastal>mixed,North China (Tianyuan),166,1.0,0.01,6.0542359126003475e-05
+coastal>mixed,North China (Tianyuan),166,1.0,0.02,0.00012169565061315168
+coastal>mixed,North China (Tianyuan),166,1.0,0.05,0.0003089480150527679
+coastal>mixed,North China (Tianyuan),166,2.0,0.01,3.02716377490464e-05
+coastal>mixed,North China (Tianyuan),166,2.0,0.02,6.084967664810037e-05
+coastal>mixed,North China (Tianyuan),166,2.0,0.05,0.00015448594047928754
+terrestrial>coastal,New Guinea (Papuans),362,0.5,0.01,5.5525175843063046e-05
+terrestrial>coastal,New Guinea (Papuans),362,0.5,0.02,0.00011161093853584436
+terrestrial>coastal,New Guinea (Papuans),362,0.5,0.05,0.00028334821609166116
+terrestrial>coastal,New Guinea (Papuans),362,1.0,0.01,2.7762973312861483e-05
+terrestrial>coastal,New Guinea (Papuans),362,1.0,0.02,5.5807026480003685e-05
+terrestrial>coastal,New Guinea (Papuans),362,1.0,0.05,0.00014168414524429185
+terrestrial>coastal,New Guinea (Papuans),362,2.0,0.01,1.3881583005637133e-05
+terrestrial>coastal,New Guinea (Papuans),362,2.0,0.02,2.7903902553916282e-05
+terrestrial>coastal,New Guinea (Papuans),362,2.0,0.05,7.084458209960509e-05
+terrestrial>coastal,N Australia (Aboriginal),310,0.5,0.01,6.483877435004004e-05
+terrestrial>coastal,N Australia (Aboriginal),310,0.5,0.02,0.00013033155331487745
+terrestrial>coastal,N Australia (Aboriginal),310,0.5,0.05,0.0003308697304534869
+terrestrial>coastal,N Australia (Aboriginal),310,1.0,0.01,3.2419912700420994e-05
+terrestrial>coastal,N Australia (Aboriginal),310,1.0,0.02,6.516790008503914e-05
+terrestrial>coastal,N Australia (Aboriginal),310,1.0,0.05,0.00016544855183842078
+terrestrial>coastal,N Australia (Aboriginal),310,2.0,0.01,1.6210087733670164e-05
+terrestrial>coastal,N Australia (Aboriginal),310,2.0,0.02,3.258448091669752e-05
+terrestrial>coastal,N Australia (Aboriginal),310,2.0,0.05,8.272769785522271e-05
+terrestrial>coastal,Luzon (Ayta),314,0.5,0.01,6.401282913914841e-05
+terrestrial>coastal,Luzon (Ayta),314,0.5,0.02,0.00012867138556993396
+terrestrial>coastal,Luzon (Ayta),314,0.5,0.05,0.00032665551791433156
+terrestrial>coastal,Luzon (Ayta),314,1.0,0.01,3.2006926791283696e-05
+terrestrial>coastal,Luzon (Ayta),314,1.0,0.02,6.433776245873268e-05
+terrestrial>coastal,Luzon (Ayta),314,1.0,0.05,0.00016334109911453343
+terrestrial>coastal,Luzon (Ayta),314,2.0,0.01,1.600359145315089e-05
+terrestrial>coastal,Luzon (Ayta),314,2.0,0.02,3.216939866446111e-05
+terrestrial>coastal,Luzon (Ayta),314,2.0,0.05,8.167388486901572e-05
+terrestrial>coastal,Andamans (Onge),161,0.5,0.01,0.0001248410992914506
+terrestrial>coastal,Andamans (Onge),161,0.5,0.02,0.0002509338191334365
+terrestrial>coastal,Andamans (Onge),161,0.5,0.05,0.0006369808227358886
+terrestrial>coastal,Andamans (Onge),161,1.0,0.01,6.242249792987042e-05
+terrestrial>coastal,Andamans (Onge),161,1.0,0.02,0.0001254747815271351
+terrestrial>coastal,Andamans (Onge),161,1.0,0.05,0.00031854114559859426
+terrestrial>coastal,Andamans (Onge),161,2.0,0.01,3.1211736051139916e-05
+terrestrial>coastal,Andamans (Onge),161,2.0,0.02,6.273935887712856e-05
+terrestrial>coastal,Andamans (Onge),161,2.0,0.05,0.00015928325837755164
+terrestrial>coastal,South India (AASI),71,0.5,0.01,0.00028306798090826923
+terrestrial>coastal,South India (AASI),71,0.5,0.02,0.000568928445774497
+terrestrial>coastal,South India (AASI),71,0.5,0.05,0.001443838193283642
+terrestrial>coastal,South India (AASI),71,1.0,0.01,0.00014154400780719278
+terrestrial>coastal,South India (AASI),71,1.0,0.02,0.0002845046943478202
+terrestrial>coastal,South India (AASI),71,1.0,0.05,0.0007221798685230763
+terrestrial>coastal,South India (AASI),71,2.0,0.01,7.077450841908028e-05
+terrestrial>coastal,South India (AASI),71,2.0,0.02,0.00014226246647852658
+terrestrial>coastal,South India (AASI),71,2.0,0.05,0.0003611551507830546
+terrestrial>coastal,North China (Tianyuan),289,0.5,0.01,6.955007853715056e-05
+terrestrial>coastal,North China (Tianyuan),289,0.5,0.02,0.00013980135018498707
+terrestrial>coastal,North China (Tianyuan),289,0.5,0.05,0.0003549079007012512
+terrestrial>coastal,North China (Tianyuan),289,1.0,0.01,3.477564394127608e-05
+terrestrial>coastal,North China (Tianyuan),289,1.0,0.02,6.990311831545082e-05
+terrestrial>coastal,North China (Tianyuan),289,1.0,0.05,0.0001774696980975099
+terrestrial>coastal,North China (Tianyuan),289,2.0,0.01,1.738797314143614e-05
+terrestrial>coastal,North China (Tianyuan),289,2.0,0.02,3.495216998483652e-05
+terrestrial>coastal,North China (Tianyuan),289,2.0,0.05,8.87387863348632e-05
+terrestrial>terrestrial,New Guinea (Papuans),280,0.5,0.01,7.178553653430786e-05
+terrestrial>terrestrial,New Guinea (Papuans),280,0.5,0.02,0.00014429464079479537
+terrestrial>terrestrial,New Guinea (Papuans),280,0.5,0.05,0.00036631356499361445
+terrestrial>terrestrial,New Guinea (Papuans),280,1.0,0.01,3.589341243570576e-05
+terrestrial>terrestrial,New Guinea (Papuans),280,1.0,0.02,7.214992320303537e-05
+terrestrial>terrestrial,New Guinea (Papuans),280,1.0,0.05,0.00018317355877317532
+terrestrial>terrestrial,New Guinea (Papuans),280,2.0,0.01,1.7946867262863542e-05
+terrestrial>terrestrial,New Guinea (Papuans),280,2.0,0.02,3.607561232643608e-05
+terrestrial>terrestrial,New Guinea (Papuans),280,2.0,0.05,9.159097383981685e-05
+terrestrial>terrestrial,N Australia (Aboriginal),243,0.5,0.01,8.271539250237492e-05
+terrestrial>terrestrial,N Australia (Aboriginal),243,0.5,0.02,0.00016626360315652455
+terrestrial>terrestrial,N Australia (Aboriginal),243,0.5,0.05,0.00042207793203363764
+terrestrial>terrestrial,N Australia (Aboriginal),243,1.0,0.01,4.1358551516101905e-05
+terrestrial>terrestrial,N Australia (Aboriginal),243,1.0,0.02,8.313525731373783e-05
+terrestrial>terrestrial,N Australia (Aboriginal),243,1.0,0.05,0.00021106123944025779
+terrestrial>terrestrial,N Australia (Aboriginal),243,2.0,0.01,2.067948957862331e-05
+terrestrial>terrestrial,N Australia (Aboriginal),243,2.0,0.02,4.156849262670903e-05
+terrestrial>terrestrial,N Australia (Aboriginal),243,2.0,0.05,0.00010553618866371295
+terrestrial>terrestrial,Luzon (Ayta),204,0.5,0.01,9.852785025865618e-05
+terrestrial>terrestrial,Luzon (Ayta),204,0.5,0.02,0.00019804614428764467
+terrestrial>terrestrial,Luzon (Ayta),204,0.5,0.05,0.0005027490145126379
+terrestrial>terrestrial,Luzon (Ayta),204,1.0,0.01,4.926513865621818e-05
+terrestrial>terrestrial,Luzon (Ayta),204,1.0,0.02,9.902797541372355e-05
+terrestrial>terrestrial,Luzon (Ayta),204,1.0,0.05,0.0002514061097722564
+terrestrial>terrestrial,Luzon (Ayta),204,2.0,0.01,2.463287271736725e-05
+terrestrial>terrestrial,Luzon (Ayta),204,2.0,0.02,4.951521358509403e-05
+terrestrial>terrestrial,Luzon (Ayta),204,2.0,0.05,0.00012571095650848463
+terrestrial>terrestrial,Andamans (Onge),127,0.5,0.01,0.00015826048105560542
+terrestrial>terrestrial,Andamans (Onge),127,0.5,0.02,0.00031810226588424584
+terrestrial>terrestrial,Andamans (Onge),127,0.5,0.05,0.0008074422584710694
+terrestrial>terrestrial,Andamans (Onge),127,1.0,0.01,7.913337157305911e-05
+terrestrial>terrestrial,Andamans (Onge),127,1.0,0.02,0.00015906378358576667
+terrestrial>terrestrial,Andamans (Onge),127,1.0,0.05,0.0004038026575287068
+terrestrial>terrestrial,Andamans (Onge),127,2.0,0.01,3.9567468578805e-05
+terrestrial>terrestrial,Andamans (Onge),127,2.0,0.02,7.953505470537081e-05
+terrestrial>terrestrial,Andamans (Onge),127,2.0,0.05,0.00020192171495381217
+terrestrial>terrestrial,South India (AASI),67,0.5,0.01,0.00029996502697005045
+terrestrial>terrestrial,South India (AASI),67,0.5,0.02,0.0006028840823905091
+terrestrial>terrestrial,South India (AASI),67,0.5,0.05,0.0015299715144648784
+terrestrial>terrestrial,South India (AASI),67,1.0,0.01,0.00014999376254942742
+terrestrial>terrestrial,South India (AASI),67,1.0,0.02,0.00030148748854808005
+terrestrial>terrestrial,South India (AASI),67,1.0,0.05,0.0007652785828871078
+terrestrial>terrestrial,South India (AASI),67,2.0,0.01,7.499969375179827e-05
+terrestrial>terrestrial,South India (AASI),67,2.0,0.02,0.00015075510782536217
+terrestrial>terrestrial,South India (AASI),67,2.0,0.05,0.00038271252588228943
+terrestrial>terrestrial,North China (Tianyuan),178,0.5,0.01,0.0001129187461478276
+terrestrial>terrestrial,North China (Tianyuan),178,0.5,0.02,0.0002269709496286465
+terrestrial>terrestrial,North China (Tianyuan),178,0.5,0.05,0.0005761631046776738
+terrestrial>terrestrial,North China (Tianyuan),178,1.0,0.01,5.646096699429837e-05
+terrestrial>terrestrial,North China (Tianyuan),178,1.0,0.02,0.00011349191502174616
+terrestrial>terrestrial,North China (Tianyuan),178,1.0,0.05,0.0002881230597876483
+terrestrial>terrestrial,North China (Tianyuan),178,2.0,0.01,2.8230881988555723e-05
+terrestrial>terrestrial,North China (Tianyuan),178,2.0,0.02,5.674756765405853e-05
+terrestrial>terrestrial,North China (Tianyuan),178,2.0,0.05,0.00014407190825116434
+terrestrial>mixed,New Guinea (Papuans),297,0.5,0.01,6.767673914265249e-05
+terrestrial>mixed,New Guinea (Papuans),297,0.5,0.02,0.00013603591339728105
+terrestrial>mixed,New Guinea (Papuans),297,0.5,0.05,0.00034534974285960196
+terrestrial>mixed,New Guinea (Papuans),297,1.0,0.01,3.383894210828853e-05
+terrestrial>mixed,New Guinea (Papuans),297,1.0,0.02,6.802027007724032e-05
+terrestrial>mixed,New Guinea (Papuans),297,1.0,0.05,0.00017268978231022025
+terrestrial>mixed,New Guinea (Papuans),297,2.0,0.01,1.6919614190813448e-05
+terrestrial>mixed,New Guinea (Papuans),297,2.0,0.02,3.4010713402921056e-05
+terrestrial>mixed,New Guinea (Papuans),297,2.0,0.05,8.634861919709635e-05
+terrestrial>mixed,N Australia (Aboriginal),264,0.5,0.01,7.613600948797039e-05
+terrestrial>mixed,N Australia (Aboriginal),264,0.5,0.02,0.00015303910133335208
+terrestrial>mixed,N Australia (Aboriginal),264,0.5,0.05,0.0003885100739503544
+terrestrial>mixed,N Australia (Aboriginal),264,1.0,0.01,3.806872935807615e-05
+terrestrial>mixed,N Australia (Aboriginal),264,1.0,0.02,7.652247851153149e-05
+terrestrial>mixed,N Australia (Aboriginal),264,1.0,0.05,0.00019427390815085488
+terrestrial>mixed,N Australia (Aboriginal),264,2.0,0.01,1.903454583596087e-05
+terrestrial>mixed,N Australia (Aboriginal),264,2.0,0.02,3.826197124501274e-05
+terrestrial>mixed,N Australia (Aboriginal),264,2.0,0.05,9.71416723276608e-05
+terrestrial>mixed,Luzon (Ayta),216,0.5,0.01,9.305433548689734e-05
+terrestrial>mixed,Luzon (Ayta),216,0.5,0.02,0.00018704460976726178
+terrestrial>mixed,Luzon (Ayta),216,0.5,0.05,0.0004748251458390751
+terrestrial>mixed,Luzon (Ayta),216,1.0,0.01,4.652825018247597e-05
+terrestrial>mixed,Luzon (Ayta),216,1.0,0.02,9.352667850337504e-05
+terrestrial>mixed,Luzon (Ayta),216,1.0,0.05,0.00023744076197729225
+terrestrial>mixed,Luzon (Ayta),216,2.0,0.01,2.3264395707323082e-05
+terrestrial>mixed,Luzon (Ayta),216,2.0,0.02,4.676443270779096e-05
+terrestrial>mixed,Luzon (Ayta),216,2.0,0.05,0.00011872742908980438
+terrestrial>mixed,Andamans (Onge),128,0.5,0.01,0.00015702416812557463
+terrestrial>mixed,Andamans (Onge),128,0.5,0.02,0.00031561748415553925
+terrestrial>mixed,Andamans (Onge),128,0.5,0.05,0.0008011366433465783
+terrestrial>mixed,Andamans (Onge),128,1.0,0.01,7.851516637846778e-05
+terrestrial>mixed,Andamans (Onge),128,1.0,0.02,0.00015782119584273335
+terrestrial>mixed,Andamans (Onge),128,1.0,0.05,0.0004006485813161653
+terrestrial>mixed,Andamans (Onge),128,2.0,0.01,3.925835379836595e-05
+terrestrial>mixed,Andamans (Onge),128,2.0,0.02,7.891371160828609e-05
+terrestrial>mixed,Andamans (Onge),128,2.0,0.05,0.00020034435958926622
+terrestrial>mixed,South India (AASI),70,0.5,0.01,0.0002871112286375599
+terrestrial>mixed,South India (AASI),70,0.5,0.02,0.0005770536495358636
+terrestrial>mixed,South India (AASI),70,0.5,0.05,0.0014644493428053185
+terrestrial>mixed,South India (AASI),70,1.0,0.01,0.00014356591990549727
+terrestrial>mixed,South India (AASI),70,1.0,0.02,0.0002885684606461769
+terrestrial>mixed,South India (AASI),70,1.0,0.05,0.0007324929443593975
+terrestrial>mixed,South India (AASI),70,2.0,0.01,7.178553653430786e-05
+terrestrial>mixed,South India (AASI),70,2.0,0.02,0.00014429464079479537
+terrestrial>mixed,South India (AASI),70,2.0,0.05,0.00036631356499361445
+terrestrial>mixed,North China (Tianyuan),184,0.5,0.01,0.0001092368142410205
+terrestrial>mixed,North China (Tianyuan),184,0.5,0.02,0.00021957053561638684
+terrestrial>mixed,North China (Tianyuan),184,0.5,0.05,0.0005573804143520489
+terrestrial>mixed,North China (Tianyuan),184,1.0,0.01,5.4619898787189314e-05
+terrestrial>mixed,North China (Tianyuan),184,1.0,0.02,0.00010979129487243
+terrestrial>mixed,North China (Tianyuan),184,1.0,0.05,0.00027872905211823173
+terrestrial>mixed,North China (Tianyuan),184,2.0,0.01,2.731032232039521e-05
+terrestrial>mixed,North China (Tianyuan),184,2.0,0.02,5.489715428497188e-05
+terrestrial>mixed,North China (Tianyuan),184,2.0,0.05,0.00013937423864829324
+mixed>coastal,New Guinea (Papuans),365,0.5,0.01,5.50688171008229e-05
+mixed>coastal,New Guinea (Papuans),365,0.5,0.02,0.0001106936391304103
+mixed>coastal,New Guinea (Papuans),365,0.5,0.05,0.0002810196539070331
+mixed>coastal,New Guinea (Papuans),365,1.0,0.01,2.7534787632732538e-05
+mixed>coastal,New Guinea (Papuans),365,1.0,0.02,5.534835128517823e-05
+mixed>coastal,New Guinea (Papuans),365,1.0,0.05,0.00014051969984651969
+mixed>coastal,New Guinea (Papuans),365,2.0,0.01,1.3767488588167787e-05
+mixed>coastal,New Guinea (Papuans),365,2.0,0.02,2.767455858321277e-05
+mixed>coastal,New Guinea (Papuans),365,2.0,0.05,7.02623183199691e-05
+mixed>coastal,N Australia (Aboriginal),312,0.5,0.01,6.442315456955949e-05
+mixed>coastal,N Australia (Aboriginal),312,0.5,0.02,0.0001294961487364743
+mixed>coastal,N Australia (Aboriginal),312,0.5,0.05,0.000328749119313021
+mixed>coastal,N Australia (Aboriginal),312,1.0,0.01,3.2212096094386133e-05
+mixed>coastal,N Australia (Aboriginal),312,1.0,0.02,6.475017066054356e-05
+mixed>coastal,N Australia (Aboriginal),312,1.0,0.05,0.0001643880713755319
+mixed>coastal,N Australia (Aboriginal),312,2.0,0.01,1.6106177751606943e-05
+mixed>coastal,N Australia (Aboriginal),312,2.0,0.02,3.2375609420265405e-05
+mixed>coastal,N Australia (Aboriginal),312,2.0,0.05,8.219741389514645e-05
+mixed>coastal,Luzon (Ayta),317,0.5,0.01,6.340704870078095e-05
+mixed>coastal,Luzon (Ayta),317,0.5,0.02,0.0001274537529005748
+mixed>coastal,Luzon (Ayta),317,0.5,0.05,0.0003235646409576187
+mixed>coastal,Luzon (Ayta),317,1.0,0.01,3.170402692298513e-05
+mixed>coastal,Luzon (Ayta),317,1.0,0.02,6.372890713712831e-05
+mixed>coastal,Luzon (Ayta),317,1.0,0.05,0.00016179540935601366
+mixed>coastal,Luzon (Ayta),317,2.0,0.01,1.5852139106709018e-05
+mixed>coastal,Luzon (Ayta),317,2.0,0.02,3.186496125640037e-05
+mixed>coastal,Luzon (Ayta),317,2.0,0.05,8.090097716206834e-05
+mixed>coastal,Andamans (Onge),161,0.5,0.01,0.0001248410992914506
+mixed>coastal,Andamans (Onge),161,0.5,0.02,0.0002509338191334365
+mixed>coastal,Andamans (Onge),161,0.5,0.05,0.0006369808227358886
+mixed>coastal,Andamans (Onge),161,1.0,0.01,6.242249792987042e-05
+mixed>coastal,Andamans (Onge),161,1.0,0.02,0.0001254747815271351
+mixed>coastal,Andamans (Onge),161,1.0,0.05,0.00031854114559859426
+mixed>coastal,Andamans (Onge),161,2.0,0.01,3.1211736051139916e-05
+mixed>coastal,Andamans (Onge),161,2.0,0.02,6.273935887712856e-05
+mixed>coastal,Andamans (Onge),161,2.0,0.05,0.00015928325837755164
+mixed>coastal,South India (AASI),71,0.5,0.01,0.00028306798090826923
+mixed>coastal,South India (AASI),71,0.5,0.02,0.000568928445774497
+mixed>coastal,South India (AASI),71,0.5,0.05,0.001443838193283642
+mixed>coastal,South India (AASI),71,1.0,0.01,0.00014154400780719278
+mixed>coastal,South India (AASI),71,1.0,0.02,0.0002845046943478202
+mixed>coastal,South India (AASI),71,1.0,0.05,0.0007221798685230763
+mixed>coastal,South India (AASI),71,2.0,0.01,7.077450841908028e-05
+mixed>coastal,South India (AASI),71,2.0,0.02,0.00014226246647852658
+mixed>coastal,South India (AASI),71,2.0,0.05,0.0003611551507830546
+mixed>coastal,North China (Tianyuan),290,0.5,0.01,6.931025899159504e-05
+mixed>coastal,North China (Tianyuan),290,0.5,0.02,0.00013931931014632415
+mixed>coastal,North China (Tianyuan),290,0.5,0.05,0.00035368429680260327
+mixed>coastal,North China (Tianyuan),290,1.0,0.01,3.465573000560607e-05
+mixed>coastal,North China (Tianyuan),290,1.0,0.02,6.966208147596298e-05
+mixed>coastal,North China (Tianyuan),290,1.0,0.05,0.00017685778773979255
+mixed>coastal,North China (Tianyuan),290,2.0,0.01,1.7328015132878072e-05
+mixed>coastal,North China (Tianyuan),290,2.0,0.02,3.483164735984534e-05
+mixed>coastal,North China (Tianyuan),290,2.0,0.05,8.843280405035348e-05
+mixed>terrestrial,New Guinea (Papuans),280,0.5,0.01,7.178553653430786e-05
+mixed>terrestrial,New Guinea (Papuans),280,0.5,0.02,0.00014429464079479537
+mixed>terrestrial,New Guinea (Papuans),280,0.5,0.05,0.00036631356499361445
+mixed>terrestrial,New Guinea (Papuans),280,1.0,0.01,3.589341243570576e-05
+mixed>terrestrial,New Guinea (Papuans),280,1.0,0.02,7.214992320303537e-05
+mixed>terrestrial,New Guinea (Papuans),280,1.0,0.05,0.00018317355877317532
+mixed>terrestrial,New Guinea (Papuans),280,2.0,0.01,1.7946867262863542e-05
+mixed>terrestrial,New Guinea (Papuans),280,2.0,0.02,3.607561232643608e-05
+mixed>terrestrial,New Guinea (Papuans),280,2.0,0.05,9.159097383981685e-05
+mixed>terrestrial,N Australia (Aboriginal),243,0.5,0.01,8.271539250237492e-05
+mixed>terrestrial,N Australia (Aboriginal),243,0.5,0.02,0.00016626360315652455
+mixed>terrestrial,N Australia (Aboriginal),243,0.5,0.05,0.00042207793203363764
+mixed>terrestrial,N Australia (Aboriginal),243,1.0,0.01,4.1358551516101905e-05
+mixed>terrestrial,N Australia (Aboriginal),243,1.0,0.02,8.313525731373783e-05
+mixed>terrestrial,N Australia (Aboriginal),243,1.0,0.05,0.00021106123944025779
+mixed>terrestrial,N Australia (Aboriginal),243,2.0,0.01,2.067948957862331e-05
+mixed>terrestrial,N Australia (Aboriginal),243,2.0,0.02,4.156849262670903e-05
+mixed>terrestrial,N Australia (Aboriginal),243,2.0,0.05,0.00010553618866371295
+mixed>terrestrial,Luzon (Ayta),204,0.5,0.01,9.852785025865618e-05
+mixed>terrestrial,Luzon (Ayta),204,0.5,0.02,0.00019804614428764467
+mixed>terrestrial,Luzon (Ayta),204,0.5,0.05,0.0005027490145126379
+mixed>terrestrial,Luzon (Ayta),204,1.0,0.01,4.926513865621818e-05
+mixed>terrestrial,Luzon (Ayta),204,1.0,0.02,9.902797541372355e-05
+mixed>terrestrial,Luzon (Ayta),204,1.0,0.05,0.0002514061097722564
+mixed>terrestrial,Luzon (Ayta),204,2.0,0.01,2.463287271736725e-05
+mixed>terrestrial,Luzon (Ayta),204,2.0,0.02,4.951521358509403e-05
+mixed>terrestrial,Luzon (Ayta),204,2.0,0.05,0.00012571095650848463
+mixed>terrestrial,Andamans (Onge),127,0.5,0.01,0.00015826048105560542
+mixed>terrestrial,Andamans (Onge),127,0.5,0.02,0.00031810226588424584
+mixed>terrestrial,Andamans (Onge),127,0.5,0.05,0.0008074422584710694
+mixed>terrestrial,Andamans (Onge),127,1.0,0.01,7.913337157305911e-05
+mixed>terrestrial,Andamans (Onge),127,1.0,0.02,0.00015906378358576667
+mixed>terrestrial,Andamans (Onge),127,1.0,0.05,0.0004038026575287068
+mixed>terrestrial,Andamans (Onge),127,2.0,0.01,3.9567468578805e-05
+mixed>terrestrial,Andamans (Onge),127,2.0,0.02,7.953505470537081e-05
+mixed>terrestrial,Andamans (Onge),127,2.0,0.05,0.00020192171495381217
+mixed>terrestrial,South India (AASI),67,0.5,0.01,0.00029996502697005045
+mixed>terrestrial,South India (AASI),67,0.5,0.02,0.0006028840823905091
+mixed>terrestrial,South India (AASI),67,0.5,0.05,0.0015299715144648784
+mixed>terrestrial,South India (AASI),67,1.0,0.01,0.00014999376254942742
+mixed>terrestrial,South India (AASI),67,1.0,0.02,0.00030148748854808005
+mixed>terrestrial,South India (AASI),67,1.0,0.05,0.0007652785828871078
+mixed>terrestrial,South India (AASI),67,2.0,0.01,7.499969375179827e-05
+mixed>terrestrial,South India (AASI),67,2.0,0.02,0.00015075510782536217
+mixed>terrestrial,South India (AASI),67,2.0,0.05,0.00038271252588228943
+mixed>terrestrial,North China (Tianyuan),178,0.5,0.01,0.0001129187461478276
+mixed>terrestrial,North China (Tianyuan),178,0.5,0.02,0.0002269709496286465
+mixed>terrestrial,North China (Tianyuan),178,0.5,0.05,0.0005761631046776738
+mixed>terrestrial,North China (Tianyuan),178,1.0,0.01,5.646096699429837e-05
+mixed>terrestrial,North China (Tianyuan),178,1.0,0.02,0.00011349191502174616
+mixed>terrestrial,North China (Tianyuan),178,1.0,0.05,0.0002881230597876483
+mixed>terrestrial,North China (Tianyuan),178,2.0,0.01,2.8230881988555723e-05
+mixed>terrestrial,North China (Tianyuan),178,2.0,0.02,5.674756765405853e-05
+mixed>terrestrial,North China (Tianyuan),178,2.0,0.05,0.00014407190825116434
+mixed>mixed,New Guinea (Papuans),299,0.5,0.01,6.722406714043672e-05
+mixed>mixed,New Guinea (Papuans),299,0.5,0.02,0.00013512603565823955
+mixed>mixed,New Guinea (Papuans),299,0.5,0.05,0.0003430401073970524
+mixed>mixed,New Guinea (Papuans),299,1.0,0.01,3.361259847356468e-05
+mixed>mixed,New Guinea (Papuans),299,1.0,0.02,6.75653003640031e-05
+mixed>mixed,New Guinea (Papuans),299,1.0,0.05,0.00017153476578646298
+mixed>mixed,New Guinea (Papuans),299,2.0,0.01,1.6806440464978145e-05
+mixed>mixed,New Guinea (Papuans),299,2.0,0.02,3.3783220835026384e-05
+mixed>mixed,New Guinea (Papuans),299,2.0,0.05,8.577106123064393e-05
+mixed>mixed,N Australia (Aboriginal),264,0.5,0.01,7.613600948797039e-05
+mixed>mixed,N Australia (Aboriginal),264,0.5,0.02,0.00015303910133335208
+mixed>mixed,N Australia (Aboriginal),264,0.5,0.05,0.0003885100739503544
+mixed>mixed,N Australia (Aboriginal),264,1.0,0.01,3.806872935807615e-05
+mixed>mixed,N Australia (Aboriginal),264,1.0,0.02,7.652247851153149e-05
+mixed>mixed,N Australia (Aboriginal),264,1.0,0.05,0.00019427390815085488
+mixed>mixed,N Australia (Aboriginal),264,2.0,0.01,1.903454583596087e-05
+mixed>mixed,N Australia (Aboriginal),264,2.0,0.02,3.826197124501274e-05
+mixed>mixed,N Australia (Aboriginal),264,2.0,0.05,9.71416723276608e-05
+mixed>mixed,Luzon (Ayta),217,0.5,0.01,9.262553352495928e-05
+mixed>mixed,Luzon (Ayta),217,0.5,0.02,0.00018618273328585566
+mixed>mixed,Luzon (Ayta),217,0.5,0.05,0.00047263752870529974
+mixed>mixed,Luzon (Ayta),217,1.0,0.01,4.6313839248357525e-05
+mixed>mixed,Luzon (Ayta),217,1.0,0.02,9.309570004767398e-05
+mixed>mixed,Luzon (Ayta),217,1.0,0.05,0.00023634669423255872
+mixed>mixed,Luzon (Ayta),217,2.0,0.01,2.315718775180997e-05
+mixed>mixed,Luzon (Ayta),217,2.0,0.02,4.654893342537214e-05
+mixed>mixed,Luzon (Ayta),217,2.0,0.05,0.00011818033041155473
+mixed>mixed,Andamans (Onge),129,0.5,0.01,0.00015580702134454505
+mixed>mixed,Andamans (Onge),129,0.5,0.02,0.0003131712201415171
+mixed>mixed,Andamans (Onge),129,0.5,0.05,0.0007949287508246528
+mixed>mixed,Andamans (Onge),129,1.0,0.01,7.790654538719632e-05
+mixed>mixed,Andamans (Onge),129,1.0,0.02,0.00015659787151744986
+mixed>mixed,Andamans (Onge),129,1.0,0.05,0.0003975433957881247
+mixed>mixed,Andamans (Onge),129,2.0,0.01,3.8954031401861045e-05
+mixed>mixed,Andamans (Onge),129,2.0,0.02,7.830200136038634e-05
+mixed>mixed,Andamans (Onge),129,2.0,0.05,0.00019879145691570344
+mixed>mixed,South India (AASI),70,0.5,0.01,0.0002871112286375599
+mixed>mixed,South India (AASI),70,0.5,0.02,0.0005770536495358636
+mixed>mixed,South India (AASI),70,0.5,0.05,0.0014644493428053185
+mixed>mixed,South India (AASI),70,1.0,0.01,0.00014356591990549727
+mixed>mixed,South India (AASI),70,1.0,0.02,0.0002885684606461769
+mixed>mixed,South India (AASI),70,1.0,0.05,0.0007324929443593975
+mixed>mixed,South India (AASI),70,2.0,0.01,7.178553653430786e-05
+mixed>mixed,South India (AASI),70,2.0,0.02,0.00014429464079479537
+mixed>mixed,South India (AASI),70,2.0,0.05,0.00036631356499361445
+mixed>mixed,North China (Tianyuan),185,0.5,0.01,0.0001086463770522128
+mixed>mixed,North China (Tianyuan),185,0.5,0.02,0.00021838379746208503
+mixed>mixed,North China (Tianyuan),185,0.5,0.05,0.0005543683825213197
+mixed>mixed,North China (Tianyuan),185,1.0,0.01,5.4324664110594334e-05
+mixed>mixed,North China (Tianyuan),185,1.0,0.02,0.00010919786081742267
+mixed>mixed,North China (Tianyuan),185,1.0,0.05,0.0002772226174504455
+mixed>mixed,North China (Tianyuan),185,2.0,0.01,2.7162700961480546e-05
+mixed>mixed,North China (Tianyuan),185,2.0,0.02,5.460042101168572e-05
+mixed>mixed,North China (Tianyuan),185,2.0,0.05,0.00013862091660454823

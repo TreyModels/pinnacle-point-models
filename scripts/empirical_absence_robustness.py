@@ -5,7 +5,7 @@ from scipy.stats import betabinom
 
 ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'results/robustness'
 with (OUT/'absence_sensitivity.csv').open('w',newline='') as f:
-    writer=csv.writer(f); writer.writerow(['case','reference','preservation_factor','effort','P_at_most','threshold_effort'])
+    writer=csv.writer(f,lineterminator='\n'); writer.writerow(['case','reference','preservation_factor','effort','P_at_most','threshold_effort'])
     for name,k,e in [('earliest beads',1,1.29),('rich beads',48,7.77),('earliest marine shell',4,1.29)]:
         for p in (1.,.5,.25,.1):
             for v in (.5,1.,2.,4.,6.9):

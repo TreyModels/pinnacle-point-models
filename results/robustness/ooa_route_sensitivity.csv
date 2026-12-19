@@ -1,0 +1,1171 @@
+model,scenario,stratum,metric,n,mean,lo,hi
+hand,L,all,coastal wins,400,0.75,0.7075,0.7925
+hand,L,all,both reach,400,0.98,0.965,0.9925
+hand,L,all,mixed wins,400,0.985,0.9725,0.995
+hand,L,all,coastal passes (None),400,0.4975,0.4475,0.5475624999999996
+hand,L,all,coastal passes (65000),400,0.3325,0.285,0.38
+hand,L,all,coastal passes (70000),400,0.3325,0.285,0.38
+hand,L,all,coastal passes (75000),400,0.2875,0.2449375,0.3325
+hand,L,all,terrestrial passes (None),400,0.475,0.42743749999999997,0.525
+hand,L,all,terrestrial passes (65000),400,0.475,0.42743749999999997,0.525
+hand,L,all,terrestrial passes (70000),400,0.475,0.42743749999999997,0.525
+hand,L,all,terrestrial passes (75000),400,0.4375,0.39,0.4875
+hand,L,all,mixed passes (None),400,0.6225,0.575,0.6725
+hand,L,all,mixed passes (65000),400,0.6225,0.575,0.6725
+hand,L,all,mixed passes (70000),400,0.6225,0.575,0.6725
+hand,L,all,mixed passes (75000),400,0.5425,0.495,0.5925
+hand,L,t0 Q1,coastal wins,100,0.72,0.63,0.8002499999999987
+hand,L,t0 Q1,both reach,100,0.93,0.88,0.98
+hand,L,t0 Q1,mixed wins,100,1.0,1.0,1.0
+hand,L,t0 Q1,coastal passes (None),100,0.22,0.14,0.3
+hand,L,t0 Q1,coastal passes (65000),100,0.12,0.06,0.19
+hand,L,t0 Q1,coastal passes (70000),100,0.12,0.06,0.19
+hand,L,t0 Q1,coastal passes (75000),100,0.0,0.0,0.0
+hand,L,t0 Q1,terrestrial passes (None),100,0.15,0.08,0.22
+hand,L,t0 Q1,terrestrial passes (65000),100,0.15,0.08,0.22
+hand,L,t0 Q1,terrestrial passes (70000),100,0.15,0.08,0.22
+hand,L,t0 Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,L,t0 Q1,mixed passes (None),100,0.32,0.23,0.41
+hand,L,t0 Q1,mixed passes (65000),100,0.32,0.23,0.41
+hand,L,t0 Q1,mixed passes (70000),100,0.32,0.23,0.41
+hand,L,t0 Q1,mixed passes (75000),100,0.0,0.0,0.0
+hand,L,t0 Q2,coastal wins,100,0.67,0.57,0.76
+hand,L,t0 Q2,both reach,100,0.99,0.97,1.0
+hand,L,t0 Q2,mixed wins,100,0.98,0.95,1.0
+hand,L,t0 Q2,coastal passes (None),100,0.44,0.35,0.54
+hand,L,t0 Q2,coastal passes (65000),100,0.33,0.24,0.42
+hand,L,t0 Q2,coastal passes (70000),100,0.33,0.24,0.42
+hand,L,t0 Q2,coastal passes (75000),100,0.28,0.2,0.37
+hand,L,t0 Q2,terrestrial passes (None),100,0.46,0.36,0.56
+hand,L,t0 Q2,terrestrial passes (65000),100,0.46,0.36,0.56
+hand,L,t0 Q2,terrestrial passes (70000),100,0.46,0.36,0.56
+hand,L,t0 Q2,terrestrial passes (75000),100,0.46,0.36,0.56
+hand,L,t0 Q2,mixed passes (None),100,0.54,0.44,0.64
+hand,L,t0 Q2,mixed passes (65000),100,0.54,0.44,0.64
+hand,L,t0 Q2,mixed passes (70000),100,0.54,0.44,0.64
+hand,L,t0 Q2,mixed passes (75000),100,0.54,0.44,0.64
+hand,L,t0 Q3,coastal wins,100,0.8,0.72,0.88
+hand,L,t0 Q3,both reach,100,1.0,1.0,1.0
+hand,L,t0 Q3,mixed wins,100,0.98,0.95,1.0
+hand,L,t0 Q3,coastal passes (None),100,0.63,0.54,0.7202499999999986
+hand,L,t0 Q3,coastal passes (65000),100,0.42,0.33,0.52
+hand,L,t0 Q3,coastal passes (70000),100,0.42,0.33,0.52
+hand,L,t0 Q3,coastal passes (75000),100,0.41,0.32,0.51
+hand,L,t0 Q3,terrestrial passes (None),100,0.6,0.51,0.7
+hand,L,t0 Q3,terrestrial passes (65000),100,0.6,0.51,0.7
+hand,L,t0 Q3,terrestrial passes (70000),100,0.6,0.51,0.7
+hand,L,t0 Q3,terrestrial passes (75000),100,0.6,0.51,0.7
+hand,L,t0 Q3,mixed passes (None),100,0.82,0.74,0.89
+hand,L,t0 Q3,mixed passes (65000),100,0.82,0.74,0.89
+hand,L,t0 Q3,mixed passes (70000),100,0.82,0.74,0.89
+hand,L,t0 Q3,mixed passes (75000),100,0.82,0.74,0.89
+hand,L,t0 Q4,coastal wins,100,0.81,0.73,0.88
+hand,L,t0 Q4,both reach,100,1.0,1.0,1.0
+hand,L,t0 Q4,mixed wins,100,0.98,0.95,1.0
+hand,L,t0 Q4,coastal passes (None),100,0.7,0.61,0.79
+hand,L,t0 Q4,coastal passes (65000),100,0.46,0.36,0.55
+hand,L,t0 Q4,coastal passes (70000),100,0.46,0.36,0.55
+hand,L,t0 Q4,coastal passes (75000),100,0.46,0.36,0.55
+hand,L,t0 Q4,terrestrial passes (None),100,0.69,0.6,0.78
+hand,L,t0 Q4,terrestrial passes (65000),100,0.69,0.6,0.78
+hand,L,t0 Q4,terrestrial passes (70000),100,0.69,0.6,0.78
+hand,L,t0 Q4,terrestrial passes (75000),100,0.69,0.6,0.78
+hand,L,t0 Q4,mixed passes (None),100,0.81,0.73,0.89
+hand,L,t0 Q4,mixed passes (65000),100,0.81,0.73,0.89
+hand,L,t0 Q4,mixed passes (70000),100,0.81,0.73,0.89
+hand,L,t0 Q4,mixed passes (75000),100,0.81,0.73,0.89
+hand,L,c_adv Q1,coastal wins,100,0.36,0.27,0.45
+hand,L,c_adv Q1,both reach,100,0.96,0.92,0.99
+hand,L,c_adv Q1,mixed wins,100,0.99,0.97,1.0
+hand,L,c_adv Q1,coastal passes (None),100,0.36,0.27,0.45
+hand,L,c_adv Q1,coastal passes (65000),100,0.28,0.2,0.37
+hand,L,c_adv Q1,coastal passes (70000),100,0.28,0.2,0.37
+hand,L,c_adv Q1,coastal passes (75000),100,0.22,0.14,0.3
+hand,L,c_adv Q1,terrestrial passes (None),100,0.43,0.33,0.53
+hand,L,c_adv Q1,terrestrial passes (65000),100,0.43,0.33,0.53
+hand,L,c_adv Q1,terrestrial passes (70000),100,0.43,0.33,0.53
+hand,L,c_adv Q1,terrestrial passes (75000),100,0.39,0.29,0.48
+hand,L,c_adv Q1,mixed passes (None),100,0.55,0.45,0.64
+hand,L,c_adv Q1,mixed passes (65000),100,0.55,0.45,0.64
+hand,L,c_adv Q1,mixed passes (70000),100,0.55,0.45,0.64
+hand,L,c_adv Q1,mixed passes (75000),100,0.48,0.38,0.5702499999999986
+hand,L,c_adv Q2,coastal wins,100,0.79,0.71,0.86
+hand,L,c_adv Q2,both reach,100,0.98,0.95,1.0
+hand,L,c_adv Q2,mixed wins,100,0.99,0.97,1.0
+hand,L,c_adv Q2,coastal passes (None),100,0.41,0.31,0.51
+hand,L,c_adv Q2,coastal passes (65000),100,0.29,0.2,0.39
+hand,L,c_adv Q2,coastal passes (70000),100,0.29,0.2,0.39
+hand,L,c_adv Q2,coastal passes (75000),100,0.26,0.17,0.35
+hand,L,c_adv Q2,terrestrial passes (None),100,0.41,0.31,0.51
+hand,L,c_adv Q2,terrestrial passes (65000),100,0.41,0.31,0.51
+hand,L,c_adv Q2,terrestrial passes (70000),100,0.41,0.31,0.51
+hand,L,c_adv Q2,terrestrial passes (75000),100,0.36,0.27,0.46
+hand,L,c_adv Q2,mixed passes (None),100,0.54,0.44,0.64
+hand,L,c_adv Q2,mixed passes (65000),100,0.54,0.44,0.64
+hand,L,c_adv Q2,mixed passes (70000),100,0.54,0.44,0.64
+hand,L,c_adv Q2,mixed passes (75000),100,0.44,0.34,0.54
+hand,L,c_adv Q3,coastal wins,100,0.9,0.84,0.96
+hand,L,c_adv Q3,both reach,100,0.99,0.97,1.0
+hand,L,c_adv Q3,mixed wins,100,0.99,0.97,1.0
+hand,L,c_adv Q3,coastal passes (None),100,0.63,0.53,0.72
+hand,L,c_adv Q3,coastal passes (65000),100,0.41,0.32,0.51
+hand,L,c_adv Q3,coastal passes (70000),100,0.41,0.32,0.51
+hand,L,c_adv Q3,coastal passes (75000),100,0.35,0.26,0.45
+hand,L,c_adv Q3,terrestrial passes (None),100,0.58,0.48,0.68
+hand,L,c_adv Q3,terrestrial passes (65000),100,0.58,0.48,0.68
+hand,L,c_adv Q3,terrestrial passes (70000),100,0.58,0.48,0.68
+hand,L,c_adv Q3,terrestrial passes (75000),100,0.54,0.44,0.6302499999999986
+hand,L,c_adv Q3,mixed passes (None),100,0.71,0.62,0.8
+hand,L,c_adv Q3,mixed passes (65000),100,0.71,0.62,0.8
+hand,L,c_adv Q3,mixed passes (70000),100,0.71,0.62,0.8
+hand,L,c_adv Q3,mixed passes (75000),100,0.63,0.54,0.73
+hand,L,c_adv Q4,coastal wins,100,0.95,0.91,0.99
+hand,L,c_adv Q4,both reach,100,0.99,0.96975,1.0
+hand,L,c_adv Q4,mixed wins,100,0.97,0.93,1.0
+hand,L,c_adv Q4,coastal passes (None),100,0.59,0.5,0.69
+hand,L,c_adv Q4,coastal passes (65000),100,0.35,0.26,0.44
+hand,L,c_adv Q4,coastal passes (70000),100,0.35,0.26,0.44
+hand,L,c_adv Q4,coastal passes (75000),100,0.32,0.23,0.41
+hand,L,c_adv Q4,terrestrial passes (None),100,0.48,0.39,0.58
+hand,L,c_adv Q4,terrestrial passes (65000),100,0.48,0.39,0.58
+hand,L,c_adv Q4,terrestrial passes (70000),100,0.48,0.39,0.58
+hand,L,c_adv Q4,terrestrial passes (75000),100,0.46,0.37,0.56
+hand,L,c_adv Q4,mixed passes (None),100,0.69,0.6,0.78
+hand,L,c_adv Q4,mixed passes (65000),100,0.69,0.6,0.78
+hand,L,c_adv Q4,mixed passes (70000),100,0.69,0.6,0.78
+hand,L,c_adv Q4,mixed passes (75000),100,0.62,0.53,0.71
+hand,L,inland_frac Q1,coastal wins,100,0.67,0.58,0.76
+hand,L,inland_frac Q1,both reach,100,0.97,0.93,1.0
+hand,L,inland_frac Q1,mixed wins,100,0.98,0.95,1.0
+hand,L,inland_frac Q1,coastal passes (None),100,0.49,0.39,0.59
+hand,L,inland_frac Q1,coastal passes (65000),100,0.08,0.03,0.13
+hand,L,inland_frac Q1,coastal passes (70000),100,0.08,0.03,0.13
+hand,L,inland_frac Q1,coastal passes (75000),100,0.08,0.03,0.13
+hand,L,inland_frac Q1,terrestrial passes (None),100,0.46,0.36,0.56
+hand,L,inland_frac Q1,terrestrial passes (65000),100,0.46,0.36,0.56
+hand,L,inland_frac Q1,terrestrial passes (70000),100,0.46,0.36,0.56
+hand,L,inland_frac Q1,terrestrial passes (75000),100,0.41,0.31,0.51
+hand,L,inland_frac Q1,mixed passes (None),100,0.61,0.51,0.71
+hand,L,inland_frac Q1,mixed passes (65000),100,0.61,0.51,0.71
+hand,L,inland_frac Q1,mixed passes (70000),100,0.61,0.51,0.71
+hand,L,inland_frac Q1,mixed passes (75000),100,0.51,0.41,0.61
+hand,L,inland_frac Q2,coastal wins,100,0.76,0.6797500000000001,0.84
+hand,L,inland_frac Q2,both reach,100,0.98,0.95,1.0
+hand,L,inland_frac Q2,mixed wins,100,1.0,1.0,1.0
+hand,L,inland_frac Q2,coastal passes (None),100,0.5,0.4,0.6
+hand,L,inland_frac Q2,coastal passes (65000),100,0.3,0.21,0.4
+hand,L,inland_frac Q2,coastal passes (70000),100,0.3,0.21,0.4
+hand,L,inland_frac Q2,coastal passes (75000),100,0.25,0.16,0.34
+hand,L,inland_frac Q2,terrestrial passes (None),100,0.48,0.38,0.58
+hand,L,inland_frac Q2,terrestrial passes (65000),100,0.48,0.38,0.58
+hand,L,inland_frac Q2,terrestrial passes (70000),100,0.48,0.38,0.58
+hand,L,inland_frac Q2,terrestrial passes (75000),100,0.43,0.33,0.52
+hand,L,inland_frac Q2,mixed passes (None),100,0.64,0.54,0.73
+hand,L,inland_frac Q2,mixed passes (65000),100,0.64,0.54,0.73
+hand,L,inland_frac Q2,mixed passes (70000),100,0.64,0.54,0.73
+hand,L,inland_frac Q2,mixed passes (75000),100,0.56,0.46,0.65
+hand,L,inland_frac Q3,coastal wins,100,0.8,0.72,0.87
+hand,L,inland_frac Q3,both reach,100,0.98,0.95,1.0
+hand,L,inland_frac Q3,mixed wins,100,1.0,1.0,1.0
+hand,L,inland_frac Q3,coastal passes (None),100,0.49,0.39,0.59
+hand,L,inland_frac Q3,coastal passes (65000),100,0.44,0.34,0.54
+hand,L,inland_frac Q3,coastal passes (70000),100,0.44,0.34,0.54
+hand,L,inland_frac Q3,coastal passes (75000),100,0.43,0.33,0.53
+hand,L,inland_frac Q3,terrestrial passes (None),100,0.5,0.4,0.6
+hand,L,inland_frac Q3,terrestrial passes (65000),100,0.5,0.4,0.6
+hand,L,inland_frac Q3,terrestrial passes (70000),100,0.5,0.4,0.6
+hand,L,inland_frac Q3,terrestrial passes (75000),100,0.49,0.39,0.59
+hand,L,inland_frac Q3,mixed passes (None),100,0.66,0.57,0.75
+hand,L,inland_frac Q3,mixed passes (65000),100,0.66,0.57,0.75
+hand,L,inland_frac Q3,mixed passes (70000),100,0.66,0.57,0.75
+hand,L,inland_frac Q3,mixed passes (75000),100,0.61,0.52,0.71
+hand,L,inland_frac Q4,coastal wins,100,0.77,0.68,0.85
+hand,L,inland_frac Q4,both reach,100,0.99,0.97,1.0
+hand,L,inland_frac Q4,mixed wins,100,0.96,0.92,0.9902499999999986
+hand,L,inland_frac Q4,coastal passes (None),100,0.51,0.42,0.61
+hand,L,inland_frac Q4,coastal passes (65000),100,0.51,0.42,0.61
+hand,L,inland_frac Q4,coastal passes (70000),100,0.51,0.42,0.61
+hand,L,inland_frac Q4,coastal passes (75000),100,0.39,0.3,0.49
+hand,L,inland_frac Q4,terrestrial passes (None),100,0.46,0.36,0.56
+hand,L,inland_frac Q4,terrestrial passes (65000),100,0.46,0.36,0.56
+hand,L,inland_frac Q4,terrestrial passes (70000),100,0.46,0.36,0.56
+hand,L,inland_frac Q4,terrestrial passes (75000),100,0.42,0.32,0.52
+hand,L,inland_frac Q4,mixed passes (None),100,0.58,0.48,0.68
+hand,L,inland_frac Q4,mixed passes (65000),100,0.58,0.48,0.68
+hand,L,inland_frac Q4,mixed passes (70000),100,0.58,0.48,0.68
+hand,L,inland_frac Q4,mixed passes (75000),100,0.49,0.4,0.5902499999999986
+hand,S,all,coastal wins,400,0.2175,0.1775,0.26
+hand,S,all,both reach,400,0.465,0.4125,0.5125
+hand,S,all,mixed wins,400,0.7325,0.69,0.775
+hand,S,all,coastal passes (None),400,0.0,0.0,0.0
+hand,S,all,coastal passes (65000),400,0.0,0.0,0.0
+hand,S,all,coastal passes (70000),400,0.0,0.0,0.0
+hand,S,all,coastal passes (75000),400,0.0,0.0,0.0
+hand,S,all,terrestrial passes (None),400,0.0,0.0,0.0
+hand,S,all,terrestrial passes (65000),400,0.0,0.0,0.0
+hand,S,all,terrestrial passes (70000),400,0.0,0.0,0.0
+hand,S,all,terrestrial passes (75000),400,0.0,0.0,0.0
+hand,S,all,mixed passes (None),400,0.0,0.0,0.0
+hand,S,all,mixed passes (65000),400,0.0,0.0,0.0
+hand,S,all,mixed passes (70000),400,0.0,0.0,0.0
+hand,S,all,mixed passes (75000),400,0.0,0.0,0.0
+hand,S,t0 Q1,coastal wins,100,0.17,0.1,0.25
+hand,S,t0 Q1,both reach,100,0.46,0.36,0.56
+hand,S,t0 Q1,mixed wins,100,0.71,0.62,0.8
+hand,S,t0 Q1,coastal passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q1,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q1,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q1,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q1,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q1,mixed passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q1,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q1,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q1,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q2,coastal wins,100,0.22,0.14,0.3
+hand,S,t0 Q2,both reach,100,0.46,0.37,0.56
+hand,S,t0 Q2,mixed wins,100,0.72,0.63,0.81
+hand,S,t0 Q2,coastal passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q2,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q2,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q2,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q2,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q2,mixed passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q2,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q2,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q2,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q3,coastal wins,100,0.17,0.1,0.25
+hand,S,t0 Q3,both reach,100,0.39,0.3,0.49
+hand,S,t0 Q3,mixed wins,100,0.66,0.57,0.75
+hand,S,t0 Q3,coastal passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q3,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q3,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q3,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q3,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q3,mixed passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q3,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q3,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q3,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q4,coastal wins,100,0.31,0.22,0.4
+hand,S,t0 Q4,both reach,100,0.55,0.46,0.65
+hand,S,t0 Q4,mixed wins,100,0.84,0.77,0.91
+hand,S,t0 Q4,coastal passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q4,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q4,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q4,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q4,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,t0 Q4,mixed passes (None),100,0.0,0.0,0.0
+hand,S,t0 Q4,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,t0 Q4,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,t0 Q4,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,coastal wins,100,0.15,0.08,0.22
+hand,S,c_adv Q1,both reach,100,0.43,0.33,0.53
+hand,S,c_adv Q1,mixed wins,100,0.65,0.56,0.74
+hand,S,c_adv Q1,coastal passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q1,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,mixed passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q1,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q1,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,coastal wins,100,0.13,0.07,0.2
+hand,S,c_adv Q2,both reach,100,0.39,0.3,0.49
+hand,S,c_adv Q2,mixed wins,100,0.67,0.58,0.76
+hand,S,c_adv Q2,coastal passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q2,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,mixed passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q2,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q2,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,coastal wins,100,0.21,0.13,0.3
+hand,S,c_adv Q3,both reach,100,0.53,0.44,0.63
+hand,S,c_adv Q3,mixed wins,100,0.78,0.7,0.86
+hand,S,c_adv Q3,coastal passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q3,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,mixed passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q3,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q3,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,coastal wins,100,0.38,0.29,0.48
+hand,S,c_adv Q4,both reach,100,0.51,0.42,0.6
+hand,S,c_adv Q4,mixed wins,100,0.83,0.76,0.9
+hand,S,c_adv Q4,coastal passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q4,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,mixed passes (None),100,0.0,0.0,0.0
+hand,S,c_adv Q4,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,c_adv Q4,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,coastal wins,100,0.1,0.04,0.16
+hand,S,inland_frac Q1,both reach,100,0.44,0.34,0.53
+hand,S,inland_frac Q1,mixed wins,100,0.72,0.63,0.8
+hand,S,inland_frac Q1,coastal passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,mixed passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q1,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,coastal wins,100,0.1,0.04,0.16
+hand,S,inland_frac Q2,both reach,100,0.47,0.37,0.56
+hand,S,inland_frac Q2,mixed wins,100,0.73,0.64,0.82
+hand,S,inland_frac Q2,coastal passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,mixed passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q2,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,coastal wins,100,0.3,0.22,0.39
+hand,S,inland_frac Q3,both reach,100,0.43,0.34,0.52
+hand,S,inland_frac Q3,mixed wins,100,0.73,0.64975,0.81
+hand,S,inland_frac Q3,coastal passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,mixed passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q3,mixed passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,coastal wins,100,0.37,0.28,0.46
+hand,S,inland_frac Q4,both reach,100,0.52,0.42,0.62
+hand,S,inland_frac Q4,mixed wins,100,0.75,0.66,0.83
+hand,S,inland_frac Q4,coastal passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,coastal passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,coastal passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,coastal passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,terrestrial passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,mixed passes (None),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,mixed passes (65000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,mixed passes (70000),100,0.0,0.0,0.0
+hand,S,inland_frac Q4,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,L,all,coastal wins,400,0.825,0.7875,0.8600624999999996
+loveclim,L,all,both reach,400,0.9,0.8675,0.9275
+loveclim,L,all,mixed wins,400,0.9875,0.975,0.9975
+loveclim,L,all,coastal passes (None),400,0.4875,0.4375,0.5375
+loveclim,L,all,coastal passes (65000),400,0.1,0.0725,0.1325
+loveclim,L,all,coastal passes (70000),400,0.1,0.0725,0.1325
+loveclim,L,all,coastal passes (75000),400,0.1,0.0725,0.1325
+loveclim,L,all,terrestrial passes (None),400,0.3925,0.345,0.445
+loveclim,L,all,terrestrial passes (65000),400,0.2225,0.185,0.265
+loveclim,L,all,terrestrial passes (70000),400,0.2225,0.185,0.265
+loveclim,L,all,terrestrial passes (75000),400,0.2225,0.185,0.265
+loveclim,L,all,mixed passes (None),400,0.6075,0.56,0.655
+loveclim,L,all,mixed passes (65000),400,0.2975,0.255,0.345
+loveclim,L,all,mixed passes (70000),400,0.2975,0.255,0.345
+loveclim,L,all,mixed passes (75000),400,0.2975,0.255,0.345
+loveclim,L,t0 Q1,coastal wins,100,0.99,0.97,1.0
+loveclim,L,t0 Q1,both reach,100,0.96,0.92,0.99
+loveclim,L,t0 Q1,mixed wins,100,1.0,1.0,1.0
+loveclim,L,t0 Q1,coastal passes (None),100,0.21,0.13,0.28024999999999867
+loveclim,L,t0 Q1,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,terrestrial passes (None),100,0.06,0.02,0.11
+loveclim,L,t0 Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,mixed passes (None),100,0.32,0.23,0.41
+loveclim,L,t0 Q1,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,L,t0 Q1,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,coastal wins,100,0.9,0.84,0.95
+loveclim,L,t0 Q2,both reach,100,0.75,0.66,0.83
+loveclim,L,t0 Q2,mixed wins,100,0.98,0.95,1.0
+loveclim,L,t0 Q2,coastal passes (None),100,0.41,0.32,0.51
+loveclim,L,t0 Q2,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,terrestrial passes (None),100,0.2,0.13,0.28
+loveclim,L,t0 Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,L,t0 Q2,mixed passes (None),100,0.49,0.4,0.59
+loveclim,L,t0 Q2,mixed passes (65000),100,0.02,0.0,0.05
+loveclim,L,t0 Q2,mixed passes (70000),100,0.02,0.0,0.05
+loveclim,L,t0 Q2,mixed passes (75000),100,0.02,0.0,0.05
+loveclim,L,t0 Q3,coastal wins,100,0.84,0.77,0.91
+loveclim,L,t0 Q3,both reach,100,0.91,0.85,0.96
+loveclim,L,t0 Q3,mixed wins,100,0.99,0.97,1.0
+loveclim,L,t0 Q3,coastal passes (None),100,0.62,0.53,0.72
+loveclim,L,t0 Q3,coastal passes (65000),100,0.09,0.04,0.15
+loveclim,L,t0 Q3,coastal passes (70000),100,0.09,0.04,0.15
+loveclim,L,t0 Q3,coastal passes (75000),100,0.09,0.04,0.15
+loveclim,L,t0 Q3,terrestrial passes (None),100,0.56,0.47,0.66
+loveclim,L,t0 Q3,terrestrial passes (65000),100,0.19,0.12,0.28
+loveclim,L,t0 Q3,terrestrial passes (70000),100,0.19,0.12,0.28
+loveclim,L,t0 Q3,terrestrial passes (75000),100,0.19,0.12,0.28
+loveclim,L,t0 Q3,mixed passes (None),100,0.76,0.68,0.84
+loveclim,L,t0 Q3,mixed passes (65000),100,0.34,0.25,0.44
+loveclim,L,t0 Q3,mixed passes (70000),100,0.34,0.25,0.44
+loveclim,L,t0 Q3,mixed passes (75000),100,0.34,0.25,0.44
+loveclim,L,t0 Q4,coastal wins,100,0.57,0.47,0.67
+loveclim,L,t0 Q4,both reach,100,0.98,0.95,1.0
+loveclim,L,t0 Q4,mixed wins,100,0.98,0.95,1.0
+loveclim,L,t0 Q4,coastal passes (None),100,0.71,0.62,0.8
+loveclim,L,t0 Q4,coastal passes (65000),100,0.31,0.22,0.4
+loveclim,L,t0 Q4,coastal passes (70000),100,0.31,0.22,0.4
+loveclim,L,t0 Q4,coastal passes (75000),100,0.31,0.22,0.4
+loveclim,L,t0 Q4,terrestrial passes (None),100,0.75,0.66,0.83
+loveclim,L,t0 Q4,terrestrial passes (65000),100,0.7,0.61,0.79
+loveclim,L,t0 Q4,terrestrial passes (70000),100,0.7,0.61,0.79
+loveclim,L,t0 Q4,terrestrial passes (75000),100,0.7,0.61,0.79
+loveclim,L,t0 Q4,mixed passes (None),100,0.86,0.79,0.93
+loveclim,L,t0 Q4,mixed passes (65000),100,0.83,0.75,0.9
+loveclim,L,t0 Q4,mixed passes (70000),100,0.83,0.75,0.9
+loveclim,L,t0 Q4,mixed passes (75000),100,0.83,0.75,0.9
+loveclim,L,c_adv Q1,coastal wins,100,0.71,0.62,0.8
+loveclim,L,c_adv Q1,both reach,100,0.84,0.77,0.91
+loveclim,L,c_adv Q1,mixed wins,100,0.99,0.97,1.0
+loveclim,L,c_adv Q1,coastal passes (None),100,0.36,0.27,0.45
+loveclim,L,c_adv Q1,coastal passes (65000),100,0.1,0.05,0.16
+loveclim,L,c_adv Q1,coastal passes (70000),100,0.1,0.05,0.16
+loveclim,L,c_adv Q1,coastal passes (75000),100,0.1,0.05,0.16
+loveclim,L,c_adv Q1,terrestrial passes (None),100,0.32,0.23,0.41
+loveclim,L,c_adv Q1,terrestrial passes (65000),100,0.22,0.14,0.3
+loveclim,L,c_adv Q1,terrestrial passes (70000),100,0.22,0.14,0.3
+loveclim,L,c_adv Q1,terrestrial passes (75000),100,0.22,0.14,0.3
+loveclim,L,c_adv Q1,mixed passes (None),100,0.55,0.45,0.64
+loveclim,L,c_adv Q1,mixed passes (65000),100,0.25,0.17,0.33
+loveclim,L,c_adv Q1,mixed passes (70000),100,0.25,0.17,0.33
+loveclim,L,c_adv Q1,mixed passes (75000),100,0.25,0.17,0.33
+loveclim,L,c_adv Q2,coastal wins,100,0.82,0.74,0.89
+loveclim,L,c_adv Q2,both reach,100,0.96,0.92,0.99
+loveclim,L,c_adv Q2,mixed wins,100,0.99,0.97,1.0
+loveclim,L,c_adv Q2,coastal passes (None),100,0.4,0.3,0.5
+loveclim,L,c_adv Q2,coastal passes (65000),100,0.09,0.04,0.15
+loveclim,L,c_adv Q2,coastal passes (70000),100,0.09,0.04,0.15
+loveclim,L,c_adv Q2,coastal passes (75000),100,0.09,0.04,0.15
+loveclim,L,c_adv Q2,terrestrial passes (None),100,0.35,0.26,0.45
+loveclim,L,c_adv Q2,terrestrial passes (65000),100,0.17,0.1,0.25
+loveclim,L,c_adv Q2,terrestrial passes (70000),100,0.17,0.1,0.25
+loveclim,L,c_adv Q2,terrestrial passes (75000),100,0.17,0.1,0.25
+loveclim,L,c_adv Q2,mixed passes (None),100,0.52,0.42,0.62
+loveclim,L,c_adv Q2,mixed passes (65000),100,0.26,0.18,0.35
+loveclim,L,c_adv Q2,mixed passes (70000),100,0.26,0.18,0.35
+loveclim,L,c_adv Q2,mixed passes (75000),100,0.26,0.18,0.35
+loveclim,L,c_adv Q3,coastal wins,100,0.85,0.78,0.92
+loveclim,L,c_adv Q3,both reach,100,0.89,0.82,0.95
+loveclim,L,c_adv Q3,mixed wins,100,0.99,0.97,1.0
+loveclim,L,c_adv Q3,coastal passes (None),100,0.62,0.52,0.71
+loveclim,L,c_adv Q3,coastal passes (65000),100,0.09,0.04,0.15
+loveclim,L,c_adv Q3,coastal passes (70000),100,0.09,0.04,0.15
+loveclim,L,c_adv Q3,coastal passes (75000),100,0.09,0.04,0.15
+loveclim,L,c_adv Q3,terrestrial passes (None),100,0.5,0.40975,0.59
+loveclim,L,c_adv Q3,terrestrial passes (65000),100,0.26,0.18,0.35
+loveclim,L,c_adv Q3,terrestrial passes (70000),100,0.26,0.18,0.35
+loveclim,L,c_adv Q3,terrestrial passes (75000),100,0.26,0.18,0.35
+loveclim,L,c_adv Q3,mixed passes (None),100,0.7,0.61,0.79
+loveclim,L,c_adv Q3,mixed passes (65000),100,0.36,0.27,0.46
+loveclim,L,c_adv Q3,mixed passes (70000),100,0.36,0.27,0.46
+loveclim,L,c_adv Q3,mixed passes (75000),100,0.36,0.27,0.46
+loveclim,L,c_adv Q4,coastal wins,100,0.92,0.87,0.97
+loveclim,L,c_adv Q4,both reach,100,0.91,0.85,0.96
+loveclim,L,c_adv Q4,mixed wins,100,0.98,0.95,1.0
+loveclim,L,c_adv Q4,coastal passes (None),100,0.57,0.48,0.67
+loveclim,L,c_adv Q4,coastal passes (65000),100,0.12,0.06,0.19
+loveclim,L,c_adv Q4,coastal passes (70000),100,0.12,0.06,0.19
+loveclim,L,c_adv Q4,coastal passes (75000),100,0.12,0.06,0.19
+loveclim,L,c_adv Q4,terrestrial passes (None),100,0.4,0.3,0.5
+loveclim,L,c_adv Q4,terrestrial passes (65000),100,0.24,0.16,0.32
+loveclim,L,c_adv Q4,terrestrial passes (70000),100,0.24,0.16,0.32
+loveclim,L,c_adv Q4,terrestrial passes (75000),100,0.24,0.16,0.32
+loveclim,L,c_adv Q4,mixed passes (None),100,0.66,0.57,0.76
+loveclim,L,c_adv Q4,mixed passes (65000),100,0.32,0.23,0.41
+loveclim,L,c_adv Q4,mixed passes (70000),100,0.32,0.23,0.41
+loveclim,L,c_adv Q4,mixed passes (75000),100,0.32,0.23,0.41
+loveclim,L,inland_frac Q1,coastal wins,100,0.8,0.72,0.88
+loveclim,L,inland_frac Q1,both reach,100,0.87,0.8,0.93
+loveclim,L,inland_frac Q1,mixed wins,100,0.97,0.93,1.0
+loveclim,L,inland_frac Q1,coastal passes (None),100,0.48,0.38,0.58
+loveclim,L,inland_frac Q1,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,L,inland_frac Q1,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,L,inland_frac Q1,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,L,inland_frac Q1,terrestrial passes (None),100,0.38,0.28975,0.48
+loveclim,L,inland_frac Q1,terrestrial passes (65000),100,0.23,0.15,0.32
+loveclim,L,inland_frac Q1,terrestrial passes (70000),100,0.23,0.15,0.32
+loveclim,L,inland_frac Q1,terrestrial passes (75000),100,0.23,0.15,0.32
+loveclim,L,inland_frac Q1,mixed passes (None),100,0.57,0.47,0.66
+loveclim,L,inland_frac Q1,mixed passes (65000),100,0.29,0.2,0.38
+loveclim,L,inland_frac Q1,mixed passes (70000),100,0.29,0.2,0.38
+loveclim,L,inland_frac Q1,mixed passes (75000),100,0.29,0.2,0.38
+loveclim,L,inland_frac Q2,coastal wins,100,0.87,0.8,0.93
+loveclim,L,inland_frac Q2,both reach,100,0.91,0.85,0.96
+loveclim,L,inland_frac Q2,mixed wins,100,0.99,0.97,1.0
+loveclim,L,inland_frac Q2,coastal passes (None),100,0.48,0.38,0.58
+loveclim,L,inland_frac Q2,coastal passes (65000),100,0.09,0.04,0.15
+loveclim,L,inland_frac Q2,coastal passes (70000),100,0.09,0.04,0.15
+loveclim,L,inland_frac Q2,coastal passes (75000),100,0.09,0.04,0.15
+loveclim,L,inland_frac Q2,terrestrial passes (None),100,0.37,0.28,0.47
+loveclim,L,inland_frac Q2,terrestrial passes (65000),100,0.23,0.15,0.31
+loveclim,L,inland_frac Q2,terrestrial passes (70000),100,0.23,0.15,0.31
+loveclim,L,inland_frac Q2,terrestrial passes (75000),100,0.23,0.15,0.31
+loveclim,L,inland_frac Q2,mixed passes (None),100,0.6,0.5,0.7
+loveclim,L,inland_frac Q2,mixed passes (65000),100,0.32,0.23,0.41
+loveclim,L,inland_frac Q2,mixed passes (70000),100,0.32,0.23,0.41
+loveclim,L,inland_frac Q2,mixed passes (75000),100,0.32,0.23,0.41
+loveclim,L,inland_frac Q3,coastal wins,100,0.8,0.72,0.8702499999999986
+loveclim,L,inland_frac Q3,both reach,100,0.92,0.86,0.97
+loveclim,L,inland_frac Q3,mixed wins,100,1.0,1.0,1.0
+loveclim,L,inland_frac Q3,coastal passes (None),100,0.49,0.39,0.59
+loveclim,L,inland_frac Q3,coastal passes (65000),100,0.15,0.08,0.22
+loveclim,L,inland_frac Q3,coastal passes (70000),100,0.15,0.08,0.22
+loveclim,L,inland_frac Q3,coastal passes (75000),100,0.15,0.08,0.22
+loveclim,L,inland_frac Q3,terrestrial passes (None),100,0.47,0.37,0.5602499999999987
+loveclim,L,inland_frac Q3,terrestrial passes (65000),100,0.26,0.17975000000000002,0.34
+loveclim,L,inland_frac Q3,terrestrial passes (70000),100,0.26,0.17975000000000002,0.34
+loveclim,L,inland_frac Q3,terrestrial passes (75000),100,0.26,0.17975000000000002,0.34
+loveclim,L,inland_frac Q3,mixed passes (None),100,0.65,0.5597500000000001,0.74
+loveclim,L,inland_frac Q3,mixed passes (65000),100,0.33,0.24,0.42
+loveclim,L,inland_frac Q3,mixed passes (70000),100,0.33,0.24,0.42
+loveclim,L,inland_frac Q3,mixed passes (75000),100,0.33,0.24,0.42
+loveclim,L,inland_frac Q4,coastal wins,100,0.83,0.75,0.9
+loveclim,L,inland_frac Q4,both reach,100,0.9,0.84,0.95
+loveclim,L,inland_frac Q4,mixed wins,100,0.99,0.97,1.0
+loveclim,L,inland_frac Q4,coastal passes (None),100,0.5,0.41,0.6
+loveclim,L,inland_frac Q4,coastal passes (65000),100,0.16,0.09,0.23
+loveclim,L,inland_frac Q4,coastal passes (70000),100,0.16,0.09,0.23
+loveclim,L,inland_frac Q4,coastal passes (75000),100,0.16,0.09,0.23
+loveclim,L,inland_frac Q4,terrestrial passes (None),100,0.35,0.26,0.45
+loveclim,L,inland_frac Q4,terrestrial passes (65000),100,0.17,0.1,0.25
+loveclim,L,inland_frac Q4,terrestrial passes (70000),100,0.17,0.1,0.25
+loveclim,L,inland_frac Q4,terrestrial passes (75000),100,0.17,0.1,0.25
+loveclim,L,inland_frac Q4,mixed passes (None),100,0.61,0.52,0.71
+loveclim,L,inland_frac Q4,mixed passes (65000),100,0.25,0.17,0.34
+loveclim,L,inland_frac Q4,mixed passes (70000),100,0.25,0.17,0.34
+loveclim,L,inland_frac Q4,mixed passes (75000),100,0.25,0.17,0.34
+loveclim,S,all,coastal wins,400,0.135,0.1024375,0.16756249999999967
+loveclim,S,all,both reach,400,0.5225,0.4725,0.57
+loveclim,S,all,mixed wins,400,0.7575,0.715,0.8
+loveclim,S,all,coastal passes (None),400,0.0,0.0,0.0
+loveclim,S,all,coastal passes (65000),400,0.0,0.0,0.0
+loveclim,S,all,coastal passes (70000),400,0.0,0.0,0.0
+loveclim,S,all,coastal passes (75000),400,0.0,0.0,0.0
+loveclim,S,all,terrestrial passes (None),400,0.0,0.0,0.0
+loveclim,S,all,terrestrial passes (65000),400,0.0,0.0,0.0
+loveclim,S,all,terrestrial passes (70000),400,0.0,0.0,0.0
+loveclim,S,all,terrestrial passes (75000),400,0.0,0.0,0.0
+loveclim,S,all,mixed passes (None),400,0.0,0.0,0.0
+loveclim,S,all,mixed passes (65000),400,0.0,0.0,0.0
+loveclim,S,all,mixed passes (70000),400,0.0,0.0,0.0
+loveclim,S,all,mixed passes (75000),400,0.0,0.0,0.0
+loveclim,S,t0 Q1,coastal wins,100,0.13,0.07,0.2
+loveclim,S,t0 Q1,both reach,100,0.52,0.42,0.62
+loveclim,S,t0 Q1,mixed wins,100,0.73,0.64,0.81
+loveclim,S,t0 Q1,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q1,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,coastal wins,100,0.17,0.1,0.24
+loveclim,S,t0 Q2,both reach,100,0.53,0.44,0.63
+loveclim,S,t0 Q2,mixed wins,100,0.77,0.68,0.85
+loveclim,S,t0 Q2,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q2,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,coastal wins,100,0.09,0.04,0.15
+loveclim,S,t0 Q3,both reach,100,0.45,0.36,0.55
+loveclim,S,t0 Q3,mixed wins,100,0.69,0.6,0.78
+loveclim,S,t0 Q3,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q3,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,coastal wins,100,0.15,0.08,0.22
+loveclim,S,t0 Q4,both reach,100,0.59,0.5,0.69
+loveclim,S,t0 Q4,mixed wins,100,0.84,0.77,0.91
+loveclim,S,t0 Q4,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,t0 Q4,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,coastal wins,100,0.04,0.01,0.08
+loveclim,S,c_adv Q1,both reach,100,0.46,0.36,0.56
+loveclim,S,c_adv Q1,mixed wins,100,0.68,0.59,0.77
+loveclim,S,c_adv Q1,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q1,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,coastal wins,100,0.05,0.01,0.1
+loveclim,S,c_adv Q2,both reach,100,0.47,0.37,0.57
+loveclim,S,c_adv Q2,mixed wins,100,0.7,0.6,0.79
+loveclim,S,c_adv Q2,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q2,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,coastal wins,100,0.11,0.05,0.18
+loveclim,S,c_adv Q3,both reach,100,0.57,0.48,0.67
+loveclim,S,c_adv Q3,mixed wins,100,0.82,0.74,0.89
+loveclim,S,c_adv Q3,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q3,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,coastal wins,100,0.34,0.25,0.43
+loveclim,S,c_adv Q4,both reach,100,0.59,0.5,0.68
+loveclim,S,c_adv Q4,mixed wins,100,0.83,0.76,0.9
+loveclim,S,c_adv Q4,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,c_adv Q4,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,coastal wins,100,0.08,0.03,0.14
+loveclim,S,inland_frac Q1,both reach,100,0.48,0.38,0.58
+loveclim,S,inland_frac Q1,mixed wins,100,0.76,0.67,0.8302499999999986
+loveclim,S,inland_frac Q1,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q1,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,coastal wins,100,0.1,0.05,0.16
+loveclim,S,inland_frac Q2,both reach,100,0.52,0.42,0.61
+loveclim,S,inland_frac Q2,mixed wins,100,0.75,0.66,0.83
+loveclim,S,inland_frac Q2,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q2,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,coastal wins,100,0.17,0.1,0.25
+loveclim,S,inland_frac Q3,both reach,100,0.55,0.45,0.64
+loveclim,S,inland_frac Q3,mixed wins,100,0.74,0.6597500000000001,0.82
+loveclim,S,inland_frac Q3,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q3,mixed passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,coastal wins,100,0.19,0.12,0.27
+loveclim,S,inland_frac Q4,both reach,100,0.54,0.44,0.63
+loveclim,S,inland_frac Q4,mixed wins,100,0.78,0.7,0.86
+loveclim,S,inland_frac Q4,coastal passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,coastal passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,coastal passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,coastal passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,terrestrial passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,mixed passes (None),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,mixed passes (65000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,mixed passes (70000),100,0.0,0.0,0.0
+loveclim,S,inland_frac Q4,mixed passes (75000),100,0.0,0.0,0.0
+box matched,L,all,coastal wins,400,0.75,0.7075,0.7925
+box matched,L,all,both reach,400,0.98,0.965,0.9925
+box matched,L,all,mixed wins,400,0.985,0.9725,0.995
+box matched,L,all,coastal passes (None),400,0.4975,0.4475,0.5475624999999996
+box matched,L,all,coastal passes (65000),400,0.3325,0.285,0.38
+box matched,L,all,coastal passes (70000),400,0.3325,0.285,0.38
+box matched,L,all,coastal passes (75000),400,0.2875,0.2449375,0.3325
+box matched,L,all,terrestrial passes (None),400,0.475,0.42743749999999997,0.525
+box matched,L,all,terrestrial passes (65000),400,0.475,0.42743749999999997,0.525
+box matched,L,all,terrestrial passes (70000),400,0.475,0.42743749999999997,0.525
+box matched,L,all,terrestrial passes (75000),400,0.4375,0.39,0.4875
+box matched,L,all,mixed passes (None),400,0.6225,0.575,0.6725
+box matched,L,all,mixed passes (65000),400,0.6225,0.575,0.6725
+box matched,L,all,mixed passes (70000),400,0.6225,0.575,0.6725
+box matched,L,all,mixed passes (75000),400,0.5425,0.495,0.5925
+box matched,L,t0 Q1,coastal wins,100,0.72,0.63,0.8002499999999987
+box matched,L,t0 Q1,both reach,100,0.93,0.88,0.98
+box matched,L,t0 Q1,mixed wins,100,1.0,1.0,1.0
+box matched,L,t0 Q1,coastal passes (None),100,0.22,0.14,0.3
+box matched,L,t0 Q1,coastal passes (65000),100,0.12,0.06,0.19
+box matched,L,t0 Q1,coastal passes (70000),100,0.12,0.06,0.19
+box matched,L,t0 Q1,coastal passes (75000),100,0.0,0.0,0.0
+box matched,L,t0 Q1,terrestrial passes (None),100,0.15,0.08,0.22
+box matched,L,t0 Q1,terrestrial passes (65000),100,0.15,0.08,0.22
+box matched,L,t0 Q1,terrestrial passes (70000),100,0.15,0.08,0.22
+box matched,L,t0 Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,L,t0 Q1,mixed passes (None),100,0.32,0.23,0.41
+box matched,L,t0 Q1,mixed passes (65000),100,0.32,0.23,0.41
+box matched,L,t0 Q1,mixed passes (70000),100,0.32,0.23,0.41
+box matched,L,t0 Q1,mixed passes (75000),100,0.0,0.0,0.0
+box matched,L,t0 Q2,coastal wins,100,0.67,0.57,0.76
+box matched,L,t0 Q2,both reach,100,0.99,0.97,1.0
+box matched,L,t0 Q2,mixed wins,100,0.98,0.95,1.0
+box matched,L,t0 Q2,coastal passes (None),100,0.44,0.35,0.54
+box matched,L,t0 Q2,coastal passes (65000),100,0.33,0.24,0.42
+box matched,L,t0 Q2,coastal passes (70000),100,0.33,0.24,0.42
+box matched,L,t0 Q2,coastal passes (75000),100,0.28,0.2,0.37
+box matched,L,t0 Q2,terrestrial passes (None),100,0.46,0.36,0.56
+box matched,L,t0 Q2,terrestrial passes (65000),100,0.46,0.36,0.56
+box matched,L,t0 Q2,terrestrial passes (70000),100,0.46,0.36,0.56
+box matched,L,t0 Q2,terrestrial passes (75000),100,0.46,0.36,0.56
+box matched,L,t0 Q2,mixed passes (None),100,0.54,0.44,0.64
+box matched,L,t0 Q2,mixed passes (65000),100,0.54,0.44,0.64
+box matched,L,t0 Q2,mixed passes (70000),100,0.54,0.44,0.64
+box matched,L,t0 Q2,mixed passes (75000),100,0.54,0.44,0.64
+box matched,L,t0 Q3,coastal wins,100,0.8,0.72,0.88
+box matched,L,t0 Q3,both reach,100,1.0,1.0,1.0
+box matched,L,t0 Q3,mixed wins,100,0.98,0.95,1.0
+box matched,L,t0 Q3,coastal passes (None),100,0.63,0.54,0.7202499999999986
+box matched,L,t0 Q3,coastal passes (65000),100,0.42,0.33,0.52
+box matched,L,t0 Q3,coastal passes (70000),100,0.42,0.33,0.52
+box matched,L,t0 Q3,coastal passes (75000),100,0.41,0.32,0.51
+box matched,L,t0 Q3,terrestrial passes (None),100,0.6,0.51,0.7
+box matched,L,t0 Q3,terrestrial passes (65000),100,0.6,0.51,0.7
+box matched,L,t0 Q3,terrestrial passes (70000),100,0.6,0.51,0.7
+box matched,L,t0 Q3,terrestrial passes (75000),100,0.6,0.51,0.7
+box matched,L,t0 Q3,mixed passes (None),100,0.82,0.74,0.89
+box matched,L,t0 Q3,mixed passes (65000),100,0.82,0.74,0.89
+box matched,L,t0 Q3,mixed passes (70000),100,0.82,0.74,0.89
+box matched,L,t0 Q3,mixed passes (75000),100,0.82,0.74,0.89
+box matched,L,t0 Q4,coastal wins,100,0.81,0.73,0.88
+box matched,L,t0 Q4,both reach,100,1.0,1.0,1.0
+box matched,L,t0 Q4,mixed wins,100,0.98,0.95,1.0
+box matched,L,t0 Q4,coastal passes (None),100,0.7,0.61,0.79
+box matched,L,t0 Q4,coastal passes (65000),100,0.46,0.36,0.55
+box matched,L,t0 Q4,coastal passes (70000),100,0.46,0.36,0.55
+box matched,L,t0 Q4,coastal passes (75000),100,0.46,0.36,0.55
+box matched,L,t0 Q4,terrestrial passes (None),100,0.69,0.6,0.78
+box matched,L,t0 Q4,terrestrial passes (65000),100,0.69,0.6,0.78
+box matched,L,t0 Q4,terrestrial passes (70000),100,0.69,0.6,0.78
+box matched,L,t0 Q4,terrestrial passes (75000),100,0.69,0.6,0.78
+box matched,L,t0 Q4,mixed passes (None),100,0.81,0.73,0.89
+box matched,L,t0 Q4,mixed passes (65000),100,0.81,0.73,0.89
+box matched,L,t0 Q4,mixed passes (70000),100,0.81,0.73,0.89
+box matched,L,t0 Q4,mixed passes (75000),100,0.81,0.73,0.89
+box matched,L,c_adv Q1,coastal wins,100,0.36,0.27,0.45
+box matched,L,c_adv Q1,both reach,100,0.96,0.92,0.99
+box matched,L,c_adv Q1,mixed wins,100,0.99,0.97,1.0
+box matched,L,c_adv Q1,coastal passes (None),100,0.36,0.27,0.45
+box matched,L,c_adv Q1,coastal passes (65000),100,0.28,0.2,0.37
+box matched,L,c_adv Q1,coastal passes (70000),100,0.28,0.2,0.37
+box matched,L,c_adv Q1,coastal passes (75000),100,0.22,0.14,0.3
+box matched,L,c_adv Q1,terrestrial passes (None),100,0.43,0.33,0.53
+box matched,L,c_adv Q1,terrestrial passes (65000),100,0.43,0.33,0.53
+box matched,L,c_adv Q1,terrestrial passes (70000),100,0.43,0.33,0.53
+box matched,L,c_adv Q1,terrestrial passes (75000),100,0.39,0.29,0.48
+box matched,L,c_adv Q1,mixed passes (None),100,0.55,0.45,0.64
+box matched,L,c_adv Q1,mixed passes (65000),100,0.55,0.45,0.64
+box matched,L,c_adv Q1,mixed passes (70000),100,0.55,0.45,0.64
+box matched,L,c_adv Q1,mixed passes (75000),100,0.48,0.38,0.5702499999999986
+box matched,L,c_adv Q2,coastal wins,100,0.79,0.71,0.86
+box matched,L,c_adv Q2,both reach,100,0.98,0.95,1.0
+box matched,L,c_adv Q2,mixed wins,100,0.99,0.97,1.0
+box matched,L,c_adv Q2,coastal passes (None),100,0.41,0.31,0.51
+box matched,L,c_adv Q2,coastal passes (65000),100,0.29,0.2,0.39
+box matched,L,c_adv Q2,coastal passes (70000),100,0.29,0.2,0.39
+box matched,L,c_adv Q2,coastal passes (75000),100,0.26,0.17,0.35
+box matched,L,c_adv Q2,terrestrial passes (None),100,0.41,0.31,0.51
+box matched,L,c_adv Q2,terrestrial passes (65000),100,0.41,0.31,0.51
+box matched,L,c_adv Q2,terrestrial passes (70000),100,0.41,0.31,0.51
+box matched,L,c_adv Q2,terrestrial passes (75000),100,0.36,0.27,0.46
+box matched,L,c_adv Q2,mixed passes (None),100,0.54,0.44,0.64
+box matched,L,c_adv Q2,mixed passes (65000),100,0.54,0.44,0.64
+box matched,L,c_adv Q2,mixed passes (70000),100,0.54,0.44,0.64
+box matched,L,c_adv Q2,mixed passes (75000),100,0.44,0.34,0.54
+box matched,L,c_adv Q3,coastal wins,100,0.9,0.84,0.96
+box matched,L,c_adv Q3,both reach,100,0.99,0.97,1.0
+box matched,L,c_adv Q3,mixed wins,100,0.99,0.97,1.0
+box matched,L,c_adv Q3,coastal passes (None),100,0.63,0.53,0.72
+box matched,L,c_adv Q3,coastal passes (65000),100,0.41,0.32,0.51
+box matched,L,c_adv Q3,coastal passes (70000),100,0.41,0.32,0.51
+box matched,L,c_adv Q3,coastal passes (75000),100,0.35,0.26,0.45
+box matched,L,c_adv Q3,terrestrial passes (None),100,0.58,0.48,0.68
+box matched,L,c_adv Q3,terrestrial passes (65000),100,0.58,0.48,0.68
+box matched,L,c_adv Q3,terrestrial passes (70000),100,0.58,0.48,0.68
+box matched,L,c_adv Q3,terrestrial passes (75000),100,0.54,0.44,0.6302499999999986
+box matched,L,c_adv Q3,mixed passes (None),100,0.71,0.62,0.8
+box matched,L,c_adv Q3,mixed passes (65000),100,0.71,0.62,0.8
+box matched,L,c_adv Q3,mixed passes (70000),100,0.71,0.62,0.8
+box matched,L,c_adv Q3,mixed passes (75000),100,0.63,0.54,0.73
+box matched,L,c_adv Q4,coastal wins,100,0.95,0.91,0.99
+box matched,L,c_adv Q4,both reach,100,0.99,0.96975,1.0
+box matched,L,c_adv Q4,mixed wins,100,0.97,0.93,1.0
+box matched,L,c_adv Q4,coastal passes (None),100,0.59,0.5,0.69
+box matched,L,c_adv Q4,coastal passes (65000),100,0.35,0.26,0.44
+box matched,L,c_adv Q4,coastal passes (70000),100,0.35,0.26,0.44
+box matched,L,c_adv Q4,coastal passes (75000),100,0.32,0.23,0.41
+box matched,L,c_adv Q4,terrestrial passes (None),100,0.48,0.39,0.58
+box matched,L,c_adv Q4,terrestrial passes (65000),100,0.48,0.39,0.58
+box matched,L,c_adv Q4,terrestrial passes (70000),100,0.48,0.39,0.58
+box matched,L,c_adv Q4,terrestrial passes (75000),100,0.46,0.37,0.56
+box matched,L,c_adv Q4,mixed passes (None),100,0.69,0.6,0.78
+box matched,L,c_adv Q4,mixed passes (65000),100,0.69,0.6,0.78
+box matched,L,c_adv Q4,mixed passes (70000),100,0.69,0.6,0.78
+box matched,L,c_adv Q4,mixed passes (75000),100,0.62,0.53,0.71
+box matched,L,inland_frac Q1,coastal wins,100,0.67,0.58,0.76
+box matched,L,inland_frac Q1,both reach,100,0.97,0.93,1.0
+box matched,L,inland_frac Q1,mixed wins,100,0.98,0.95,1.0
+box matched,L,inland_frac Q1,coastal passes (None),100,0.49,0.39,0.59
+box matched,L,inland_frac Q1,coastal passes (65000),100,0.08,0.03,0.13
+box matched,L,inland_frac Q1,coastal passes (70000),100,0.08,0.03,0.13
+box matched,L,inland_frac Q1,coastal passes (75000),100,0.08,0.03,0.13
+box matched,L,inland_frac Q1,terrestrial passes (None),100,0.46,0.36,0.56
+box matched,L,inland_frac Q1,terrestrial passes (65000),100,0.46,0.36,0.56
+box matched,L,inland_frac Q1,terrestrial passes (70000),100,0.46,0.36,0.56
+box matched,L,inland_frac Q1,terrestrial passes (75000),100,0.41,0.31,0.51
+box matched,L,inland_frac Q1,mixed passes (None),100,0.61,0.51,0.71
+box matched,L,inland_frac Q1,mixed passes (65000),100,0.61,0.51,0.71
+box matched,L,inland_frac Q1,mixed passes (70000),100,0.61,0.51,0.71
+box matched,L,inland_frac Q1,mixed passes (75000),100,0.51,0.41,0.61
+box matched,L,inland_frac Q2,coastal wins,100,0.76,0.6797500000000001,0.84
+box matched,L,inland_frac Q2,both reach,100,0.98,0.95,1.0
+box matched,L,inland_frac Q2,mixed wins,100,1.0,1.0,1.0
+box matched,L,inland_frac Q2,coastal passes (None),100,0.5,0.4,0.6
+box matched,L,inland_frac Q2,coastal passes (65000),100,0.3,0.21,0.4
+box matched,L,inland_frac Q2,coastal passes (70000),100,0.3,0.21,0.4
+box matched,L,inland_frac Q2,coastal passes (75000),100,0.25,0.16,0.34
+box matched,L,inland_frac Q2,terrestrial passes (None),100,0.48,0.38,0.58
+box matched,L,inland_frac Q2,terrestrial passes (65000),100,0.48,0.38,0.58
+box matched,L,inland_frac Q2,terrestrial passes (70000),100,0.48,0.38,0.58
+box matched,L,inland_frac Q2,terrestrial passes (75000),100,0.43,0.33,0.52
+box matched,L,inland_frac Q2,mixed passes (None),100,0.64,0.54,0.73
+box matched,L,inland_frac Q2,mixed passes (65000),100,0.64,0.54,0.73
+box matched,L,inland_frac Q2,mixed passes (70000),100,0.64,0.54,0.73
+box matched,L,inland_frac Q2,mixed passes (75000),100,0.56,0.46,0.65
+box matched,L,inland_frac Q3,coastal wins,100,0.8,0.72,0.87
+box matched,L,inland_frac Q3,both reach,100,0.98,0.95,1.0
+box matched,L,inland_frac Q3,mixed wins,100,1.0,1.0,1.0
+box matched,L,inland_frac Q3,coastal passes (None),100,0.49,0.39,0.59
+box matched,L,inland_frac Q3,coastal passes (65000),100,0.44,0.34,0.54
+box matched,L,inland_frac Q3,coastal passes (70000),100,0.44,0.34,0.54
+box matched,L,inland_frac Q3,coastal passes (75000),100,0.43,0.33,0.53
+box matched,L,inland_frac Q3,terrestrial passes (None),100,0.5,0.4,0.6
+box matched,L,inland_frac Q3,terrestrial passes (65000),100,0.5,0.4,0.6
+box matched,L,inland_frac Q3,terrestrial passes (70000),100,0.5,0.4,0.6
+box matched,L,inland_frac Q3,terrestrial passes (75000),100,0.49,0.39,0.59
+box matched,L,inland_frac Q3,mixed passes (None),100,0.66,0.57,0.75
+box matched,L,inland_frac Q3,mixed passes (65000),100,0.66,0.57,0.75
+box matched,L,inland_frac Q3,mixed passes (70000),100,0.66,0.57,0.75
+box matched,L,inland_frac Q3,mixed passes (75000),100,0.61,0.52,0.71
+box matched,L,inland_frac Q4,coastal wins,100,0.77,0.68,0.85
+box matched,L,inland_frac Q4,both reach,100,0.99,0.97,1.0
+box matched,L,inland_frac Q4,mixed wins,100,0.96,0.92,0.9902499999999986
+box matched,L,inland_frac Q4,coastal passes (None),100,0.51,0.42,0.61
+box matched,L,inland_frac Q4,coastal passes (65000),100,0.51,0.42,0.61
+box matched,L,inland_frac Q4,coastal passes (70000),100,0.51,0.42,0.61
+box matched,L,inland_frac Q4,coastal passes (75000),100,0.39,0.3,0.49
+box matched,L,inland_frac Q4,terrestrial passes (None),100,0.46,0.36,0.56
+box matched,L,inland_frac Q4,terrestrial passes (65000),100,0.46,0.36,0.56
+box matched,L,inland_frac Q4,terrestrial passes (70000),100,0.46,0.36,0.56
+box matched,L,inland_frac Q4,terrestrial passes (75000),100,0.42,0.32,0.52
+box matched,L,inland_frac Q4,mixed passes (None),100,0.58,0.48,0.68
+box matched,L,inland_frac Q4,mixed passes (65000),100,0.58,0.48,0.68
+box matched,L,inland_frac Q4,mixed passes (70000),100,0.58,0.48,0.68
+box matched,L,inland_frac Q4,mixed passes (75000),100,0.49,0.4,0.5902499999999986
+box matched,S,all,coastal wins,400,0.2175,0.1775,0.26
+box matched,S,all,both reach,400,0.465,0.4125,0.5125
+box matched,S,all,mixed wins,400,0.7325,0.69,0.775
+box matched,S,all,coastal passes (None),400,0.0,0.0,0.0
+box matched,S,all,coastal passes (65000),400,0.0,0.0,0.0
+box matched,S,all,coastal passes (70000),400,0.0,0.0,0.0
+box matched,S,all,coastal passes (75000),400,0.0,0.0,0.0
+box matched,S,all,terrestrial passes (None),400,0.0,0.0,0.0
+box matched,S,all,terrestrial passes (65000),400,0.0,0.0,0.0
+box matched,S,all,terrestrial passes (70000),400,0.0,0.0,0.0
+box matched,S,all,terrestrial passes (75000),400,0.0,0.0,0.0
+box matched,S,all,mixed passes (None),400,0.0,0.0,0.0
+box matched,S,all,mixed passes (65000),400,0.0,0.0,0.0
+box matched,S,all,mixed passes (70000),400,0.0,0.0,0.0
+box matched,S,all,mixed passes (75000),400,0.0,0.0,0.0
+box matched,S,t0 Q1,coastal wins,100,0.17,0.1,0.25
+box matched,S,t0 Q1,both reach,100,0.46,0.36,0.56
+box matched,S,t0 Q1,mixed wins,100,0.71,0.62,0.8
+box matched,S,t0 Q1,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q1,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q1,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q1,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,coastal wins,100,0.22,0.14,0.3
+box matched,S,t0 Q2,both reach,100,0.46,0.37,0.56
+box matched,S,t0 Q2,mixed wins,100,0.72,0.63,0.81
+box matched,S,t0 Q2,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q2,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q2,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q2,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,coastal wins,100,0.17,0.1,0.25
+box matched,S,t0 Q3,both reach,100,0.39,0.3,0.49
+box matched,S,t0 Q3,mixed wins,100,0.66,0.57,0.75
+box matched,S,t0 Q3,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q3,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q3,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q3,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,coastal wins,100,0.31,0.22,0.4
+box matched,S,t0 Q4,both reach,100,0.55,0.46,0.65
+box matched,S,t0 Q4,mixed wins,100,0.84,0.77,0.91
+box matched,S,t0 Q4,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q4,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,t0 Q4,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,t0 Q4,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,coastal wins,100,0.15,0.08,0.22
+box matched,S,c_adv Q1,both reach,100,0.43,0.33,0.53
+box matched,S,c_adv Q1,mixed wins,100,0.65,0.56,0.74
+box matched,S,c_adv Q1,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q1,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,coastal wins,100,0.13,0.07,0.2
+box matched,S,c_adv Q2,both reach,100,0.39,0.3,0.49
+box matched,S,c_adv Q2,mixed wins,100,0.67,0.58,0.76
+box matched,S,c_adv Q2,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q2,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,coastal wins,100,0.21,0.13,0.3
+box matched,S,c_adv Q3,both reach,100,0.53,0.44,0.63
+box matched,S,c_adv Q3,mixed wins,100,0.78,0.7,0.86
+box matched,S,c_adv Q3,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q3,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,coastal wins,100,0.38,0.29,0.48
+box matched,S,c_adv Q4,both reach,100,0.51,0.42,0.6
+box matched,S,c_adv Q4,mixed wins,100,0.83,0.76,0.9
+box matched,S,c_adv Q4,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,c_adv Q4,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,coastal wins,100,0.1,0.04,0.16
+box matched,S,inland_frac Q1,both reach,100,0.44,0.34,0.53
+box matched,S,inland_frac Q1,mixed wins,100,0.72,0.63,0.8
+box matched,S,inland_frac Q1,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q1,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,coastal wins,100,0.1,0.04,0.16
+box matched,S,inland_frac Q2,both reach,100,0.47,0.37,0.56
+box matched,S,inland_frac Q2,mixed wins,100,0.73,0.64,0.82
+box matched,S,inland_frac Q2,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q2,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,coastal wins,100,0.3,0.22,0.39
+box matched,S,inland_frac Q3,both reach,100,0.43,0.34,0.52
+box matched,S,inland_frac Q3,mixed wins,100,0.73,0.64975,0.81
+box matched,S,inland_frac Q3,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q3,mixed passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,coastal wins,100,0.37,0.28,0.46
+box matched,S,inland_frac Q4,both reach,100,0.52,0.42,0.62
+box matched,S,inland_frac Q4,mixed wins,100,0.75,0.66,0.83
+box matched,S,inland_frac Q4,coastal passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,coastal passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,coastal passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,coastal passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,terrestrial passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,terrestrial passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,terrestrial passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,terrestrial passes (75000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,mixed passes (None),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,mixed passes (65000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,mixed passes (70000),100,0.0,0.0,0.0
+box matched,S,inland_frac Q4,mixed passes (75000),100,0.0,0.0,0.0

@@ -45,7 +45,7 @@ SPECIAL={
 'ST-06':'Future empirical validation; no data produced.',
 'P17-12':'Novelty claim from earlier search; not independently reviewed for publication.'}
 with (ROOT/'results/robustness/claim_audit.csv').open('w',newline='') as file:
-    writer=csv.writer(file); writer.writerow(['claim_id','original_ledger_claim','audit_evidence','publication_caveat'])
+    writer=csv.writer(file,lineterminator='\n'); writer.writerow(['claim_id','original_ledger_claim','audit_evidence','publication_caveat'])
     for line in (ROOT/'docs/paper/ledger.md').read_text().splitlines():
         if not re.match(r'^\| [A-Za-z0-9]+(?:-[A-Za-z0-9]+)+ \|',line): continue
         row=[x.strip() for x in line.strip('|').split('|')]; id,claim=row[:2]; family=id.split('-')[0]; evidence,note=FAMILIES[family]

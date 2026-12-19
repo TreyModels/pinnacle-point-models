@@ -1,0 +1,10 @@
+ok test_tide_series_is_physical
+ok test_world_candidates
+ok test_fires_matches_definition
+ok test_no_learning_multiplier_trace_vs_decoy_without_traces
+ok test_convention_off_equals_between_moon_and_scrambled
+ok test_arms_only_differ_in_what_is_added
+ok test_every_arm_runs
+ok test_priced_lore_never_holds_items_below_price
+ok test_gap_counting
+ok test_auc

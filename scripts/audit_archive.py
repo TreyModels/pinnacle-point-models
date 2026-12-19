@@ -34,7 +34,7 @@ def scan():
         except Exception as exc: row['parse_error']=repr(exc)
         records.append(row)
     with (OUT/'archive_manifest.csv').open('w',newline='') as f:
-        writer=csv.DictWriter(f,fieldnames=list(records[0])); writer.writeheader(); writer.writerows(records)
+        writer=csv.DictWriter(f,fieldnames=list(records[0]),lineterminator='\n'); writer.writeheader(); writer.writerows(records)
     for row in records:
         if row['parse_error'] or row['reported_errors']: print('FLAG',row['file'],row['reported_errors'],row['parse_error'])
     print('Tracked numeric output files:',len(records), 'parse failures:',sum(bool(r['parse_error']) for r in records))

@@ -87,7 +87,7 @@ def source_records():
 def main():
     fields=['experiment','cell','metric','n','mean','early_mean','late_mean','odd_mean','even_mean','min_block','max_block','duplicate_metric_rows']
     with (OUT/'archive_seed_blocks.csv').open('w',newline='') as f:
-        w=csv.DictWriter(f,fieldnames=fields); w.writeheader()
+        w=csv.DictWriter(f,fieldnames=fields,lineterminator='\n'); w.writeheader()
         for exp,data in source_records():
             cells=defaultdict(dict); dup=defaultdict(int)
             for cell,seed,out in data:

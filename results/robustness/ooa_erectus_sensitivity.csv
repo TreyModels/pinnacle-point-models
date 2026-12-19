@@ -1,0 +1,892 @@
+strategy,cross,age_shift_years,drop_present,drop_absent,n,pass_count,pass_share
+coastal,walk,-50000,,,400,0,0.0
+coastal,walk,-50000,,NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,,all weak controls,400,0,0.0
+coastal,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,walk,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,walk,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,walk,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,walk,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+coastal,walk,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+coastal,walk,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,walk,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,,,400,0,0.0
+coastal,walk,0,,NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,,all weak controls,400,0,0.0
+coastal,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,walk,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,walk,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,walk,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,walk,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,walk,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,walk,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+coastal,walk,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,walk,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+coastal,walk,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,walk,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,,,400,0,0.0
+coastal,walk,50000,,NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,,all weak controls,400,0,0.0
+coastal,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,walk,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,walk,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,walk,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,walk,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,walk,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,walk,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+coastal,walk,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,walk,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+coastal,walk,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,walk,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,walk,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+coastal,raft,-50000,,,400,0,0.0
+coastal,raft,-50000,,NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,,all weak controls,400,17,0.0425
+coastal,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,17,0.0425
+coastal,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,14,0.035
+coastal,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,28,0.07
+coastal,raft,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,raft,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,11,0.0275
+coastal,raft,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,19,0.0475
+coastal,raft,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,raft,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,17,0.0425
+coastal,raft,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,raft,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,17,0.0425
+coastal,raft,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,raft,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,17,0.0425
+coastal,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,17,0.0425
+coastal,raft,-50000,"Calio, Sulawesi (1.04 Ma)",,400,1,0.0025
+coastal,raft,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,41,0.1025
+coastal,raft,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,67,0.1675
+coastal,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,11,0.0275
+coastal,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,22,0.055
+coastal,raft,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,raft,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,17,0.0425
+coastal,raft,0,,,400,0,0.0
+coastal,raft,0,,NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,,all weak controls,400,17,0.0425
+coastal,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,17,0.0425
+coastal,raft,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,raft,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,14,0.035
+coastal,raft,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,27,0.0675
+coastal,raft,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,raft,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,11,0.0275
+coastal,raft,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,19,0.0475
+coastal,raft,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,raft,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,17,0.0425
+coastal,raft,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,raft,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,17,0.0425
+coastal,raft,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,raft,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,17,0.0425
+coastal,raft,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,raft,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,17,0.0425
+coastal,raft,0,"Calio, Sulawesi (1.04 Ma)",,400,1,0.0025
+coastal,raft,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,39,0.0975
+coastal,raft,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,64,0.16
+coastal,raft,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,raft,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,11,0.0275
+coastal,raft,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,21,0.0525
+coastal,raft,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,raft,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,17,0.0425
+coastal,raft,50000,,,400,0,0.0
+coastal,raft,50000,,NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,,all weak controls,400,17,0.0425
+coastal,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,17,0.0425
+coastal,raft,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,raft,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,13,0.0325
+coastal,raft,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,26,0.065
+coastal,raft,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,raft,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,11,0.0275
+coastal,raft,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,19,0.0475
+coastal,raft,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,raft,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,17,0.0425
+coastal,raft,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,raft,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,17,0.0425
+coastal,raft,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,raft,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,17,0.0425
+coastal,raft,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,raft,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,17,0.0425
+coastal,raft,50000,"Calio, Sulawesi (1.04 Ma)",,400,1,0.0025
+coastal,raft,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,38,0.095
+coastal,raft,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,62,0.155
+coastal,raft,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,raft,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,11,0.0275
+coastal,raft,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,21,0.0525
+coastal,raft,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,raft,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,9,0.0225
+coastal,raft,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,17,0.0425
+coastal,canoe,-50000,,,400,0,0.0
+coastal,canoe,-50000,,NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,,all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,2,0.005
+coastal,canoe,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,1,0.0025
+coastal,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,11,0.0275
+coastal,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,,,400,0,0.0
+coastal,canoe,0,,NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,,all weak controls,400,1,0.0025
+coastal,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,canoe,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,2,0.005
+coastal,canoe,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,canoe,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,canoe,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,canoe,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,canoe,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,canoe,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+coastal,canoe,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,1,0.0025
+coastal,canoe,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,10,0.025
+coastal,canoe,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,canoe,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,canoe,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,,,400,0,0.0
+coastal,canoe,50000,,NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,,all weak controls,400,1,0.0025
+coastal,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+coastal,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+coastal,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,2,0.005
+coastal,canoe,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+coastal,canoe,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+coastal,canoe,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+coastal,canoe,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+coastal,canoe,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+coastal,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+coastal,canoe,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,1,0.0025
+coastal,canoe,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,10,0.025
+coastal,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+coastal,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,1,0.0025
+coastal,canoe,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+coastal,canoe,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+coastal,canoe,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,1,0.0025
+terrestrial,walk,-50000,,,400,0,0.0
+terrestrial,walk,-50000,,NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,,all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+terrestrial,walk,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,,,400,0,0.0
+terrestrial,walk,0,,NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,,all weak controls,400,0,0.0
+terrestrial,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+terrestrial,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+terrestrial,walk,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+terrestrial,walk,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+terrestrial,walk,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+terrestrial,walk,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+terrestrial,walk,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+terrestrial,walk,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+terrestrial,walk,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+terrestrial,walk,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+terrestrial,walk,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,,,400,0,0.0
+terrestrial,walk,50000,,NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,,all weak controls,400,0,0.0
+terrestrial,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+terrestrial,walk,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+terrestrial,walk,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,walk,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+terrestrial,raft,-50000,,,400,2,0.005
+terrestrial,raft,-50000,,NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,,all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Yuanmou, S China (1.7 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Nihewan, N China (1.66 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Sangiran, Java (1.5 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Attirampakkam, India (1.5 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,-50000,"Calio, Sulawesi (1.04 Ma)",,400,6,0.015
+terrestrial,raft,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,120,0.3
+terrestrial,raft,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,169,0.4225
+terrestrial,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,45,0.1125
+terrestrial,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,70,0.175
+terrestrial,raft,-50000,"Kalinga, Luzon (0.71 Ma)",,400,2,0.005
+terrestrial,raft,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,,,400,2,0.005
+terrestrial,raft,0,,NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,,all weak controls,400,58,0.145
+terrestrial,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,2,0.005
+terrestrial,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Dmanisi, Georgia (1.85 Ma)",,400,2,0.005
+terrestrial,raft,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Yuanmou, S China (1.7 Ma)",,400,2,0.005
+terrestrial,raft,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Nihewan, N China (1.66 Ma)",,400,2,0.005
+terrestrial,raft,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Sangiran, Java (1.5 Ma)",,400,2,0.005
+terrestrial,raft,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Attirampakkam, India (1.5 Ma)",,400,2,0.005
+terrestrial,raft,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Ubeidiya, Levant (1.4 Ma)",,400,2,0.005
+terrestrial,raft,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,0,"Calio, Sulawesi (1.04 Ma)",,400,6,0.015
+terrestrial,raft,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,118,0.295
+terrestrial,raft,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,165,0.4125
+terrestrial,raft,0,"Wolo Sege, Flores (1.02 Ma)",,400,2,0.005
+terrestrial,raft,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,44,0.11
+terrestrial,raft,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,69,0.1725
+terrestrial,raft,0,"Kalinga, Luzon (0.71 Ma)",,400,2,0.005
+terrestrial,raft,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,58,0.145
+terrestrial,raft,50000,,,400,1,0.0025
+terrestrial,raft,50000,,NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,,all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,54,0.135
+terrestrial,raft,50000,"Dmanisi, Georgia (1.85 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Yuanmou, S China (1.7 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Nihewan, N China (1.66 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Sangiran, Java (1.5 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Attirampakkam, India (1.5 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Ubeidiya, Levant (1.4 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,53,0.1325
+terrestrial,raft,50000,"Calio, Sulawesi (1.04 Ma)",,400,6,0.015
+terrestrial,raft,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,114,0.285
+terrestrial,raft,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,158,0.395
+terrestrial,raft,50000,"Wolo Sege, Flores (1.02 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,41,0.1025
+terrestrial,raft,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,65,0.1625
+terrestrial,raft,50000,"Kalinga, Luzon (0.71 Ma)",,400,1,0.0025
+terrestrial,raft,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,37,0.0925
+terrestrial,raft,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,53,0.1325
+terrestrial,canoe,-50000,,,400,0,0.0
+terrestrial,canoe,-50000,,NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,,all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,4,0.01
+terrestrial,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,55,0.1375
+terrestrial,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+terrestrial,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,,,400,0,0.0
+terrestrial,canoe,0,,NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,,all weak controls,400,10,0.025
+terrestrial,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,4,0.01
+terrestrial,canoe,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,55,0.1375
+terrestrial,canoe,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+terrestrial,canoe,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,,,400,0,0.0
+terrestrial,canoe,50000,,NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,,all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,4,0.01
+terrestrial,canoe,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,54,0.135
+terrestrial,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,10,0.025
+terrestrial,canoe,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+terrestrial,canoe,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+terrestrial,canoe,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,10,0.025
+mixed,walk,-50000,,,400,0,0.0
+mixed,walk,-50000,,NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,,all weak controls,400,0,0.0
+mixed,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,walk,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,walk,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,walk,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,walk,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+mixed,walk,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+mixed,walk,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,walk,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,,,400,0,0.0
+mixed,walk,0,,NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,,all weak controls,400,0,0.0
+mixed,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,walk,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,walk,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,walk,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,walk,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,walk,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,walk,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+mixed,walk,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,walk,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+mixed,walk,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,walk,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,,,400,0,0.0
+mixed,walk,50000,,NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,,all weak controls,400,0,0.0
+mixed,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,walk,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,walk,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,walk,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,walk,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,walk,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,walk,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+mixed,walk,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,walk,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,0,0.0
+mixed,walk,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,walk,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,walk,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,0,0.0
+mixed,raft,-50000,,,400,0,0.0
+mixed,raft,-50000,,NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,,all weak controls,400,61,0.1525
+mixed,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,raft,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,raft,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,raft,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,raft,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,61,0.1525
+mixed,raft,-50000,"Calio, Sulawesi (1.04 Ma)",,400,3,0.0075
+mixed,raft,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,117,0.2925
+mixed,raft,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,177,0.4425
+mixed,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,48,0.12
+mixed,raft,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,73,0.1825
+mixed,raft,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,raft,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,40,0.1
+mixed,raft,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,61,0.1525
+mixed,raft,0,,,400,0,0.0
+mixed,raft,0,,NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,,all weak controls,400,58,0.145
+mixed,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,raft,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,raft,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,raft,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,raft,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,raft,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,raft,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,58,0.145
+mixed,raft,0,"Calio, Sulawesi (1.04 Ma)",,400,3,0.0075
+mixed,raft,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,112,0.28
+mixed,raft,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,170,0.425
+mixed,raft,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,raft,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,45,0.1125
+mixed,raft,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,69,0.1725
+mixed,raft,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,raft,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,38,0.095
+mixed,raft,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,58,0.145
+mixed,raft,50000,,,400,0,0.0
+mixed,raft,50000,,NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,,all weak controls,400,56,0.14
+mixed,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,raft,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,raft,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,raft,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,raft,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,raft,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,raft,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,56,0.14
+mixed,raft,50000,"Calio, Sulawesi (1.04 Ma)",,400,3,0.0075
+mixed,raft,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,109,0.2725
+mixed,raft,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,164,0.41
+mixed,raft,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,raft,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,44,0.11
+mixed,raft,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,68,0.17
+mixed,raft,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,raft,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,36,0.09
+mixed,raft,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,56,0.14
+mixed,canoe,-50000,,,400,0,0.0
+mixed,canoe,-50000,,NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,,all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,4,0.01
+mixed,canoe,-50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,52,0.13
+mixed,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,-50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,,,400,0,0.0
+mixed,canoe,0,,NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,,all weak controls,400,7,0.0175
+mixed,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,canoe,0,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,canoe,0,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Yuanmou, S China (1.7 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,canoe,0,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Nihewan, N China (1.66 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,canoe,0,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Sangiran, Java (1.5 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,canoe,0,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Attirampakkam, India (1.5 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,canoe,0,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+mixed,canoe,0,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,4,0.01
+mixed,canoe,0,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,52,0.13
+mixed,canoe,0,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,canoe,0,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,0,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,canoe,0,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,0,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,,,400,0,0.0
+mixed,canoe,50000,,NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,,all weak controls,400,7,0.0175
+mixed,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",,400,0,0.0
+mixed,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Shangchen, Loess Plateau (2.1 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",,400,0,0.0
+mixed,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Dmanisi, Georgia (1.85 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Yuanmou, S China (1.7 Ma)",,400,0,0.0
+mixed,canoe,50000,"Yuanmou, S China (1.7 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Yuanmou, S China (1.7 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Nihewan, N China (1.66 Ma)",,400,0,0.0
+mixed,canoe,50000,"Nihewan, N China (1.66 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Nihewan, N China (1.66 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Sangiran, Java (1.5 Ma)",,400,0,0.0
+mixed,canoe,50000,"Sangiran, Java (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Sangiran, Java (1.5 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Attirampakkam, India (1.5 Ma)",,400,0,0.0
+mixed,canoe,50000,"Attirampakkam, India (1.5 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Attirampakkam, India (1.5 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",,400,0,0.0
+mixed,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Ubeidiya, Levant (1.4 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Calio, Sulawesi (1.04 Ma)",,400,0,0.0
+mixed,canoe,50000,"Calio, Sulawesi (1.04 Ma)",NOT Japan (Honshu),400,4,0.01
+mixed,canoe,50000,"Calio, Sulawesi (1.04 Ma)",all weak controls,400,52,0.13
+mixed,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",,400,0,0.0
+mixed,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Wolo Sege, Flores (1.02 Ma)",all weak controls,400,7,0.0175
+mixed,canoe,50000,"Kalinga, Luzon (0.71 Ma)",,400,0,0.0
+mixed,canoe,50000,"Kalinga, Luzon (0.71 Ma)",NOT Japan (Honshu),400,0,0.0
+mixed,canoe,50000,"Kalinga, Luzon (0.71 Ma)",all weak controls,400,7,0.0175
