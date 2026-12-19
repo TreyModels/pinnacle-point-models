@@ -37,3 +37,7 @@ The first fresh river pilot saved only untracked summaries; a second fixed grid 
 ### Shock and exposure follow-up (post hoc)
 
 The first exposure gate caused both shoreline arms to stop visiting entirely from the initial inland camp. This is an endogenous exploration lockout, so the coastal shock did not actually expose the models to a coastal food loss. To distinguish fission, shock asymmetry and a lack of exploration, add separate no-refounding comparisons with equal coast/inland shocks versus inland-only shocks under the old discovery rule, and under a small exogenous exposure floor (0.02 or 0.10 effective band-weeks fraction). No-shore remains explicitly unable to receive the floor. The floor represents an assumed opportunity for discovering rules on exploratory trips, not actual booked trip food. Same six seeds as the first pilot. This extension was specified after the first pilot and before the extension outcomes.
+
+### Earlier provisioning pilot
+
+Six-year direct food simulations use two new weather seeds (201, 202), shore exposure thresholds −0.9 and −0.6 m, a one-hour walk and 1.5x modeled shellfish return. Compare the original shell, fish (F=4), trap (F=4) and net (N=1.5) models. All production/catch rates are scenario assumptions, and this small descriptive stress check is an addition to the archived P1–P4 evidence.
