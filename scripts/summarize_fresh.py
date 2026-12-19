@@ -94,7 +94,7 @@ def main():
             report[family].append(dict(cell=t,best=best,gain_over_best_comparator=gains))
     if (OUT/'prophet.jsonl').exists():
         p=read('prophet.jsonl')
-        for family in ('standing','returns','shock','medium'):
+        for family in ('standing','returns','shock','shock_followup','medium'):
             report[family],_=group(p,family,('prophet_share','pop','gain','stuck','refounds','empty_band_year_share','pop_in_shock','pop_min','shore_share','forecaster','share'))
     (OUT/'fresh_summary.json').write_text(json.dumps(report,indent=2))
 
