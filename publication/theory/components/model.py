@@ -69,7 +69,7 @@ def choose(held, quitmask, n, elig, base, req, pay, cost, counts, choice, pop, V
 
 @njit(cache=True)
 def run_core(base, req, gives, elig, pay, budget, initial, prod, target, choice, exact, deaths, seed,
-             m=2., V=5., A=12., cap=3, f=1., c_step=.1):
+             m=2., V=5., A=12., cap=3, f=1., c_step=.1, shock_year=-1, shock_mask=0, shock_component=-1):
     np.random.seed(seed)
     years,N=deaths.shape; n=len(base)
     cost=np.empty(n)
@@ -87,7 +87,11 @@ def run_core(base, req, gives, elig, pay, budget, initial, prod, target, choice,
     late=np.zeros(n); acquired=np.zeros(n,np.int64); abandoned=np.zeros(n,np.int64)
     first_target=-1; alive=True; empty_years=0
     born=np.zeros(N,np.bool_)
+    after_target=-1; after_component=-1
     for y in range(years):
+        if y==shock_year:
+            for i in range(N):
+                held[i]&=~shock_mask; gone[i]=0; tgt[i]=-1; effort[i]=0.;spent[i]=0.;need[i]=0.
         counts[:]=0
         for i in range(N):
             for j in range(n):
@@ -127,6 +131,11 @@ def run_core(base, req, gives, elig, pay, budget, initial, prod, target, choice,
         for i in range(N):
             if held[i]&(1<<target): ctarget+=1
         if ctarget==0: alive=False; empty_years+=1
+        if y>=shock_year and shock_year>=0:
+            if ctarget>0 and after_target<0: after_target=y-shock_year
+            if shock_component>=0 and after_component<0:
+                for i in range(N):
+                    if held[i]&(1<<shock_component): after_component=y-shock_year;break
         if y>=years//2:
             for j in range(n):
                 for i in range(N): late[j]+=bool(held[i]&(1<<j))
@@ -134,7 +143,7 @@ def run_core(base, req, gives, elig, pay, budget, initial, prod, target, choice,
             if deaths[y,i]:
                 held[i]=0; gone[i]=0; tgt[i]=-1; effort[i]=0.; spent[i]=0.; need[i]=0.; born[i]=True
     late/=N*(years-years//2)
-    return float(late[target]), bool(alive and late[target]>=.5), late, acquired, abandoned, first_target, empty_years
+    return float(late[target]), bool(alive and late[target]>=.5), late, acquired, abandoned, first_target, empty_years, after_target, after_component
 
 
 def arrays(net):
@@ -145,10 +154,10 @@ def arrays(net):
     return base,req,gives,np.array(net['eligible']),np.array(net['pay']),np.array(net['budgets']),np.array(net['initial']),np.array(net['prod']),net['target']
 
 
-def simulate(net, seed, choice='minrank', exact=True, years=1000, pop=25, m=2.):
+def simulate(net, seed, choice='minrank', exact=True, years=1000, pop=25, m=2., shock_year=-1, shock_mask=0, shock_component=-1):
     rng=np.random.default_rng([seed,935]); deaths=rng.random((years,pop)) < -np.expm1(-1./45.)
-    late,persist,late_all,acquired,abandoned,first,empty=run_core(*arrays(net),CHOICES.index(choice),exact,deaths,seed,m)
-    return dict(late=float(late),persist=bool(persist),late_all=late_all.tolist(), acquired=acquired.tolist(), abandoned=abandoned.tolist(),first_target=int(first),empty_years=int(empty), repertoire=float(sum(x for x,pr in zip(late_all,net['prod']) if pr)))
+    late,persist,late_all,acquired,abandoned,first,empty,rec_target,rec_comp=run_core(*arrays(net),CHOICES.index(choice),exact,deaths,seed,m,shock_year=shock_year,shock_mask=shock_mask,shock_component=shock_component)
+    return dict(late=float(late),persist=bool(persist),late_all=late_all.tolist(), acquired=acquired.tolist(), abandoned=abandoned.tolist(),first_target=int(first),empty_years=int(empty),recovery_target=int(rec_target),recovery_component=int(rec_comp), repertoire=float(sum(x for x,pr in zip(late_all,net['prod']) if pr)))
 
 
 def graph_metrics(net):
