@@ -35,6 +35,12 @@ The causal pathway depends on local traces that directly lower search difficulty
 
 A second experiment should let foraging yields and their spatial/temporal covariance determine choices to stay or move, with the same mean returns in comparison arms. Add costs of transport, local investments and care/learning time, and compare seafood, inland and mixed resources across empirically defensible ranges. The present experiment supplies a narrowly tested material memory mechanism for that work.
 
+## Source note (added after results, 19 December 2026)
+
+The author pointed me to a locally archived copy of d’Errico, Meneganzin and Colagè (2026), [*Scaffolding minds: human collective intelligence through space, body and material symbols*](https://doi.org/10.1098/rstb.2024.0448). Their epistemic niche construction criteria include modification of informational environments, sufficient persistence, retrievability by multiple agents, evolutionary feedback and coordination. Section 3 addresses spatial organization, and the conclusion emphasizes the potential dissociation between geographic expansion and intensive material scaffolding. The place experiment operationalizes the persistence and retrievability of a site-bound trace and its inheritance across people, conditional on the assumed learning process. It does not test all five criteria or their proposed archaeological sequence. The preregistration and production results preceded this reading.
+
+The same archive contains Abad Espinoza (2026), [*The behavioural and socio-cognitive implications of the evolution of the primate predatory pattern*](https://doi.org/10.1016/j.biosystems.2026.105891). Its comparative synthesis of tool use, hunting, sharing and scavenging in primates offers a way to motivate experimentally distinguishable pre-symbolic baseline decision rules. Its proposed sequence toward more complex carnivory and rituals is a theoretical account. A future model can compare individual action based on learned cues, coordination through observation of other agents, and persistent shared environmental signals while holding other capacities equal. These are distinct testable mechanisms before assigning explicit symbolic planning or teaching.
+
 ## Reproduce
 
 ```bash
