@@ -27,7 +27,10 @@ def nested(rows, task, result, metrics):
     for row in rows:
         if 'error' in row: continue
         t=dict(row[task]); seed=t.pop('seed'); r=row[result] if result else row
-        yield t,seed,{k:r.get(k) for k in metrics}
+        values={k:r.get(k) for k in metrics}
+        if 'relight' in metrics and 'censor' in r:
+            values['relight_censored']=r['relight'] if r['relight'] is not None else r['censor']+1
+        yield t,seed,values
 
 
 def arrays(rows, fields):
@@ -64,7 +67,14 @@ def source_records():
         rows=json.loads(path.read_text()).get('rows',[])
         if not rows: continue
         yield 'p17/'+path.stem,flat(rows,('tag','K','cult','batch','L','arm'),('T','burn_T','burn_end','st_true','st_tide_false'),seed='world')
-    yield 'review',(({'tag':x['tag'],'mode':x['mode'],'cell':x['key'][:-1] if x['tag']!='p10' else []},x['key'][-1],x['out']) for x in load('results/review/reruns.jsonl') if 'out' in x)
+    def review_rows():
+        for x in load('results/review/reruns.jsonl'):
+            if 'out' not in x: continue
+            key=x['key']; tag=x['tag']
+            cell=key[:2]+key[3:] if tag=='p16' else key[:-1]
+            seed=key[2] if tag=='p16' else key[-1]
+            yield dict(tag=tag,mode=x['mode'],cell=cell),seed,x['out']
+    yield 'review',review_rows()
     for p in sorted((ROOT/'results/p20').glob('*.jsonl')):
         yield 'p20/'+p.stem,nested(load(p.relative_to(ROOT)),'task',None,('stable','stable_share','lost_total','sign_gain','count_gain'))
     for dir in ('earlier/domus-tide','earlier/domus-toy'):

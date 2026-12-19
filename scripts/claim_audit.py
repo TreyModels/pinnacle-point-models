@@ -30,7 +30,7 @@ SPECIAL={
 'RR-18':'Recovery depends on fission and exploration; hold long-term recovery claim.',
 'P18-09':'Dense joint effort gives 5.8% global-continuous and 12.5% patchy false-gap rates; original under-5% bar still unmet here.',
 'P18-10':'Fresh balanced accuracy .56–.63 across four designs; original 80% goal still missed.',
-'P20-01':'Original exact replay; partial realistic-drift test approximately 1/10 stable and no-drift visible 10/10. Hold until full P20b.',
+'P20-01':'Original exact replay; partial realistic-drift test 1/11 stable and no-drift visible 11/11. Hold until full P20b.',
 'P20-07':'Original parameter sweep omitted realistic menstrual drift and matched clock visibility; partial new failure requires qualification.',
 'E3-01':'Published measurement used as external benchmark; no source-data reanalysis of teaching experiment in this audit.',
 'E3-02':'Published measurement used as external benchmark; no source-data reanalysis of teaching experiment in this audit.',
