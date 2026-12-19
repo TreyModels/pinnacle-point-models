@@ -20,7 +20,8 @@ def _kept(kh, win=100):
 def run(arm='teach', k=3, m=1.0, f=1.0, V=5, A=12.0, B=20.0, c_step=0.1, W=5.0, N=25, years=1000,
         cap=3, m_obs=1.2, seed=1,
         ratchet=False, Kmax=10, s=0.0, noise=0.0, decay=0.05, p_make=0.5, c_trace=2.0, g=0.2, r_inn=0.002,
-        fallback=None, ladder=False, shock=None, shock_year=1000, crash=0.8, revive=0.1):
+        fallback=None, ladder=False, shock=None, shock_year=1000, crash=0.8, revive=0.1,
+        trace_sites=1, dwell_years=1, portable_traces=False):
     if fallback is None: fallback = ratchet
     if not ratchet: g = 0.0
     rng = np.random.default_rng(seed); rng2 = np.random.default_rng([seed, 7])
@@ -33,18 +34,28 @@ def run(arm='teach', k=3, m=1.0, f=1.0, V=5, A=12.0, B=20.0, c_step=0.1, W=5.0, 
     active = np.ones(N, bool)
     effort = np.zeros(N); cost = np.zeros(N); quit_ = np.zeros(N, bool)
     need = np.zeros(N); Sprev = np.ones(N)
-    present = np.zeros(Kmax + 2, bool); wrong = np.zeros(Kmax + 2, bool)
+    if trace_sites < 1 or dwell_years < 1:
+        raise ValueError("trace_sites and dwell_years must be positive")
     trace_on = ratchet and s > 0
+    # Material traces can be attached to a campsite rather than to its visitors.
+    # One site (the default) and portable traces retain the original RNG path.
+    nsites = trace_sites if trace_on and not portable_traces else 1
+    present_sites = np.zeros((nsites, Kmax + 2), bool)
+    wrong_sites = np.zeros_like(present_sites)
+    rng_site = np.random.default_rng([seed, 17])
     sk_hist = np.zeros(years); net_hist = np.zeros(years); kh = np.zeros(years, int); kt = np.zeros(years, int)
     nact = np.zeros(years, int)
     made = 0
     for y in range(years):
+        site = (y // dwell_years) % nsites
+        present = present_sites[site]
+        wrong = wrong_sites[site]
         if shock and y == shock_year:
             if shock in ('crash', 'both'):
                 ids = np.flatnonzero(active); nk = int(round(crash * len(ids)))
                 if nk: active[rngs.choice(ids, nk, replace=False)] = False
             if shock in ('wipe', 'both'):
-                present[:] = False
+                present_sites[:] = False
         if (~active).any():
             rv = ~active & (rngs.random(N) < revive)
             nr = int(rv.sum())
@@ -137,6 +148,11 @@ def run(arm='teach', k=3, m=1.0, f=1.0, V=5, A=12.0, B=20.0, c_step=0.1, W=5.0, 
             if trace_on:
                 dd = present & ~used & (rng3.random(Kmax + 2) < decay)
                 present[dd] = False
+                if nsites > 1:
+                    # Unoccupied sites receive no maintenance or use this year.
+                    decay_elsewhere = rng_site.random(present_sites.shape) < decay
+                    decay_elsewhere[site] = False
+                    present_sites[decay_elsewhere] = False
         Bv = np.where(L > 0, B * (1 + g * (L - 1.0)), 0.0)
         na = int(active.sum())
         pay = (Bv - spent)[active]
