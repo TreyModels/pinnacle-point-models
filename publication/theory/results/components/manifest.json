@@ -41,12 +41,12 @@
       "bytes": 39555
     },
     "dependency_paths.svg": {
-      "sha256": "2d032419bc64dc97d2e45d9fe3c98f7e9bf49b7b1f550a421a59d86ff3643d69",
-      "bytes": 24528
+      "sha256": "3f103610b3ee28c65b4f4d42bf4412acbaa606b0e5f22bcda2fbfd9376d1b731",
+      "bytes": 24576
     },
     "dependency_paths.png": {
-      "sha256": "234c4271348d2bb02e04b9dfa9e296fba9878465314b0d16f65d6d5d41d4f7d5",
-      "bytes": 261968
+      "sha256": "d8c4f8d27ad637f5f48f2eb4cd95e91283f0481d84523654b603c014dd778dea",
+      "bytes": 265523
     },
     "run.log": {
       "sha256": "9c20bb0c1f1becd8d39c21c3f364e720737ed26cf228980eddbbb8abb7ab7e29",
@@ -57,8 +57,8 @@
       "bytes": 286
     },
     "dependency_paths.pdf": {
-      "sha256": "74125b65c7eed3141a6fcb4694d6c31b47234c278edbcbc2454bf63342cfcee8",
-      "bytes": 16002
+      "sha256": "6b764eba0f5434dcfbbd92f388abc31929df3afd164fa4271802efa65b766dd6",
+      "bytes": 15861
     },
     "cue_figure.pdf": {
       "sha256": "013ad72035c9cb7bcfd618fc837d5a1dc09783241060c1f476bd363bfda34d68",
