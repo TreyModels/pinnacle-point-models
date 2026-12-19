@@ -229,5 +229,7 @@ def run(c, diagnostic=False):
     if not len(v):v=vis
     finite=lambda x: float(x.mean()) if len(x) else None
     res=dict(late_fraction=float(skilled[-late:].mean()),retain=bool(not lost and skilled[-late:].mean()>=.5),late_level=float(held[-late:].mean()),last200=float(held[-200:].mean()),previous_level=float(held[-2*late:-late].mean()),max_level=int(held.max()),max_top=int(top.max()),cap_fraction=float((held==params['cap']).mean()),never_zero=not lost,acquisitions=int(new),innovations=int(innov),top_losses=int(loss),arrival=finite(v[:,3]),departure=finite(v[:,4]),occupied=finite(v[:,5]),knowledgeable_arrivals=finite(v[:,6]),renewals=finite(v[:,8]),first_renew=finite(v[v[:,9]>=0,9]),restored=finite(v[v[:,10]>=0,10]),restored_fraction=float((v[:,10]>=0).mean()),visits=len(v),mean_trace=float(trace.mean()),late_trace=float(trace[-late:].mean()),late_departure_trace=float(dep[-late:].mean()),late_focal_stock=float(trace[-late:][site[-late:]==0].mean()) if (site[-late:]==0).any() else None)
+    res['kept100']=int(np.lib.stride_tricks.sliding_window_view(held, min(100,len(held))).min(axis=1).max())
+    majority=np.flatnonzero(held>=params['k']);res['first_majority']=int(majority[0]) if len(majority) else None
     if diagnostic: res['diagnostic']={'visits':vis.tolist(),'decadal_level':[float(held[i:i+10].mean()) for i in range(0,y,10)],'decadal_trace':[float(trace[i:i+10].mean()) for i in range(0,y,10)]}
     return res

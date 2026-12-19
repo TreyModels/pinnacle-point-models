@@ -1,0 +1,42 @@
+Claim/quantity	Evidence (directory relative to publication/theory)	Configuration, replication and outcome	Status
+Historical five charts exact	 audit/reproduced_figures; audit/claim_audit.csv	5 byte-identical to old DOCX; 129 audited historical claims	verified
+Six exact source driver replays	 audit/replays.json	E3/E3b/E3c/place/P21/P21b one archived condition each	verified
+Finite success-rank distribution and survival	 acquisition/derivation.md; results/acquisition/isolated_validation.csv	21 cells of 100000 isolated learners; maximum standardized error 2.75	analytical + simulation
+Independent A reimplementation archive replay	 results/acquisition/archive_comparison.csv	8 x100 new; max persistence deviation .06; max competence .0102	verified
+A held-out meanfield RMSE .0166 versus full .0438 and solo .3202	 results/acquisition/prediction_metrics.csv	80 cells x24, post-learning competence	prospective sealed holdout
+A D persistence Brier .01285 vs raw alternatives	 results/acquisition/prediction_metrics.csv; calibration.csv	80 x24; no mid-bin universality	prospective sealed holdout
+A transformed regression baselines	 results/acquisition/reviewer_baseline_metrics.csv	post-review same holdout scored; no tuning	retrospective
+A refined m50 ratios 1.006–1.011, m90 1.103–1.113	 results/acquisition/thresholds.csv; refinement_summary.csv	7 focal combos x7 grid x200 new	post-primary confirmatory
+Teaching vs reusable operation equivalence .332 vs .307 competence	 results/acquisition/reuse_summary.csv	24 matched configurations x50; average strict .265 each	prospective
+Sequential stages .987 vs .760, 1200 worlds each	 results/acquisition/policy_summary.csv	24 x50 matched; strict 1.0 with stages	prospective
+Parallel partial feedback .759→.852, .751→.833	 results/acquisition/feedback_summary.csv	24 x50 matched pairs	post-primary
+Original economic discontinuity .00001 vs 0	 results/components/archive_budget_worlds.jsonl; components/report.md	50 pairs; persistence 50/50 versus 0/50	post-primary source confirmation
+Strict vs overshoot tiny payoff, delta .939	 results/components/paired_confirmation.csv	100 pairs; same positive-pay eligibility and b=.00001	prospective confirmation
+Zero reward fixed investment with eligible component 100/100	 results/components/paired_confirmation.csv	100 pairs, W=100 nominal days available	independent opportunity control
+B minimum budget b=.05→.10 transition	 results/components/summary.csv	50 worlds/reward cell strict budget	bounded grid
+Shared vs matched disjoint target 100/100 vs 0/100	 results/components/paired_confirmation.csv	matched five op target and 3 products, m=2, zero standalone reward	confirmed
+Random target .16 retention vs structured 1.0	 results/components/summary.csv	50 per policy/condition	prospective
+Minimum bottleneck structural predictor RMSE .166	 results/components/network_heldout_metrics.csv; network_heldout_predictions.csv	40 graphs x30, train 28, test 12	training-only split
+Correlated-loss rapid reset, 95/100 immediately	 results/components/extension_flat.csv	post-primary; budgets and flags reset	conditional
+Explicit C perfect two cues rank 313→13	 results/components/cue_summary.csv; components/report.md	V5 k4; exact support change	analytical / simulation
+C accuracy .8 success .678 vs uniform .030	 results/components/cue_summary.csv	500 paired trials, 25-test budget	prospective
+C equal nominal four bits rank 33.46 vs 48.82	 results/components/cue_summary.csv	V4, q=.8, exact vs subsets; posterior entropy differs	prospective
+C conflict .824 vs hard .008 and uniform .178	 results/components/cue_extension_worlds.jsonl; cue_summary.csv	500 pairs, 100-test, q=.8/.05	post-primary
+Conditional periodic trace equation RMSE .0196/.0136/.0238	 results/residence/occupancy.jsonl	60 cases x200 paths, finite cycle prediction	analytical validation
+Rotation arrival .395→.002; occupied .395→.786; prevalence .471→.967	 results/residence/paired_contrasts.csv; rotate_cells.csv	12 sites δ=.05 ρ=.5 d1→10; 50 matched worlds	prospective
+Rotation high decay prevalence gain .908	 results/residence/paired_contrasts.csv	δ=.25 ρ=.5, 50 paired worlds	prospective
+Delayed/slow renewal limits gains	 results/residence/rotate_cells.csv; controls_cells.csv	ρ=.05 and .5, 1–80 visits; grid crossings vs fixed 2400-year reference	prospective
+Automatic renewal identical; no renewal .048; protection disabled reversal	 results/residence/controls_cells.csv	12 sites, standard renewal, d1/10, 50 each	mechanism controls
+Reconstructed visits .0101→.983 and rebuild events/visit 1.513→5.401	 results/residence/controls_cells.csv	standard 12-site condition, 50 worlds	prospective
+Equal focal allocation at slow renewal and fast decay .112→.693	 results/residence/focal_cells.csv	d=a=1 vs 80; 50 per cell	prospective
+Portability .471→.668/.876/.949/.981	 results/residence/controls_cells.csv	standard 12 annual, assigned portable fractions .25,.5,.75,1	prospective
+Nested residence effects 3.19→4.23 etc	 results/residence/nested_residence_cells.csv; paired_contrasts.csv	fixed/rotation d1/d10, 50 each	prospective
+Residence fit Brier .108 and additive .130	 results/residence/predictor_metrics.csv	36 predefined held-out configurations; results already generated but training-only fit	predefined split
+Residence frozen confirmation Brier .106 vs .132; rank_plus .0915	 results/residence/confirmation_metrics.csv	36 configurations ×100 independent seeds, sealed at 6b95cac	confirmatory seeds
+Cross-family D Brier .166, RMSE .381, bias −.168	 results/residence/cross_family_transport.csv	A trained fit zero refit, D heldout split, differing outcomes/horizons	retrospective
+F large cap response nonmonotone 10→18.88→9.93/10.25/10.03	 results/residence/ceilings_cells.csv	20k years, 50/cell, strong trace .8 m2	prospective
+F source-code check 10→18.698→10.041/7.737/9.110	 results/residence/source_cap_cells.csv	5k years 20/cap, original E3c	post-primary independent source
+F screened aspiration cap80 9.992→22.161, delta 12.169 CI 11.689–12.617	 results/residence/target_cells.csv	20k years 50 matched pairs	post-primary
+Social contacts vs copying .464/.467/.463/.941	 results/residence/social_cells.csv; paired_contrasts.csv	12 sites annual, renewal .5, local reset, 50 per mode	post-primary design
+G original high M RMST 200.4 vs 97.88; recovery .68 vs .72	 audit/recovery/cell_metrics.csv	25 per arm right-censored at 300	retrospective
+G new q1 vs baseline RMST −106.64 [−150.90,−62.12]	 audit/recovery/paired_contrasts.csv; recovery_new.jsonl	50 matched seeds high M; q=.2 nonmonotonic unconfirmed	prospective follow-up

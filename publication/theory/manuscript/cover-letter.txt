@@ -1,0 +1,14 @@
+Draft cover letter for PLOS Computational Biology
+
+Dear Editors,
+
+Please consider “The Ecology of Cumulative Technological Knowledge” for publication as a Research Article. The study develops and tests a finite acquisition framework for the maintenance of complex production practices. It connects explicit search-rank distributions with mortality, available instruction, accessible prerequisite skills, and the temporal dynamics of external information.
+
+The theoretical contribution is a set of conditional quantitative predictions rather than a universal scaling law. The manuscript validates exact individual-level predictions and tests population-level predictions on held-out configurations. It identifies a confound in the original economic implementation and tests matched dependency structures with independently specified access and budgets. The central spatial result is that longer visits may improve technologically relevant information available during residence even when nearly all such information is lost during the preceding absence, provided renewal is sufficiently fast. The study also documents where predictive transport fails and why larger allowable innovation spaces may reduce maintained levels under a particular learning-target rule.
+
+The mathematical derivations, alternative implementations, specifications, analysis scripts, simulation records, claim audit and independent-seed tests accompany the manuscript. The models generate discriminating hypotheses for cultural evolution and archaeological research, with empirical calibration and alternative learning architectures identified as limitations. We believe the study fits the journal’s interdisciplinary focus on computational and quantitative models of evolving systems.
+
+Sincerely,
+Trey Menefee
+
+Draft for the author’s approval. Before submission, confirm author affiliation and contact address, competing-interest and funding statements, repository archive and journal-specific requirements. No submission is authorized or made by this document.

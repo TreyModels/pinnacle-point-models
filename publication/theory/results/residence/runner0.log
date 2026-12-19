@@ -1,0 +1,47 @@
+focal 0 3200 already 0
+focal 0 3200 0.2
+focal 500 3200 1.8
+focal 1000 3200 3.2
+focal 1500 3200 4.6
+focal 2000 3200 6.0
+focal 2500 3200 7.2
+focal 3000 3200 8.4
+complete focal 0 8.8
+rotate 0 800 already 0
+rotate 0 800 0.0
+rotate 500 800 1.4
+complete rotate 0 3.2
+controls 0 3400 already 0
+controls 0 3400 0.0
+controls 500 3400 14.8
+controls 1000 3400 16.1
+controls 1500 3400 17.2
+controls 2000 3400 18.3
+controls 2500 3400 19.5
+controls 3000 3400 20.6
+complete controls 0 21.4
+ceilings 0 2600 already 0
+ceilings 0 2600 3.0
+ceilings 500 2600 12.3
+ceilings 1000 2600 19.4
+ceilings 1500 2600 28.7
+ceilings 2000 2600 51.0
+ceilings 2500 2600 69.0
+complete ceilings 0 86.5
+screen 0 2700 already 0
+screen 0 2700 0.0
+screen 500 2700 40.9
+screen 1000 2700 47.5
+screen 1500 2700 57.8
+screen 2000 2700 64.7
+screen 2500 2700 67.4
+complete screen 0 68.2
+nested_residence 0 1900 already 0
+nested_residence 0 1900 0.0
+nested_residence 500 1900 1.9
+nested_residence 1000 1900 4.1
+nested_residence 1500 1900 6.0
+complete nested_residence 0 7.4
+diagnostic 0 4 already 0
+diagnostic 0 4 0.0
+complete diagnostic 0 0.0

@@ -1,0 +1,35 @@
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.192s
+
+OK
+test_eligibility_budget (test_model.TestComponents) ... ok
+test_missing (test_model.TestComponents) ... ok
+test_orthogonal_reward (test_model.TestComponents) ... ok
+test_paths (test_model.TestComponents) ... ok
+test_pay_matched (test_model.TestComponents) ... ok
+test_reproduce (test_model.TestComponents) ... ok
+test_channel (test_cues.TestCues) ... ok
+test_equal_nominal (test_cues.TestCues) ... ok
+test_no_info (test_cues.TestCues) ... ok
+test_perfect (test_cues.TestCues) ... ok
+test_place (test_cues.TestCues) ... ok
+test_wrong (test_cues.TestCues) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.098s
+
+OK
+test_cap_and_no_renewal (test_model.TestResidence) ... ok
+test_no_information (test_model.TestResidence) ... ok
+test_portable_control (test_model.TestResidence) ... ok
+test_recurrence_monte_carlo (test_model.TestResidence) ... ok
+test_reproducible_and_bounds (test_model.TestResidence) ... ok
+test_schedule (test_model.TestResidence) ... ok
+test_trace_limits (test_model.TestResidence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.287s
+
+OK
+Verified records 118068 files 37 archive driver checks 6

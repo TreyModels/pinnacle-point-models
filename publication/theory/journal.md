@@ -1,0 +1,7 @@
+# Recommended target journal
+
+First choice: PLOS Computational Biology. The manuscript's intellectual contribution is mechanistic modeling and predictive validation of finite acquisition and temporal material renewal, with biological and anthropological interpretation. The explicit mathematical controls, held-out predictions, code, negative transfer result and independent implementations strengthen the fit. A journal submission should emphasize the theoretical conditional contribution, not a sweeping theory of behavioral modernity. The manuscript is an author-review preprint draft, not an assurance of acceptance. A submitted version would benefit from an actual immutable public release and journal-specific requirements confirmed by the author.
+
+Proceedings of the Royal Society B is a strong alternative with an emphasis on cumulative cultural evolution, behavioral ecology and evolutionary mechanisms. The present manuscript has unusually extensive computational methods, which should remain supplementary for a shorter Research Article.
+
+Nature Human Behaviour would benefit most from a human acquisition experiment directly testing the trace/residence and shared-skill mechanisms. PNAS would similarly benefit from a narrower generalizable theoretical result with independent empirical evidence and demonstration of transport to more heterogeneous learning systems. The scalar cross-family failure should remain prominent. More work on explicit population cue inference could strengthen both possibilities.

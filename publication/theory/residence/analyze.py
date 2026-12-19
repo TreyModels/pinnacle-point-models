@@ -27,8 +27,9 @@ def cells(group):
         if len({r['params']['seed'] for r in rr})!=len(rr):raise RuntimeError('duplicate seed')
         keys=[k for k,v in rr[0]['result'].items() if isinstance(v,(bool,float,int)) and k!='diagnostic']
         vals={k:np.mean([r['result'][k] for r in rr if isinstance(r['result'].get(k),(bool,float,int))]) for k in keys}
-        for k in ['late_fraction','retain','late_level','arrival','occupied','departure','cap_fraction']:
-            x=np.array([r['result'][k] for r in rr],float);n=len(x);vals[k+'_se']=float(np.std(x,ddof=1)/np.sqrt(n)) if n>1 else 0.
+        for k in ['late_fraction','retain','late_level','arrival','occupied','departure','cap_fraction','recovered','late_band1']:
+            if k in vals:
+                x=np.array([r['result'][k] for r in rr],float);n=len(x);vals[k+'_se']=float(np.std(x,ddof=1)/np.sqrt(n)) if n>1 else 0.
         rv.append(dict(group=group,cell=i,n=len(rr),**c,**{k:float(v) for k,v in vals.items()}))
     return rv
 
