@@ -33,6 +33,15 @@ def test_shock_pre_identical_and_wipe():
 def test_no_trace_cost_when_s0():
     assert e3c.run(ratchet=True, years=300, s=0.0, seed=2)['traces_made'] == 0
 
+def test_place_capture_controls():
+    for s in (0.0, 0.5):
+        params = dict(ratchet=True, years=300, m=2, s=s, seed=101)
+        fixed = e3c.run(**params)
+        assert fixed == e3c.run(**params, trace_sites=12, portable_traces=True)
+        if s == 0:
+            assert fixed == e3c.run(**params, trace_sites=12)
+
+
 if __name__ == '__main__':
     for kx, v in list(globals().items()):
         if kx.startswith('test_'): v(); print('ok', kx)
