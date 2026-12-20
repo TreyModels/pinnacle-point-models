@@ -1,6 +1,6 @@
 import math, unittest
 import numpy as np
-from model import run, trace_period, trace_control
+from model import run, trace_period, trace_control, social_target, ban_expired
 
 class TestResidence(unittest.TestCase):
     def test_trace_limits(self):
@@ -39,5 +39,36 @@ class TestResidence(unittest.TestCase):
     def test_cap_and_no_renewal(self):
         r=run(dict(seed=1,years=200,k=1,cap=20,nested=True,initial=1,sites=1,rho=0.,away=0))
         self.assertEqual(r['mean_trace'],0.);self.assertLessEqual(r['max_top'],20)
+    def test_fractional_renewal_extremes(self):
+        c=dict(seed=4,years=2,sites=1,away=0,rho=1.,decay=0.,A=0.)
+        full=run(c | dict(renewal_by_fraction=True))
+        self.assertEqual(full['late_departure_trace'],run(c)['late_departure_trace'])
+        empty=run(c | dict(initial=0,renewal_by_fraction=True))
+        automatic=run(c | dict(initial=0,automatic=True,renewal_by_fraction=True))
+        self.assertEqual(empty['late_departure_trace'],0.)
+        self.assertEqual(automatic['late_departure_trace'],1.)
+        with self.assertRaises(ValueError):
+            run(c | dict(nested=True,renewal_by_fraction=True))
+    def test_social_threshold_and_cooldown(self):
+        counts=np.array([10,10,5,3,1,0])
+        self.assertEqual(social_target(5,counts,10,.25),3)
+        self.assertEqual(social_target(5,counts,10,.5),2)
+        self.assertEqual(social_target(2,counts,10,.25),2)
+        self.assertFalse(ban_expired(0,100))
+        self.assertFalse(ban_expired(16,15))
+        self.assertTrue(ban_expired(16,16))
+        c=dict(seed=3,years=50,cap=20,nested=True,initial=1,k=1,sites=1,away=0)
+        self.assertEqual(run(c|dict(social_threshold=.25,cooldown_years=5)),
+                         run(c|dict(social_threshold=.25,cooldown_years=5)))
+        with self.assertRaises(ValueError):run(c|dict(social_threshold=.25,target_rule=True))
+    def test_renewal_measurement_is_observational(self):
+        c=dict(seed=8,years=100,sites=12,away=0,automatic=True,rho=.3)
+        observed=run(c|dict(measure_renewal=True)); baseline=run(c)
+        opportunities=observed.pop('late_renewal_opportunities')
+        propensity=observed.pop('late_renewal_probability_sum')
+        observed.pop('late_renewals')
+        self.assertGreater(opportunities,0)
+        self.assertAlmostEqual(propensity/opportunities,.3)
+        self.assertEqual(observed,baseline)
 
 if __name__=='__main__':unittest.main()

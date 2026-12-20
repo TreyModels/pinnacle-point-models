@@ -1,0 +1,607 @@
+benchmark,N,scaffold,dwell,rho,cost,life,tau,arm,contrast,description,n,difference,ci95_low,ci95_high
+A,50,disjoint,0,0.0,0,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.008507200000000001,-0.0019916799999999957,0.0186925
+A,25,disjoint,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.024793600000000006,0.01176304,0.0375202
+A,50,disjoint,0,0.0,0,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.008839199999999998,-0.005149860000000002,0.022856799999999997
+A,25,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.041951999999999996,0.029867,0.053779839999999995
+A,25,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0231392,0.010660559999999996,0.03572172
+A,50,disjoint,0,0.0,0,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.012370400000000002,0.0010432800000000012,0.023439220000000004
+A,25,disjoint,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.0397472,0.027549840000000003,0.052460639999999975
+A,50,disjoint,0,0.0,0,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.017039200000000004,0.002535620000000004,0.03225735999999999
+A,50,disjoint,0,0.0,0,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.008507200000000001,-0.001712059999999997,0.01919166
+A,25,disjoint,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.04424800000000001,0.03152756,0.05629003999999999
+A,50,disjoint,0,0.0,0,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-8.000000000001062e-06,-0.015022539999999997,0.016115959999999988
+A,25,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06935039999999999,0.055796280000000004,0.08276648
+A,25,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0330048,0.020640000000000002,0.045477639999999986
+A,50,disjoint,0,0.0,0,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0036471999999999993,-0.009077559999999997,0.01578383999999999
+A,25,disjoint,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0767024,0.06221028000000001,0.09079759999999998
+A,50,disjoint,0,0.0,0,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.0090208,-0.004575219999999999,0.022949039999999997
+A,50,disjoint,0,0.0,1,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.008507200000000001,-0.0021696799999999968,0.018314460000000005
+A,25,disjoint,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.024793600000000006,0.011820440000000005,0.03688816
+A,50,disjoint,0,0.0,1,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.008839199999999998,-0.004717020000000003,0.023148979999999996
+A,25,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.041951999999999996,0.030176040000000005,0.05375876
+A,25,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0231392,0.010716200000000002,0.03542884
+A,50,disjoint,0,0.0,1,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.012370400000000002,0.0010770800000000048,0.02348337999999999
+A,25,disjoint,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.0397472,0.027611040000000007,0.05227364000000001
+A,50,disjoint,0,0.0,1,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.017039200000000004,0.0026766,0.031725299999999984
+A,50,disjoint,0,0.0,1,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.008507200000000001,-0.001730479999999997,0.018833640000000006
+A,25,disjoint,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.04424800000000001,0.03183172000000001,0.05652336
+A,50,disjoint,0,0.0,1,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-8.000000000001062e-06,-0.01443922,0.015687619999999992
+A,25,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06935039999999999,0.05599964000000001,0.08295811999999998
+A,25,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0330048,0.020417519999999995,0.045695039999999985
+A,50,disjoint,0,0.0,1,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0036471999999999993,-0.0087745,0.015963319999999996
+A,25,disjoint,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0767024,0.06160760000000001,0.09128727999999997
+A,50,disjoint,0,0.0,1,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.0090208,-0.004184039999999998,0.02272254
+A,50,disjoint,0,0.0,2,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.008507200000000001,-0.0017752199999999962,0.01871042
+A,25,disjoint,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.025993600000000002,0.01310984,0.03830732
+A,50,disjoint,0,0.0,2,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.0076392,-0.004888520000000002,0.020678639999999995
+A,25,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.045232,0.033505560000000004,0.057276239999999985
+A,25,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.025129600000000002,0.011506560000000002,0.038430439999999996
+A,50,disjoint,0,0.0,2,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.013336800000000003,0.0010877200000000019,0.025814819999999995
+A,25,disjoint,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.0323104,0.018891759999999997,0.046151239999999996
+A,50,disjoint,0,0.0,2,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.013408800000000004,0.00015148000000000112,0.025893059999999996
+A,50,disjoint,0,0.0,2,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.008507200000000001,-0.002384079999999994,0.018910420000000004
+A,25,disjoint,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.043763200000000016,0.031182240000000003,0.05544739999999999
+A,50,disjoint,0,0.0,2,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,0.0004767999999999992,-0.01441626,0.016065179999999995
+A,25,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.0674944,0.055241280000000004,0.07983288
+A,25,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.034623999999999995,0.021665079999999993,0.04778959999999998
+A,50,disjoint,0,0.0,2,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0030744000000000036,-0.011254379999999991,0.017176359999999988
+A,25,disjoint,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.07373439999999999,0.060420480000000006,0.08648195999999998
+A,50,disjoint,0,0.0,2,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.006419199999999999,-0.006965100000000004,0.019470499999999984
+A,50,shared,0,0.0,0,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-4.6399999999995334e-05,-0.001926419999999997,0.0018378400000000046
+A,25,shared,0,0.0,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7974336,0.7886492399999998,0.8058897599999999
+A,25,shared,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.037779200000000006,0.03687840000000001,0.038763280000000004
+A,50,shared,0,0.0,0,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.00044559999999999934,-0.00032242000000000696,0.0011864399999999982
+A,25,shared,0,0.0,0,constant,5,juvenile,scaffold_minus_none,same demography,50,0.8104192,0.7980461599999998,0.8222371600000002
+A,25,shared,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03817920000000001,0.03714552000000001,0.03922724
+A,25,shared,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0392368,0.03828635999999999,0.04015044000000001
+A,50,shared,0,0.0,0,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00011600000000000277,-0.0007960000000000079,0.0005767999999999929
+A,25,shared,0,0.0,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7936607999999999,0.7845775600000001,0.8027763600000001
+A,25,shared,0,0.0,0,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.003772799999999995,-0.015569799999999996,0.008224360000000005
+A,25,shared,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.03798080000000001,0.036932799999999995,0.03905128
+A,50,shared,0,0.0,0,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,4.320000000000324e-05,-0.0006640799999999958,0.0007296199999999989
+A,25,shared,0,0.0,0,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7956672,0.7836798799999999,0.80674888
+A,50,shared,0,0.0,0,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-4.6399999999995334e-05,-0.001949879999999996,0.0018632600000000148
+A,25,shared,0,0.0,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7974336,0.78903956,0.8058562000000001
+A,25,shared,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.0394688,0.038475199999999994,0.04047039999999999
+A,50,shared,0,0.0,0,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-4.7199999999991694e-05,-0.0007712399999999896,0.0006416799999999992
+A,25,shared,0,0.0,0,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7926544000000001,0.7808991200000001,0.8046345599999999
+A,25,shared,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.040785600000000005,0.03970720000000001,0.04183684
+A,25,shared,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0359584,0.035136,0.03684019999999999
+A,50,shared,0,0.0,0,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00022000000000000242,-0.0008608000000000016,0.0004272200000000028
+A,25,shared,0,0.0,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7688687999999999,0.7586429600000001,0.77963068
+A,25,shared,0,0.0,0,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.02856479999999999,-0.041879320000000005,-0.015091960000000015
+A,25,shared,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.041806399999999994,0.04085915999999999,0.04283044
+A,50,shared,0,0.0,0,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,-6.639999999999758e-05,-0.0007496199999999946,0.0006112200000000026
+A,25,shared,0,0.0,0,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7625376000000001,0.75217104,0.7730312800000001
+A,50,shared,0,0.0,1,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-4.6399999999995334e-05,-0.0019650999999999935,0.0018040200000000095
+A,25,shared,0,0.0,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7974336,0.78874536,0.8056240800000001
+A,25,shared,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.037779200000000006,0.03680960000000002,0.03874244
+A,50,shared,0,0.0,1,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.00044559999999999934,-0.00030964000000000534,0.001207260000000003
+A,25,shared,0,0.0,1,constant,5,juvenile,scaffold_minus_none,same demography,50,0.8104192,0.79822532,0.8225243600000001
+A,25,shared,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03817920000000001,0.03710240000000001,0.03928644000000001
+A,25,shared,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0392368,0.03827040000000001,0.040184040000000004
+A,50,shared,0,0.0,1,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00011600000000000277,-0.0008000200000000072,0.0005416200000000016
+A,25,shared,0,0.0,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7936607999999999,0.7847165200000001,0.8027316400000001
+A,25,shared,0,0.0,1,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.003772799999999995,-0.015740079999999993,0.008125040000000009
+A,25,shared,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.03798080000000001,0.03694556000000001,0.039049640000000004
+A,50,shared,0,0.0,1,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,4.320000000000324e-05,-0.0006463999999999915,0.0007408200000000034
+A,25,shared,0,0.0,1,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7956672,0.7840620800000001,0.8070594400000001
+A,50,shared,0,0.0,1,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-4.6399999999995334e-05,-0.0019016999999999986,0.001902539999999998
+A,25,shared,0,0.0,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7974336,0.7886928000000001,0.80573996
+A,25,shared,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.0394688,0.038478399999999996,0.04044172000000001
+A,50,shared,0,0.0,1,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-4.7199999999991694e-05,-0.0007472399999999966,0.0006696200000000123
+A,25,shared,0,0.0,1,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7926544000000001,0.7810192,0.80511376
+A,25,shared,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.040785600000000005,0.03974396000000001,0.04184799999999999
+A,25,shared,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0359584,0.035119999999999985,0.03682884
+A,50,shared,0,0.0,1,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00022000000000000242,-0.0008616200000000003,0.00045999999999999606
+A,25,shared,0,0.0,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7688687999999999,0.7580694800000002,0.77925672
+A,25,shared,0,0.0,1,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.02856479999999999,-0.04191792,-0.01580759999999999
+A,25,shared,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.041806399999999994,0.04085916,0.04281439999999999
+A,50,shared,0,0.0,1,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,-6.639999999999758e-05,-0.0007367999999999933,0.0005968200000000103
+A,25,shared,0,0.0,1,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7625376000000001,0.7523758,0.7728450399999999
+A,50,shared,0,0.0,2,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-4.6399999999995334e-05,-0.0018592199999999987,0.0019064999999999978
+A,25,shared,0,0.0,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7974336,0.78853712,0.80559632
+A,25,shared,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.03770720000000001,0.03672,0.03873920000000001
+A,50,shared,0,0.0,2,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.0005175999999999936,-0.0001728200000000064,0.0012576399999999896
+A,25,shared,0,0.0,2,constant,5,juvenile,scaffold_minus_none,same demography,50,0.8091472000000001,0.7977128800000001,0.8202961999999999
+A,25,shared,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.037432,0.03647676,0.03842092000000001
+A,25,shared,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.038553599999999986,0.03774875999999998,0.03938247999999998
+A,50,shared,0,0.0,2,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0002608000000000077,-0.0005480399999999951,0.0010784200000000148
+A,25,shared,0,0.0,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7896336,0.7787082,0.80014828
+A,25,shared,0,0.0,2,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.007800000000000004,-0.019853,0.003885199999999988
+A,25,shared,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.03452960000000001,0.033617560000000005,0.03544640000000001
+A,50,shared,0,0.0,2,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.001779999999999997,0.0008823599999999878,0.00266172
+A,25,shared,0,0.0,2,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7996528,0.7893327200000001,0.80912964
+A,50,shared,0,0.0,2,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-4.6399999999995334e-05,-0.0018819399999999988,0.0018608600000000017
+A,25,shared,0,0.0,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7974336,0.7885774,0.80595364
+A,25,shared,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039496,0.03854068000000001,0.04047688000000001
+A,50,shared,0,0.0,2,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-7.439999999999669e-05,-0.0008008399999999883,0.0006488199999999981
+A,25,shared,0,0.0,2,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7931664,0.78178876,0.8053088399999999
+A,25,shared,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.040708799999999996,0.039783959999999986,0.04164160000000001
+A,25,shared,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.03570079999999999,0.03492959999999998,0.03648004
+A,50,shared,0,0.0,2,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,7.920000000001481e-05,-0.0006943999999999819,0.0008632400000000166
+A,25,shared,0,0.0,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.770648,0.7601021999999998,0.780722
+A,25,shared,0,0.0,2,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.0267856,-0.03885652,-0.01497252000000001
+A,25,shared,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0403264,0.03937919999999999,0.041232
+A,50,shared,0,0.0,2,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.0007000000000000051,-0.00016009999999999777,0.0015880400000000065
+A,25,shared,0,0.0,2,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7640256,0.7511423600000001,0.7770277600000002
+A,100,disjoint,0,0.0,0,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.005589999999999999,-0.002270800000000003,0.013354649999999994
+A,50,disjoint,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0251256,0.016670079999999997,0.034012739999999965
+A,100,disjoint,0,0.0,0,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.0018504000000000027,-0.00646085,0.009939319999999998
+A,50,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0458152,0.03739108000000001,0.054363439999999985
+A,50,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.038877600000000005,0.028790359999999997,0.049282579999999986
+A,100,disjoint,0,0.0,0,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0054388000000000014,-0.0034630499999999996,0.014317660000000001
+A,50,disjoint,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.048279199999999994,0.038639080000000006,0.05807267999999999
+A,100,disjoint,0,0.0,0,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.003224400000000002,-0.012943590000000003,0.006257199999999996
+A,100,disjoint,0,0.0,0,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.005589999999999999,-0.0027036,0.013169859999999992
+A,50,disjoint,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.035732799999999995,0.02655194,0.04462916
+A,100,disjoint,0,0.0,0,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,0.009987999999999999,0.0019395200000000006,0.017639979999999996
+A,50,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06449039999999999,0.05592294,0.07282812
+A,50,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0328984,0.023158079999999998,0.04234342
+A,100,disjoint,0,0.0,0,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0117768,0.003967380000000002,0.01961985999999999
+A,50,disjoint,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.077216,0.06632539999999999,0.08748895999999999
+A,100,disjoint,0,0.0,0,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.0026576000000000004,-0.006800750000000001,0.012770410000000003
+A,100,disjoint,0,0.0,1,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.005589999999999999,-0.0025909800000000023,0.013260429999999998
+A,50,disjoint,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0251256,0.016576579999999994,0.03403445999999999
+A,100,disjoint,0,0.0,1,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.0018504000000000027,-0.006573239999999998,0.009603529999999997
+A,50,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0458152,0.0373212,0.05474884
+A,50,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.038877600000000005,0.028937500000000005,0.049543779999999996
+A,100,disjoint,0,0.0,1,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0054388000000000014,-0.0031827,0.014112019999999994
+A,50,disjoint,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.048279199999999994,0.03859572,0.058164339999999995
+A,100,disjoint,0,0.0,1,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.003224400000000002,-0.01254847,0.0061843899999999945
+A,100,disjoint,0,0.0,1,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.005589999999999999,-0.0024822800000000003,0.013466539999999994
+A,50,disjoint,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.035732799999999995,0.02664876,0.0446672
+A,100,disjoint,0,0.0,1,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,0.009987999999999999,0.002022759999999999,0.01759449999999999
+A,50,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06449039999999999,0.0560535,0.07271179999999998
+A,50,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0328984,0.02305038,0.04225471999999999
+A,100,disjoint,0,0.0,1,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0117768,0.00393135,0.019465210000000004
+A,50,disjoint,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.077216,0.06671264,0.08759168
+A,100,disjoint,0,0.0,1,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.0026576000000000004,-0.00695006,0.012722559999999982
+A,100,disjoint,0,0.0,2,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.005589999999999999,-0.0024657300000000036,0.01330453999999999
+A,50,disjoint,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0251256,0.01653742,0.033899359999999996
+A,100,disjoint,0,0.0,2,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.0018504000000000027,-0.006365739999999999,0.009824979999999994
+A,50,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.050061600000000005,0.041517979999999996,0.05837554
+A,50,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0397672,0.030533940000000002,0.04851682000000001
+A,100,disjoint,0,0.0,2,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0034992,-0.00652213,0.013379640000000002
+A,50,disjoint,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.037212,0.02905256,0.04517882
+A,100,disjoint,0,0.0,2,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.006346800000000001,-0.002811769999999999,0.015448509999999999
+A,100,disjoint,0,0.0,2,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.005589999999999999,-0.002042480000000001,0.013552929999999996
+A,50,disjoint,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.035732799999999995,0.026618879999999998,0.044996299999999996
+A,100,disjoint,0,0.0,2,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,0.009987999999999999,0.0021358699999999985,0.017818739999999993
+A,50,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06206160000000001,0.05299003999999999,0.07079761999999999
+A,50,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.026773599999999998,0.01781116,0.03537923999999999
+A,100,disjoint,0,0.0,2,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.014248799999999997,0.0038302799999999984,0.02540288
+A,50,disjoint,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.07164639999999999,0.06273896,0.08067608000000001
+A,100,disjoint,0,0.0,2,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.008268000000000001,-0.0019335300000000025,0.018475219999999997
+A,100,shared,0,0.0,0,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0005699999999999994,-0.0019043500000000097,0.0007551999999999959
+A,50,shared,0,0.0,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.78888,0.78234066,0.79498402
+A,50,shared,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0382712,0.037512800000000006,0.03902639999999999
+A,100,shared,0,0.0,0,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.0003171999999999997,-0.000883999999999994,0.00023680000000000155
+A,50,shared,0,0.0,0,constant,5,juvenile,scaffold_minus_none,same demography,50,0.8020255999999999,0.7948131999999999,0.80933546
+A,50,shared,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03810960000000001,0.0373304,0.03885542
+A,50,shared,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.039204800000000005,0.03861438000000002,0.039817599999999995
+A,100,shared,0,0.0,0,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00010799999999999699,-0.0006124100000000039,0.0004016200000000015
+A,50,shared,0,0.0,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7811744,0.77353374,0.78847612
+A,50,shared,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.0380704,0.03718556,0.03892480000000001
+A,100,shared,0,0.0,0,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.00022199999999999998,-0.0006460099999999914,0.00022000999999999122
+A,50,shared,0,0.0,0,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7786712000000001,0.7712957000000001,0.7858304799999999
+A,100,shared,0,0.0,0,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0005699999999999994,-0.0019228500000000065,0.0007412499999999991
+A,50,shared,0,0.0,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.78888,0.78250388,0.7951034800000001
+A,50,shared,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039468,0.03867518,0.04024246
+A,100,shared,0,0.0,0,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-7.440000000001001e-05,-0.0005692100000000157,0.0003756100000000045
+A,50,shared,0,0.0,0,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7926151999999999,0.7853019800000001,0.7995858199999999
+A,50,shared,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.040611999999999995,0.03982151999999999,0.041396039999999995
+A,50,shared,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.03560080000000001,0.03499918000000002,0.03616240000000001
+A,100,shared,0,0.0,0,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-8.000000000008001e-07,-0.0004904099999999978,0.00046680999999999833
+A,50,shared,0,0.0,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7650016,0.75734738,0.7728472999999999
+A,50,shared,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.041786399999999994,0.040963119999999985,0.042618399999999994
+A,100,shared,0,0.0,0,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.0001403999999999961,-0.0006680200000000034,0.00036484000000000657
+A,50,shared,0,0.0,0,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7534504,0.74564476,0.7610575999999999
+A,100,shared,0,0.0,1,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0005699999999999994,-0.0019496500000000026,0.0007480599999999904
+A,50,shared,0,0.0,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.78888,0.7825342799999999,0.79516086
+A,50,shared,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0382712,0.03752320000000001,0.038994419999999995
+A,100,shared,0,0.0,1,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.0003171999999999997,-0.0008768000000000021,0.0002319999999999969
+A,50,shared,0,0.0,1,constant,5,juvenile,scaffold_minus_none,same demography,50,0.8020255999999999,0.7947733400000001,0.80915302
+A,50,shared,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03810960000000001,0.037303960000000004,0.038885640000000006
+A,50,shared,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.039204800000000005,0.03861518000000001,0.03979124
+A,100,shared,0,0.0,1,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00010799999999999699,-0.0006156399999999874,0.0003904099999999993
+A,50,shared,0,0.0,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7811744,0.77362794,0.78872266
+A,50,shared,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.0380704,0.037179180000000006,0.03892641999999999
+A,100,shared,0,0.0,1,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.00022199999999999998,-0.0006604500000000076,0.00022081000000000308
+A,50,shared,0,0.0,1,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7786712000000001,0.77133424,0.7858044
+A,100,shared,0,0.0,1,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0005699999999999994,-0.001924840000000002,0.0007413399999999912
+A,50,shared,0,0.0,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.78888,0.7827751800000001,0.7950696599999999
+A,50,shared,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039468,0.038672000000000005,0.04028562000000001
+A,100,shared,0,0.0,1,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-7.440000000001001e-05,-0.0005740000000000123,0.00038640999999999106
+A,50,shared,0,0.0,1,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7926151999999999,0.78561126,0.7997152799999999
+A,50,shared,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.040611999999999995,0.03981916,0.0413881
+A,50,shared,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.03560080000000001,0.03500474000000001,0.03617364000000001
+A,100,shared,0,0.0,1,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-8.000000000008001e-07,-0.0005032099999999992,0.0004844300000000001
+A,50,shared,0,0.0,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7650016,0.75749934,0.77270554
+A,50,shared,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.041786399999999994,0.04095600000000001,0.042583199999999995
+A,100,shared,0,0.0,1,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.0001403999999999961,-0.0006667999999999941,0.000360420000000009
+A,50,shared,0,0.0,1,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7534504,0.7459516800000001,0.76135548
+A,100,shared,0,0.0,2,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0005699999999999994,-0.0018673400000000018,0.0007224300000000049
+A,50,shared,0,0.0,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.78888,0.7824991399999999,0.7951092399999998
+A,50,shared,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0382712,0.037539920000000004,0.03902722
+A,100,shared,0,0.0,2,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.0003171999999999997,-0.0008848099999999989,0.0002468200000000042
+A,50,shared,0,0.0,2,constant,5,juvenile,scaffold_minus_none,same demography,50,0.8020255999999999,0.7949080199999998,0.8092460200000001
+A,50,shared,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0377392,0.036944000000000005,0.03854084
+A,50,shared,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03883440000000001,0.03822560000000001,0.03951288000000001
+A,100,shared,0,0.0,2,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.00016000000000000237,-0.00027679999999998824,0.000596059999999998
+A,50,shared,0,0.0,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7765575999999998,0.7695405599999999,0.78380014
+A,50,shared,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.036356,0.035557559999999995,0.0371424
+A,100,shared,0,0.0,2,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.0005512000000000028,-4.8100000000003105e-06,0.0010975999999999946
+A,50,shared,0,0.0,2,constant,15,juvenile,scaffold_minus_none,same demography,50,0.788024,0.7813279400000002,0.7947806000000001
+A,100,shared,0,0.0,2,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0005699999999999994,-0.0019180199999999997,0.0007968400000000012
+A,50,shared,0,0.0,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.78888,0.7824159199999999,0.79500328
+A,50,shared,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039468,0.038659179999999994,0.04027764
+A,100,shared,0,0.0,2,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-7.440000000001001e-05,-0.0005868100000000073,0.00038480999999998723
+A,50,shared,0,0.0,2,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7926151999999999,0.7856950399999999,0.7994978
+A,50,shared,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.04083440000000001,0.04007116,0.04159684000000001
+A,50,shared,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.03582320000000001,0.03523758000000001,0.03638002000000001
+A,100,shared,0,0.0,2,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.0002492000000000094,-0.0008076100000000148,0.00025520999999998896
+A,50,shared,0,0.0,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7676528,0.75932964,0.7766078399999999
+A,50,shared,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0410728,0.04033828,0.04182962000000001
+A,100,shared,0,0.0,2,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.00042719999999999423,-0.0001068000000000005,0.0009596100000000065
+A,50,shared,0,0.0,2,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7583064,0.75024354,0.7666665
+A,200,disjoint,0,0.0,0,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.0012798000000000015,-0.0033017649999999986,0.005783814999999999
+A,100,disjoint,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.021386000000000002,0.01516681,0.027508699999999997
+A,200,disjoint,0,0.0,0,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.005779400000000001,-0.0006259499999999985,0.01278906
+A,100,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.04566400000000001,0.0389586,0.05244566
+A,100,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03379,0.027226570000000005,0.04047249999999999
+A,200,disjoint,0,0.0,0,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.006229199999999997,-0.000731505000000003,0.013309799999999995
+A,100,disjoint,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.039464799999999994,0.03281033,0.04595282999999999
+A,200,disjoint,0,0.0,0,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.003351999999999998,-0.004141890000000002,0.010690114999999997
+A,200,disjoint,0,0.0,0,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.0012798000000000015,-0.003325065,0.005729655
+A,100,disjoint,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.040130799999999994,0.034536700000000004,0.0458076
+A,200,disjoint,0,0.0,0,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.0050084,-0.010941595,0.0006485199999999957
+A,100,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.0706772,0.06405584,0.07719013
+A,100,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.038028,0.03156831,0.04454288
+A,200,disjoint,0,0.0,0,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0002692000000000011,-0.0058123199999999976,0.006446669999999997
+A,100,disjoint,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0742836,0.06828861,0.08037203999999999
+A,200,disjoint,0,0.0,0,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,8.980000000000043e-05,-0.0058991099999999965,0.0062616849999999995
+A,200,disjoint,0,0.0,1,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.0012798000000000015,-0.0033381300000000012,0.005981254999999999
+A,100,disjoint,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.021386000000000002,0.015232519999999998,0.027487129999999995
+A,200,disjoint,0,0.0,1,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.005779400000000001,-0.000486985000000001,0.012656564999999996
+A,100,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.04566400000000001,0.03906353,0.05241045999999998
+A,100,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03379,0.027106770000000002,0.04032127
+A,200,disjoint,0,0.0,1,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.006229199999999997,-0.00029632500000000196,0.01289128
+A,100,disjoint,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.039464799999999994,0.032778539999999995,0.0462596
+A,200,disjoint,0,0.0,1,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.003351999999999998,-0.003966609999999999,0.01074866999999999
+A,200,disjoint,0,0.0,1,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.0012798000000000015,-0.003204034999999997,0.005913684999999998
+A,100,disjoint,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.040130799999999994,0.03453227,0.045894489999999996
+A,200,disjoint,0,0.0,1,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.0050084,-0.010810064999999999,0.0005389599999999884
+A,100,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.0706772,0.06394833999999999,0.07721641
+A,100,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.038028,0.031420000000000003,0.044436449999999995
+A,200,disjoint,0,0.0,1,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0002692000000000011,-0.005727264999999999,0.006344284999999996
+A,100,disjoint,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0742836,0.06815184,0.08016398999999999
+A,200,disjoint,0,0.0,1,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,8.980000000000043e-05,-0.005782625000000002,0.006311130000000001
+A,200,disjoint,0,0.0,2,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,0.0012798000000000015,-0.003286719999999998,0.005910949999999998
+A,100,disjoint,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.021386000000000002,0.01532919,0.027267849999999993
+A,200,disjoint,0,0.0,2,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,0.005779400000000001,-0.0005125850000000002,0.012563544999999997
+A,100,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0479708,0.04179071000000001,0.05463008
+A,100,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0354432,0.02838893,0.042748949999999994
+A,200,disjoint,0,0.0,2,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0039223999999999995,-0.0026817400000000006,0.010935309999999991
+A,100,disjoint,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.0379688,0.031213579999999994,0.04445531999999999
+A,200,disjoint,0,0.0,2,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.002995000000000001,-0.002651695,0.008691655
+A,200,disjoint,0,0.0,2,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,0.0012798000000000015,-0.003263719999999998,0.0058934
+A,100,disjoint,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.040130799999999994,0.034539099999999996,0.045872159999999995
+A,200,disjoint,0,0.0,2,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.0050084,-0.010924665,0.0006139999999999997
+A,100,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.07072039999999999,0.06436603999999999,0.07742730999999999
+A,100,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0380712,0.03134687,0.04463042
+A,200,disjoint,0,0.0,2,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,0.0002260000000000012,-0.005956834999999999,0.006594275
+A,100,disjoint,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0743244,0.06796034,0.08057172000000001
+A,200,disjoint,0,0.0,2,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,0.003322999999999998,-0.002071530000000005,0.008868825
+A,200,shared,0,0.0,0,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0006452000000000058,-0.0012892350000000166,-1.1105000000008075e-05
+A,100,shared,0,0.0,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7827200000000001,0.77871029,0.7869828099999999
+A,100,shared,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.038524,0.03809997,0.03897881999999999
+A,200,shared,0,0.0,0,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.00027859999999999994,-0.0005982249999999934,2.9404999999999553e-05
+A,100,shared,0,0.0,0,constant,5,juvenile,scaffold_minus_none,same demography,50,0.7998580000000001,0.7948246700000001,0.8052805399999999
+A,100,shared,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.038571600000000004,0.03816198,0.03898403999999999
+A,100,shared,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03958199999999999,0.039176399999999986,0.039989219999999985
+A,200,shared,0,0.0,0,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.0002721999999999958,-0.0005773999999999948,2.4005000000005975e-05
+A,100,shared,0,0.0,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7756275999999999,0.7701482399999997,0.78093822
+A,100,shared,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.038418400000000005,0.03798800000000001,0.03886562000000001
+A,200,shared,0,0.0,0,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.00012860000000000093,-0.00041240499999999514,0.00015120000000000246
+A,100,shared,0,0.0,0,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7816736,0.7761118099999998,0.78726361
+A,200,shared,0,0.0,0,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0006452000000000058,-0.0012860100000000028,-1.1525000000006094e-05
+A,100,shared,0,0.0,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7827200000000001,0.7785861800000001,0.7870668700000001
+A,100,shared,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039963599999999995,0.03952038,0.040421219999999994
+A,200,shared,0,0.0,0,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.00025979999999999894,-0.000527599999999997,6.609999999998804e-06
+A,100,shared,0,0.0,0,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7825528000000003,0.7777714899999999,0.78730619
+A,100,shared,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.041181199999999994,0.04071440000000002,0.04164808
+A,100,shared,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0361024,0.035691190000000005,0.0365316
+A,200,shared,0,0.0,0,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.0002068000000000003,-0.0004418150000000035,3.779999999999695e-05
+A,100,shared,0,0.0,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.753224,0.7479903000000001,0.7587850399999999
+A,100,shared,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.042216000000000004,0.04176877000000001,0.042681609999999974
+A,200,shared,0,0.0,0,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,-6.599999999999495e-05,-0.0003502100000000068,0.00021380000000000186
+A,100,shared,0,0.0,0,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7506524,0.7460536,0.7553766799999999
+A,200,shared,0,0.0,1,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0006452000000000058,-0.0012834200000000032,2.30299999999924e-05
+A,100,shared,0,0.0,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7827200000000001,0.77876809,0.7868233099999999
+A,100,shared,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.038524,0.038099169999999995,0.038982819999999994
+A,200,shared,0,0.0,1,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.00027859999999999994,-0.0005828050000000035,1.919999999999711e-05
+A,100,shared,0,0.0,1,constant,5,juvenile,scaffold_minus_none,same demography,50,0.7998580000000001,0.7947814799999998,0.8052245299999999
+A,100,shared,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.038571600000000004,0.03816359999999999,0.038985210000000006
+A,100,shared,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03958199999999999,0.03916638999999998,0.03998962999999999
+A,200,shared,0,0.0,1,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.0002721999999999958,-0.0005740199999999884,1.440500000001203e-05
+A,100,shared,0,0.0,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7756275999999999,0.770342,0.7811488299999998
+A,100,shared,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.038418400000000005,0.03795719,0.038880010000000007
+A,200,shared,0,0.0,1,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,-0.00012860000000000093,-0.0004131999999999938,0.00014560000000000357
+A,100,shared,0,0.0,1,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7816736,0.7763215699999999,0.78718853
+A,200,shared,0,0.0,1,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0006452000000000058,-0.001279229999999998,-8.339999999998445e-06
+A,100,shared,0,0.0,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7827200000000001,0.77858103,0.7869313600000001
+A,100,shared,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039963599999999995,0.03951760000000002,0.04043240999999998
+A,200,shared,0,0.0,1,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.00025979999999999894,-0.0005214100000000051,7.220000000002267e-06
+A,100,shared,0,0.0,1,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7825528000000003,0.7778678200000001,0.78745197
+A,100,shared,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.041181199999999994,0.04070438,0.04163921000000001
+A,100,shared,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0361024,0.035679199999999994,0.03654119999999998
+A,200,shared,0,0.0,1,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.0002068000000000003,-0.00044601500000000197,3.4210000000008083e-05
+A,100,shared,0,0.0,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.753224,0.7479447899999997,0.7585180700000002
+A,100,shared,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.042216000000000004,0.041752389999999986,0.0426816
+A,200,shared,0,0.0,1,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,-6.599999999999495e-05,-0.0003445999999999862,0.00020981000000000856
+A,100,shared,0,0.0,1,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7506524,0.74600439,0.75547994
+A,200,shared,0,0.0,2,constant,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0006452000000000058,-0.001291870000000001,9.01499999999417e-06
+A,100,shared,0,0.0,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7827200000000001,0.7787019000000001,0.7870229300000001
+A,100,shared,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.038524,0.038091990000000006,0.038971999999999986
+A,200,shared,0,0.0,2,constant,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.00027859999999999994,-0.0005892500000000072,3.0804999999999736e-05
+A,100,shared,0,0.0,2,constant,5,juvenile,scaffold_minus_none,same demography,50,0.7998580000000001,0.7948317,0.80504801
+A,100,shared,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03846920000000001,0.03803637,0.038891209999999996
+A,100,shared,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03947959999999999,0.03907037000000001,0.03991559999999999
+A,200,shared,0,0.0,2,constant,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00016979999999999773,-0.00048064499999999743,0.00014000499999999535
+A,100,shared,0,0.0,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7732184000000001,0.7674059700000001,0.77906729
+A,100,shared,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.037477199999999995,0.03705917999999999,0.037904009999999995
+A,200,shared,0,0.0,2,constant,15,juvenile,double_N_minus_baseline,same graph and age,50,0.00038559999999999707,3.858499999998894e-05,0.0007238049999999768
+A,100,shared,0,0.0,2,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7822284,0.7768782100000001,0.78748491
+A,200,shared,0,0.0,2,extended,0,juvenile,double_N_minus_baseline,same graph and age,50,-0.0006452000000000058,-0.001282420000000001,-9.165000000002986e-06
+A,100,shared,0,0.0,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7827200000000001,0.77861787,0.78703927
+A,100,shared,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.039963599999999995,0.039522779999999993,0.040434879999999986
+A,200,shared,0,0.0,2,extended,5,juvenile,double_N_minus_baseline,same graph and age,50,-0.00025979999999999894,-0.0005272099999999902,5.215000000004803e-06
+A,100,shared,0,0.0,2,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7825528000000003,0.7778007299999999,0.7872557200000001
+A,100,shared,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.04115519999999999,0.04069078,0.04163202
+A,100,shared,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0360764,0.03565238,0.036504829999999995
+A,200,shared,0,0.0,2,extended,10,juvenile,double_N_minus_baseline,same graph and age,50,-0.00018080000000000095,-0.00040940500000000423,5.080500000001046e-05
+A,100,shared,0,0.0,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7531547999999999,0.7477818399999999,0.7585321400000002
+A,100,shared,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.04206999999999999,0.04163518999999999,0.04250200999999998
+A,200,shared,0,0.0,2,extended,15,juvenile,double_N_minus_baseline,same graph and age,50,7.120000000000681e-05,-0.00017960500000000168,0.00033782000000000554
+A,100,shared,0,0.0,2,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7504656,0.7457885999999999,0.7554101599999999
+A,200,disjoint,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0258856,0.021674325000000005,0.030237219999999995
+A,200,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0506134,0.046039714999999995,0.05546305
+A,200,disjoint,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0361856,0.0312631,0.040867825
+A,200,disjoint,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.041537,0.036976665,0.045944895
+A,200,disjoint,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.0338426,0.028478314999999997,0.039267719999999985
+A,200,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.0696666,0.06498287,0.07429044
+A,200,disjoint,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.031612400000000006,0.027770899999999998,0.035399169999999994
+A,200,disjoint,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0730936,0.06806015500000001,0.07850814499999999
+A,200,disjoint,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0258856,0.021616339999999998,0.03027526
+A,200,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0506134,0.045874065000000006,0.05525452499999999
+A,200,disjoint,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0361856,0.031177299999999995,0.041030415
+A,200,disjoint,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.041537,0.037114749999999995,0.04583283
+A,200,disjoint,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.0338426,0.02834007,0.03916998
+A,200,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.0696666,0.065102155,0.074150825
+A,200,disjoint,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.031612400000000006,0.027854565,0.035355445
+A,200,disjoint,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0730936,0.06802583999999999,0.078321935
+A,200,disjoint,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.0258856,0.021653860000000004,0.03032976
+A,200,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.0506134,0.045717465,0.055370985000000005
+A,200,disjoint,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0361856,0.031332295,0.041056619999999995
+A,200,disjoint,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.039684000000000004,0.034505375,0.044511695
+A,200,disjoint,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.0338426,0.028011940000000003,0.03946121499999999
+A,200,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.0696666,0.0649419,0.07428142000000001
+A,200,disjoint,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.031612400000000006,0.027906575000000006,0.035458245
+A,200,disjoint,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.0763676,0.07161581000000002,0.08080619
+A,200,shared,0,0.0,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7807950000000001,0.77698703,0.784686805
+A,200,shared,0,0.0,0,constant,5,juvenile,youth_minus_zero,same configuration,50,0.038890600000000004,0.038608995,0.039179005
+A,200,shared,0,0.0,0,constant,5,juvenile,scaffold_minus_none,same demography,50,0.7938,0.790456395,0.7970690149999999
+A,200,shared,0,0.0,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03894460000000002,0.03863276500000002,0.03925881000000001
+A,200,shared,0,0.0,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0397848,0.03945477,0.040126010000000004
+A,200,shared,0,0.0,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7691262000000001,0.765453755,0.772671635
+A,200,shared,0,0.0,0,constant,15,juvenile,youth_minus_zero,same configuration,50,0.03893500000000001,0.03857319,0.03928720499999999
+A,200,shared,0,0.0,0,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7781929999999998,0.77410112,0.7823692899999999
+A,200,shared,0,0.0,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7807950000000001,0.777209575,0.7844756900000001
+A,200,shared,0,0.0,0,extended,5,juvenile,youth_minus_zero,same configuration,50,0.040348999999999996,0.04004579,0.04065019999999999
+A,200,shared,0,0.0,0,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7873014,0.7834523000000001,0.7911988149999999
+A,200,shared,0,0.0,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.04161960000000001,0.04131778500000001,0.04192621
+A,200,shared,0,0.0,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0360868,0.035785795000000016,0.0363972
+A,200,shared,0,0.0,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7527480000000001,0.750006535,0.7556260349999999
+A,200,shared,0,0.0,0,extended,15,juvenile,youth_minus_zero,same configuration,50,0.04279520000000001,0.04247918500000001,0.04312321000000001
+A,200,shared,0,0.0,0,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7504966000000001,0.7474114799999999,0.7534114249999999
+A,200,shared,0,0.0,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7807950000000001,0.7772044550000001,0.78438501
+A,200,shared,0,0.0,1,constant,5,juvenile,youth_minus_zero,same configuration,50,0.038890600000000004,0.03860177000000001,0.03919243500000001
+A,200,shared,0,0.0,1,constant,5,juvenile,scaffold_minus_none,same demography,50,0.7938,0.7904604900000001,0.7971204249999998
+A,200,shared,0,0.0,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03894460000000002,0.03863460000000002,0.03926281000000002
+A,200,shared,0,0.0,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0397848,0.039445395,0.04011821
+A,200,shared,0,0.0,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7691262000000001,0.7657301500000001,0.772771885
+A,200,shared,0,0.0,1,constant,15,juvenile,youth_minus_zero,same configuration,50,0.03893500000000001,0.038592190000000005,0.039290205
+A,200,shared,0,0.0,1,constant,15,juvenile,scaffold_minus_none,same demography,50,0.7781929999999998,0.7741014500000001,0.7823502900000001
+A,200,shared,0,0.0,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7807950000000001,0.7769742749999999,0.7846120300000001
+A,200,shared,0,0.0,1,extended,5,juvenile,youth_minus_zero,same configuration,50,0.040348999999999996,0.04005099499999999,0.040636605
+A,200,shared,0,0.0,1,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7873014,0.783393655,0.7912548349999999
+A,200,shared,0,0.0,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.04161960000000001,0.04130840000000001,0.04193101000000001
+A,200,shared,0,0.0,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0360868,0.03577,0.03637879999999998
+A,200,shared,0,0.0,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7527480000000001,0.7500085550000001,0.7555066899999999
+A,200,shared,0,0.0,1,extended,15,juvenile,youth_minus_zero,same configuration,50,0.04279520000000001,0.04248620000000002,0.04311981500000003
+A,200,shared,0,0.0,1,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7504966000000001,0.747402155,0.7534592099999999
+A,200,shared,0,0.0,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.7807950000000001,0.7771267900000001,0.784486585
+A,200,shared,0,0.0,2,constant,5,juvenile,youth_minus_zero,same configuration,50,0.038890600000000004,0.03861538500000001,0.039180625000000004
+A,200,shared,0,0.0,2,constant,5,juvenile,scaffold_minus_none,same demography,50,0.7938,0.7905273349999999,0.79709851
+A,200,shared,0,0.0,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.03894460000000002,0.03863818000000002,0.03925862000000001
+A,200,shared,0,0.0,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.0397848,0.039444179999999995,0.040122599999999994
+A,200,shared,0,0.0,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7691262000000001,0.7656293750000001,0.772746985
+A,200,shared,0,0.0,2,constant,15,juvenile,youth_minus_zero,same configuration,50,0.03850800000000001,0.0381724,0.038825605
+A,200,shared,0,0.0,2,constant,15,juvenile,scaffold_minus_none,same demography,50,0.779619,0.7759953099999999,0.7833392799999999
+A,200,shared,0,0.0,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.7807950000000001,0.77717717,0.784553065
+A,200,shared,0,0.0,2,extended,5,juvenile,youth_minus_zero,same configuration,50,0.040348999999999996,0.040054795,0.040647199999999994
+A,200,shared,0,0.0,2,extended,5,juvenile,scaffold_minus_none,same demography,50,0.7873014,0.7834128,0.7912426899999999
+A,200,shared,0,0.0,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.04161960000000001,0.041314199999999995,0.0419334
+A,200,shared,0,0.0,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.0360868,0.03579339,0.03638681
+A,200,shared,0,0.0,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7527480000000001,0.750051125,0.7555960150000001
+A,200,shared,0,0.0,2,extended,15,juvenile,youth_minus_zero,same configuration,50,0.04278640000000001,0.042499590000000004,0.0430752
+A,200,shared,0,0.0,2,extended,15,juvenile,scaffold_minus_none,same demography,50,0.7472137999999999,0.7440360149999999,0.7504216750000001
+B,25,none,1,0.05,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.027072000000000002,0.020550566666666666,0.03335485
+B,25,none,1,0.05,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.018533333333333336,0.011700566666666678,0.024943566666666663
+B,25,none,1,0.05,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06031266666666666,0.05318988333333333,0.06768671666666666
+B,25,none,1,0.05,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.02119066666666667,0.014356983333333326,0.027888183333333334
+B,25,none,1,0.05,1,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.0069,-0.01452676666666667,0.00021403333333333487
+B,25,none,1,0.05,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01780533333333334,0.009707066666666674,0.025961083333333322
+B,25,none,1,0.05,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.028986666666666664,0.021394549999999988,0.03667383333333331
+B,25,none,1,0.05,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.014363999999999998,0.005051983333333326,0.02344519999999998
+B,25,none,1,0.05,2,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.006425333333333336,-0.014159433333333334,0.0012927999999999842
+B,25,none,1,0.05,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01807666666666667,0.010728633333333338,0.02546801666666666
+B,25,none,1,0.05,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.026897333333333325,0.01885416666666667,0.034906849999999996
+B,25,none,1,0.05,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.016529333333333333,0.0073833333333333355,0.026073133333333325
+B,25,none,1,0.5,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.027072000000000002,0.020470549999999997,0.033266866666666665
+B,25,none,1,0.5,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.018533333333333336,0.011908316666666672,0.025132249999999995
+B,25,none,1,0.5,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06031266666666666,0.053245200000000006,0.06715301666666666
+B,25,none,1,0.5,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.02119066666666667,0.014430616666666658,0.02783226666666665
+B,25,none,1,0.5,1,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.0069,-0.014270449999999995,0.00019478333333333177
+B,25,none,1,0.5,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01780533333333334,0.009833850000000003,0.026126483333333325
+B,25,none,1,0.5,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.028986666666666664,0.02151263333333332,0.03667176666666665
+B,25,none,1,0.5,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.014363999999999998,0.005342766666666667,0.023335333333333333
+B,25,none,1,0.5,2,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.006425333333333336,-0.01427543333333334,0.0012460166666666654
+B,25,none,1,0.5,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01807666666666667,0.010631716666666676,0.02560106666666665
+B,25,none,1,0.5,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.026897333333333325,0.018700583333333323,0.034922016666666666
+B,25,none,1,0.5,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.016529333333333333,0.007068549999999991,0.02562151666666667
+B,25,none,10,0.05,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.027072000000000002,0.02061883333333334,0.03340213333333333
+B,25,none,10,0.05,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.018533333333333336,0.012060150000000013,0.02493825
+B,25,none,10,0.05,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06031266666666666,0.053263200000000004,0.06733241666666666
+B,25,none,10,0.05,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.02119066666666667,0.014312333333333338,0.0277267
+B,25,none,10,0.05,1,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.0069,-0.014203400000000001,0.0003354833333333352
+B,25,none,10,0.05,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01780533333333334,0.009876266666666675,0.0259628
+B,25,none,10,0.05,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.028986666666666664,0.02166051666666666,0.036547416666666645
+B,25,none,10,0.05,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.014363999999999998,0.005392299999999998,0.023865333333333322
+B,25,none,10,0.05,2,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.006425333333333336,-0.01411155,0.001076133333333331
+B,25,none,10,0.05,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01807666666666667,0.010481183333333335,0.025823199999999998
+B,25,none,10,0.05,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.026897333333333325,0.01888719999999999,0.03528494999999998
+B,25,none,10,0.05,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.016529333333333333,0.007417549999999998,0.02601235
+B,25,none,10,0.5,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.027072000000000002,0.020575716666666685,0.03322679999999999
+B,25,none,10,0.5,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.018533333333333336,0.01179713333333334,0.02506485
+B,25,none,10,0.5,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.06031266666666666,0.05334198333333333,0.06733108333333332
+B,25,none,10,0.5,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.02119066666666667,0.014544566666666668,0.02784451666666666
+B,25,none,10,0.5,1,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.0069,-0.014603749999999993,0.00023753333333333574
+B,25,none,10,0.5,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01780533333333334,0.00979458333333334,0.025953866666666662
+B,25,none,10,0.5,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.028986666666666664,0.021361116666666666,0.03637359999999999
+B,25,none,10,0.5,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.014363999999999998,0.005087899999999999,0.023681499999999998
+B,25,none,10,0.5,2,constant,10,juvenile,youth_minus_zero,same configuration,50,-0.006425333333333336,-0.014078783333333343,0.0011356333333333221
+B,25,none,10,0.5,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.01807666666666667,0.010334,0.025418749999999997
+B,25,none,10,0.5,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.026897333333333325,0.019120616666666666,0.03484146666666666
+B,25,none,10,0.5,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.016529333333333333,0.0072390333333333355,0.02585943333333333
+B,25,trace,1,0.05,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.09132399999999999,0.08406325,0.09781199999999995
+B,25,trace,1,0.05,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.04714600000000001,0.04107573333333335,0.05350519999999999
+B,25,trace,1,0.05,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03302866666666668,0.028050533333333336,0.038012750000000005
+B,25,trace,1,0.05,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.111398,0.1038492833333333,0.11903208333333333
+B,25,trace,1,0.05,0,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.02007400000000001,0.010484650000000005,0.029239583333333333
+B,25,trace,1,0.05,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.09132399999999999,0.08432831666666668,0.09805673333333331
+B,25,trace,1,0.05,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.07163533333333333,0.06553256666666667,0.07764538333333333
+B,25,trace,1,0.05,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.026347999999999993,0.020901300000000005,0.03201548333333334
+B,25,trace,1,0.05,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.10264666666666665,0.09462918333333331,0.11133006666666663
+B,25,trace,1,0.05,0,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.011322666666666663,0.0012278333333333362,0.02155264999999998
+B,25,trace,1,0.05,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.09132399999999999,0.08433781666666666,0.09800801666666666
+B,25,trace,1,0.05,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.024255333333333337,0.017113316666666673,0.03155153333333335
+B,25,trace,1,0.05,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.03269866666666666,0.02577951666666668,0.039344050000000005
+B,25,trace,1,0.05,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.12247933333333333,0.11352938333333332,0.1312832333333333
+B,25,trace,1,0.05,1,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.031155333333333333,0.020659666666666687,0.04224808333333333
+B,25,trace,1,0.05,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.09132399999999999,0.08441543333333333,0.0978576833333333
+B,25,trace,1,0.05,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.055935333333333344,0.04805848333333333,0.06374646666666665
+B,25,trace,1,0.05,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.026384000000000008,0.019055316666666672,0.03381015
+B,25,trace,1,0.05,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.11827266666666666,0.10739543333333333,0.12916886666666666
+B,25,trace,1,0.05,1,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.02694866666666668,0.015444783333333342,0.03878421666666667
+B,25,trace,1,0.05,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.09132399999999999,0.08421229999999998,0.09775151666666666
+B,25,trace,1,0.05,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.019914,0.01202109999999999,0.028090449999999986
+B,25,trace,1,0.05,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.02729466666666666,0.01985794999999999,0.03472549999999999
+B,25,trace,1,0.05,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.11766333333333331,0.10916175,0.12636271666666665
+B,25,trace,1,0.05,2,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.026339333333333336,0.014333900000000012,0.038324683333333324
+B,25,trace,1,0.05,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.09132399999999999,0.08435304999999997,0.09794871666666666
+B,25,trace,1,0.05,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.05627866666666667,0.04833495000000001,0.06380625
+B,25,trace,1,0.05,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.027436,0.02085333333333333,0.03429143333333333
+B,25,trace,1,0.05,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.12070533333333332,0.11095396666666667,0.13045201666666667
+B,25,trace,1,0.05,2,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.029381333333333336,0.01849440000000001,0.040028150000000005
+B,25,trace,1,0.5,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.5414173333333332,0.5340925499999999,0.5488956833333333
+B,25,trace,1,0.5,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.11081533333333335,0.10782311666666669,0.1137754333333334
+B,25,trace,1,0.5,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.10237600000000002,0.09950996666666671,0.10524213333333338
+B,25,trace,1,0.5,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.6251606666666666,0.6179958,0.6321047
+B,25,trace,1,0.5,0,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.08374333333333334,0.07640795000000002,0.09094286666666672
+B,25,trace,1,0.5,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.5414173333333332,0.5338037833333332,0.5487730999999999
+B,25,trace,1,0.5,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.12011866666666667,0.11704180000000002,0.12319694999999999
+B,25,trace,1,0.5,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.09450866666666666,0.0912972,0.09774083333333329
+B,25,trace,1,0.5,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.6012233333333333,0.5939224,0.6084890333333333
+B,25,trace,1,0.5,0,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.059806000000000005,0.052195933333333326,0.06780448333333335
+B,25,trace,1,0.5,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.5414173333333332,0.5337771166666665,0.5488937999999999
+B,25,trace,1,0.5,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.11081533333333335,0.10786455000000003,0.11366003333333337
+B,25,trace,1,0.5,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.10259400000000003,0.0995412833333334,0.10553075000000005
+B,25,trace,1,0.5,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.6591326666666667,0.6500636333333333,0.6678012999999999
+B,25,trace,1,0.5,1,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.11771533333333335,0.10905455000000004,0.12651728333333334
+B,25,trace,1,0.5,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.5414173333333332,0.5341004166666666,0.54911785
+B,25,trace,1,0.5,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.12011866666666667,0.11698986666666666,0.12305670000000002
+B,25,trace,1,0.5,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.09450866666666666,0.09142461666666665,0.0977548
+B,25,trace,1,0.5,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.6325493333333333,0.6229436666666666,0.6420969833333333
+B,25,trace,1,0.5,1,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.09113200000000003,0.08290195,0.09892986666666669
+B,25,trace,1,0.5,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.5414173333333332,0.5339644666666666,0.5490341999999999
+B,25,trace,1,0.5,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.10907600000000002,0.10658781666666671,0.11140211666666668
+B,25,trace,1,0.5,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.1016406666666667,0.09897665000000004,0.10414270000000005
+B,25,trace,1,0.5,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.6569186666666665,0.6484404,0.6652160166666666
+B,25,trace,1,0.5,2,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.11550133333333337,0.10741726666666672,0.12420805000000006
+B,25,trace,1,0.5,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.5414173333333332,0.5340101833333333,0.5494219333333332
+B,25,trace,1,0.5,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.11952533333333337,0.11670128333333338,0.12243335000000007
+B,25,trace,1,0.5,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.09469600000000003,0.09177790000000002,0.09771240000000002
+B,25,trace,1,0.5,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.6340453333333333,0.6246085,0.6428877
+B,25,trace,1,0.5,2,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.09262800000000004,0.0830327666666667,0.10144611666666674
+B,25,trace,10,0.05,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.3214773333333333,0.31298838333333334,0.3306942499999999
+B,25,trace,10,0.05,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.08168933333333332,0.0771624333333333,0.08624001666666664
+B,25,trace,10,0.05,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.06308866666666665,0.05938986666666663,0.06701023333333332
+B,25,trace,10,0.05,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.37609466666666663,0.36696816666666665,0.38503105
+B,25,trace,10,0.05,0,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.054617333333333316,0.04718099999999999,0.06153673333333331
+B,25,trace,10,0.05,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.3214773333333333,0.31289865,0.3302338833333333
+B,25,trace,10,0.05,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.10514266666666665,0.09989956666666662,0.11032484999999997
+B,25,trace,10,0.05,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.061932666666666636,0.05739859999999994,0.06637999999999994
+B,25,trace,10,0.05,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.36630733333333326,0.3558253999999999,0.37675628333333333
+B,25,trace,10,0.05,0,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.04482999999999996,0.03641566666666663,0.053710766666666625
+B,25,trace,10,0.05,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.3214773333333333,0.31294448333333336,0.33025945
+B,25,trace,10,0.05,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.08051266666666664,0.0757372833333333,0.08517241666666663
+B,25,trace,10,0.05,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.06542199999999997,0.0615624833333333,0.06922273333333331
+B,25,trace,10,0.05,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.40888999999999986,0.40000256666666667,0.4179811999999999
+B,25,trace,10,0.05,1,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.08741266666666664,0.07988628333333331,0.0947605
+B,25,trace,10,0.05,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.3214773333333333,0.31295101666666664,0.3305044
+B,25,trace,10,0.05,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.10589666666666661,0.10091983333333329,0.1110542333333333
+B,25,trace,10,0.05,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.06586466666666664,0.06203661666666665,0.06973814999999998
+B,25,trace,10,0.05,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.39838733333333337,0.3874797999999999,0.40970781666666656
+B,25,trace,10,0.05,1,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.07690999999999996,0.06791583333333331,0.08575671666666664
+B,25,trace,10,0.05,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.3214773333333333,0.31302779999999997,0.32988075
+B,25,trace,10,0.05,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.078774,0.07405224999999999,0.0835514
+B,25,trace,10,0.05,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.06536399999999999,0.06108913333333333,0.06953271666666666
+B,25,trace,10,0.05,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.40667666666666663,0.39667759999999996,0.41674706666666667
+B,25,trace,10,0.05,2,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.08519933333333335,0.07761243333333333,0.09267811666666666
+B,25,trace,10,0.05,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.3214773333333333,0.3130655666666667,0.3302474166666666
+B,25,trace,10,0.05,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.10313066666666665,0.09871396666666665,0.10741289999999999
+B,25,trace,10,0.05,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.06285066666666667,0.05849781666666667,0.06684746666666667
+B,25,trace,10,0.05,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.3977106666666667,0.38665679999999997,0.40896768333333333
+B,25,trace,10,0.05,2,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.07623333333333332,0.06705846666666664,0.08548989999999998
+B,25,trace,10,0.5,0,constant,0,juvenile,scaffold_minus_none,same demography,50,0.741798,0.7344586666666667,0.749684
+B,25,trace,10,0.5,0,constant,10,juvenile,youth_minus_zero,same configuration,50,0.016579333333333324,0.016290633333333308,0.016873999999999986
+B,25,trace,10,0.5,0,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.017199333333333358,0.016870000000000048,0.01753536666666668
+B,25,trace,10,0.5,0,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7313053333333335,0.7243898333333334,0.7380473833333335
+B,25,trace,10,0.5,0,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.010492666666666674,-0.01684766666666671,-0.004095833333333346
+B,25,trace,10,0.5,0,extended,0,juvenile,scaffold_minus_none,same demography,50,0.741798,0.7343212333333334,0.7495214333333334
+B,25,trace,10,0.5,0,extended,10,juvenile,youth_minus_zero,same configuration,50,0.018043333333333324,0.017714666666666695,0.01836068333333331
+B,25,trace,10,0.5,0,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.01551666666666668,0.015223333333333384,0.01581000000000002
+B,25,trace,10,0.5,0,extended,10,juvenile,scaffold_minus_none,same demography,50,0.6995286666666667,0.6917204499999998,0.70772675
+B,25,trace,10,0.5,0,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.04226933333333334,-0.049249816666666654,-0.035283199999999994
+B,25,trace,10,0.5,1,constant,0,juvenile,scaffold_minus_none,same demography,50,0.741798,0.7342451833333332,0.7494707666666668
+B,25,trace,10,0.5,1,constant,10,juvenile,youth_minus_zero,same configuration,50,0.016579333333333324,0.01628600000000001,0.01687401666666666
+B,25,trace,10,0.5,1,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.017199333333333358,0.016867300000000016,0.017536683333333355
+B,25,trace,10,0.5,1,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7652773333333331,0.7568211166666665,0.7734298833333333
+B,25,trace,10,0.5,1,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.023479333333333328,0.016515833333333292,0.030806383333333315
+B,25,trace,10,0.5,1,extended,0,juvenile,scaffold_minus_none,same demography,50,0.741798,0.7344485666666666,0.7493722
+B,25,trace,10,0.5,1,extended,10,juvenile,youth_minus_zero,same configuration,50,0.018043333333333324,0.017718666666666646,0.018360016666666663
+B,25,trace,10,0.5,1,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.01551666666666668,0.015224650000000018,0.015787350000000006
+B,25,trace,10,0.5,1,extended,10,juvenile,scaffold_minus_none,same demography,50,0.7308546666666667,0.7204050666666666,0.7407793333333333
+B,25,trace,10,0.5,1,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.010943333333333336,-0.018537933333333357,-0.0033699833333333453
+B,25,trace,10,0.5,2,constant,0,juvenile,scaffold_minus_none,same demography,50,0.741798,0.7343708833333332,0.7494566833333335
+B,25,trace,10,0.5,2,constant,10,juvenile,youth_minus_zero,same configuration,50,0.016290000000000002,0.016013983333333343,0.016581999999999996
+B,25,trace,10,0.5,2,constant,10,juvenile,youth_minus_adult,expected-grant control,50,0.016910000000000036,0.01659996666666672,0.017241400000000018
+B,25,trace,10,0.5,2,constant,10,juvenile,scaffold_minus_none,same demography,50,0.7645133333333334,0.7565542666666666,0.7728444166666668
+B,25,trace,10,0.5,2,constant,10,juvenile,interaction,difference in youth effect with scaffolding,50,0.02271533333333334,0.015143950000000017,0.030441350000000006
+B,25,trace,10,0.5,2,extended,0,juvenile,scaffold_minus_none,same demography,50,0.741798,0.7345554833333332,0.7495440666666667
+B,25,trace,10,0.5,2,extended,10,juvenile,youth_minus_zero,same configuration,50,0.01789333333333331,0.017578649999999953,0.018216016666666668
+B,25,trace,10,0.5,2,extended,10,juvenile,youth_minus_adult,expected-grant control,50,0.015366666666666666,0.015087333333333347,0.01564066666666665
+B,25,trace,10,0.5,2,extended,10,juvenile,scaffold_minus_none,same demography,50,0.732794,0.7234842666666665,0.7421833666666666
+B,25,trace,10,0.5,2,extended,10,juvenile,interaction,difference in youth effect with scaffolding,50,-0.00900400000000002,-0.016974033333333333,-0.0012965499999999877

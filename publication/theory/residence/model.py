@@ -7,6 +7,18 @@ from numba import njit
 
 
 @njit
+def social_target(t, count, n, threshold):
+    while t>0 and count[t]<threshold*n:
+        t-=1
+    return t
+
+
+@njit
+def ban_expired(expiry, year):
+    return expiry>0 and year>=expiry
+
+
+@njit
 def uniform(state, stream):
     # xorshift64*, separate streams for search, teaching, mortality, innovation, traces, absence
     x = state[stream]
@@ -67,10 +79,11 @@ def trace_control(d,a,g,decay,u0,u1,paths,cycles,seed):
 
 @njit(cache=True)
 def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, strength, portability,
-             sites, dwell, away, irregular, automatic, staged, initial_traces, renewal_after, protect, budget_years, target_rule):
+             sites, dwell, away, irregular, automatic, staged, initial_traces, renewal_after, protect, budget_years, target_rule, renewal_by_fraction, cooldown_years, social_threshold, measure_renewal):
     state=np.empty(6,np.uint64)
     for i in range(6): state[i]=np.uint64(seed)*np.uint64(11400714819323198485)+np.uint64(i+1)*np.uint64(65537)
     L=np.full(N,initial,np.int64); target=np.zeros(N,np.int64); banned=np.full(N,cap+1,np.int64)
+    ban_expiry=np.zeros(N,np.int64)
     progress=np.zeros(N); need=np.zeros(N); cost=np.zeros(N); stopped=np.zeros(N,np.bool_)
     cache=np.zeros((sites+1,cap+1),np.bool_); last=np.full(sites,-1,np.int64)
     portable=np.zeros(cap+1,np.bool_)
@@ -87,6 +100,7 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
     use=np.zeros(cap+1,np.bool_); order=np.arange(N); n_new=0; innovations=0; loss=0; lost=False
     oldtop=initial; site=-1; duration=0; cycle=0; nextsite=0; visit_start=0; prior_site=-1
     arrstock=0.; arrholders=0.; visit_acq=0.; visit_renew=0.; occstock=0.; first_renew=-1.; restored=-1.
+    late_opportunities=0;late_probability_sum=0.;late_made=0
     for y in range(years):
         if y>=duration:
             if y>0:
@@ -136,10 +150,14 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
         skilled_arr[y]=count[den]
         # Start episodes. Need is random normalized rank from original candidate set; changes preserve normalized effort.
         for i in range(N):
+            if cooldown_years>0 and ban_expired(ban_expiry[i],y):
+                banned[i]=cap+1;ban_expiry[i]=0
             t=min(desired,banned[i]-1)
             if stopped[i]:continue
             if target[i]==0 or target[i]>desired or target[i]>=banned[i] or target[i]<=L[i]:
                 target[i]=0
+                if social_threshold>0 and nested:
+                    t=social_target(t,count,N,social_threshold)
                 if target_rule and nested:
                     while t>L[i]+1:
                         h=pfx[t]-pfx[L[i]]
@@ -174,7 +192,9 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
                     L[i]=t;target[i]=0;acquired[y]+=1;n_new+=1
                 elif cost[i]>budget_years*reward:
                     target[i]=0
-                    if nested:banned[i]=t
+                    if nested:
+                        banned[i]=t
+                        if cooldown_years>0:ban_expiry[i]=y+cooldown_years+1
                     else:stopped[i]=True
         top=L.max()
         if nested and 0<top<cap:
@@ -187,11 +207,22 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
         # Renewal occurs after learning, so new traces benefit subsequent starts.
         eligible=cap if automatic else top
         if not nested:eligible=k if automatic or top>=k else 0
+        renewal_rate=rho
+        if renewal_by_fraction and not automatic:
+            holders=0
+            for i in range(N):
+                holders+=L[i]>=k
+            renewal_rate=rho*holders/N
         for j in range(1,cap+1):
             aidx=sites if portable[j] else site
             make=uniform(state,4);died=uniform(state,4)
-            if j<=eligible and not cache[aidx,j] and make<rho and (renewal_after<0 or y<renewal_after):
+            observed=measure_renewal and y>=years-max(1,years//5) and j<=k and not cache[aidx,j] and (renewal_after<0 or y<renewal_after)
+            if observed:
+                late_opportunities+=1
+                if j<=eligible:late_probability_sum+=renewal_rate
+            if j<=eligible and not cache[aidx,j] and make<renewal_rate and (renewal_after<0 or y<renewal_after):
                 cache[aidx,j]=True;renewed[y]+=1
+                if observed:late_made+=1
             if cache[aidx,j] and (not protect or not use[j]) and died<decay:cache[aidx,j]=False
         if renewed[y]>0 and first_renew<0:first_renew=y-visit_start
         visit_renew+=renewed[y];visit_acq+=acquired[y]
@@ -210,19 +241,31 @@ def simulate(seed, N, years, k, cap, nested, initial, m, V, A, rho, decay, stren
         lost=lost or (top<k if not nested else top==0)
         for i in range(N):
             if uniform(state,2)<hazard:
-                L[i]=0;target[i]=0;banned[i]=cap+1;stopped[i]=False;need[i]=0.;progress[i]=0.;cost[i]=0.
+                L[i]=0;target[i]=0;banned[i]=cap+1;ban_expiry[i]=0;stopped[i]=False;need[i]=0.;progress[i]=0.;cost[i]=0.
     # Record final (possibly truncated) visit explicitly.
     visits[nv,0]=prior_site;visits[nv,1]=visit_start;visits[nv,2]=years-visit_start;visits[nv,3]=arrstock
     visits[nv,4]=trace_pre[-1];visits[nv,5]=occstock/(years-visit_start);visits[nv,6]=arrholders
     visits[nv,7]=visit_acq;visits[nv,8]=visit_renew;visits[nv,9]=first_renew;visits[nv,10]=restored
     visits[nv,11]=held_hist[-1];visits[nv,12]=trace_hist[-1];nv+=1
-    return n_hist,held_hist,top_hist,trace_hist,trace_pre,site_hist,visits[:nv],n_new,innovations,loss,lost
+    return n_hist,held_hist,top_hist,trace_hist,trace_pre,site_hist,visits[:nv],n_new,innovations,loss,lost,late_opportunities,late_probability_sum,late_made
 
 
 def run(c, diagnostic=False):
-    defaults=dict(N=25,years=2400,k=5,cap=5,nested=False,initial=5,m=2.,V=5.,A=12.,rho=.5,decay=.05,strength=.5,portability=0.,sites=2,dwell=10,away=20,irregular=False,automatic=False,staged=False,initial_traces=False,renewal_after=-1,protect=True,budget_years=5.,target_rule=False)
+    defaults=dict(N=25,years=2400,k=5,cap=5,nested=False,initial=5,m=2.,V=5.,A=12.,rho=.5,decay=.05,strength=.5,portability=0.,sites=2,dwell=10,away=20,irregular=False,automatic=False,staged=False,initial_traces=False,renewal_after=-1,protect=True,budget_years=5.,target_rule=False,renewal_by_fraction=False,cooldown_years=0,social_threshold=0.,measure_renewal=False)
     params={**defaults,**c}; kw={k:params[k] for k in ('seed',*defaults)}
-    out=simulate(**kw); skilled,held,top,trace,dep,site,vis,new,innov,loss,lost=out
+    if params['renewal_by_fraction'] and params['nested']:
+        raise ValueError('fractional renewal is defined only for the fixed-recipe model')
+    if params['cooldown_years']<0 or int(params['cooldown_years'])!=params['cooldown_years']:
+        raise ValueError('cooldown_years must be a nonnegative integer')
+    if not 0<=params['social_threshold']<=1:
+        raise ValueError('social_threshold must lie in [0, 1]')
+    if params['social_threshold'] and params['target_rule']:
+        raise ValueError('select one target rule')
+    if (params['cooldown_years'] or params['social_threshold']) and not params['nested']:
+        raise ValueError('cooldowns and social targets require the nested model')
+    if params['measure_renewal'] and params['nested']:
+        raise ValueError('renewal measurement is defined only for the fixed-recipe model')
+    out=simulate(**kw); skilled,held,top,trace,dep,site,vis,new,innov,loss,lost,opp,prob_sum,made=out
     y=len(held);late=max(1,y//5);v=vis[vis[:,0]==0]
     # Complete focal visits only; final truncated occupation excluded from per-visit inference.
     if vis[-1,0]==0 and params['sites']>1:v=v[:-1]
@@ -230,6 +273,10 @@ def run(c, diagnostic=False):
     finite=lambda x: float(x.mean()) if len(x) else None
     res=dict(late_fraction=float(skilled[-late:].mean()),retain=bool(not lost and skilled[-late:].mean()>=.5),late_level=float(held[-late:].mean()),last200=float(held[-200:].mean()),previous_level=float(held[-2*late:-late].mean()),max_level=int(held.max()),max_top=int(top.max()),cap_fraction=float((held==params['cap']).mean()),never_zero=not lost,acquisitions=int(new),innovations=int(innov),top_losses=int(loss),arrival=finite(v[:,3]),departure=finite(v[:,4]),occupied=finite(v[:,5]),knowledgeable_arrivals=finite(v[:,6]),renewals=finite(v[:,8]),first_renew=finite(v[v[:,9]>=0,9]),restored=finite(v[v[:,10]>=0,10]),restored_fraction=float((v[:,10]>=0).mean()),visits=len(v),mean_trace=float(trace.mean()),late_trace=float(trace[-late:].mean()),late_departure_trace=float(dep[-late:].mean()),late_focal_stock=float(trace[-late:][site[-late:]==0].mean()) if (site[-late:]==0).any() else None)
     res['kept100']=int(np.lib.stride_tricks.sliding_window_view(held, min(100,len(held))).min(axis=1).max())
+    if params['measure_renewal']:
+        res['late_renewal_opportunities']=int(opp)
+        res['late_renewal_probability_sum']=float(prob_sum)
+        res['late_renewals']=int(made)
     majority=np.flatnonzero(held>=params['k']);res['first_majority']=int(majority[0]) if len(majority) else None
     if diagnostic: res['diagnostic']={'visits':vis.tolist(),'decadal_level':[float(held[i:i+10].mean()) for i in range(0,y,10)],'decadal_trace':[float(trace[i:i+10].mean()) for i in range(0,y,10)]}
     return res
