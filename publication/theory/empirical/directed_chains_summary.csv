@@ -1,0 +1,19 @@
+id,technology,age_ka,citation,regime,nominal_uniform,b_star_uniform,reduction_uniform,log10_space_collapse_V5,nominal_cognigram,b_star_cognigram,reduction_cognigram,mc_nominal_median,mc_b_star_median,mc_b_star_q05,mc_b_star_q95,mc_reduction_median
+oldowan_flake,Oldowan flake,2600,Haidle 2010; Paige & Perreault 2024,disjoint,2,2,0.0,0.0,2,2,0.0,4.0,4.0,2.0,6.0,0.0
+oldowan_flake,Oldowan flake,2600,Haidle 2010; Paige & Perreault 2024,lithic_fire_only,2,2,0.0,0.0,2,2,0.0,4.0,4.0,2.0,6.0,0.0
+oldowan_flake,Oldowan flake,2600,Haidle 2010; Paige & Perreault 2024,full_hidalgo,2,2,0.0,0.0,2,2,0.0,4.0,4.0,2.0,6.0,0.0
+schoningen_spear,Schoningen wooden spear,300,Haidle 2010,disjoint,5,5,0.0,0.0,5,5,0.0,10.0,10.0,7.0,13.0,0.0
+schoningen_spear,Schoningen wooden spear,300,Haidle 2010,lithic_fire_only,5,3,0.4,1.4,5,3,0.4,10.0,6.0,4.0,8.0,0.4
+schoningen_spear,Schoningen wooden spear,300,Haidle 2010,full_hidalgo,5,3,0.4,1.4,5,3,0.4,10.0,5.0,4.0,7.0,0.4545
+pp_silcrete_microlith,PP5-6 heat-treated microlith,71,"Brown et al. 2009, 2012",disjoint,5,5,0.0,0.0,7,7,0.0,10.0,10.0,7.0,13.0,0.0
+pp_silcrete_microlith,PP5-6 heat-treated microlith,71,"Brown et al. 2009, 2012",lithic_fire_only,5,3,0.4,1.4,7,5,0.2857,10.0,6.0,4.0,8.0,0.4
+pp_silcrete_microlith,PP5-6 heat-treated microlith,71,"Brown et al. 2009, 2012",full_hidalgo,5,3,0.4,1.4,7,5,0.2857,10.0,6.0,4.0,8.0,0.4
+sibudu_adhesive,Sibudu compound adhesive,70,Wadley et al. 2009; Wadley 2010,disjoint,5,5,0.0,0.0,6,6,0.0,10.0,10.0,7.0,13.0,0.0
+sibudu_adhesive,Sibudu compound adhesive,70,Wadley et al. 2009; Wadley 2010,lithic_fire_only,5,4,0.2,0.7,6,5,0.1667,10.0,8.0,5.0,11.0,0.2
+sibudu_adhesive,Sibudu compound adhesive,70,Wadley et al. 2009; Wadley 2010,full_hidalgo,5,2,0.6,2.1,6,3,0.5,10.0,5.0,3.0,6.0,0.5455
+msa_hafted_spear,MSA hafted stone-tipped spear,70,Lombard 2005; Wadley et al. 2009; Haidle 2010,disjoint,14,14,0.0,0.0,16,16,0.0,28.0,28.0,22.95,33.0,0.0
+msa_hafted_spear,MSA hafted stone-tipped spear,70,Lombard 2005; Wadley et al. 2009; Haidle 2010,lithic_fire_only,14,10,0.2857,2.8,16,12,0.25,28.0,20.0,16.0,24.0,0.2857
+msa_hafted_spear,MSA hafted stone-tipped spear,70,Lombard 2005; Wadley et al. 2009; Haidle 2010,full_hidalgo,14,3,0.7857,7.69,16,3,0.8125,28.0,6.0,4.0,7.0,0.7931
+msa_bow_arrow,MSA bow-and-arrow set,64,Lombard & Haidle 2012,disjoint,19,19,0.0,0.0,25,25,0.0,38.0,38.0,32.0,44.0,0.0
+msa_bow_arrow,MSA bow-and-arrow set,64,Lombard & Haidle 2012,lithic_fire_only,19,14,0.2632,3.49,25,18,0.28,38.0,28.0,23.0,33.0,0.2647
+msa_bow_arrow,MSA bow-and-arrow set,64,Lombard & Haidle 2012,full_hidalgo,19,3,0.8421,11.18,25,5,0.8,38.0,6.0,5.0,8.0,0.8293
