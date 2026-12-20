@@ -4,6 +4,7 @@ import html
 import re
 from difflib import SequenceMatcher
 from pathlib import Path
+from PIL import Image
 from docx import Document
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
@@ -275,7 +276,7 @@ def render_docx_to_pdf(doc: Document):
     p.subtitle { font-size: 11.2pt; color: #1F7A8C; font-style: italic; margin: 0 0 4pt 0; text-align: left; }
     p.byline { font-size: 9.5pt; color: #475569; margin: 0 0 10pt 0; border-bottom: 1.5pt solid #1B365D; padding-bottom: 6pt; text-align: left; }
     p.ref { font-size: 8.5pt; line-height: 1.32; padding-left: 18pt; text-indent: -18pt; margin: 0 0 3.5pt 0; text-align: left; }
-    p.bullet { padding-left: 14pt; text-indent: -10pt; margin: 0 0 4pt 0; text-align: justify; }
+    p.bullet { padding-left: 14pt; text-indent: -10pt; margin: 0 0 4pt 0; text-align: left; }
     .eq { text-align: center; font-family: Georgia, serif; font-size: 9.6pt; background: #F8FAFC; border: 0.5pt solid #E2E8F0; padding: 5pt 8pt; margin: 6pt 0; }
     pre { font-family: Courier, monospace; font-size: 7.4pt; line-height: 1.3; background: #F8FAFC; border: 0.5pt solid #CBD5E1; padding: 6pt 8pt; margin: 6pt 0; white-space: pre-wrap; }
     code { font-family: Courier, monospace; font-size: 8.4pt; background: #F1F5F9; padding: 0 2pt; }
@@ -310,8 +311,12 @@ def render_docx_to_pdf(doc: Document):
             if not txt:
                 continue
             if pending_img and txt.startswith("Figure "):
+                im_w, im_h = Image.open(img_dir / pending_img).size
+                disp_w = 465
+                disp_h = int(round(disp_w * im_h / im_w))
+                extra_break = ' style="page-break-before: always;"' if any(txt.startswith(k) for k in ("Figure 3.", "Figure 4.", "Figure 6.")) else ""
                 parts.append(
-                    f'<div class="figbox"><img src="{pending_img}" width="465"/>'
+                    f'<div class="figbox"{extra_break}><img src="{pending_img}" width="{disp_w}" height="{disp_h}"/>'
                     f'<div class="figcap">{runs_to_html(p)}</div></div>'
                 )
                 pending_img = None
