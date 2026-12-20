@@ -256,8 +256,7 @@ def fig4_paleolithic_chains():
     ax1.bar(x - w, dis, w, color=C_CORAL, alpha=0.88, label="No scaffolding (nominal steps)")
     ax1.bar(x, lit, w, color=C_AMBER, alpha=0.88, label="Lithic + fire scaffolding only")
     ax1.bar(x + w, ful, w, color=C_TEAL, label="Full scaffolding (+ organic)")
-    ax1.axhspan(3, 5, color=C_TEAL, alpha=0.10, label="Model cliff zone (b* = 3 to 5)")
-    ax1.annotate("19 -> 3 phases (84% drop;\n10^11 smaller at V=5)",
+    ax1.annotate("19 -> 3 phases\n(84% structural compression)",
                  xy=(5 + w, 3), xytext=(1.65, 13.8), fontsize=8, color=C_TEAL, fontweight="bold",
                  bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#CBD5E1", alpha=0.92),
                  arrowprops=dict(arrowstyle="->", color=C_TEAL, lw=1.0))
