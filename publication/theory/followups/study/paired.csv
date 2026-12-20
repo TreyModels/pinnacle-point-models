@@ -1,0 +1,2203 @@
+case,people,metric,comparison,estimate,lower,upper
+base,25,available,practice at cap -1,0.1465800,0.1293800,0.1640200
+base,25,available,practice at cap 1,0.0426000,0.0352995,0.0502600
+base,25,available,practice at cap 2,0.0034800,0.0019800,0.0052800
+base,25,available,practice at cap 3,0.0001800,0.0000000,0.0005400
+base,25,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+base,25,available,2 minus 1 youth 0,0.0539400,0.0466195,0.0614605
+base,25,available,2 minus 1 youth 10,0.0148200,0.0121200,0.0177600
+base,25,available,2 minus 1 change,-0.0391200,-0.0470000,-0.0314800
+base,25,available,3 minus 2 youth 0,0.0033000,0.0018200,0.0051005
+base,25,available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,25,available,3 minus 2 change,-0.0033000,-0.0051005,-0.0018200
+base,25,available,6 minus 2 youth 0,0.0034800,0.0019800,0.0052800
+base,25,available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,25,available,6 minus 2 change,-0.0034800,-0.0052800,-0.0019800
+base,25,available,1 minus -1 youth 0,0.1138000,0.0958385,0.1317000
+base,25,available,1 minus -1 youth 10,0.0098200,0.0046000,0.0151405
+base,25,available,1 minus -1 change,-0.1039800,-0.1234600,-0.0845400
+base,25,continuous,practice at cap -1,0.0400000,0.0100000,0.0800000
+base,25,continuous,practice at cap 1,0.0400000,0.0100000,0.0800000
+base,25,continuous,practice at cap 2,0.3900000,0.2900000,0.4900000
+base,25,continuous,practice at cap 3,0.0400000,0.0100000,0.0800000
+base,25,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+base,25,continuous,2 minus 1 youth 0,0.5900000,0.5000000,0.6900000
+base,25,continuous,2 minus 1 youth 10,0.9400000,0.8800000,0.9900000
+base,25,continuous,2 minus 1 change,0.3500000,0.2400000,0.4600000
+base,25,continuous,3 minus 2 youth 0,0.3700000,0.2700000,0.4700000
+base,25,continuous,3 minus 2 youth 10,0.0200000,0.0000000,0.0500000
+base,25,continuous,3 minus 2 change,-0.3500000,-0.4502500,-0.2500000
+base,25,continuous,6 minus 2 youth 0,0.4100000,0.3100000,0.5000000
+base,25,continuous,6 minus 2 youth 10,0.0200000,0.0000000,0.0500000
+base,25,continuous,6 minus 2 change,-0.3900000,-0.4900000,-0.2900000
+base,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+base,25,continuous,1 minus -1 youth 10,0.0000000,-0.0500000,0.0500000
+base,25,continuous,1 minus -1 change,0.0000000,-0.0500000,0.0500000
+base,25,adult_available,practice at cap -1,0.0931200,0.0738800,0.1124200
+base,25,adult_available,practice at cap 1,0.0061400,-0.0023800,0.0145600
+base,25,adult_available,practice at cap 2,0.0029600,0.0014600,0.0046800
+base,25,adult_available,practice at cap 3,0.0001800,0.0000000,0.0005000
+base,25,adult_available,practice at cap 6,-0.0000200,-0.0000600,0.0000000
+base,25,adult_available,2 minus 1 youth 0,0.0539400,0.0464390,0.0614805
+base,25,adult_available,2 minus 1 youth 10,0.0507600,0.0453800,0.0565410
+base,25,adult_available,2 minus 1 change,-0.0031800,-0.0119600,0.0057010
+base,25,adult_available,3 minus 2 youth 0,0.0033000,0.0018200,0.0051000
+base,25,adult_available,3 minus 2 youth 10,0.0005200,0.0002000,0.0009000
+base,25,adult_available,3 minus 2 change,-0.0027800,-0.0045000,-0.0012800
+base,25,adult_available,6 minus 2 youth 0,0.0034800,0.0019600,0.0053000
+base,25,adult_available,6 minus 2 youth 10,0.0005000,0.0001800,0.0008800
+base,25,adult_available,6 minus 2 change,-0.0029800,-0.0047000,-0.0014600
+base,25,adult_available,1 minus -1 youth 0,0.1138000,0.0954795,0.1319630
+base,25,adult_available,1 minus -1 youth 10,0.0268200,0.0169200,0.0372005
+base,25,adult_available,1 minus -1 change,-0.0869800,-0.1087600,-0.0648190
+base,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+base,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+base,25,adult_continuous,practice at cap 2,0.2000000,0.0800000,0.3200000
+base,25,adult_continuous,practice at cap 3,0.0200000,-0.0300000,0.0700000
+base,25,adult_continuous,practice at cap 6,-0.0200000,-0.0500000,0.0000000
+base,25,adult_continuous,2 minus 1 youth 0,0.5900000,0.4900000,0.6800000
+base,25,adult_continuous,2 minus 1 youth 10,0.7900000,0.7100000,0.8700000
+base,25,adult_continuous,2 minus 1 change,0.2000000,0.0800000,0.3200000
+base,25,adult_continuous,3 minus 2 youth 0,0.3700000,0.2700000,0.4700000
+base,25,adult_continuous,3 minus 2 youth 10,0.1900000,0.1100000,0.2800000
+base,25,adult_continuous,3 minus 2 change,-0.1800000,-0.3100000,-0.0400000
+base,25,adult_continuous,6 minus 2 youth 0,0.4100000,0.3200000,0.5100000
+base,25,adult_continuous,6 minus 2 youth 10,0.1900000,0.1100000,0.2700000
+base,25,adult_continuous,6 minus 2 change,-0.2200000,-0.3400000,-0.1000000
+base,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+base,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+base,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+base,25,output,practice at cap -1,0.7730400,0.7330190,0.8144615
+base,25,output,practice at cap 1,0.4924400,0.4604165,0.5250005
+base,25,output,practice at cap 2,0.5204100,0.4965800,0.5451100
+base,25,output,practice at cap 3,0.4880000,0.4644729,0.5110172
+base,25,output,practice at cap 6,0.4625530,0.4424626,0.4833862
+base,25,output,2 minus 1 youth 0,0.2185000,0.1889882,0.2472960
+base,25,output,2 minus 1 youth 10,0.2464700,0.2218897,0.2715407
+base,25,output,2 minus 1 change,0.0279700,-0.0096988,0.0667922
+base,25,output,3 minus 2 youth 0,-0.0063433,-0.0284838,0.0172208
+base,25,output,3 minus 2 youth 10,-0.0387533,-0.0589411,-0.0187754
+base,25,output,3 minus 2 change,-0.0324100,-0.0629511,-0.0026259
+base,25,output,6 minus 2 youth 0,0.0019870,-0.0200781,0.0251068
+base,25,output,6 minus 2 youth 10,-0.0558700,-0.0757605,-0.0363746
+base,25,output,6 minus 2 change,-0.0578570,-0.0876050,-0.0290136
+base,25,output,1 minus -1 youth 0,0.4451200,0.4065780,0.4839265
+base,25,output,1 minus -1 youth 10,0.1645200,0.1335570,0.1951025
+base,25,output,1 minus -1 change,-0.2806000,-0.3314810,-0.2309200
+base,25,premium,practice at cap -1,1.1595600,1.0980000,1.2233130
+base,25,premium,practice at cap 1,0.7386600,0.6919200,0.7905315
+base,25,premium,practice at cap 2,0.5235700,0.4999995,0.5470205
+base,25,premium,practice at cap 3,0.4899133,0.4661328,0.5141537
+base,25,premium,practice at cap 6,0.4713663,0.4497435,0.4931977
+base,25,premium,2 minus 1 youth 0,-0.5583000,-0.5987312,-0.5170690
+base,25,premium,2 minus 1 youth 10,-0.7733900,-0.8081008,-0.7393897
+base,25,premium,2 minus 1 change,-0.2150900,-0.2710290,-0.1629692
+base,25,premium,3 minus 2 youth 0,-0.0184500,-0.0424777,0.0051642
+base,25,premium,3 minus 2 youth 10,-0.0521067,-0.0728434,-0.0312353
+base,25,premium,3 minus 2 change,-0.0336567,-0.0639003,-0.0026358
+base,25,premium,6 minus 2 youth 0,-0.0113893,-0.0344197,0.0120920
+base,25,premium,6 minus 2 youth 10,-0.0635930,-0.0842420,-0.0435770
+base,25,premium,6 minus 2 change,-0.0522037,-0.0827225,-0.0223124
+base,25,premium,1 minus -1 youth 0,0.6676800,0.6092378,0.7265400
+base,25,premium,1 minus -1 youth 10,0.2467800,0.2009963,0.2935530
+base,25,premium,1 minus -1 change,-0.4209000,-0.4969215,-0.3454200
+base,40,available,practice at cap -1,0.0090800,0.0061995,0.0123805
+base,40,available,practice at cap 1,0.0024600,0.0012200,0.0038400
+base,40,available,practice at cap 2,0.0000000,0.0000000,0.0000000
+base,40,available,practice at cap 3,0.0000000,0.0000000,0.0000000
+base,40,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+base,40,available,2 minus 1 youth 0,0.0028800,0.0016800,0.0042400
+base,40,available,2 minus 1 youth 10,0.0004200,0.0000200,0.0010600
+base,40,available,2 minus 1 change,-0.0024600,-0.0038400,-0.0012200
+base,40,available,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,available,3 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,available,1 minus -1 youth 0,0.0065600,0.0033800,0.0101000
+base,40,available,1 minus -1 youth 10,-0.0000600,-0.0007400,0.0004600
+base,40,available,1 minus -1 change,-0.0066200,-0.0102000,-0.0033395
+base,40,continuous,practice at cap -1,0.6100000,0.5100000,0.7100000
+base,40,continuous,practice at cap 1,0.3400000,0.2297500,0.4500000
+base,40,continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+base,40,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+base,40,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+base,40,continuous,2 minus 1 youth 0,0.4000000,0.3000000,0.5000000
+base,40,continuous,2 minus 1 youth 10,0.0600000,0.0200000,0.1100000
+base,40,continuous,2 minus 1 change,-0.3400000,-0.4500000,-0.2297500
+base,40,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,continuous,1 minus -1 youth 0,0.3600000,0.2300000,0.4900000
+base,40,continuous,1 minus -1 youth 10,0.0900000,0.0100000,0.1800000
+base,40,continuous,1 minus -1 change,-0.2700000,-0.4100000,-0.1300000
+base,40,adult_available,practice at cap -1,0.0047200,0.0014000,0.0081800
+base,40,adult_available,practice at cap 1,0.0009800,-0.0005600,0.0026400
+base,40,adult_available,practice at cap 2,0.0000000,0.0000000,0.0000000
+base,40,adult_available,practice at cap 3,0.0000000,0.0000000,0.0000000
+base,40,adult_available,practice at cap 6,0.0000000,0.0000000,0.0000000
+base,40,adult_available,2 minus 1 youth 0,0.0028800,0.0016600,0.0043000
+base,40,adult_available,2 minus 1 youth 10,0.0019000,0.0010400,0.0029000
+base,40,adult_available,2 minus 1 change,-0.0009800,-0.0026400,0.0005600
+base,40,adult_available,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,adult_available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,adult_available,3 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,adult_available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,adult_available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,adult_available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,adult_available,1 minus -1 youth 0,0.0065600,0.0033200,0.0101400
+base,40,adult_available,1 minus -1 youth 10,0.0028200,0.0009195,0.0049005
+base,40,adult_available,1 minus -1 change,-0.0037400,-0.0075805,-0.0000600
+base,40,adult_continuous,practice at cap -1,0.1700000,0.0500000,0.2800000
+base,40,adult_continuous,practice at cap 1,-0.0200000,-0.1400000,0.1000000
+base,40,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,2 minus 1 youth 0,0.4000000,0.3097500,0.5000000
+base,40,adult_continuous,2 minus 1 youth 10,0.4200000,0.3300000,0.5200000
+base,40,adult_continuous,2 minus 1 change,0.0200000,-0.1000000,0.1400000
+base,40,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+base,40,adult_continuous,1 minus -1 youth 0,0.3600000,0.2300000,0.4800000
+base,40,adult_continuous,1 minus -1 youth 10,0.1700000,0.0200000,0.3200000
+base,40,adult_continuous,1 minus -1 change,-0.1900000,-0.3700000,-0.0100000
+base,40,output,practice at cap -1,1.1359800,1.0830565,1.1861620
+base,40,output,practice at cap 1,0.7997800,0.7604780,0.8387815
+base,40,output,practice at cap 2,0.7898900,0.7600000,0.8182430
+base,40,output,practice at cap 3,0.7860800,0.7596871,0.8122407
+base,40,output,practice at cap 6,0.7789943,0.7559797,0.8016452
+base,40,output,2 minus 1 youth 0,0.1738100,0.1406495,0.2086557
+base,40,output,2 minus 1 youth 10,0.1639200,0.1310090,0.1942815
+base,40,output,2 minus 1 change,-0.0098900,-0.0539405,0.0333903
+base,40,output,3 minus 2 youth 0,-0.0594267,-0.0867533,-0.0332799
+base,40,output,3 minus 2 youth 10,-0.0632367,-0.0873457,-0.0376827
+base,40,output,3 minus 2 change,-0.0038100,-0.0406447,0.0348652
+base,40,output,6 minus 2 youth 0,-0.0652597,-0.0914760,-0.0397234
+base,40,output,6 minus 2 youth 10,-0.0761553,-0.1012944,-0.0514594
+base,40,output,6 minus 2 change,-0.0108957,-0.0459504,0.0254239
+base,40,output,1 minus -1 youth 0,0.5847400,0.5326140,0.6364420
+base,40,output,1 minus -1 youth 10,0.2485400,0.2112600,0.2879635
+base,40,output,1 minus -1 change,-0.3362000,-0.4006850,-0.2706590
+base,40,premium,practice at cap -1,1.7039700,1.6268955,1.7803215
+base,40,premium,practice at cap 1,1.1996700,1.1400892,1.2579930
+base,40,premium,practice at cap 2,0.7983800,0.7684500,0.8281608
+base,40,premium,practice at cap 3,0.7997033,0.7706478,0.8272743
+base,40,premium,practice at cap 6,0.7906413,0.7648583,0.8170382
+base,40,premium,2 minus 1 youth 0,-1.2699000,-1.3181952,-1.2176595
+base,40,premium,2 minus 1 youth 10,-1.6711900,-1.7132600,-1.6289690
+base,40,premium,2 minus 1 change,-0.4012900,-0.4631910,-0.3388700
+base,40,premium,3 minus 2 youth 0,-0.0805633,-0.1109835,-0.0493092
+base,40,premium,3 minus 2 youth 10,-0.0792400,-0.1060509,-0.0511247
+base,40,premium,3 minus 2 change,0.0013233,-0.0380268,0.0413303
+base,40,premium,6 minus 2 youth 0,-0.0758513,-0.1041793,-0.0465835
+base,40,premium,6 minus 2 youth 10,-0.0835900,-0.1080513,-0.0580728
+base,40,premium,6 minus 2 change,-0.0077387,-0.0465815,0.0304924
+base,40,premium,1 minus -1 youth 0,0.8771100,0.8030325,0.9524520
+base,40,premium,1 minus -1 youth 10,0.3728100,0.3149985,0.4321507
+base,40,premium,1 minus -1 change,-0.5043000,-0.6000667,-0.4112392
+check,25,available,practice at cap -1,0.1462500,0.1336180,0.1597002
+check,25,available,practice at cap 0,0.0347600,0.0176298,0.0514807
+check,25,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,25,available,-1 minus 0 youth 0,-0.0528100,-0.0706200,-0.0344790
+check,25,available,-1 minus 0 youth 10,0.0586800,0.0469695,0.0711402
+check,25,available,-1 minus 0 change,0.1114900,0.0905495,0.1327210
+check,25,available,-1 minus 6 youth 0,-0.1731300,-0.1863703,-0.1607697
+check,25,available,-1 minus 6 youth 10,-0.0268800,-0.0304000,-0.0235100
+check,25,available,-1 minus 6 change,0.1462500,0.1336180,0.1597002
+check,25,continuous,practice at cap -1,0.0250000,0.0050000,0.0500000
+check,25,continuous,practice at cap 0,0.0050000,-0.0350000,0.0450000
+check,25,continuous,practice at cap 6,0.0100000,0.0000000,0.0250000
+check,25,continuous,-1 minus 0 youth 0,-0.0350000,-0.0600000,-0.0100000
+check,25,continuous,-1 minus 0 youth 10,-0.0150000,-0.0500000,0.0200000
+check,25,continuous,-1 minus 0 change,0.0200000,-0.0200000,0.0650000
+check,25,continuous,-1 minus 6 youth 0,-0.9900000,-1.0000000,-0.9750000
+check,25,continuous,-1 minus 6 youth 10,-0.9750000,-0.9950000,-0.9500000
+check,25,continuous,-1 minus 6 change,0.0150000,-0.0100000,0.0400000
+check,25,adult_available,practice at cap -1,0.0863500,0.0731398,0.1001405
+check,25,adult_available,practice at cap 0,0.0347400,0.0186100,0.0523000
+check,25,adult_available,practice at cap 6,-0.0000400,-0.0001200,0.0000000
+check,25,adult_available,-1 minus 0 youth 0,-0.0528100,-0.0703905,-0.0351100
+check,25,adult_available,-1 minus 0 youth 10,-0.0012000,-0.0137200,0.0112105
+check,25,adult_available,-1 minus 0 change,0.0516100,0.0289992,0.0731905
+check,25,adult_available,-1 minus 6 youth 0,-0.1731300,-0.1861103,-0.1604897
+check,25,adult_available,-1 minus 6 youth 10,-0.0867400,-0.0938608,-0.0800595
+check,25,adult_available,-1 minus 6 change,0.0863900,0.0731895,0.1002500
+check,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+check,25,adult_continuous,practice at cap 0,0.0050000,-0.0350000,0.0450000
+check,25,adult_continuous,practice at cap 6,0.0050000,-0.0100000,0.0200000
+check,25,adult_continuous,-1 minus 0 youth 0,-0.0350000,-0.0650000,-0.0100000
+check,25,adult_continuous,-1 minus 0 youth 10,-0.0400000,-0.0700000,-0.0150000
+check,25,adult_continuous,-1 minus 0 change,-0.0050000,-0.0450000,0.0350000
+check,25,adult_continuous,-1 minus 6 youth 0,-0.9900000,-1.0000000,-0.9750000
+check,25,adult_continuous,-1 minus 6 youth 10,-0.9950000,-1.0000000,-0.9850000
+check,25,adult_continuous,-1 minus 6 change,-0.0050000,-0.0200000,0.0100000
+check,25,output,practice at cap -1,0.7686900,0.7366778,0.8015202
+check,25,output,practice at cap 0,0.0669222,0.0511786,0.0832011
+check,25,output,practice at cap 6,0.4735795,0.4573840,0.4893988
+check,25,output,-1 minus 0 youth 0,0.7539513,0.7265428,0.7815268
+check,25,output,-1 minus 0 youth 10,1.4557192,1.4329263,1.4791566
+check,25,output,-1 minus 0 change,0.7017678,0.6655991,0.7385750
+check,25,output,-1 minus 6 youth 0,-0.6436080,-0.6691742,-0.6176421
+check,25,output,-1 minus 6 youth 10,-0.3484975,-0.3717736,-0.3256043
+check,25,output,-1 minus 6 change,0.2951105,0.2613336,0.3287128
+check,25,premium,practice at cap -1,1.1530350,1.1053792,1.1997161
+check,25,premium,practice at cap 0,0.0669222,0.0498939,0.0826837
+check,25,premium,practice at cap 6,0.4805338,0.4641874,0.4964314
+check,25,premium,-1 minus 0 youth 0,1.3450313,1.3062790,1.3842071
+check,25,premium,-1 minus 0 youth 10,2.4311442,2.3975744,2.4635626
+check,25,premium,-1 minus 0 change,1.0861128,1.0344558,1.1366104
+check,25,premium,-1 minus 6 youth 0,-0.0869228,-0.1251781,-0.0495460
+check,25,premium,-1 minus 6 youth 10,0.5855783,0.5512865,0.6187079
+check,25,premium,-1 minus 6 change,0.6725012,0.6235552,0.7212619
+check,40,available,practice at cap -1,0.0121200,0.0098000,0.0145400
+check,40,available,practice at cap 0,0.0119900,0.0058392,0.0185502
+check,40,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,40,available,-1 minus 0 youth 0,0.0111400,0.0053400,0.0173405
+check,40,available,-1 minus 0 youth 10,0.0112700,0.0080998,0.0147300
+check,40,available,-1 minus 0 change,0.0001300,-0.0068800,0.0065400
+check,40,available,-1 minus 6 youth 0,-0.0126400,-0.0150200,-0.0103595
+check,40,available,-1 minus 6 youth 10,-0.0005200,-0.0010200,-0.0001700
+check,40,available,-1 minus 6 change,0.0121200,0.0098000,0.0145400
+check,40,continuous,practice at cap -1,0.7200000,0.6500000,0.7850000
+check,40,continuous,practice at cap 0,0.1550000,0.0600000,0.2450000
+check,40,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,40,continuous,-1 minus 0 youth 0,-0.2450000,-0.3250000,-0.1600000
+check,40,continuous,-1 minus 0 youth 10,0.3200000,0.2300000,0.4050000
+check,40,continuous,-1 minus 0 change,0.5650000,0.4450000,0.6850000
+check,40,continuous,-1 minus 6 youth 0,-0.8500000,-0.8950000,-0.8000000
+check,40,continuous,-1 minus 6 youth 10,-0.1300000,-0.1800000,-0.0850000
+check,40,continuous,-1 minus 6 change,0.7200000,0.6500000,0.7850000
+check,40,adult_available,practice at cap -1,0.0077500,0.0050200,0.0105400
+check,40,adult_available,practice at cap 0,0.0119800,0.0060397,0.0181200
+check,40,adult_available,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,40,adult_available,-1 minus 0 youth 0,0.0111400,0.0053200,0.0171900
+check,40,adult_available,-1 minus 0 youth 10,0.0069100,0.0036400,0.0105500
+check,40,adult_available,-1 minus 0 change,-0.0042300,-0.0108602,0.0023400
+check,40,adult_available,-1 minus 6 youth 0,-0.0126400,-0.0151003,-0.0102200
+check,40,adult_available,-1 minus 6 youth 10,-0.0048900,-0.0062300,-0.0036600
+check,40,adult_available,-1 minus 6 change,0.0077500,0.0050200,0.0105400
+check,40,adult_continuous,practice at cap -1,0.1500000,0.0700000,0.2300000
+check,40,adult_continuous,practice at cap 0,0.1550000,0.0650000,0.2450000
+check,40,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,40,adult_continuous,-1 minus 0 youth 0,-0.2450000,-0.3250000,-0.1650000
+check,40,adult_continuous,-1 minus 0 youth 10,-0.2500000,-0.3350000,-0.1600000
+check,40,adult_continuous,-1 minus 0 change,-0.0050000,-0.1250000,0.1150000
+check,40,adult_continuous,-1 minus 6 youth 0,-0.8500000,-0.8950000,-0.8000000
+check,40,adult_continuous,-1 minus 6 youth 10,-0.7000000,-0.7600000,-0.6350000
+check,40,adult_continuous,-1 minus 6 change,0.1500000,0.0700000,0.2300000
+check,40,output,practice at cap -1,1.1791000,1.1435288,1.2150352
+check,40,output,practice at cap 0,0.1181735,0.0990390,0.1381763
+check,40,output,practice at cap 6,0.7923685,0.7730725,0.8122883
+check,40,output,-1 minus 0 youth 0,1.7969255,1.7645244,1.8268500
+check,40,output,-1 minus 0 youth 10,2.8578520,2.8336997,2.8818481
+check,40,output,-1 minus 0 change,1.0609265,1.0205850,1.1017135
+check,40,output,-1 minus 6 youth 0,-0.6933148,-0.7242482,-0.6627977
+check,40,output,-1 minus 6 youth 10,-0.3065833,-0.3305579,-0.2829270
+check,40,output,-1 minus 6 change,0.3867315,0.3449404,0.4281110
+check,40,premium,practice at cap -1,1.7686500,1.7151735,1.8228150
+check,40,premium,practice at cap 0,0.1181735,0.0986812,0.1381477
+check,40,premium,practice at cap 6,0.8043043,0.7824711,0.8254394
+check,40,premium,-1 minus 0 youth 0,3.0731305,3.0289811,3.1175439
+check,40,premium,-1 minus 0 youth 10,4.7236070,4.6896076,4.7564179
+check,40,premium,-1 minus 0 change,1.6504765,1.5926509,1.7069744
+check,40,premium,-1 minus 6 youth 0,0.4485587,0.4041259,0.4914583
+check,40,premium,-1 minus 6 youth 10,1.4129043,1.3783675,1.4462374
+check,40,premium,-1 minus 6 change,0.9643457,0.9048446,1.0232448
+check,50,available,practice at cap -1,0.0021700,0.0012700,0.0032300
+check,50,available,practice at cap 0,0.0022300,-0.0014000,0.0055802
+check,50,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,50,available,-1 minus 0 youth 0,0.0044400,0.0017997,0.0072700
+check,50,available,-1 minus 0 youth 10,0.0043800,0.0022100,0.0070800
+check,50,available,-1 minus 0 change,-0.0000600,-0.0035100,0.0036103
+check,50,available,-1 minus 6 youth 0,-0.0021700,-0.0032300,-0.0012700
+check,50,available,-1 minus 6 youth 10,0.0000000,0.0000000,0.0000000
+check,50,available,-1 minus 6 change,0.0021700,0.0012700,0.0032300
+check,50,continuous,practice at cap -1,0.2650000,0.2050000,0.3300000
+check,50,continuous,practice at cap 0,0.1100000,0.0350000,0.1900000
+check,50,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,50,continuous,-1 minus 0 youth 0,-0.0050000,-0.0850000,0.0750000
+check,50,continuous,-1 minus 0 youth 10,0.1500000,0.0950000,0.2050000
+check,50,continuous,-1 minus 0 change,0.1550000,0.0600000,0.2500000
+check,50,continuous,-1 minus 6 youth 0,-0.2850000,-0.3450000,-0.2250000
+check,50,continuous,-1 minus 6 youth 10,-0.0200000,-0.0400000,-0.0050000
+check,50,continuous,-1 minus 6 change,0.2650000,0.2050000,0.3300000
+check,50,adult_available,practice at cap -1,0.0014100,0.0004900,0.0024500
+check,50,adult_available,practice at cap 0,0.0022300,-0.0013802,0.0056600
+check,50,adult_available,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,50,adult_available,-1 minus 0 youth 0,0.0044400,0.0017695,0.0074200
+check,50,adult_available,-1 minus 0 youth 10,0.0036200,0.0014398,0.0063200
+check,50,adult_available,-1 minus 0 change,-0.0008200,-0.0043200,0.0028600
+check,50,adult_available,-1 minus 6 youth 0,-0.0021700,-0.0032000,-0.0012600
+check,50,adult_available,-1 minus 6 youth 10,-0.0007600,-0.0011300,-0.0004400
+check,50,adult_available,-1 minus 6 change,0.0014100,0.0004900,0.0024500
+check,50,adult_continuous,practice at cap -1,0.0950000,0.0200000,0.1700000
+check,50,adult_continuous,practice at cap 0,0.1100000,0.0300000,0.1900000
+check,50,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+check,50,adult_continuous,-1 minus 0 youth 0,-0.0050000,-0.0850000,0.0750000
+check,50,adult_continuous,-1 minus 0 youth 10,-0.0200000,-0.0900000,0.0450000
+check,50,adult_continuous,-1 minus 0 change,-0.0150000,-0.1150000,0.0900000
+check,50,adult_continuous,-1 minus 6 youth 0,-0.2850000,-0.3500000,-0.2250000
+check,50,adult_continuous,-1 minus 6 youth 10,-0.1900000,-0.2450000,-0.1400000
+check,50,adult_continuous,-1 minus 6 change,0.0950000,0.0200000,0.1700000
+check,50,output,practice at cap -1,1.4241600,1.3919697,1.4564503
+check,50,output,practice at cap 0,0.1303705,0.1097914,0.1504573
+check,50,output,practice at cap 6,1.0105012,0.9902588,1.0303153
+check,50,output,-1 minus 0 youth 0,2.4839803,2.4562428,2.5117438
+check,50,output,-1 minus 0 youth 10,3.7777698,3.7510996,3.8032639
+check,50,output,-1 minus 0 change,1.2937895,1.2566267,1.3292352
+check,50,output,-1 minus 6 youth 0,-0.7278240,-0.7592459,-0.6970483
+check,50,output,-1 minus 6 youth 10,-0.3141652,-0.3366745,-0.2915514
+check,50,output,-1 minus 6 change,0.4136588,0.3772980,0.4505965
+check,50,premium,practice at cap -1,2.1362400,2.0875470,2.1850650
+check,50,premium,practice at cap 0,0.1303705,0.1105525,0.1503979
+check,50,premium,practice at cap 6,1.0244688,1.0011551,1.0479651
+check,50,premium,-1 minus 0 youth 0,4.2141903,4.1735101,4.2541736
+check,50,premium,-1 minus 0 youth 10,6.2200598,6.1844784,6.2548958
+check,50,premium,-1 minus 0 change,2.0058695,1.9541123,2.0564500
+check,50,premium,-1 minus 6 youth 0,0.7769775,0.7311939,0.8219924
+check,50,premium,-1 minus 6 youth 10,1.8887487,1.8544616,1.9224940
+check,50,premium,-1 minus 6 change,1.1117712,1.0590480,1.1657200
+combined,25,available,practice at cap -1,0.2383000,0.2140780,0.2624805
+combined,25,available,practice at cap 1,0.1661000,0.1396970,0.1920805
+combined,25,available,practice at cap 2,0.1508600,0.1301395,0.1715405
+combined,25,available,practice at cap 3,0.1404000,0.1201595,0.1606210
+combined,25,available,practice at cap 6,0.1393800,0.1199590,0.1589400
+combined,25,available,2 minus 1 youth 0,0.2316000,0.2077585,0.2556025
+combined,25,available,2 minus 1 youth 10,0.2163600,0.1958975,0.2367600
+combined,25,available,2 minus 1 change,-0.0152400,-0.0484800,0.0190605
+combined,25,available,3 minus 2 youth 0,0.0248200,0.0028800,0.0468405
+combined,25,available,3 minus 2 youth 10,0.0143600,-0.0037005,0.0335600
+combined,25,available,3 minus 2 change,-0.0104600,-0.0399810,0.0201405
+combined,25,available,6 minus 2 youth 0,0.0213600,0.0005000,0.0427410
+combined,25,available,6 minus 2 youth 10,0.0098800,-0.0073600,0.0278600
+combined,25,available,6 minus 2 change,-0.0114800,-0.0390005,0.0161205
+combined,25,available,1 minus -1 youth 0,0.2099000,0.1870385,0.2319010
+combined,25,available,1 minus -1 youth 10,0.1377000,0.1096790,0.1660405
+combined,25,available,1 minus -1 change,-0.0722000,-0.1073815,-0.0368740
+combined,25,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+combined,25,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+combined,25,continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+combined,25,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+combined,25,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+combined,25,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+combined,25,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+combined,25,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+combined,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+combined,25,adult_available,practice at cap -1,0.0320600,0.0094795,0.0550610
+combined,25,adult_available,practice at cap 1,-0.0002400,-0.0262600,0.0239205
+combined,25,adult_available,practice at cap 2,0.0440600,0.0213190,0.0684810
+combined,25,adult_available,practice at cap 3,0.0381000,0.0157395,0.0602000
+combined,25,adult_available,practice at cap 6,0.0411400,0.0202795,0.0610815
+combined,25,adult_available,2 minus 1 youth 0,0.2316000,0.2072200,0.2551620
+combined,25,adult_available,2 minus 1 youth 10,0.2759000,0.2542990,0.2974605
+combined,25,adult_available,2 minus 1 change,0.0443000,0.0109190,0.0804215
+combined,25,adult_available,3 minus 2 youth 0,0.0248200,0.0027995,0.0466400
+combined,25,adult_available,3 minus 2 youth 10,0.0188600,-0.0046600,0.0411010
+combined,25,adult_available,3 minus 2 change,-0.0059600,-0.0388600,0.0266035
+combined,25,adult_available,6 minus 2 youth 0,0.0213600,-0.0007620,0.0429610
+combined,25,adult_available,6 minus 2 youth 10,0.0184400,-0.0024615,0.0394835
+combined,25,adult_available,6 minus 2 change,-0.0029200,-0.0326420,0.0267820
+combined,25,adult_available,1 minus -1 youth 0,0.2099000,0.1873190,0.2322615
+combined,25,adult_available,1 minus -1 youth 10,0.1776000,0.1524200,0.2021030
+combined,25,adult_available,1 minus -1 change,-0.0323000,-0.0667600,0.0005235
+combined,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+combined,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+combined,25,output,practice at cap -1,0.2848600,0.2544185,0.3150020
+combined,25,output,practice at cap 1,0.2227600,0.1889380,0.2566810
+combined,25,output,practice at cap 2,0.2837300,0.2546772,0.3142147
+combined,25,output,practice at cap 3,0.2545300,0.2264526,0.2825514
+combined,25,output,practice at cap 6,0.2654367,0.2355961,0.2960420
+combined,25,output,2 minus 1 youth 0,0.1098400,0.0797190,0.1388027
+combined,25,output,2 minus 1 youth 10,0.1708100,0.1381295,0.2039220
+combined,25,output,2 minus 1 change,0.0609700,0.0152982,0.1060315
+combined,25,output,3 minus 2 youth 0,0.0089600,-0.0195803,0.0384167
+combined,25,output,3 minus 2 youth 10,-0.0202400,-0.0543867,0.0140513
+combined,25,output,3 minus 2 change,-0.0292000,-0.0709502,0.0127676
+combined,25,output,6 minus 2 youth 0,-0.0057133,-0.0331060,0.0210157
+combined,25,output,6 minus 2 youth 10,-0.0240067,-0.0570589,0.0084945
+combined,25,output,6 minus 2 change,-0.0182933,-0.0575430,0.0213838
+combined,25,output,1 minus -1 youth 0,0.2383800,0.2132200,0.2645405
+combined,25,output,1 minus -1 youth 10,0.1762800,0.1392195,0.2146035
+combined,25,output,1 minus -1 change,-0.0621000,-0.1080415,-0.0176970
+combined,25,premium,practice at cap -1,0.4272900,0.3806385,0.4716908
+combined,25,premium,practice at cap 1,0.3341400,0.2829878,0.3844815
+combined,25,premium,practice at cap 2,0.3503600,0.3136298,0.3881000
+combined,25,premium,practice at cap 3,0.3043333,0.2700668,0.3390472
+combined,25,premium,practice at cap 6,0.3206133,0.2831950,0.3576072
+combined,25,premium,2 minus 1 youth 0,-0.0186300,-0.0604337,0.0209315
+combined,25,premium,2 minus 1 youth 10,-0.0024100,-0.0466710,0.0419235
+combined,25,premium,2 minus 1 change,0.0162200,-0.0440013,0.0794015
+combined,25,premium,3 minus 2 youth 0,0.0056900,-0.0308943,0.0439208
+combined,25,premium,3 minus 2 youth 10,-0.0403367,-0.0825567,0.0025067
+combined,25,premium,3 minus 2 change,-0.0460267,-0.0979103,0.0057916
+combined,25,premium,6 minus 2 youth 0,-0.0135183,-0.0485220,0.0216139
+combined,25,premium,6 minus 2 youth 10,-0.0432650,-0.0831491,-0.0050007
+combined,25,premium,6 minus 2 change,-0.0297467,-0.0798912,0.0188445
+combined,25,premium,1 minus -1 youth 0,0.3575700,0.3188400,0.3960315
+combined,25,premium,1 minus -1 youth 10,0.2644200,0.2059770,0.3216915
+combined,25,premium,1 minus -1 change,-0.0931500,-0.1624522,-0.0242393
+combined,40,available,practice at cap -1,0.2093000,0.1881570,0.2307850
+combined,40,available,practice at cap 1,0.0778400,0.0662195,0.0894005
+combined,40,available,practice at cap 2,0.0399000,0.0342395,0.0460000
+combined,40,available,practice at cap 3,0.0338600,0.0287395,0.0389805
+combined,40,available,practice at cap 6,0.0300600,0.0247400,0.0355200
+combined,40,available,2 minus 1 youth 0,0.0940600,0.0833195,0.1053005
+combined,40,available,2 minus 1 youth 10,0.0561200,0.0494000,0.0631005
+combined,40,available,2 minus 1 change,-0.0379400,-0.0513010,-0.0249795
+combined,40,available,3 minus 2 youth 0,0.0076400,0.0004195,0.0149005
+combined,40,available,3 minus 2 youth 10,0.0016000,-0.0013600,0.0044205
+combined,40,available,3 minus 2 change,-0.0060400,-0.0144000,0.0019800
+combined,40,available,6 minus 2 youth 0,0.0092000,0.0024400,0.0158005
+combined,40,available,6 minus 2 youth 10,-0.0006400,-0.0035205,0.0021600
+combined,40,available,6 minus 2 change,-0.0098400,-0.0170005,-0.0026000
+combined,40,available,1 minus -1 youth 0,0.1764000,0.1566995,0.1966815
+combined,40,available,1 minus -1 youth 10,0.0449400,0.0337800,0.0562600
+combined,40,available,1 minus -1 change,-0.1314600,-0.1539610,-0.1095190
+combined,40,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+combined,40,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+combined,40,continuous,practice at cap 2,0.0500000,0.0100000,0.1000000
+combined,40,continuous,practice at cap 3,0.0900000,0.0400000,0.1500000
+combined,40,continuous,practice at cap 6,0.0200000,0.0000000,0.0500000
+combined,40,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,continuous,2 minus 1 youth 10,0.0500000,0.0100000,0.1000000
+combined,40,continuous,2 minus 1 change,0.0500000,0.0100000,0.1000000
+combined,40,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,continuous,3 minus 2 youth 10,0.0400000,-0.0300000,0.1100000
+combined,40,continuous,3 minus 2 change,0.0400000,-0.0300000,0.1100000
+combined,40,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,continuous,6 minus 2 youth 10,-0.0300000,-0.0800000,0.0200000
+combined,40,continuous,6 minus 2 change,-0.0300000,-0.0800000,0.0200000
+combined,40,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+combined,40,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+combined,40,adult_available,practice at cap -1,0.0446200,0.0197990,0.0689005
+combined,40,adult_available,practice at cap 1,-0.0090400,-0.0231215,0.0050605
+combined,40,adult_available,practice at cap 2,0.0157000,0.0088395,0.0228600
+combined,40,adult_available,practice at cap 3,0.0138200,0.0075195,0.0201400
+combined,40,adult_available,practice at cap 6,0.0089800,0.0024990,0.0157600
+combined,40,adult_available,2 minus 1 youth 0,0.0940600,0.0827600,0.1052005
+combined,40,adult_available,2 minus 1 youth 10,0.1188000,0.1082000,0.1295405
+combined,40,adult_available,2 minus 1 change,0.0247400,0.0085800,0.0413805
+combined,40,adult_available,3 minus 2 youth 0,0.0076400,0.0004195,0.0150000
+combined,40,adult_available,3 minus 2 youth 10,0.0057600,-0.0003005,0.0116205
+combined,40,adult_available,3 minus 2 change,-0.0018800,-0.0114615,0.0073400
+combined,40,adult_available,6 minus 2 youth 0,0.0092000,0.0023785,0.0161200
+combined,40,adult_available,6 minus 2 youth 10,0.0024800,-0.0033605,0.0081605
+combined,40,adult_available,6 minus 2 change,-0.0067200,-0.0156210,0.0022415
+combined,40,adult_available,1 minus -1 youth 0,0.1764000,0.1564795,0.1956605
+combined,40,adult_available,1 minus -1 youth 10,0.1227400,0.1049595,0.1400805
+combined,40,adult_available,1 minus -1 change,-0.0536600,-0.0782410,-0.0291595
+combined,40,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+combined,40,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+combined,40,output,practice at cap -1,0.6384600,0.5896595,0.6873880
+combined,40,output,practice at cap 1,0.4083000,0.3695390,0.4476600
+combined,40,output,practice at cap 2,0.5341500,0.4959590,0.5725940
+combined,40,output,practice at cap 3,0.5247433,0.4743331,0.5724646
+combined,40,output,practice at cap 6,0.5001057,0.4586614,0.5419356
+combined,40,output,2 minus 1 youth 0,0.1525000,0.1122095,0.1931800
+combined,40,output,2 minus 1 youth 10,0.2783500,0.2321975,0.3234920
+combined,40,output,2 minus 1 change,0.1258500,0.0676095,0.1831887
+combined,40,output,3 minus 2 youth 0,-0.0105600,-0.0478386,0.0267975
+combined,40,output,3 minus 2 youth 10,-0.0199667,-0.0682086,0.0275401
+combined,40,output,3 minus 2 change,-0.0094067,-0.0719912,0.0520169
+combined,40,output,6 minus 2 youth 0,0.0031417,-0.0352705,0.0416267
+combined,40,output,6 minus 2 youth 10,-0.0309027,-0.0660480,0.0051591
+combined,40,output,6 minus 2 change,-0.0340443,-0.0846745,0.0185793
+combined,40,output,1 minus -1 youth 0,0.3960600,0.3547775,0.4362410
+combined,40,output,1 minus -1 youth 10,0.1659000,0.1207595,0.2098800
+combined,40,output,1 minus -1 change,-0.2301600,-0.2849450,-0.1770400
+combined,40,premium,practice at cap -1,0.9576900,0.8841233,1.0320915
+combined,40,premium,practice at cap 1,0.6124500,0.5536785,0.6694808
+combined,40,premium,practice at cap 2,0.6602400,0.6134300,0.7059705
+combined,40,premium,practice at cap 3,0.6367600,0.5782756,0.6961537
+combined,40,premium,practice at cap 6,0.6095240,0.5584313,0.6616189
+combined,40,premium,2 minus 1 youth 0,-0.1230000,-0.1780535,-0.0669875
+combined,40,premium,2 minus 1 youth 10,-0.0752100,-0.1373910,-0.0110178
+combined,40,premium,2 minus 1 change,0.0477900,-0.0303315,0.1273910
+combined,40,premium,3 minus 2 youth 0,-0.0370633,-0.0827571,0.0085077
+combined,40,premium,3 minus 2 youth 10,-0.0605433,-0.1156602,-0.0050448
+combined,40,premium,3 minus 2 change,-0.0234800,-0.0938026,0.0503269
+combined,40,premium,6 minus 2 youth 0,-0.0219550,-0.0713553,0.0256004
+combined,40,premium,6 minus 2 youth 10,-0.0726710,-0.1183112,-0.0287296
+combined,40,premium,6 minus 2 change,-0.0507160,-0.1160091,0.0133990
+combined,40,premium,1 minus -1 youth 0,0.5940900,0.5310292,0.6557723
+combined,40,premium,1 minus -1 youth 10,0.2488500,0.1805062,0.3150915
+combined,40,premium,1 minus -1 change,-0.3452400,-0.4273837,-0.2650740
+decay,25,available,practice at cap -1,0.2383000,0.2142790,0.2621820
+decay,25,available,practice at cap 1,0.1526400,0.1324185,0.1734010
+decay,25,available,practice at cap 2,0.1077400,0.0922595,0.1225205
+decay,25,available,practice at cap 3,0.0686800,0.0541990,0.0829210
+decay,25,available,practice at cap 6,0.0643400,0.0512995,0.0780600
+decay,25,available,2 minus 1 youth 0,0.2869200,0.2668790,0.3064210
+decay,25,available,2 minus 1 youth 10,0.2420200,0.2243590,0.2596405
+decay,25,available,2 minus 1 change,-0.0449000,-0.0714405,-0.0188590
+decay,25,available,3 minus 2 youth 0,0.0603200,0.0423195,0.0785815
+decay,25,available,3 minus 2 youth 10,0.0212600,0.0106390,0.0315410
+decay,25,available,3 minus 2 change,-0.0390600,-0.0601815,-0.0182395
+decay,25,available,6 minus 2 youth 0,0.0702400,0.0521385,0.0882200
+decay,25,available,6 minus 2 youth 10,0.0268400,0.0153395,0.0384420
+decay,25,available,6 minus 2 change,-0.0434000,-0.0626800,-0.0221000
+decay,25,available,1 minus -1 youth 0,0.2647600,0.2447590,0.2850600
+decay,25,available,1 minus -1 youth 10,0.1791000,0.1560590,0.2024000
+decay,25,available,1 minus -1 change,-0.0856600,-0.1154005,-0.0554985
+decay,25,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+decay,25,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+decay,25,continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+decay,25,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+decay,25,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+decay,25,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+decay,25,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+decay,25,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+decay,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+decay,25,adult_available,practice at cap -1,0.0320600,0.0084580,0.0549045
+decay,25,adult_available,practice at cap 1,-0.0212000,-0.0422220,0.0006010
+decay,25,adult_available,practice at cap 2,0.0329200,0.0168390,0.0491600
+decay,25,adult_available,practice at cap 3,0.0114200,-0.0053610,0.0277405
+decay,25,adult_available,practice at cap 6,0.0114200,-0.0037605,0.0270410
+decay,25,adult_available,2 minus 1 youth 0,0.2869200,0.2667800,0.3069400
+decay,25,adult_available,2 minus 1 youth 10,0.3410400,0.3228165,0.3591010
+decay,25,adult_available,2 minus 1 change,0.0541200,0.0270350,0.0816205
+decay,25,adult_available,3 minus 2 youth 0,0.0603200,0.0423395,0.0788000
+decay,25,adult_available,3 minus 2 youth 10,0.0388200,0.0250395,0.0521405
+decay,25,adult_available,3 minus 2 change,-0.0215000,-0.0450605,0.0024600
+decay,25,adult_available,6 minus 2 youth 0,0.0702400,0.0518795,0.0884815
+decay,25,adult_available,6 minus 2 youth 10,0.0487400,0.0335600,0.0634205
+decay,25,adult_available,6 minus 2 change,-0.0215000,-0.0431605,0.0011610
+decay,25,adult_available,1 minus -1 youth 0,0.2647600,0.2442195,0.2853405
+decay,25,adult_available,1 minus -1 youth 10,0.2115000,0.1912195,0.2334210
+decay,25,adult_available,1 minus -1 change,-0.0532600,-0.0826010,-0.0228775
+decay,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+decay,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+decay,25,output,practice at cap -1,0.2848600,0.2555195,0.3159600
+decay,25,output,practice at cap 1,0.2168400,0.1900985,0.2452205
+decay,25,output,practice at cap 2,0.2919000,0.2608260,0.3225020
+decay,25,output,practice at cap 3,0.2920167,0.2588464,0.3255586
+decay,25,output,practice at cap 6,0.2621767,0.2304302,0.2953470
+decay,25,output,2 minus 1 youth 0,0.2118000,0.1857997,0.2385117
+decay,25,output,2 minus 1 youth 10,0.2868600,0.2549395,0.3193822
+decay,25,output,2 minus 1 change,0.0750600,0.0346995,0.1154617
+decay,25,output,3 minus 2 youth 0,0.0198133,-0.0099177,0.0481711
+decay,25,output,3 minus 2 youth 10,0.0199300,-0.0124239,0.0525291
+decay,25,output,3 minus 2 change,0.0001167,-0.0435273,0.0454875
+decay,25,output,6 minus 2 youth 0,0.0296457,-0.0018486,0.0603816
+decay,25,output,6 minus 2 youth 10,-0.0000777,-0.0331078,0.0329818
+decay,25,output,6 minus 2 change,-0.0297233,-0.0715171,0.0126076
+decay,25,output,1 minus -1 youth 0,0.3049000,0.2813985,0.3280820
+decay,25,output,1 minus -1 youth 10,0.2368800,0.2057575,0.2689815
+decay,25,output,1 minus -1 change,-0.0680200,-0.1057835,-0.0286760
+decay,25,premium,practice at cap -1,0.4272900,0.3821385,0.4715707
+decay,25,premium,practice at cap 1,0.3252600,0.2843685,0.3663052
+decay,25,premium,practice at cap 2,0.3482600,0.3117875,0.3825522
+decay,25,premium,practice at cap 3,0.3423200,0.3031792,0.3798612
+decay,25,premium,practice at cap 6,0.3042760,0.2676813,0.3405424
+decay,25,premium,2 minus 1 youth 0,0.0511400,0.0162285,0.0863810
+decay,25,premium,2 minus 1 youth 10,0.0741400,0.0318550,0.1167512
+decay,25,premium,2 minus 1 change,0.0230000,-0.0306105,0.0761317
+decay,25,premium,3 minus 2 youth 0,-0.0034067,-0.0375336,0.0296207
+decay,25,premium,3 minus 2 youth 10,-0.0093467,-0.0461312,0.0265368
+decay,25,premium,3 minus 2 change,-0.0059400,-0.0579836,0.0460775
+decay,25,premium,6 minus 2 youth 0,0.0052013,-0.0309914,0.0405118
+decay,25,premium,6 minus 2 youth 10,-0.0387827,-0.0753371,-0.0008317
+decay,25,premium,6 minus 2 change,-0.0439840,-0.0914511,0.0053092
+decay,25,premium,1 minus -1 youth 0,0.4573500,0.4217092,0.4915260
+decay,25,premium,1 minus -1 youth 10,0.3553200,0.3084878,0.4017300
+decay,25,premium,1 minus -1 change,-0.1020300,-0.1593615,-0.0448778
+decay,40,available,practice at cap -1,0.2093000,0.1876395,0.2305025
+decay,40,available,practice at cap 1,0.0631400,0.0518400,0.0740605
+decay,40,available,practice at cap 2,0.0149000,0.0112000,0.0187805
+decay,40,available,practice at cap 3,0.0077600,0.0055400,0.0100800
+decay,40,available,practice at cap 6,0.0081600,0.0057600,0.0107800
+decay,40,available,2 minus 1 youth 0,0.1000800,0.0900190,0.1101005
+decay,40,available,2 minus 1 youth 10,0.0518400,0.0458595,0.0579800
+decay,40,available,2 minus 1 change,-0.0482400,-0.0600815,-0.0360000
+decay,40,available,3 minus 2 youth 0,0.0099000,0.0061400,0.0138600
+decay,40,available,3 minus 2 youth 10,0.0027600,0.0010600,0.0046000
+decay,40,available,3 minus 2 change,-0.0071400,-0.0113800,-0.0030000
+decay,40,available,6 minus 2 youth 0,0.0100000,0.0055395,0.0146405
+decay,40,available,6 minus 2 youth 10,0.0032600,0.0017200,0.0049000
+decay,40,available,6 minus 2 change,-0.0067400,-0.0118205,-0.0018800
+decay,40,available,1 minus -1 youth 0,0.2005800,0.1818190,0.2200410
+decay,40,available,1 minus -1 youth 10,0.0544200,0.0425395,0.0658605
+decay,40,available,1 minus -1 change,-0.1461600,-0.1696805,-0.1232195
+decay,40,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+decay,40,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+decay,40,continuous,practice at cap 2,0.1400000,0.0800000,0.2100000
+decay,40,continuous,practice at cap 3,0.3400000,0.2300000,0.4500000
+decay,40,continuous,practice at cap 6,0.4000000,0.2900000,0.5200000
+decay,40,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+decay,40,continuous,2 minus 1 youth 10,0.1400000,0.0800000,0.2100000
+decay,40,continuous,2 minus 1 change,0.1400000,0.0800000,0.2100000
+decay,40,continuous,3 minus 2 youth 0,0.0500000,0.0100000,0.1000000
+decay,40,continuous,3 minus 2 youth 10,0.2500000,0.1397500,0.3700000
+decay,40,continuous,3 minus 2 change,0.2000000,0.0800000,0.3300000
+decay,40,continuous,6 minus 2 youth 0,0.0900000,0.0400000,0.1500000
+decay,40,continuous,6 minus 2 youth 10,0.3500000,0.2400000,0.4600000
+decay,40,continuous,6 minus 2 change,0.2600000,0.1300000,0.3800000
+decay,40,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+decay,40,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+decay,40,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+decay,40,adult_available,practice at cap -1,0.0446200,0.0205565,0.0692000
+decay,40,adult_available,practice at cap 1,-0.0183000,-0.0314005,-0.0044400
+decay,40,adult_available,practice at cap 2,0.0019800,-0.0022800,0.0063805
+decay,40,adult_available,practice at cap 3,0.0018800,-0.0010200,0.0047405
+decay,40,adult_available,practice at cap 6,0.0017800,-0.0011400,0.0047600
+decay,40,adult_available,2 minus 1 youth 0,0.1000800,0.0900595,0.1105805
+decay,40,adult_available,2 minus 1 youth 10,0.1203600,0.1102400,0.1306800
+decay,40,adult_available,2 minus 1 change,0.0202800,0.0058600,0.0342400
+decay,40,adult_available,3 minus 2 youth 0,0.0099000,0.0061000,0.0137405
+decay,40,adult_available,3 minus 2 youth 10,0.0098000,0.0062600,0.0134400
+decay,40,adult_available,3 minus 2 change,-0.0001000,-0.0049000,0.0046000
+decay,40,adult_available,6 minus 2 youth 0,0.0100000,0.0055600,0.0144600
+decay,40,adult_available,6 minus 2 youth 10,0.0098000,0.0062400,0.0133000
+decay,40,adult_available,6 minus 2 change,-0.0002000,-0.0057205,0.0052405
+decay,40,adult_available,1 minus -1 youth 0,0.2005800,0.1818595,0.2200890
+decay,40,adult_available,1 minus -1 youth 10,0.1376600,0.1201195,0.1559835
+decay,40,adult_available,1 minus -1 change,-0.0629200,-0.0893205,-0.0352390
+decay,40,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,practice at cap 3,0.0200000,-0.0500000,0.0900000
+decay,40,adult_continuous,practice at cap 6,0.0800000,-0.0100000,0.1800000
+decay,40,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,3 minus 2 youth 0,0.0500000,0.0100000,0.1000000
+decay,40,adult_continuous,3 minus 2 youth 10,0.0700000,0.0200000,0.1200000
+decay,40,adult_continuous,3 minus 2 change,0.0200000,-0.0500000,0.0900000
+decay,40,adult_continuous,6 minus 2 youth 0,0.0900000,0.0400000,0.1500000
+decay,40,adult_continuous,6 minus 2 youth 10,0.1700000,0.1000000,0.2500000
+decay,40,adult_continuous,6 minus 2 change,0.0800000,-0.0100000,0.1800000
+decay,40,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+decay,40,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+decay,40,output,practice at cap -1,0.6384600,0.5894355,0.6863220
+decay,40,output,practice at cap 1,0.3983000,0.3570195,0.4388805
+decay,40,output,practice at cap 2,0.5125900,0.4698098,0.5547103
+decay,40,output,practice at cap 3,0.5515400,0.5065326,0.5938533
+decay,40,output,practice at cap 6,0.5877547,0.5465006,0.6287999
+decay,40,output,2 minus 1 youth 0,0.3264300,0.2878593,0.3655430
+decay,40,output,2 minus 1 youth 10,0.4407200,0.3883547,0.4930438
+decay,40,output,2 minus 1 change,0.1142900,0.0552190,0.1749100
+decay,40,output,3 minus 2 youth 0,0.0644800,0.0251586,0.1034881
+decay,40,output,3 minus 2 youth 10,0.1034300,0.0506632,0.1534937
+decay,40,output,3 minus 2 change,0.0389500,-0.0233573,0.0985012
+decay,40,output,6 minus 2 youth 0,0.0440840,0.0003075,0.0874486
+decay,40,output,6 minus 2 youth 10,0.1192487,0.0730943,0.1653130
+decay,40,output,6 minus 2 change,0.0751647,0.0158056,0.1328187
+decay,40,output,1 minus -1 youth 0,0.4906000,0.4480780,0.5325215
+decay,40,output,1 minus -1 youth 10,0.2504400,0.2009585,0.3021820
+decay,40,output,1 minus -1 change,-0.2401600,-0.3078215,-0.1742185
+decay,40,premium,practice at cap -1,0.9576900,0.8823787,1.0307415
+decay,40,premium,practice at cap 1,0.5974500,0.5356185,0.6583230
+decay,40,premium,practice at cap 2,0.6132200,0.5640365,0.6618700
+decay,40,premium,practice at cap 3,0.6511433,0.6012313,0.7011207
+decay,40,premium,practice at cap 6,0.6855743,0.6367013,0.7341402
+decay,40,premium,2 minus 1 youth 0,-0.0063100,-0.0575405,0.0454902
+decay,40,premium,2 minus 1 youth 10,0.0094600,-0.0588200,0.0759123
+decay,40,premium,2 minus 1 change,0.0157700,-0.0634717,0.0920640
+decay,40,premium,3 minus 2 youth 0,0.0169167,-0.0272472,0.0599253
+decay,40,premium,3 minus 2 youth 10,0.0548400,-0.0050045,0.1134782
+decay,40,premium,3 minus 2 change,0.0379233,-0.0296787,0.1062773
+decay,40,premium,6 minus 2 youth 0,-0.0137513,-0.0656031,0.0371235
+decay,40,premium,6 minus 2 youth 10,0.0586030,0.0052383,0.1113837
+decay,40,premium,6 minus 2 change,0.0723543,0.0043988,0.1390997
+decay,40,premium,1 minus -1 youth 0,0.7359000,0.6718755,0.7990230
+decay,40,premium,1 minus -1 youth 10,0.3756600,0.2995493,0.4548315
+decay,40,premium,1 minus -1 change,-0.3602400,-0.4606575,-0.2586548
+highoverload,25,available,practice at cap -1,0.1455400,0.1272195,0.1636220
+highoverload,25,available,practice at cap 1,0.0461400,0.0360795,0.0567205
+highoverload,25,available,practice at cap 2,0.0630000,0.0521595,0.0746605
+highoverload,25,available,practice at cap 3,0.0587600,0.0489995,0.0689015
+highoverload,25,available,practice at cap 6,0.0728400,0.0629000,0.0829805
+highoverload,25,available,2 minus 1 youth 0,-0.0311000,-0.0435600,-0.0183395
+highoverload,25,available,2 minus 1 youth 10,-0.0142400,-0.0207200,-0.0077395
+highoverload,25,available,2 minus 1 change,0.0168600,0.0014980,0.0324605
+highoverload,25,available,3 minus 2 youth 0,0.0056400,-0.0079625,0.0194405
+highoverload,25,available,3 minus 2 youth 10,0.0014000,-0.0046605,0.0076800
+highoverload,25,available,3 minus 2 change,-0.0042400,-0.0200200,0.0113005
+highoverload,25,available,6 minus 2 youth 0,-0.0102000,-0.0225205,0.0029605
+highoverload,25,available,6 minus 2 youth 10,-0.0003600,-0.0075600,0.0067400
+highoverload,25,available,6 minus 2 change,0.0098400,-0.0061815,0.0252605
+highoverload,25,available,1 minus -1 youth 0,0.1118000,0.0910795,0.1330200
+highoverload,25,available,1 minus -1 youth 10,0.0124000,0.0059585,0.0188005
+highoverload,25,available,1 minus -1 change,-0.0994000,-0.1222025,-0.0772975
+highoverload,25,continuous,practice at cap -1,0.0300000,0.0000000,0.0700000
+highoverload,25,continuous,practice at cap 1,0.0500000,0.0100000,0.1000000
+highoverload,25,continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+highoverload,25,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+highoverload,25,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+highoverload,25,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,continuous,2 minus 1 youth 10,-0.0400000,-0.0900000,0.0000000
+highoverload,25,continuous,2 minus 1 change,-0.0400000,-0.0900000,0.0000000
+highoverload,25,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,continuous,3 minus 2 youth 10,-0.0100000,-0.0300000,0.0000000
+highoverload,25,continuous,3 minus 2 change,-0.0100000,-0.0300000,0.0000000
+highoverload,25,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,continuous,6 minus 2 youth 10,-0.0100000,-0.0300000,0.0000000
+highoverload,25,continuous,6 minus 2 change,-0.0100000,-0.0300000,0.0000000
+highoverload,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,continuous,1 minus -1 youth 10,0.0200000,-0.0300000,0.0800000
+highoverload,25,continuous,1 minus -1 change,0.0200000,-0.0300000,0.0800000
+highoverload,25,adult_available,practice at cap -1,0.0884000,0.0689575,0.1078205
+highoverload,25,adult_available,practice at cap 1,0.0067200,-0.0047600,0.0181200
+highoverload,25,adult_available,practice at cap 2,0.0133800,0.0016995,0.0255210
+highoverload,25,adult_available,practice at cap 3,0.0057800,-0.0058610,0.0170005
+highoverload,25,adult_available,practice at cap 6,0.0197800,0.0079985,0.0315205
+highoverload,25,adult_available,2 minus 1 youth 0,-0.0311000,-0.0437605,-0.0188600
+highoverload,25,adult_available,2 minus 1 youth 10,-0.0244400,-0.0343000,-0.0145785
+highoverload,25,adult_available,2 minus 1 change,0.0066600,-0.0107805,0.0240410
+highoverload,25,adult_available,3 minus 2 youth 0,0.0056400,-0.0077815,0.0197805
+highoverload,25,adult_available,3 minus 2 youth 10,-0.0019600,-0.0115800,0.0075810
+highoverload,25,adult_available,3 minus 2 change,-0.0076000,-0.0262010,0.0098000
+highoverload,25,adult_available,6 minus 2 youth 0,-0.0102000,-0.0223205,0.0027610
+highoverload,25,adult_available,6 minus 2 youth 10,-0.0038000,-0.0150005,0.0076810
+highoverload,25,adult_available,6 minus 2 change,0.0064000,-0.0111405,0.0244400
+highoverload,25,adult_available,1 minus -1 youth 0,0.1118000,0.0907000,0.1323230
+highoverload,25,adult_available,1 minus -1 youth 10,0.0301200,0.0197400,0.0407405
+highoverload,25,adult_available,1 minus -1 change,-0.0816800,-0.1056895,-0.0571190
+highoverload,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+highoverload,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+highoverload,25,output,practice at cap -1,0.7731800,0.7264775,0.8223240
+highoverload,25,output,practice at cap 1,0.5304800,0.4947195,0.5658615
+highoverload,25,output,practice at cap 2,0.4085100,0.3731492,0.4428307
+highoverload,25,output,practice at cap 3,0.3994600,0.3655926,0.4331202
+highoverload,25,output,practice at cap 6,0.4144733,0.3822588,0.4477533
+highoverload,25,output,2 minus 1 youth 0,-0.2989300,-0.3379105,-0.2597895
+highoverload,25,output,2 minus 1 youth 10,-0.4209000,-0.4562215,-0.3881580
+highoverload,25,output,2 minus 1 change,-0.1219700,-0.1762647,-0.0681535
+highoverload,25,output,3 minus 2 youth 0,0.0045000,-0.0305730,0.0391112
+highoverload,25,output,3 minus 2 youth 10,-0.0045500,-0.0339118,0.0257719
+highoverload,25,output,3 minus 2 change,-0.0090500,-0.0567732,0.0383218
+highoverload,25,output,6 minus 2 youth 0,-0.0248100,-0.0580203,0.0083230
+highoverload,25,output,6 minus 2 youth 10,-0.0188467,-0.0561935,0.0166408
+highoverload,25,output,6 minus 2 change,0.0059633,-0.0441510,0.0555905
+highoverload,25,output,1 minus -1 youth 0,0.4046400,0.3562985,0.4528605
+highoverload,25,output,1 minus -1 youth 10,0.1619400,0.1263990,0.1983405
+highoverload,25,output,1 minus -1 change,-0.2427000,-0.3075410,-0.1793595
+highoverload,25,premium,practice at cap -1,1.1597700,1.0887592,1.2321082
+highoverload,25,premium,practice at cap 1,0.7957200,0.7422585,0.8503815
+highoverload,25,premium,practice at cap 2,0.5488000,0.4989890,0.5961827
+highoverload,25,premium,practice at cap 3,0.5313067,0.4812295,0.5794580
+highoverload,25,premium,practice at cap 6,0.5593567,0.5133622,0.6042101
+highoverload,25,premium,2 minus 1 youth 0,-0.5576500,-0.6155687,-0.4992228
+highoverload,25,premium,2 minus 1 youth 10,-0.8045700,-0.8560315,-0.7539475
+highoverload,25,premium,2 minus 1 change,-0.2469200,-0.3292755,-0.1695273
+highoverload,25,premium,3 minus 2 youth 0,0.0080200,-0.0416110,0.0564822
+highoverload,25,premium,3 minus 2 youth 10,-0.0094733,-0.0517770,0.0341160
+highoverload,25,premium,3 minus 2 change,-0.0174933,-0.0841036,0.0493202
+highoverload,25,premium,6 minus 2 youth 0,-0.0353800,-0.0828325,0.0127540
+highoverload,25,premium,6 minus 2 youth 10,-0.0248233,-0.0749767,0.0254250
+highoverload,25,premium,6 minus 2 change,0.0105567,-0.0565583,0.0790531
+highoverload,25,premium,1 minus -1 youth 0,0.6069600,0.5341493,0.6806415
+highoverload,25,premium,1 minus -1 youth 10,0.2429100,0.1892700,0.2988915
+highoverload,25,premium,1 minus -1 change,-0.3640500,-0.4592430,-0.2687370
+highoverload,40,available,practice at cap -1,0.0116800,0.0084000,0.0153800
+highoverload,40,available,practice at cap 1,0.0020000,0.0009400,0.0032000
+highoverload,40,available,practice at cap 2,0.0044400,0.0028595,0.0061600
+highoverload,40,available,practice at cap 3,0.0045400,0.0031395,0.0060200
+highoverload,40,available,practice at cap 6,0.0044200,0.0029200,0.0061400
+highoverload,40,available,2 minus 1 youth 0,-0.0029200,-0.0047800,-0.0011000
+highoverload,40,available,2 minus 1 youth 10,-0.0004800,-0.0009600,-0.0000400
+highoverload,40,available,2 minus 1 change,0.0024400,0.0005600,0.0043400
+highoverload,40,available,3 minus 2 youth 0,-0.0001600,-0.0023200,0.0019800
+highoverload,40,available,3 minus 2 youth 10,-0.0000600,-0.0007000,0.0005600
+highoverload,40,available,3 minus 2 change,0.0001000,-0.0020600,0.0022800
+highoverload,40,available,6 minus 2 youth 0,0.0001000,-0.0021805,0.0023200
+highoverload,40,available,6 minus 2 youth 10,0.0000800,-0.0005200,0.0006400
+highoverload,40,available,6 minus 2 change,-0.0000200,-0.0022600,0.0023205
+highoverload,40,available,1 minus -1 youth 0,0.0097000,0.0060195,0.0137600
+highoverload,40,available,1 minus -1 youth 10,0.0000200,-0.0002800,0.0004000
+highoverload,40,available,1 minus -1 change,-0.0096800,-0.0137005,-0.0060395
+highoverload,40,continuous,practice at cap -1,0.6800000,0.5800000,0.7700000
+highoverload,40,continuous,practice at cap 1,0.2600000,0.1600000,0.3602500
+highoverload,40,continuous,practice at cap 2,0.4800000,0.3600000,0.6000000
+highoverload,40,continuous,practice at cap 3,0.4900000,0.3700000,0.6000000
+highoverload,40,continuous,practice at cap 6,0.4500000,0.3300000,0.5700000
+highoverload,40,continuous,2 minus 1 youth 0,-0.3800000,-0.5002500,-0.2500000
+highoverload,40,continuous,2 minus 1 youth 10,-0.1600000,-0.2700000,-0.0600000
+highoverload,40,continuous,2 minus 1 change,0.2200000,0.0500000,0.3800000
+highoverload,40,continuous,3 minus 2 youth 0,0.0100000,-0.1200000,0.1400000
+highoverload,40,continuous,3 minus 2 youth 10,0.0200000,-0.1100000,0.1500000
+highoverload,40,continuous,3 minus 2 change,0.0100000,-0.1700000,0.1900000
+highoverload,40,continuous,6 minus 2 youth 0,0.0100000,-0.1100000,0.1300000
+highoverload,40,continuous,6 minus 2 youth 10,-0.0200000,-0.1400000,0.1000000
+highoverload,40,continuous,6 minus 2 change,-0.0300000,-0.2000000,0.1500000
+highoverload,40,continuous,1 minus -1 youth 0,0.4400000,0.3100000,0.5600000
+highoverload,40,continuous,1 minus -1 youth 10,0.0200000,-0.0700000,0.1100000
+highoverload,40,continuous,1 minus -1 change,-0.4200000,-0.5600000,-0.2800000
+highoverload,40,adult_available,practice at cap -1,0.0081000,0.0046395,0.0118400
+highoverload,40,adult_available,practice at cap 1,-0.0001800,-0.0015800,0.0012200
+highoverload,40,adult_available,practice at cap 2,0.0009400,-0.0010000,0.0030200
+highoverload,40,adult_available,practice at cap 3,-0.0001800,-0.0021005,0.0018200
+highoverload,40,adult_available,practice at cap 6,-0.0000400,-0.0022600,0.0022200
+highoverload,40,adult_available,2 minus 1 youth 0,-0.0029200,-0.0048205,-0.0012000
+highoverload,40,adult_available,2 minus 1 youth 10,-0.0018000,-0.0035205,-0.0001000
+highoverload,40,adult_available,2 minus 1 change,0.0011200,-0.0012200,0.0035400
+highoverload,40,adult_available,3 minus 2 youth 0,-0.0001600,-0.0023400,0.0020610
+highoverload,40,adult_available,3 minus 2 youth 10,-0.0012800,-0.0031800,0.0005605
+highoverload,40,adult_available,3 minus 2 change,-0.0011200,-0.0042600,0.0020200
+highoverload,40,adult_available,6 minus 2 youth 0,0.0001000,-0.0021600,0.0023200
+highoverload,40,adult_available,6 minus 2 youth 10,-0.0008800,-0.0031800,0.0013400
+highoverload,40,adult_available,6 minus 2 change,-0.0009800,-0.0041000,0.0020405
+highoverload,40,adult_available,1 minus -1 youth 0,0.0097000,0.0061800,0.0136205
+highoverload,40,adult_available,1 minus -1 youth 10,0.0014200,-0.0001600,0.0029400
+highoverload,40,adult_available,1 minus -1 change,-0.0082800,-0.0125005,-0.0044795
+highoverload,40,adult_continuous,practice at cap -1,0.0800000,-0.0300000,0.1900000
+highoverload,40,adult_continuous,practice at cap 1,-0.1400000,-0.2700000,-0.0100000
+highoverload,40,adult_continuous,practice at cap 2,-0.0600000,-0.1900000,0.0700000
+highoverload,40,adult_continuous,practice at cap 3,-0.0600000,-0.1800000,0.0600000
+highoverload,40,adult_continuous,practice at cap 6,-0.0400000,-0.1600000,0.0700000
+highoverload,40,adult_continuous,2 minus 1 youth 0,-0.3800000,-0.5000000,-0.2500000
+highoverload,40,adult_continuous,2 minus 1 youth 10,-0.3000000,-0.4300000,-0.1700000
+highoverload,40,adult_continuous,2 minus 1 change,0.0800000,-0.1100000,0.2700000
+highoverload,40,adult_continuous,3 minus 2 youth 0,0.0100000,-0.1300000,0.1500000
+highoverload,40,adult_continuous,3 minus 2 youth 10,0.0100000,-0.1100000,0.1202500
+highoverload,40,adult_continuous,3 minus 2 change,0.0000000,-0.1900000,0.1900000
+highoverload,40,adult_continuous,6 minus 2 youth 0,0.0100000,-0.1100000,0.1300000
+highoverload,40,adult_continuous,6 minus 2 youth 10,0.0300000,-0.0900000,0.1400000
+highoverload,40,adult_continuous,6 minus 2 change,0.0200000,-0.1500000,0.1900000
+highoverload,40,adult_continuous,1 minus -1 youth 0,0.4400000,0.3100000,0.5600000
+highoverload,40,adult_continuous,1 minus -1 youth 10,0.2200000,0.1000000,0.3400000
+highoverload,40,adult_continuous,1 minus -1 change,-0.2200000,-0.3800000,-0.0500000
+highoverload,40,output,practice at cap -1,1.1273000,1.0816105,1.1740010
+highoverload,40,output,practice at cap 1,0.7714800,0.7374385,0.8051620
+highoverload,40,output,practice at cap 2,0.7600700,0.7179198,0.8007725
+highoverload,40,output,practice at cap 3,0.6962200,0.6500319,0.7413202
+highoverload,40,output,practice at cap 6,0.7342000,0.6964295,0.7715992
+highoverload,40,output,2 minus 1 youth 0,-0.4974300,-0.5351105,-0.4586062
+highoverload,40,output,2 minus 1 youth 10,-0.5088400,-0.5467002,-0.4706495
+highoverload,40,output,2 minus 1 change,-0.0114100,-0.0633215,0.0401905
+highoverload,40,output,3 minus 2 youth 0,0.0339500,-0.0016825,0.0706110
+highoverload,40,output,3 minus 2 youth 10,-0.0299000,-0.0684388,0.0088249
+highoverload,40,output,3 minus 2 change,-0.0638500,-0.1199217,-0.0066565
+highoverload,40,output,6 minus 2 youth 0,0.0040000,-0.0337420,0.0437013
+highoverload,40,output,6 minus 2 youth 10,-0.0218700,-0.0604393,0.0192802
+highoverload,40,output,6 minus 2 change,-0.0258700,-0.0763048,0.0265368
+highoverload,40,output,1 minus -1 youth 0,0.5506400,0.5070980,0.5941405
+highoverload,40,output,1 minus -1 youth 10,0.1948200,0.1590590,0.2301255
+highoverload,40,output,1 minus -1 change,-0.3558200,-0.4117400,-0.2993355
+highoverload,40,premium,practice at cap -1,1.6909500,1.6227593,1.7623245
+highoverload,40,premium,practice at cap 1,1.1572200,1.1075070,1.2078900
+highoverload,40,premium,practice at cap 2,1.0164000,0.9592750,1.0747410
+highoverload,40,premium,practice at cap 3,0.9282633,0.8630756,0.9952102
+highoverload,40,premium,practice at cap 6,0.9770733,0.9228015,1.0325175
+highoverload,40,premium,2 minus 1 youth 0,-0.9429200,-0.9972028,-0.8837747
+highoverload,40,premium,2 minus 1 youth 10,-1.0837400,-1.1358742,-1.0304595
+highoverload,40,premium,2 minus 1 change,-0.1408200,-0.2132412,-0.0680488
+highoverload,40,premium,3 minus 2 youth 0,0.0455600,-0.0064810,0.0978247
+highoverload,40,premium,3 minus 2 youth 10,-0.0425767,-0.0945148,0.0100663
+highoverload,40,premium,3 minus 2 change,-0.0881367,-0.1673540,-0.0075658
+highoverload,40,premium,6 minus 2 youth 0,0.0045700,-0.0493803,0.0578315
+highoverload,40,premium,6 minus 2 youth 10,-0.0347567,-0.0901144,0.0191609
+highoverload,40,premium,6 minus 2 change,-0.0393267,-0.1095075,0.0299507
+highoverload,40,premium,1 minus -1 youth 0,0.8259600,0.7600200,0.8930708
+highoverload,40,premium,1 minus -1 youth 10,0.2922300,0.2381985,0.3433222
+highoverload,40,premium,1 minus -1 change,-0.5337300,-0.6188558,-0.4521225
+low,25,available,practice at cap -1,0.2362800,0.2172970,0.2554415
+low,25,available,practice at cap 1,0.0864800,0.0725395,0.1006005
+low,25,available,practice at cap 2,0.0146200,0.0109200,0.0186805
+low,25,available,practice at cap 3,0.0100600,0.0071595,0.0134605
+low,25,available,practice at cap 6,0.0073000,0.0047800,0.0100600
+low,25,available,2 minus 1 youth 0,0.1092200,0.0964195,0.1223605
+low,25,available,2 minus 1 youth 10,0.0373600,0.0317795,0.0429800
+low,25,available,2 minus 1 change,-0.0718600,-0.0867620,-0.0575400
+low,25,available,3 minus 2 youth 0,0.0060600,0.0010800,0.0109605
+low,25,available,3 minus 2 youth 10,0.0015000,0.0004200,0.0027200
+low,25,available,3 minus 2 change,-0.0045600,-0.0096205,0.0005605
+low,25,available,6 minus 2 youth 0,0.0089400,0.0042800,0.0138800
+low,25,available,6 minus 2 youth 10,0.0016200,0.0004200,0.0029205
+low,25,available,6 minus 2 change,-0.0073200,-0.0123600,-0.0026395
+low,25,available,1 minus -1 youth 0,0.1746400,0.1524990,0.1962425
+low,25,available,1 minus -1 youth 10,0.0248400,0.0168395,0.0332605
+low,25,available,1 minus -1 change,-0.1498000,-0.1724415,-0.1264375
+low,25,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+low,25,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+low,25,continuous,practice at cap 2,0.5500000,0.4400000,0.6500000
+low,25,continuous,practice at cap 3,0.5200000,0.4100000,0.6300000
+low,25,continuous,practice at cap 6,0.4700000,0.3500000,0.5800000
+low,25,continuous,2 minus 1 youth 0,0.0800000,0.0300000,0.1400000
+low,25,continuous,2 minus 1 youth 10,0.6300000,0.5300000,0.7200000
+low,25,continuous,2 minus 1 change,0.5500000,0.4400000,0.6500000
+low,25,continuous,3 minus 2 youth 0,0.2200000,0.1200000,0.3200000
+low,25,continuous,3 minus 2 youth 10,0.1900000,0.0800000,0.3000000
+low,25,continuous,3 minus 2 change,-0.0300000,-0.1900000,0.1300000
+low,25,continuous,6 minus 2 youth 0,0.2400000,0.1300000,0.3500000
+low,25,continuous,6 minus 2 youth 10,0.1600000,0.0300000,0.2900000
+low,25,continuous,6 minus 2 change,-0.0800000,-0.2400000,0.0800000
+low,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+low,25,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+low,25,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+low,25,adult_available,practice at cap -1,0.1321400,0.1100390,0.1541605
+low,25,adult_available,practice at cap 1,0.0165600,-0.0000405,0.0332805
+low,25,adult_available,practice at cap 2,0.0088200,0.0047600,0.0132600
+low,25,adult_available,practice at cap 3,0.0075800,0.0044000,0.0110005
+low,25,adult_available,practice at cap 6,0.0045800,0.0019600,0.0075000
+low,25,adult_available,2 minus 1 youth 0,0.1092200,0.0963190,0.1224205
+low,25,adult_available,2 minus 1 youth 10,0.1014800,0.0912995,0.1116605
+low,25,adult_available,2 minus 1 change,-0.0077400,-0.0254600,0.0096015
+low,25,adult_available,3 minus 2 youth 0,0.0060600,0.0012795,0.0109800
+low,25,adult_available,3 minus 2 youth 10,0.0048200,0.0024200,0.0073000
+low,25,adult_available,3 minus 2 change,-0.0012400,-0.0069200,0.0041210
+low,25,adult_available,6 minus 2 youth 0,0.0089400,0.0043600,0.0137000
+low,25,adult_available,6 minus 2 youth 10,0.0047000,0.0022600,0.0073400
+low,25,adult_available,6 minus 2 change,-0.0042400,-0.0096200,0.0008605
+low,25,adult_available,1 minus -1 youth 0,0.1746400,0.1526385,0.1957605
+low,25,adult_available,1 minus -1 youth 10,0.0590600,0.0440000,0.0734605
+low,25,adult_available,1 minus -1 change,-0.1155800,-0.1424200,-0.0885580
+low,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+low,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+low,25,adult_continuous,practice at cap 2,0.1100000,0.0200000,0.2000000
+low,25,adult_continuous,practice at cap 3,0.2000000,0.0700000,0.3200000
+low,25,adult_continuous,practice at cap 6,0.1400000,0.0100000,0.2700000
+low,25,adult_continuous,2 minus 1 youth 0,0.0800000,0.0300000,0.1400000
+low,25,adult_continuous,2 minus 1 youth 10,0.1900000,0.1200000,0.2700000
+low,25,adult_continuous,2 minus 1 change,0.1100000,0.0200000,0.2000000
+low,25,adult_continuous,3 minus 2 youth 0,0.2200000,0.1200000,0.3200000
+low,25,adult_continuous,3 minus 2 youth 10,0.3100000,0.1800000,0.4300000
+low,25,adult_continuous,3 minus 2 change,0.0900000,-0.0700000,0.2400000
+low,25,adult_continuous,6 minus 2 youth 0,0.2400000,0.1300000,0.3500000
+low,25,adult_continuous,6 minus 2 youth 10,0.2700000,0.1600000,0.3900000
+low,25,adult_continuous,6 minus 2 change,0.0300000,-0.1300000,0.1900000
+low,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+low,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+low,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+low,25,output,practice at cap -1,0.6997400,0.6577390,0.7422405
+low,25,output,practice at cap 1,0.4513200,0.4114590,0.4914835
+low,25,output,practice at cap 2,0.5217800,0.4924685,0.5514337
+low,25,output,practice at cap 3,0.5006000,0.4685422,0.5322001
+low,25,output,practice at cap 6,0.4767977,0.4443199,0.5096697
+low,25,output,2 minus 1 youth 0,0.1769000,0.1431695,0.2118105
+low,25,output,2 minus 1 youth 10,0.2473600,0.2155770,0.2797702
+low,25,output,2 minus 1 change,0.0704600,0.0209400,0.1200030
+low,25,output,3 minus 2 youth 0,-0.0236467,-0.0524854,0.0057422
+low,25,output,3 minus 2 youth 10,-0.0448267,-0.0726305,-0.0169629
+low,25,output,3 minus 2 change,-0.0211800,-0.0657636,0.0225070
+low,25,output,6 minus 2 youth 0,-0.0404933,-0.0697733,-0.0111461
+low,25,output,6 minus 2 youth 10,-0.0854757,-0.1135785,-0.0577153
+low,25,output,6 minus 2 change,-0.0449823,-0.0871336,-0.0039321
+low,25,output,1 minus -1 youth 0,0.4213600,0.3775595,0.4649820
+low,25,output,1 minus -1 youth 10,0.1729400,0.1367385,0.2095425
+low,25,output,1 minus -1 change,-0.2484200,-0.3019870,-0.1942195
+low,25,premium,practice at cap -1,1.0496100,0.9851692,1.1132715
+low,25,premium,practice at cap 1,0.6769800,0.6150878,0.7380997
+low,25,premium,practice at cap 2,0.5554800,0.5241392,0.5860112
+low,25,premium,practice at cap 3,0.5223100,0.4887508,0.5567454
+low,25,premium,practice at cap 6,0.5010693,0.4665232,0.5363627
+low,25,premium,2 minus 1 youth 0,-0.3614300,-0.4104318,-0.3131398
+low,25,premium,2 minus 1 youth 10,-0.4829300,-0.5278812,-0.4378700
+low,25,premium,2 minus 1 change,-0.1215000,-0.1875438,-0.0564458
+low,25,premium,3 minus 2 youth 0,-0.0474667,-0.0779707,-0.0166164
+low,25,premium,3 minus 2 youth 10,-0.0806367,-0.1109192,-0.0506759
+low,25,premium,3 minus 2 change,-0.0331700,-0.0798235,0.0127695
+low,25,premium,6 minus 2 youth 0,-0.0649733,-0.0963402,-0.0337863
+low,25,premium,6 minus 2 youth 10,-0.1193840,-0.1489840,-0.0884593
+low,25,premium,6 minus 2 change,-0.0544107,-0.0987243,-0.0098660
+low,25,premium,1 minus -1 youth 0,0.6320400,0.5650118,0.6972000
+low,25,premium,1 minus -1 youth 10,0.2594100,0.2036618,0.3154215
+low,25,premium,1 minus -1 change,-0.3726300,-0.4537822,-0.2897985
+low,40,available,practice at cap -1,0.0289600,0.0239600,0.0343400
+low,40,available,practice at cap 1,0.0062200,0.0042395,0.0084800
+low,40,available,practice at cap 2,0.0003200,0.0000400,0.0007000
+low,40,available,practice at cap 3,0.0000800,0.0000000,0.0002400
+low,40,available,practice at cap 6,0.0000400,0.0000000,0.0001200
+low,40,available,2 minus 1 youth 0,0.0067800,0.0048600,0.0089205
+low,40,available,2 minus 1 youth 10,0.0008800,0.0004400,0.0014000
+low,40,available,2 minus 1 change,-0.0059000,-0.0081805,-0.0038800
+low,40,available,3 minus 2 youth 0,0.0002600,-0.0000800,0.0006600
+low,40,available,3 minus 2 youth 10,0.0000200,0.0000000,0.0000600
+low,40,available,3 minus 2 change,-0.0002400,-0.0006400,0.0001000
+low,40,available,6 minus 2 youth 0,0.0003000,0.0000000,0.0006800
+low,40,available,6 minus 2 youth 10,0.0000200,0.0000000,0.0000600
+low,40,available,6 minus 2 change,-0.0002800,-0.0006600,0.0000200
+low,40,available,1 minus -1 youth 0,0.0243600,0.0192795,0.0297600
+low,40,available,1 minus -1 youth 10,0.0016200,0.0005600,0.0028200
+low,40,available,1 minus -1 change,-0.0227400,-0.0281405,-0.0177200
+low,40,continuous,practice at cap -1,0.5000000,0.4000000,0.6000000
+low,40,continuous,practice at cap 1,0.6100000,0.5000000,0.7100000
+low,40,continuous,practice at cap 2,0.0800000,0.0300000,0.1400000
+low,40,continuous,practice at cap 3,0.0200000,0.0000000,0.0500000
+low,40,continuous,practice at cap 6,0.0200000,0.0000000,0.0500000
+low,40,continuous,2 minus 1 youth 0,0.7400000,0.6500000,0.8300000
+low,40,continuous,2 minus 1 youth 10,0.2100000,0.1300000,0.3000000
+low,40,continuous,2 minus 1 change,-0.5300000,-0.6400000,-0.4100000
+low,40,continuous,3 minus 2 youth 0,0.0700000,0.0100000,0.1400000
+low,40,continuous,3 minus 2 youth 10,0.0100000,0.0000000,0.0300000
+low,40,continuous,3 minus 2 change,-0.0600000,-0.1200000,0.0000000
+low,40,continuous,6 minus 2 youth 0,0.0700000,0.0100000,0.1400000
+low,40,continuous,6 minus 2 youth 10,0.0100000,0.0000000,0.0300000
+low,40,continuous,6 minus 2 change,-0.0600000,-0.1202500,0.0000000
+low,40,continuous,1 minus -1 youth 0,0.1600000,0.0900000,0.2400000
+low,40,continuous,1 minus -1 youth 10,0.2700000,0.1500000,0.3900000
+low,40,continuous,1 minus -1 change,0.1100000,-0.0300000,0.2500000
+low,40,adult_available,practice at cap -1,0.0178800,0.0120195,0.0239605
+low,40,adult_available,practice at cap 1,0.0005400,-0.0018605,0.0031000
+low,40,adult_available,practice at cap 2,0.0001600,-0.0002400,0.0005800
+low,40,adult_available,practice at cap 3,0.0000800,0.0000000,0.0002400
+low,40,adult_available,practice at cap 6,0.0000400,0.0000000,0.0001200
+low,40,adult_available,2 minus 1 youth 0,0.0067800,0.0049400,0.0089200
+low,40,adult_available,2 minus 1 youth 10,0.0064000,0.0049400,0.0079600
+low,40,adult_available,2 minus 1 change,-0.0003800,-0.0029600,0.0020200
+low,40,adult_available,3 minus 2 youth 0,0.0002600,-0.0000800,0.0006400
+low,40,adult_available,3 minus 2 youth 10,0.0001800,0.0000000,0.0004600
+low,40,adult_available,3 minus 2 change,-0.0000800,-0.0005200,0.0003600
+low,40,adult_available,6 minus 2 youth 0,0.0003000,0.0000000,0.0006600
+low,40,adult_available,6 minus 2 youth 10,0.0001800,0.0000000,0.0004600
+low,40,adult_available,6 minus 2 change,-0.0001200,-0.0005600,0.0003000
+low,40,adult_available,1 minus -1 youth 0,0.0243600,0.0192000,0.0297600
+low,40,adult_available,1 minus -1 youth 10,0.0070200,0.0039400,0.0102605
+low,40,adult_available,1 minus -1 change,-0.0173400,-0.0235800,-0.0110995
+low,40,adult_continuous,practice at cap -1,0.0600000,0.0100000,0.1200000
+low,40,adult_continuous,practice at cap 1,-0.0300000,-0.1300000,0.0600000
+low,40,adult_continuous,practice at cap 2,0.0500000,-0.0100000,0.1100000
+low,40,adult_continuous,practice at cap 3,0.0200000,0.0000000,0.0500000
+low,40,adult_continuous,practice at cap 6,0.0200000,0.0000000,0.0500000
+low,40,adult_continuous,2 minus 1 youth 0,0.7400000,0.6500000,0.8300000
+low,40,adult_continuous,2 minus 1 youth 10,0.8200000,0.7400000,0.8900000
+low,40,adult_continuous,2 minus 1 change,0.0800000,-0.0300000,0.1900000
+low,40,adult_continuous,3 minus 2 youth 0,0.0700000,0.0100000,0.1300000
+low,40,adult_continuous,3 minus 2 youth 10,0.0400000,0.0100000,0.0800000
+low,40,adult_continuous,3 minus 2 change,-0.0300000,-0.1000000,0.0400000
+low,40,adult_continuous,6 minus 2 youth 0,0.0700000,0.0100000,0.1300000
+low,40,adult_continuous,6 minus 2 youth 10,0.0400000,0.0100000,0.0800000
+low,40,adult_continuous,6 minus 2 change,-0.0300000,-0.1000000,0.0400000
+low,40,adult_continuous,1 minus -1 youth 0,0.1600000,0.0900000,0.2400000
+low,40,adult_continuous,1 minus -1 youth 10,0.0700000,-0.0100000,0.1600000
+low,40,adult_continuous,1 minus -1 change,-0.0900000,-0.2000000,0.0100000
+low,40,output,practice at cap -1,1.0397400,0.9918595,1.0850800
+low,40,output,practice at cap 1,0.7641600,0.7243560,0.8069215
+low,40,output,practice at cap 2,0.8071200,0.7739780,0.8406310
+low,40,output,practice at cap 3,0.8408433,0.8047058,0.8787739
+low,40,output,practice at cap 6,0.8393217,0.8036704,0.8762422
+low,40,output,2 minus 1 youth 0,0.1735700,0.1347197,0.2113602
+low,40,output,2 minus 1 youth 10,0.2165300,0.1811185,0.2520705
+low,40,output,2 minus 1 change,0.0429600,-0.0074430,0.0912255
+low,40,output,3 minus 2 youth 0,-0.0712900,-0.1057134,-0.0366456
+low,40,output,3 minus 2 youth 10,-0.0375667,-0.0690215,-0.0054766
+low,40,output,3 minus 2 change,0.0337233,-0.0142502,0.0827539
+low,40,output,6 minus 2 youth 0,-0.1028850,-0.1376224,-0.0673512
+low,40,output,6 minus 2 youth 10,-0.0706833,-0.1037969,-0.0372358
+low,40,output,6 minus 2 change,0.0322017,-0.0160769,0.0822213
+low,40,output,1 minus -1 youth 0,0.5109800,0.4614755,0.5602005
+low,40,output,1 minus -1 youth 10,0.2354000,0.1921000,0.2808805
+low,40,output,1 minus -1 change,-0.2755800,-0.3355205,-0.2150550
+low,40,premium,practice at cap -1,1.5596100,1.4884463,1.6317330
+low,40,premium,practice at cap 1,1.1462400,1.0851885,1.2123000
+low,40,premium,practice at cap 2,0.8637100,0.8271750,0.9007320
+low,40,premium,practice at cap 3,0.8823000,0.8393062,0.9234743
+low,40,premium,practice at cap 6,0.8803983,0.8400351,0.9212274
+low,40,premium,2 minus 1 youth 0,-0.8450900,-0.9002328,-0.7865788
+low,40,premium,2 minus 1 youth 10,-1.1276200,-1.1809843,-1.0767370
+low,40,premium,2 minus 1 change,-0.2825300,-0.3577210,-0.2158038
+low,40,premium,3 minus 2 youth 0,-0.1273700,-0.1683743,-0.0850287
+low,40,premium,3 minus 2 youth 10,-0.1087800,-0.1443667,-0.0742088
+low,40,premium,3 minus 2 change,0.0185900,-0.0386659,0.0757493
+low,40,premium,6 minus 2 youth 0,-0.1563367,-0.1996550,-0.1136383
+low,40,premium,6 minus 2 youth 10,-0.1396483,-0.1760002,-0.1030346
+low,40,premium,6 minus 2 change,0.0166883,-0.0408569,0.0736207
+low,40,premium,1 minus -1 youth 0,0.7664700,0.6908085,0.8395500
+low,40,premium,1 minus -1 youth 10,0.3531000,0.2847870,0.4206630
+low,40,premium,1 minus -1 change,-0.4133700,-0.5046442,-0.3209648
+mid,25,available,practice at cap -1,0.2491800,0.2218200,0.2773615
+mid,25,available,practice at cap 1,0.1026600,0.0879000,0.1174805
+mid,25,available,practice at cap 2,0.0354000,0.0283200,0.0426400
+mid,25,available,practice at cap 3,0.0305800,0.0244600,0.0370205
+mid,25,available,practice at cap 6,0.0189600,0.0140800,0.0236800
+mid,25,available,2 minus 1 youth 0,0.1396600,0.1256800,0.1538200
+mid,25,available,2 minus 1 youth 10,0.0724000,0.0636400,0.0812205
+mid,25,available,2 minus 1 change,-0.0672600,-0.0843400,-0.0502585
+mid,25,available,3 minus 2 youth 0,0.0088800,0.0008600,0.0170810
+mid,25,available,3 minus 2 youth 10,0.0040600,0.0016200,0.0066600
+mid,25,available,3 minus 2 change,-0.0048200,-0.0133605,0.0035000
+mid,25,available,6 minus 2 youth 0,0.0184400,0.0114195,0.0260200
+mid,25,available,6 minus 2 youth 10,0.0020000,-0.0013605,0.0054600
+mid,25,available,6 minus 2 change,-0.0164400,-0.0249000,-0.0082600
+mid,25,available,1 minus -1 youth 0,0.2077000,0.1812590,0.2346825
+mid,25,available,1 minus -1 youth 10,0.0611800,0.0478795,0.0740815
+mid,25,available,1 minus -1 change,-0.1465200,-0.1795005,-0.1141380
+mid,25,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+mid,25,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+mid,25,continuous,practice at cap 2,0.1400000,0.0800000,0.2100000
+mid,25,continuous,practice at cap 3,0.2600000,0.1800000,0.3500000
+mid,25,continuous,practice at cap 6,0.2900000,0.1900000,0.3900000
+mid,25,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+mid,25,continuous,2 minus 1 youth 10,0.1400000,0.0800000,0.2100000
+mid,25,continuous,2 minus 1 change,0.1400000,0.0800000,0.2100000
+mid,25,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+mid,25,continuous,3 minus 2 youth 10,0.1200000,0.0100000,0.2300000
+mid,25,continuous,3 minus 2 change,0.1200000,0.0100000,0.2300000
+mid,25,continuous,6 minus 2 youth 0,0.0500000,0.0100000,0.1000000
+mid,25,continuous,6 minus 2 youth 10,0.2000000,0.0900000,0.3100000
+mid,25,continuous,6 minus 2 change,0.1500000,0.0300000,0.2700000
+mid,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+mid,25,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+mid,25,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+mid,25,adult_available,practice at cap -1,0.0959800,0.0654195,0.1283005
+mid,25,adult_available,practice at cap 1,0.0026800,-0.0146410,0.0196405
+mid,25,adult_available,practice at cap 2,0.0175600,0.0090800,0.0258805
+mid,25,adult_available,practice at cap 3,0.0216600,0.0152000,0.0285405
+mid,25,adult_available,practice at cap 6,0.0086000,0.0030195,0.0142000
+mid,25,adult_available,2 minus 1 youth 0,0.1396600,0.1257995,0.1536215
+mid,25,adult_available,2 minus 1 youth 10,0.1545400,0.1417595,0.1669815
+mid,25,adult_available,2 minus 1 change,0.0148800,-0.0047415,0.0340635
+mid,25,adult_available,3 minus 2 youth 0,0.0088800,0.0007790,0.0170600
+mid,25,adult_available,3 minus 2 youth 10,0.0129800,0.0086795,0.0174405
+mid,25,adult_available,3 minus 2 change,0.0041000,-0.0053600,0.0137805
+mid,25,adult_available,6 minus 2 youth 0,0.0184400,0.0112800,0.0256810
+mid,25,adult_available,6 minus 2 youth 10,0.0094800,0.0033590,0.0156800
+mid,25,adult_available,6 minus 2 change,-0.0089600,-0.0189405,0.0013005
+mid,25,adult_available,1 minus -1 youth 0,0.2077000,0.1817995,0.2347600
+mid,25,adult_available,1 minus -1 youth 10,0.1144000,0.0954995,0.1331805
+mid,25,adult_available,1 minus -1 change,-0.0933000,-0.1303405,-0.0583795
+mid,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+mid,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+mid,25,adult_continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+mid,25,adult_continuous,practice at cap 3,0.1300000,0.0700000,0.2000000
+mid,25,adult_continuous,practice at cap 6,0.0300000,-0.0300000,0.1000000
+mid,25,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+mid,25,adult_continuous,2 minus 1 youth 10,0.0100000,0.0000000,0.0300000
+mid,25,adult_continuous,2 minus 1 change,0.0100000,0.0000000,0.0300000
+mid,25,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+mid,25,adult_continuous,3 minus 2 youth 10,0.1200000,0.0500000,0.1900000
+mid,25,adult_continuous,3 minus 2 change,0.1200000,0.0500000,0.1900000
+mid,25,adult_continuous,6 minus 2 youth 0,0.0500000,0.0100000,0.1000000
+mid,25,adult_continuous,6 minus 2 youth 10,0.0700000,0.0297500,0.1200000
+mid,25,adult_continuous,6 minus 2 change,0.0200000,-0.0400000,0.0900000
+mid,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+mid,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+mid,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+mid,25,output,practice at cap -1,0.5266400,0.4778775,0.5754210
+mid,25,output,practice at cap 1,0.4022000,0.3630580,0.4401825
+mid,25,output,practice at cap 2,0.4665400,0.4306985,0.5022102
+mid,25,output,practice at cap 3,0.4508000,0.4186267,0.4818830
+mid,25,output,practice at cap 6,0.4328380,0.3987531,0.4671341
+mid,25,output,2 minus 1 youth 0,0.1741000,0.1413497,0.2076872
+mid,25,output,2 minus 1 youth 10,0.2384400,0.2014985,0.2737002
+mid,25,output,2 minus 1 change,0.0643400,0.0133200,0.1127730
+mid,25,output,3 minus 2 youth 0,-0.0079633,-0.0370879,0.0218112
+mid,25,output,3 minus 2 youth 10,-0.0237033,-0.0575838,0.0091470
+mid,25,output,3 minus 2 change,-0.0157400,-0.0619116,0.0304795
+mid,25,output,6 minus 2 youth 0,-0.0138183,-0.0433810,0.0152863
+mid,25,output,6 minus 2 youth 10,-0.0475203,-0.0837413,-0.0124703
+mid,25,output,6 minus 2 change,-0.0337020,-0.0852139,0.0172294
+mid,25,output,1 minus -1 youth 0,0.3605600,0.3197545,0.4020415
+mid,25,output,1 minus -1 youth 10,0.2361200,0.1966195,0.2761205
+mid,25,output,1 minus -1 change,-0.1244400,-0.1874010,-0.0591395
+mid,25,premium,practice at cap -1,0.7899600,0.7182540,0.8617215
+mid,25,premium,practice at cap 1,0.6033000,0.5446770,0.6624022
+mid,25,premium,practice at cap 2,0.5174400,0.4780893,0.5564010
+mid,25,premium,practice at cap 3,0.4853500,0.4518021,0.5188519
+mid,25,premium,practice at cap 6,0.4683610,0.4340124,0.5038031
+mid,25,premium,2 minus 1 youth 0,-0.2275700,-0.2679220,-0.1834290
+mid,25,premium,2 minus 1 youth 10,-0.3134300,-0.3629615,-0.2621555
+mid,25,premium,2 minus 1 change,-0.0858600,-0.1519505,-0.0192360
+mid,25,premium,3 minus 2 youth 0,-0.0287300,-0.0618940,0.0034274
+mid,25,premium,3 minus 2 youth 10,-0.0608200,-0.0985854,-0.0235862
+mid,25,premium,3 minus 2 change,-0.0320900,-0.0844568,0.0193801
+mid,25,premium,6 minus 2 youth 0,-0.0420900,-0.0752028,-0.0099766
+mid,25,premium,6 minus 2 youth 10,-0.0911690,-0.1300642,-0.0536759
+mid,25,premium,6 minus 2 change,-0.0490790,-0.1019906,0.0069496
+mid,25,premium,1 minus -1 youth 0,0.5408400,0.4784955,0.6027907
+mid,25,premium,1 minus -1 youth 10,0.3541800,0.2922562,0.4139445
+mid,25,premium,1 minus -1 change,-0.1866600,-0.2837422,-0.0911918
+mid,40,available,practice at cap -1,0.0583000,0.0501395,0.0676010
+mid,40,available,practice at cap 1,0.0148000,0.0114200,0.0185000
+mid,40,available,practice at cap 2,0.0006200,0.0002400,0.0010800
+mid,40,available,practice at cap 3,0.0005200,0.0001200,0.0010200
+mid,40,available,practice at cap 6,0.0007600,0.0003000,0.0013000
+mid,40,available,2 minus 1 youth 0,0.0170800,0.0138600,0.0206000
+mid,40,available,2 minus 1 youth 10,0.0029000,0.0019800,0.0039400
+mid,40,available,2 minus 1 change,-0.0141800,-0.0178200,-0.0108595
+mid,40,available,3 minus 2 youth 0,0.0002000,-0.0004400,0.0008400
+mid,40,available,3 minus 2 youth 10,0.0001000,0.0000000,0.0003000
+mid,40,available,3 minus 2 change,-0.0001000,-0.0007205,0.0005400
+mid,40,available,6 minus 2 youth 0,-0.0000400,-0.0007200,0.0006400
+mid,40,available,6 minus 2 youth 10,0.0001000,0.0000000,0.0003000
+mid,40,available,6 minus 2 change,0.0001400,-0.0005400,0.0008000
+mid,40,available,1 minus -1 youth 0,0.0471400,0.0386400,0.0567000
+mid,40,available,1 minus -1 youth 10,0.0036400,0.0016800,0.0056600
+mid,40,available,1 minus -1 change,-0.0435000,-0.0530215,-0.0350380
+mid,40,continuous,practice at cap -1,0.2200000,0.1400000,0.3000000
+mid,40,continuous,practice at cap 1,0.2700000,0.1700000,0.3700000
+mid,40,continuous,practice at cap 2,0.2400000,0.1500000,0.3300000
+mid,40,continuous,practice at cap 3,0.0900000,0.0400000,0.1500000
+mid,40,continuous,practice at cap 6,0.1200000,0.0600000,0.1800000
+mid,40,continuous,2 minus 1 youth 0,0.6800000,0.5900000,0.7700000
+mid,40,continuous,2 minus 1 youth 10,0.6500000,0.5600000,0.7400000
+mid,40,continuous,2 minus 1 change,-0.0300000,-0.1600000,0.1000000
+mid,40,continuous,3 minus 2 youth 0,0.1800000,0.0800000,0.2800000
+mid,40,continuous,3 minus 2 youth 10,0.0300000,0.0000000,0.0700000
+mid,40,continuous,3 minus 2 change,-0.1500000,-0.2500000,-0.0500000
+mid,40,continuous,6 minus 2 youth 0,0.1500000,0.0400000,0.2600000
+mid,40,continuous,6 minus 2 youth 10,0.0300000,0.0000000,0.0700000
+mid,40,continuous,6 minus 2 change,-0.1200000,-0.2300000,-0.0100000
+mid,40,continuous,1 minus -1 youth 0,0.0500000,0.0100000,0.1000000
+mid,40,continuous,1 minus -1 youth 10,0.1000000,-0.0200000,0.2200000
+mid,40,continuous,1 minus -1 change,0.0500000,-0.0800000,0.1800000
+mid,40,adult_available,practice at cap -1,0.0317000,0.0227595,0.0416400
+mid,40,adult_available,practice at cap 1,0.0000800,-0.0042800,0.0044400
+mid,40,adult_available,practice at cap 2,-0.0001800,-0.0007605,0.0004200
+mid,40,adult_available,practice at cap 3,0.0003800,-0.0001405,0.0009600
+mid,40,adult_available,practice at cap 6,0.0006200,0.0000600,0.0012200
+mid,40,adult_available,2 minus 1 youth 0,0.0170800,0.0138995,0.0205605
+mid,40,adult_available,2 minus 1 youth 10,0.0168200,0.0140595,0.0197200
+mid,40,adult_available,2 minus 1 change,-0.0002600,-0.0046600,0.0040400
+mid,40,adult_available,3 minus 2 youth 0,0.0002000,-0.0004600,0.0008005
+mid,40,adult_available,3 minus 2 youth 10,0.0007600,0.0002000,0.0013400
+mid,40,adult_available,3 minus 2 change,0.0005600,-0.0002800,0.0014600
+mid,40,adult_available,6 minus 2 youth 0,-0.0000400,-0.0007200,0.0006200
+mid,40,adult_available,6 minus 2 youth 10,0.0007600,0.0001800,0.0013400
+mid,40,adult_available,6 minus 2 change,0.0008000,-0.0000600,0.0016400
+mid,40,adult_available,1 minus -1 youth 0,0.0471400,0.0381600,0.0567410
+mid,40,adult_available,1 minus -1 youth 10,0.0155200,0.0103000,0.0209200
+mid,40,adult_available,1 minus -1 change,-0.0316200,-0.0422005,-0.0218595
+mid,40,adult_continuous,practice at cap -1,0.0100000,0.0000000,0.0300000
+mid,40,adult_continuous,practice at cap 1,-0.0500000,-0.1000000,-0.0100000
+mid,40,adult_continuous,practice at cap 2,0.0300000,-0.0900000,0.1500000
+mid,40,adult_continuous,practice at cap 3,0.0600000,-0.0100000,0.1300000
+mid,40,adult_continuous,practice at cap 6,0.0700000,-0.0100000,0.1400000
+mid,40,adult_continuous,2 minus 1 youth 0,0.6800000,0.5900000,0.7700000
+mid,40,adult_continuous,2 minus 1 youth 10,0.7600000,0.6700000,0.8400000
+mid,40,adult_continuous,2 minus 1 change,0.0800000,-0.0500000,0.2100000
+mid,40,adult_continuous,3 minus 2 youth 0,0.1800000,0.0900000,0.2800000
+mid,40,adult_continuous,3 minus 2 youth 10,0.2100000,0.1300000,0.3000000
+mid,40,adult_continuous,3 minus 2 change,0.0300000,-0.1100000,0.1800000
+mid,40,adult_continuous,6 minus 2 youth 0,0.1500000,0.0400000,0.2600000
+mid,40,adult_continuous,6 minus 2 youth 10,0.1900000,0.1000000,0.2800000
+mid,40,adult_continuous,6 minus 2 change,0.0400000,-0.1000000,0.1800000
+mid,40,adult_continuous,1 minus -1 youth 0,0.0500000,0.0100000,0.1000000
+mid,40,adult_continuous,1 minus -1 youth 10,-0.0100000,-0.0300000,0.0000000
+mid,40,adult_continuous,1 minus -1 change,-0.0600000,-0.1100000,-0.0200000
+mid,40,output,practice at cap -1,0.9859200,0.9393995,1.0339405
+mid,40,output,practice at cap 1,0.6813800,0.6375775,0.7281410
+mid,40,output,practice at cap 2,0.8006900,0.7582182,0.8426305
+mid,40,output,practice at cap 3,0.7938533,0.7546784,0.8315685
+mid,40,output,practice at cap 6,0.7795583,0.7363889,0.8252722
+mid,40,output,2 minus 1 youth 0,0.2120700,0.1733075,0.2511635
+mid,40,output,2 minus 1 youth 10,0.3313800,0.2874898,0.3713032
+mid,40,output,2 minus 1 change,0.1193100,0.0614990,0.1738337
+mid,40,output,3 minus 2 youth 0,0.0110633,-0.0292041,0.0519473
+mid,40,output,3 minus 2 youth 10,0.0042267,-0.0351644,0.0437705
+mid,40,output,3 minus 2 change,-0.0068367,-0.0589589,0.0440346
+mid,40,output,6 minus 2 youth 0,-0.0157867,-0.0588771,0.0270869
+mid,40,output,6 minus 2 youth 10,-0.0369183,-0.0769741,0.0060707
+mid,40,output,6 minus 2 change,-0.0211317,-0.0828430,0.0432707
+mid,40,output,1 minus -1 youth 0,0.4856600,0.4366400,0.5337005
+mid,40,output,1 minus -1 youth 10,0.1811200,0.1381970,0.2254020
+mid,40,output,1 minus -1 change,-0.3045400,-0.3659060,-0.2417365
+mid,40,premium,practice at cap -1,1.4788800,1.4051362,1.5504000
+mid,40,premium,practice at cap 1,1.0220700,0.9554670,1.0901707
+mid,40,premium,practice at cap 2,0.8932600,0.8479000,0.9384908
+mid,40,premium,practice at cap 3,0.8567967,0.8115651,0.9013476
+mid,40,premium,practice at cap 6,0.8494550,0.8012282,0.8988091
+mid,40,premium,2 minus 1 youth 0,-0.5489800,-0.6023325,-0.4961643
+mid,40,premium,2 minus 1 youth 10,-0.6777900,-0.7301808,-0.6226650
+mid,40,premium,2 minus 1 change,-0.1288100,-0.2016142,-0.0544792
+mid,40,premium,3 minus 2 youth 0,-0.0487300,-0.0984868,0.0013451
+mid,40,premium,3 minus 2 youth 10,-0.0851933,-0.1277706,-0.0437826
+mid,40,premium,3 minus 2 change,-0.0364633,-0.0954908,0.0228883
+mid,40,premium,6 minus 2 youth 0,-0.0836367,-0.1322536,-0.0352907
+mid,40,premium,6 minus 2 youth 10,-0.1274417,-0.1718539,-0.0828812
+mid,40,premium,6 minus 2 change,-0.0438050,-0.1117906,0.0266596
+mid,40,premium,1 minus -1 youth 0,0.7284900,0.6577777,0.7999875
+mid,40,premium,1 minus -1 youth 10,0.2716800,0.2071485,0.3382223
+mid,40,premium,1 minus -1 change,-0.4568100,-0.5495737,-0.3602992
+overload,25,available,practice at cap -1,0.1455400,0.1273200,0.1644405
+overload,25,available,practice at cap 1,0.0461400,0.0362395,0.0566405
+overload,25,available,practice at cap 2,0.0078200,0.0050800,0.0107405
+overload,25,available,practice at cap 3,0.0075800,0.0049400,0.0103600
+overload,25,available,practice at cap 6,0.0095400,0.0063195,0.0130400
+overload,25,available,2 minus 1 youth 0,0.0551200,0.0462185,0.0646600
+overload,25,available,2 minus 1 youth 10,0.0168000,0.0129995,0.0211000
+overload,25,available,2 minus 1 change,-0.0383200,-0.0490605,-0.0281785
+overload,25,available,3 minus 2 youth 0,0.0000400,-0.0036200,0.0036005
+overload,25,available,3 minus 2 youth 10,-0.0002000,-0.0009200,0.0004600
+overload,25,available,3 minus 2 change,-0.0002400,-0.0039600,0.0034805
+overload,25,available,6 minus 2 youth 0,-0.0026000,-0.0068200,0.0015405
+overload,25,available,6 minus 2 youth 10,-0.0008800,-0.0017800,-0.0001000
+overload,25,available,6 minus 2 change,0.0017200,-0.0025600,0.0060600
+overload,25,available,1 minus -1 youth 0,0.1118000,0.0913800,0.1331005
+overload,25,available,1 minus -1 youth 10,0.0124000,0.0061795,0.0187805
+overload,25,available,1 minus -1 change,-0.0994000,-0.1223610,-0.0770995
+overload,25,continuous,practice at cap -1,0.0300000,0.0000000,0.0700000
+overload,25,continuous,practice at cap 1,0.0500000,0.0100000,0.1000000
+overload,25,continuous,practice at cap 2,0.5400000,0.4200000,0.6600000
+overload,25,continuous,practice at cap 3,0.4900000,0.3800000,0.6000000
+overload,25,continuous,practice at cap 6,0.5000000,0.3800000,0.6200000
+overload,25,continuous,2 minus 1 youth 0,0.3100000,0.2200000,0.4000000
+overload,25,continuous,2 minus 1 youth 10,0.8000000,0.7200000,0.8700000
+overload,25,continuous,2 minus 1 change,0.4900000,0.3600000,0.6200000
+overload,25,continuous,3 minus 2 youth 0,-0.0600000,-0.1800000,0.0600000
+overload,25,continuous,3 minus 2 youth 10,-0.1100000,-0.2200000,-0.0097500
+overload,25,continuous,3 minus 2 change,-0.0500000,-0.2100000,0.1100000
+overload,25,continuous,6 minus 2 youth 0,-0.0200000,-0.1500000,0.1100000
+overload,25,continuous,6 minus 2 youth 10,-0.0600000,-0.1600000,0.0400000
+overload,25,continuous,6 minus 2 change,-0.0400000,-0.2000000,0.1200000
+overload,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+overload,25,continuous,1 minus -1 youth 10,0.0200000,-0.0300000,0.0800000
+overload,25,continuous,1 minus -1 change,0.0200000,-0.0300000,0.0800000
+overload,25,adult_available,practice at cap -1,0.0884000,0.0688195,0.1079010
+overload,25,adult_available,practice at cap 1,0.0067200,-0.0046800,0.0179200
+overload,25,adult_available,practice at cap 2,0.0051200,0.0023600,0.0081005
+overload,25,adult_available,practice at cap 3,0.0039000,0.0008400,0.0070400
+overload,25,adult_available,practice at cap 6,0.0051000,0.0015795,0.0088605
+overload,25,adult_available,2 minus 1 youth 0,0.0551200,0.0462400,0.0641405
+overload,25,adult_available,2 minus 1 youth 10,0.0535200,0.0471600,0.0603200
+overload,25,adult_available,2 minus 1 change,-0.0016000,-0.0130000,0.0098400
+overload,25,adult_available,3 minus 2 youth 0,0.0000400,-0.0035005,0.0036400
+overload,25,adult_available,3 minus 2 youth 10,-0.0011800,-0.0031405,0.0007600
+overload,25,adult_available,3 minus 2 change,-0.0012200,-0.0053605,0.0028800
+overload,25,adult_available,6 minus 2 youth 0,-0.0026000,-0.0066400,0.0015200
+overload,25,adult_available,6 minus 2 youth 10,-0.0026200,-0.0044800,-0.0008200
+overload,25,adult_available,6 minus 2 change,-0.0000200,-0.0044400,0.0044800
+overload,25,adult_available,1 minus -1 youth 0,0.1118000,0.0920000,0.1323005
+overload,25,adult_available,1 minus -1 youth 10,0.0301200,0.0198000,0.0405605
+overload,25,adult_available,1 minus -1 change,-0.0816800,-0.1056805,-0.0577190
+overload,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+overload,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+overload,25,adult_continuous,practice at cap 2,0.1600000,0.0300000,0.2900000
+overload,25,adult_continuous,practice at cap 3,0.1100000,0.0000000,0.2200000
+overload,25,adult_continuous,practice at cap 6,0.0000000,-0.1200000,0.1200000
+overload,25,adult_continuous,2 minus 1 youth 0,0.3100000,0.2200000,0.4000000
+overload,25,adult_continuous,2 minus 1 youth 10,0.4700000,0.3700000,0.5700000
+overload,25,adult_continuous,2 minus 1 change,0.1600000,0.0300000,0.2900000
+overload,25,adult_continuous,3 minus 2 youth 0,-0.0600000,-0.1700000,0.0600000
+overload,25,adult_continuous,3 minus 2 youth 10,-0.1100000,-0.2400000,0.0200000
+overload,25,adult_continuous,3 minus 2 change,-0.0500000,-0.2200000,0.1100000
+overload,25,adult_continuous,6 minus 2 youth 0,-0.0200000,-0.1500000,0.1100000
+overload,25,adult_continuous,6 minus 2 youth 10,-0.1800000,-0.3000000,-0.0500000
+overload,25,adult_continuous,6 minus 2 change,-0.1600000,-0.3300000,0.0100000
+overload,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+overload,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+overload,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+overload,25,output,practice at cap -1,0.7731800,0.7273160,0.8216435
+overload,25,output,practice at cap 1,0.5304800,0.4926995,0.5661805
+overload,25,output,practice at cap 2,0.5365600,0.5043597,0.5671810
+overload,25,output,practice at cap 3,0.4735967,0.4451986,0.5014902
+overload,25,output,practice at cap 6,0.4772933,0.4477085,0.5074673
+overload,25,output,2 minus 1 youth 0,0.0990800,0.0650200,0.1338337
+overload,25,output,2 minus 1 youth 10,0.1051600,0.0766497,0.1349002
+overload,25,output,2 minus 1 change,0.0060800,-0.0431708,0.0541510
+overload,25,output,3 minus 2 youth 0,-0.0777367,-0.1095997,-0.0461927
+overload,25,output,3 minus 2 youth 10,-0.1407000,-0.1709039,-0.1098552
+overload,25,output,3 minus 2 change,-0.0629633,-0.1063763,-0.0180388
+overload,25,output,6 minus 2 youth 0,-0.0890167,-0.1178544,-0.0597258
+overload,25,output,6 minus 2 youth 10,-0.1482833,-0.1801475,-0.1163649
+overload,25,output,6 minus 2 change,-0.0592667,-0.1026725,-0.0142788
+overload,25,output,1 minus -1 youth 0,0.4046400,0.3566395,0.4540035
+overload,25,output,1 minus -1 youth 10,0.1619400,0.1255790,0.1973605
+overload,25,output,1 minus -1 change,-0.2427000,-0.3071805,-0.1801560
+overload,25,premium,practice at cap -1,1.1597700,1.0877992,1.2327307
+overload,25,premium,practice at cap 1,0.7957200,0.7417755,0.8492820
+overload,25,premium,practice at cap 2,0.5431800,0.5092293,0.5766835
+overload,25,premium,practice at cap 3,0.4897867,0.4596618,0.5220603
+overload,25,premium,practice at cap 6,0.4841983,0.4522007,0.5160731
+overload,25,premium,2 minus 1 youth 0,-0.5814300,-0.6272618,-0.5316582
+overload,25,premium,2 minus 1 youth 10,-0.8339700,-0.8718318,-0.7956185
+overload,25,premium,2 minus 1 change,-0.2525400,-0.3188273,-0.1882155
+overload,25,premium,3 minus 2 youth 0,-0.0763433,-0.1105738,-0.0427193
+overload,25,premium,3 minus 2 youth 10,-0.1297367,-0.1614880,-0.0984587
+overload,25,premium,3 minus 2 change,-0.0533933,-0.0987202,-0.0052757
+overload,25,premium,6 minus 2 youth 0,-0.0822933,-0.1148197,-0.0492896
+overload,25,premium,6 minus 2 youth 10,-0.1412750,-0.1737393,-0.1077899
+overload,25,premium,6 minus 2 change,-0.0589817,-0.1059458,-0.0109069
+overload,25,premium,1 minus -1 youth 0,0.6069600,0.5349293,0.6790223
+overload,25,premium,1 minus -1 youth 10,0.2429100,0.1890270,0.2959815
+overload,25,premium,1 minus -1 change,-0.3640500,-0.4591020,-0.2676885
+overload,40,available,practice at cap -1,0.0116800,0.0084800,0.0150800
+overload,40,available,practice at cap 1,0.0020000,0.0009400,0.0032000
+overload,40,available,practice at cap 2,0.0000000,0.0000000,0.0000000
+overload,40,available,practice at cap 3,0.0000600,0.0000000,0.0001600
+overload,40,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+overload,40,available,2 minus 1 youth 0,0.0022000,0.0011595,0.0034400
+overload,40,available,2 minus 1 youth 10,0.0002000,0.0000400,0.0004000
+overload,40,available,2 minus 1 change,-0.0020000,-0.0032000,-0.0009400
+overload,40,available,3 minus 2 youth 0,-0.0000600,-0.0001600,0.0000000
+overload,40,available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+overload,40,available,3 minus 2 change,0.0000600,0.0000000,0.0001600
+overload,40,available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+overload,40,available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+overload,40,available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+overload,40,available,1 minus -1 youth 0,0.0097000,0.0060800,0.0134000
+overload,40,available,1 minus -1 youth 10,0.0000200,-0.0002800,0.0004000
+overload,40,available,1 minus -1 change,-0.0096800,-0.0133400,-0.0061600
+overload,40,continuous,practice at cap -1,0.6800000,0.5800000,0.7700000
+overload,40,continuous,practice at cap 1,0.2600000,0.1600000,0.3600000
+overload,40,continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+overload,40,continuous,practice at cap 3,0.0400000,0.0100000,0.0800000
+overload,40,continuous,practice at cap 6,0.0200000,0.0000000,0.0500000
+overload,40,continuous,2 minus 1 youth 0,0.3400000,0.2400000,0.4400000
+overload,40,continuous,2 minus 1 youth 10,0.0900000,0.0400000,0.1500000
+overload,40,continuous,2 minus 1 change,-0.2500000,-0.3600000,-0.1400000
+overload,40,continuous,3 minus 2 youth 0,-0.0300000,-0.0800000,0.0100000
+overload,40,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+overload,40,continuous,3 minus 2 change,0.0300000,-0.0100000,0.0800000
+overload,40,continuous,6 minus 2 youth 0,-0.0100000,-0.0400000,0.0200000
+overload,40,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+overload,40,continuous,6 minus 2 change,0.0100000,-0.0200000,0.0400000
+overload,40,continuous,1 minus -1 youth 0,0.4400000,0.3100000,0.5600000
+overload,40,continuous,1 minus -1 youth 10,0.0200000,-0.0700000,0.1100000
+overload,40,continuous,1 minus -1 change,-0.4200000,-0.5500000,-0.2800000
+overload,40,adult_available,practice at cap -1,0.0081000,0.0046400,0.0119805
+overload,40,adult_available,practice at cap 1,-0.0001800,-0.0015800,0.0012400
+overload,40,adult_available,practice at cap 2,-0.0000200,-0.0000600,0.0000000
+overload,40,adult_available,practice at cap 3,0.0000600,0.0000000,0.0001600
+overload,40,adult_available,practice at cap 6,-0.0000200,-0.0000600,0.0000000
+overload,40,adult_available,2 minus 1 youth 0,0.0022000,0.0011600,0.0033800
+overload,40,adult_available,2 minus 1 youth 10,0.0023600,0.0014400,0.0033800
+overload,40,adult_available,2 minus 1 change,0.0001600,-0.0012600,0.0015600
+overload,40,adult_available,3 minus 2 youth 0,-0.0000600,-0.0001600,0.0000000
+overload,40,adult_available,3 minus 2 youth 10,0.0000200,0.0000000,0.0000600
+overload,40,adult_available,3 minus 2 change,0.0000800,0.0000000,0.0001800
+overload,40,adult_available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+overload,40,adult_available,6 minus 2 youth 10,0.0000000,-0.0000600,0.0000600
+overload,40,adult_available,6 minus 2 change,0.0000000,-0.0000600,0.0000600
+overload,40,adult_available,1 minus -1 youth 0,0.0097000,0.0061200,0.0136805
+overload,40,adult_available,1 minus -1 youth 10,0.0014200,-0.0001400,0.0029600
+overload,40,adult_available,1 minus -1 change,-0.0082800,-0.0125205,-0.0044200
+overload,40,adult_continuous,practice at cap -1,0.0800000,-0.0300000,0.1900000
+overload,40,adult_continuous,practice at cap 1,-0.1400000,-0.2700000,-0.0100000
+overload,40,adult_continuous,practice at cap 2,0.0000000,-0.0300000,0.0300000
+overload,40,adult_continuous,practice at cap 3,0.0400000,0.0100000,0.0800000
+overload,40,adult_continuous,practice at cap 6,0.0100000,-0.0200000,0.0500000
+overload,40,adult_continuous,2 minus 1 youth 0,0.3400000,0.2497500,0.4300000
+overload,40,adult_continuous,2 minus 1 youth 10,0.4800000,0.3800000,0.5800000
+overload,40,adult_continuous,2 minus 1 change,0.1400000,0.0100000,0.2700000
+overload,40,adult_continuous,3 minus 2 youth 0,-0.0300000,-0.0800000,0.0100000
+overload,40,adult_continuous,3 minus 2 youth 10,0.0100000,0.0000000,0.0300000
+overload,40,adult_continuous,3 minus 2 change,0.0400000,0.0000000,0.0900000
+overload,40,adult_continuous,6 minus 2 youth 0,-0.0100000,-0.0500000,0.0200000
+overload,40,adult_continuous,6 minus 2 youth 10,0.0000000,-0.0300000,0.0300000
+overload,40,adult_continuous,6 minus 2 change,0.0100000,-0.0300000,0.0600000
+overload,40,adult_continuous,1 minus -1 youth 0,0.4400000,0.3200000,0.5600000
+overload,40,adult_continuous,1 minus -1 youth 10,0.2200000,0.1000000,0.3400000
+overload,40,adult_continuous,1 minus -1 change,-0.2200000,-0.3900000,-0.0600000
+overload,40,output,practice at cap -1,1.1273000,1.0824590,1.1748220
+overload,40,output,practice at cap 1,0.7714800,0.7367595,0.8059015
+overload,40,output,practice at cap 2,0.8481300,0.8163092,0.8821007
+overload,40,output,practice at cap 3,0.8192500,0.7868198,0.8519722
+overload,40,output,practice at cap 6,0.8091700,0.7741090,0.8428056
+overload,40,output,2 minus 1 youth 0,-0.0405200,-0.0785610,-0.0006797
+overload,40,output,2 minus 1 youth 10,0.0361300,0.0057675,0.0665230
+overload,40,output,2 minus 1 change,0.0766500,0.0295377,0.1250110
+overload,40,output,3 minus 2 youth 0,-0.0934467,-0.1276539,-0.0579478
+overload,40,output,3 minus 2 youth 10,-0.1223267,-0.1520602,-0.0938033
+overload,40,output,3 minus 2 change,-0.0288800,-0.0727847,0.0144812
+overload,40,output,6 minus 2 youth 0,-0.0706233,-0.1039434,-0.0361751
+overload,40,output,6 minus 2 youth 10,-0.1095833,-0.1392645,-0.0809362
+overload,40,output,6 minus 2 change,-0.0389600,-0.0860003,0.0048873
+overload,40,output,1 minus -1 youth 0,0.5506400,0.5065790,0.5933635
+overload,40,output,1 minus -1 youth 10,0.1948200,0.1585390,0.2298035
+overload,40,output,1 minus -1 change,-0.3558200,-0.4118425,-0.3012195
+overload,40,premium,practice at cap -1,1.6909500,1.6215795,1.7618107
+overload,40,premium,practice at cap 1,1.1572200,1.1054692,1.2087307
+overload,40,premium,practice at cap 2,0.8540700,0.8159195,0.8916903
+overload,40,premium,practice at cap 3,0.8404533,0.8020199,0.8801222
+overload,40,premium,practice at cap 6,0.8128850,0.7756260,0.8502721
+overload,40,premium,2 minus 1 youth 0,-1.3138000,-1.3711670,-1.2569485
+overload,40,premium,2 minus 1 youth 10,-1.6169500,-1.6599005,-1.5737388
+overload,40,premium,2 minus 1 change,-0.3031500,-0.3673815,-0.2410795
+overload,40,premium,3 minus 2 youth 0,-0.0810133,-0.1252889,-0.0382623
+overload,40,premium,3 minus 2 youth 10,-0.0946300,-0.1269643,-0.0631911
+overload,40,premium,3 minus 2 change,-0.0136167,-0.0627001,0.0365337
+overload,40,premium,6 minus 2 youth 0,-0.0522833,-0.0948182,-0.0099400
+overload,40,premium,6 minus 2 youth 10,-0.0934683,-0.1257868,-0.0619631
+overload,40,premium,6 minus 2 change,-0.0411850,-0.0947958,0.0117928
+overload,40,premium,1 minus -1 youth 0,0.8259600,0.7607370,0.8912723
+overload,40,premium,1 minus -1 youth 10,0.2922300,0.2397285,0.3476715
+overload,40,premium,1 minus -1 change,-0.5337300,-0.6177915,-0.4474118
+refresh,25,available,practice at cap -1,0.1465800,0.1291000,0.1644005
+refresh,25,available,practice at cap 1,0.0426000,0.0350995,0.0502200
+refresh,25,available,practice at cap 2,0.0049400,0.0025600,0.0083000
+refresh,25,available,practice at cap 3,0.0006200,0.0001800,0.0011800
+refresh,25,available,practice at cap 6,0.0006800,0.0002600,0.0011800
+refresh,25,available,2 minus 1 youth 0,0.0524200,0.0445600,0.0603405
+refresh,25,available,2 minus 1 youth 10,0.0147600,0.0120995,0.0175805
+refresh,25,available,2 minus 1 change,-0.0376600,-0.0456205,-0.0295795
+refresh,25,available,3 minus 2 youth 0,0.0043600,0.0020195,0.0076605
+refresh,25,available,3 minus 2 youth 10,0.0000400,-0.0000600,0.0001800
+refresh,25,available,3 minus 2 change,-0.0043200,-0.0076205,-0.0019600
+refresh,25,available,6 minus 2 youth 0,0.0043000,0.0018000,0.0077005
+refresh,25,available,6 minus 2 youth 10,0.0000400,-0.0000600,0.0001800
+refresh,25,available,6 minus 2 change,-0.0042600,-0.0076600,-0.0017600
+refresh,25,available,1 minus -1 youth 0,0.1138000,0.0956580,0.1323020
+refresh,25,available,1 minus -1 youth 10,0.0098200,0.0046990,0.0152005
+refresh,25,available,1 minus -1 change,-0.1039800,-0.1234410,-0.0844795
+refresh,25,continuous,practice at cap -1,0.0400000,0.0100000,0.0800000
+refresh,25,continuous,practice at cap 1,0.0400000,0.0100000,0.0800000
+refresh,25,continuous,practice at cap 2,0.4500000,0.3500000,0.5600000
+refresh,25,continuous,practice at cap 3,0.1900000,0.1100000,0.2800000
+refresh,25,continuous,practice at cap 6,0.1900000,0.1100000,0.2700000
+refresh,25,continuous,2 minus 1 youth 0,0.5100000,0.4100000,0.6100000
+refresh,25,continuous,2 minus 1 youth 10,0.9200000,0.8600000,0.9700000
+refresh,25,continuous,2 minus 1 change,0.4100000,0.2900000,0.5200000
+refresh,25,continuous,3 minus 2 youth 0,0.2700000,0.1400000,0.4000000
+refresh,25,continuous,3 minus 2 youth 10,0.0100000,-0.0400000,0.0600000
+refresh,25,continuous,3 minus 2 change,-0.2600000,-0.3900000,-0.1300000
+refresh,25,continuous,6 minus 2 youth 0,0.2900000,0.1600000,0.4200000
+refresh,25,continuous,6 minus 2 youth 10,0.0300000,-0.0100000,0.0800000
+refresh,25,continuous,6 minus 2 change,-0.2600000,-0.3900000,-0.1200000
+refresh,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+refresh,25,continuous,1 minus -1 youth 10,0.0000000,-0.0500000,0.0500000
+refresh,25,continuous,1 minus -1 change,0.0000000,-0.0500000,0.0500000
+refresh,25,adult_available,practice at cap -1,0.0931200,0.0742200,0.1122800
+refresh,25,adult_available,practice at cap 1,0.0061400,-0.0019810,0.0142805
+refresh,25,adult_available,practice at cap 2,0.0037000,0.0012195,0.0069800
+refresh,25,adult_available,practice at cap 3,0.0002200,-0.0003805,0.0008600
+refresh,25,adult_available,practice at cap 6,0.0006400,0.0002200,0.0011400
+refresh,25,adult_available,2 minus 1 youth 0,0.0524200,0.0450395,0.0599005
+refresh,25,adult_available,2 minus 1 youth 10,0.0499800,0.0446200,0.0554410
+refresh,25,adult_available,2 minus 1 change,-0.0024400,-0.0111805,0.0061000
+refresh,25,adult_available,3 minus 2 youth 0,0.0043600,0.0019600,0.0075000
+refresh,25,adult_available,3 minus 2 youth 10,0.0008800,0.0001800,0.0016800
+refresh,25,adult_available,3 minus 2 change,-0.0034800,-0.0066400,-0.0009800
+refresh,25,adult_available,6 minus 2 youth 0,0.0043000,0.0017795,0.0074805
+refresh,25,adult_available,6 minus 2 youth 10,0.0012400,0.0006200,0.0019800
+refresh,25,adult_available,6 minus 2 change,-0.0030600,-0.0063010,-0.0004600
+refresh,25,adult_available,1 minus -1 youth 0,0.1138000,0.0960200,0.1316000
+refresh,25,adult_available,1 minus -1 youth 10,0.0268200,0.0168195,0.0369600
+refresh,25,adult_available,1 minus -1 change,-0.0869800,-0.1091205,-0.0651595
+refresh,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+refresh,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+refresh,25,adult_continuous,practice at cap 2,0.2000000,0.0800000,0.3200000
+refresh,25,adult_continuous,practice at cap 3,0.0400000,-0.0700000,0.1500000
+refresh,25,adult_continuous,practice at cap 6,0.1700000,0.0900000,0.2600000
+refresh,25,adult_continuous,2 minus 1 youth 0,0.5100000,0.4100000,0.6100000
+refresh,25,adult_continuous,2 minus 1 youth 10,0.7100000,0.6200000,0.8000000
+refresh,25,adult_continuous,2 minus 1 change,0.2000000,0.0800000,0.3200000
+refresh,25,adult_continuous,3 minus 2 youth 0,0.2700000,0.1400000,0.4000000
+refresh,25,adult_continuous,3 minus 2 youth 10,0.1100000,0.0000000,0.2300000
+refresh,25,adult_continuous,3 minus 2 change,-0.1600000,-0.3100000,-0.0100000
+refresh,25,adult_continuous,6 minus 2 youth 0,0.2900000,0.1600000,0.4102500
+refresh,25,adult_continuous,6 minus 2 youth 10,0.2600000,0.1600000,0.3600000
+refresh,25,adult_continuous,6 minus 2 change,-0.0300000,-0.1800000,0.1200000
+refresh,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+refresh,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+refresh,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+refresh,25,output,practice at cap -1,0.7730400,0.7328600,0.8132400
+refresh,25,output,practice at cap 1,0.4924400,0.4607395,0.5242205
+refresh,25,output,practice at cap 2,0.5116000,0.4826795,0.5405520
+refresh,25,output,practice at cap 3,0.4869200,0.4621368,0.5098301
+refresh,25,output,practice at cap 6,0.4786270,0.4558991,0.5015312
+refresh,25,output,2 minus 1 youth 0,0.1581000,0.1289377,0.1881737
+refresh,25,output,2 minus 1 youth 10,0.1772600,0.1501797,0.2029915
+refresh,25,output,2 minus 1 change,0.0191600,-0.0231958,0.0586930
+refresh,25,output,3 minus 2 youth 0,-0.0272300,-0.0518364,-0.0019586
+refresh,25,output,3 minus 2 youth 10,-0.0519100,-0.0758669,-0.0278599
+refresh,25,output,3 minus 2 change,-0.0246800,-0.0587660,0.0089038
+refresh,25,output,6 minus 2 youth 0,-0.0524577,-0.0779917,-0.0273363
+refresh,25,output,6 minus 2 youth 10,-0.0854307,-0.1087639,-0.0626743
+refresh,25,output,6 minus 2 change,-0.0329730,-0.0678640,0.0008364
+refresh,25,output,1 minus -1 youth 0,0.4451200,0.4083595,0.4829405
+refresh,25,output,1 minus -1 youth 10,0.1645200,0.1343975,0.1962005
+refresh,25,output,1 minus -1 change,-0.2806000,-0.3302025,-0.2322135
+refresh,25,premium,practice at cap -1,1.1595600,1.1000640,1.2210637
+refresh,25,premium,practice at cap 1,0.7386600,0.6896085,0.7869615
+refresh,25,premium,practice at cap 2,0.5078200,0.4788982,0.5375310
+refresh,25,premium,practice at cap 3,0.4947767,0.4684652,0.5219436
+refresh,25,premium,practice at cap 6,0.4824930,0.4591814,0.5053579
+refresh,25,premium,2 minus 1 youth 0,-0.5870600,-0.6266505,-0.5470272
+refresh,25,premium,2 minus 1 youth 10,-0.8179000,-0.8524715,-0.7815685
+refresh,25,premium,2 minus 1 change,-0.2308400,-0.2836908,-0.1744385
+refresh,25,premium,3 minus 2 youth 0,-0.0393433,-0.0675368,-0.0109895
+refresh,25,premium,3 minus 2 youth 10,-0.0523867,-0.0753768,-0.0284126
+refresh,25,premium,3 minus 2 change,-0.0130433,-0.0491142,0.0247014
+refresh,25,premium,6 minus 2 youth 0,-0.0628640,-0.0898302,-0.0343848
+refresh,25,premium,6 minus 2 youth 10,-0.0881910,-0.1103817,-0.0651853
+refresh,25,premium,6 minus 2 change,-0.0253270,-0.0596396,0.0092193
+refresh,25,premium,1 minus -1 youth 0,0.6676800,0.6116325,0.7263307
+refresh,25,premium,1 minus -1 youth 10,0.2467800,0.2000392,0.2917207
+refresh,25,premium,1 minus -1 change,-0.4209000,-0.4982453,-0.3467955
+refresh,40,available,practice at cap -1,0.0090800,0.0061600,0.0125400
+refresh,40,available,practice at cap 1,0.0024600,0.0012595,0.0038400
+refresh,40,available,practice at cap 2,0.0000000,0.0000000,0.0000000
+refresh,40,available,practice at cap 3,0.0000000,0.0000000,0.0000000
+refresh,40,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+refresh,40,available,2 minus 1 youth 0,0.0028800,0.0016800,0.0042400
+refresh,40,available,2 minus 1 youth 10,0.0004200,0.0000200,0.0010400
+refresh,40,available,2 minus 1 change,-0.0024600,-0.0038400,-0.0012595
+refresh,40,available,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+refresh,40,available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,available,3 minus 2 change,0.0000000,0.0000000,0.0000000
+refresh,40,available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+refresh,40,available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+refresh,40,available,1 minus -1 youth 0,0.0065600,0.0033600,0.0103000
+refresh,40,available,1 minus -1 youth 10,-0.0000600,-0.0007600,0.0004600
+refresh,40,available,1 minus -1 change,-0.0066200,-0.0103805,-0.0033000
+refresh,40,continuous,practice at cap -1,0.6100000,0.5100000,0.7100000
+refresh,40,continuous,practice at cap 1,0.3400000,0.2300000,0.4500000
+refresh,40,continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+refresh,40,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+refresh,40,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+refresh,40,continuous,2 minus 1 youth 0,0.3900000,0.3000000,0.4800000
+refresh,40,continuous,2 minus 1 youth 10,0.0600000,0.0200000,0.1100000
+refresh,40,continuous,2 minus 1 change,-0.3300000,-0.4400000,-0.2200000
+refresh,40,continuous,3 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+refresh,40,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,continuous,3 minus 2 change,-0.0100000,-0.0300000,0.0000000
+refresh,40,continuous,6 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+refresh,40,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,continuous,6 minus 2 change,-0.0100000,-0.0300000,0.0000000
+refresh,40,continuous,1 minus -1 youth 0,0.3600000,0.2400000,0.4800000
+refresh,40,continuous,1 minus -1 youth 10,0.0900000,0.0100000,0.1800000
+refresh,40,continuous,1 minus -1 change,-0.2700000,-0.4100000,-0.1300000
+refresh,40,adult_available,practice at cap -1,0.0047200,0.0013400,0.0082805
+refresh,40,adult_available,practice at cap 1,0.0009800,-0.0005805,0.0025800
+refresh,40,adult_available,practice at cap 2,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,practice at cap 3,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,practice at cap 6,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,2 minus 1 youth 0,0.0028800,0.0016600,0.0042800
+refresh,40,adult_available,2 minus 1 youth 10,0.0019000,0.0010400,0.0029400
+refresh,40,adult_available,2 minus 1 change,-0.0009800,-0.0025800,0.0005805
+refresh,40,adult_available,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,3 minus 2 change,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+refresh,40,adult_available,1 minus -1 youth 0,0.0065600,0.0032800,0.0100200
+refresh,40,adult_available,1 minus -1 youth 10,0.0028200,0.0009600,0.0049200
+refresh,40,adult_available,1 minus -1 change,-0.0037400,-0.0075400,0.0000000
+refresh,40,adult_continuous,practice at cap -1,0.1700000,0.0600000,0.2802500
+refresh,40,adult_continuous,practice at cap 1,-0.0200000,-0.1400000,0.1000000
+refresh,40,adult_continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+refresh,40,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+refresh,40,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+refresh,40,adult_continuous,2 minus 1 youth 0,0.3900000,0.3000000,0.4900000
+refresh,40,adult_continuous,2 minus 1 youth 10,0.4200000,0.3200000,0.5200000
+refresh,40,adult_continuous,2 minus 1 change,0.0300000,-0.0900000,0.1600000
+refresh,40,adult_continuous,3 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+refresh,40,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,adult_continuous,3 minus 2 change,-0.0100000,-0.0300000,0.0000000
+refresh,40,adult_continuous,6 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+refresh,40,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+refresh,40,adult_continuous,6 minus 2 change,-0.0100000,-0.0300000,0.0000000
+refresh,40,adult_continuous,1 minus -1 youth 0,0.3600000,0.2400000,0.4900000
+refresh,40,adult_continuous,1 minus -1 youth 10,0.1700000,0.0200000,0.3200000
+refresh,40,adult_continuous,1 minus -1 change,-0.1900000,-0.3600000,-0.0200000
+refresh,40,output,practice at cap -1,1.1359800,1.0846780,1.1864810
+refresh,40,output,practice at cap 1,0.7997800,0.7591185,0.8407215
+refresh,40,output,practice at cap 2,0.7904200,0.7604500,0.8206703
+refresh,40,output,practice at cap 3,0.7979333,0.7702690,0.8257775
+refresh,40,output,practice at cap 6,0.7852657,0.7585249,0.8120092
+refresh,40,output,2 minus 1 youth 0,0.0933600,0.0563560,0.1317025
+refresh,40,output,2 minus 1 youth 10,0.0840000,0.0514783,0.1152825
+refresh,40,output,2 minus 1 change,-0.0093600,-0.0585577,0.0380408
+refresh,40,output,3 minus 2 youth 0,-0.0861667,-0.1128968,-0.0598719
+refresh,40,output,3 minus 2 youth 10,-0.0786533,-0.1058408,-0.0524423
+refresh,40,output,3 minus 2 change,0.0075133,-0.0291403,0.0447447
+refresh,40,output,6 minus 2 youth 0,-0.1013833,-0.1314953,-0.0720373
+refresh,40,output,6 minus 2 youth 10,-0.1065377,-0.1329277,-0.0799620
+refresh,40,output,6 minus 2 change,-0.0051543,-0.0419617,0.0330343
+refresh,40,output,1 minus -1 youth 0,0.5847400,0.5336395,0.6341415
+refresh,40,output,1 minus -1 youth 10,0.2485400,0.2097180,0.2884610
+refresh,40,output,1 minus -1 change,-0.3362000,-0.3992655,-0.2726515
+refresh,40,premium,practice at cap -1,1.7039700,1.6281262,1.7783400
+refresh,40,premium,practice at cap 1,1.1996700,1.1411363,1.2574508
+refresh,40,premium,practice at cap 2,0.7945600,0.7605700,0.8291312
+refresh,40,premium,practice at cap 3,0.8017833,0.7708983,0.8338074
+refresh,40,premium,practice at cap 6,0.7947983,0.7666777,0.8232340
+refresh,40,premium,2 minus 1 youth 0,-1.2828600,-1.3355710,-1.2276285
+refresh,40,premium,2 minus 1 youth 10,-1.6879700,-1.7322317,-1.6426887
+refresh,40,premium,2 minus 1 change,-0.4051100,-0.4706030,-0.3385178
+refresh,40,premium,3 minus 2 youth 0,-0.0882433,-0.1215992,-0.0556757
+refresh,40,premium,3 minus 2 youth 10,-0.0810200,-0.1126811,-0.0510443
+refresh,40,premium,3 minus 2 change,0.0072233,-0.0363416,0.0512091
+refresh,40,premium,6 minus 2 youth 0,-0.1093377,-0.1435184,-0.0747287
+refresh,40,premium,6 minus 2 youth 10,-0.1090993,-0.1388166,-0.0793942
+refresh,40,premium,6 minus 2 change,0.0002383,-0.0410420,0.0421265
+refresh,40,premium,1 minus -1 youth 0,0.8771100,0.8006093,0.9544523
+refresh,40,premium,1 minus -1 youth 10,0.3728100,0.3132600,0.4320960
+refresh,40,premium,1 minus -1 change,-0.5043000,-0.6007012,-0.4118378
+severe,25,available,practice at cap -1,0.0403400,0.0334795,0.0470405
+severe,25,available,practice at cap 1,0.0450800,0.0351790,0.0552005
+severe,25,available,practice at cap 2,0.0757200,0.0620785,0.0898210
+severe,25,available,practice at cap 3,0.0735200,0.0596990,0.0868805
+severe,25,available,practice at cap 6,0.0761000,0.0634195,0.0890400
+severe,25,available,2 minus 1 youth 0,0.0321800,0.0228795,0.0417600
+severe,25,available,2 minus 1 youth 10,0.0628200,0.0505400,0.0755010
+severe,25,available,2 minus 1 change,0.0306400,0.0137800,0.0475210
+severe,25,available,3 minus 2 youth 0,0.0031800,-0.0064805,0.0133005
+severe,25,available,3 minus 2 youth 10,0.0009800,-0.0148805,0.0172005
+severe,25,available,3 minus 2 change,-0.0022000,-0.0213205,0.0164205
+severe,25,available,6 minus 2 youth 0,0.0059200,-0.0046805,0.0169805
+severe,25,available,6 minus 2 youth 10,0.0063000,-0.0086205,0.0215405
+severe,25,available,6 minus 2 change,0.0003800,-0.0175605,0.0193840
+severe,25,available,1 minus -1 youth 0,0.0454000,0.0385800,0.0519000
+severe,25,available,1 minus -1 youth 10,0.0501400,0.0396190,0.0606605
+severe,25,available,1 minus -1 change,0.0047400,-0.0073410,0.0168400
+severe,25,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+severe,25,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+severe,25,continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+severe,25,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+severe,25,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+severe,25,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+severe,25,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,25,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+severe,25,adult_available,practice at cap -1,-0.0061200,-0.0106605,-0.0017800
+severe,25,adult_available,practice at cap 1,-0.0179000,-0.0260005,-0.0093195
+severe,25,adult_available,practice at cap 2,-0.0120000,-0.0225005,-0.0017390
+severe,25,adult_available,practice at cap 3,-0.0148400,-0.0261410,-0.0037585
+severe,25,adult_available,practice at cap 6,-0.0152400,-0.0254405,-0.0054200
+severe,25,adult_available,2 minus 1 youth 0,0.0321800,0.0226995,0.0417200
+severe,25,adult_available,2 minus 1 youth 10,0.0380800,0.0287395,0.0469405
+severe,25,adult_available,2 minus 1 change,0.0059000,-0.0085200,0.0199600
+severe,25,adult_available,3 minus 2 youth 0,0.0031800,-0.0063800,0.0128205
+severe,25,adult_available,3 minus 2 youth 10,0.0003400,-0.0107005,0.0113605
+severe,25,adult_available,3 minus 2 change,-0.0028400,-0.0171800,0.0117205
+severe,25,adult_available,6 minus 2 youth 0,0.0059200,-0.0044400,0.0169400
+severe,25,adult_available,6 minus 2 youth 10,0.0026800,-0.0073805,0.0129025
+severe,25,adult_available,6 minus 2 change,-0.0032400,-0.0176010,0.0112205
+severe,25,adult_available,1 minus -1 youth 0,0.0454000,0.0388400,0.0518005
+severe,25,adult_available,1 minus -1 youth 10,0.0336200,0.0272195,0.0398200
+severe,25,adult_available,1 minus -1 change,-0.0117800,-0.0213805,-0.0020595
+severe,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+severe,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+severe,25,output,practice at cap -1,0.0403400,0.0333995,0.0471405
+severe,25,output,practice at cap 1,0.0454400,0.0350800,0.0554405
+severe,25,output,practice at cap 2,0.0588800,0.0479987,0.0701202
+severe,25,output,practice at cap 3,0.0562033,0.0452490,0.0669806
+severe,25,output,practice at cap 6,0.0569333,0.0470900,0.0668538
+severe,25,output,2 minus 1 youth 0,0.0077500,-0.0006900,0.0164003
+severe,25,output,2 minus 1 youth 10,0.0211900,0.0104100,0.0323305
+severe,25,output,2 minus 1 change,0.0134400,-0.0014403,0.0284905
+severe,25,output,3 minus 2 youth 0,0.0042400,-0.0038102,0.0123610
+severe,25,output,3 minus 2 youth 10,0.0015633,-0.0119410,0.0149036
+severe,25,output,3 minus 2 change,-0.0026767,-0.0180041,0.0123211
+severe,25,output,6 minus 2 youth 0,0.0064600,-0.0018503,0.0148702
+severe,25,output,6 minus 2 youth 10,0.0045133,-0.0069634,0.0162635
+severe,25,output,6 minus 2 change,-0.0019467,-0.0162083,0.0120573
+severe,25,output,1 minus -1 youth 0,0.0456000,0.0387000,0.0521810
+severe,25,output,1 minus -1 youth 10,0.0507000,0.0401790,0.0612805
+severe,25,output,1 minus -1 change,0.0051000,-0.0070405,0.0172205
+severe,25,premium,practice at cap -1,0.0605100,0.0500992,0.0704100
+severe,25,premium,practice at cap 1,0.0681600,0.0530392,0.0832808
+severe,25,premium,practice at cap 2,0.0778900,0.0628998,0.0935617
+severe,25,premium,practice at cap 3,0.0733000,0.0585887,0.0879743
+severe,25,premium,practice at cap 6,0.0729333,0.0601694,0.0860414
+severe,25,premium,2 minus 1 youth 0,-0.0019800,-0.0144003,0.0102205
+severe,25,premium,2 minus 1 youth 10,0.0077500,-0.0080605,0.0238207
+severe,25,premium,2 minus 1 change,0.0097300,-0.0113217,0.0310000
+severe,25,premium,3 minus 2 youth 0,0.0069300,-0.0039902,0.0177410
+severe,25,premium,3 minus 2 youth 10,0.0023400,-0.0162543,0.0199468
+severe,25,premium,3 minus 2 change,-0.0045900,-0.0255243,0.0148901
+severe,25,premium,6 minus 2 youth 0,0.0101900,-0.0006302,0.0214702
+severe,25,premium,6 minus 2 youth 10,0.0052333,-0.0107543,0.0209567
+severe,25,premium,6 minus 2 change,-0.0049567,-0.0238936,0.0139772
+severe,25,premium,1 minus -1 youth 0,0.0684000,0.0584692,0.0783600
+severe,25,premium,1 minus -1 youth 10,0.0760500,0.0601200,0.0924607
+severe,25,premium,1 minus -1 change,0.0076500,-0.0109508,0.0263700
+severe,40,available,practice at cap -1,0.1375400,0.1227400,0.1519400
+severe,40,available,practice at cap 1,0.1305200,0.1157000,0.1448800
+severe,40,available,practice at cap 2,0.1500000,0.1333595,0.1677405
+severe,40,available,practice at cap 3,0.1429600,0.1244595,0.1605205
+severe,40,available,practice at cap 6,0.1358800,0.1164000,0.1552050
+severe,40,available,2 minus 1 youth 0,0.0727000,0.0562395,0.0889605
+severe,40,available,2 minus 1 youth 10,0.0921800,0.0734995,0.1113200
+severe,40,available,2 minus 1 change,0.0194800,-0.0033010,0.0433000
+severe,40,available,3 minus 2 youth 0,0.0096200,-0.0080805,0.0266210
+severe,40,available,3 minus 2 youth 10,0.0025800,-0.0152205,0.0205220
+severe,40,available,3 minus 2 change,-0.0070400,-0.0340805,0.0194400
+severe,40,available,6 minus 2 youth 0,0.0127800,-0.0043815,0.0296205
+severe,40,available,6 minus 2 youth 10,-0.0013400,-0.0200415,0.0183615
+severe,40,available,6 minus 2 change,-0.0141200,-0.0407020,0.0125020
+severe,40,available,1 minus -1 youth 0,0.1291600,0.1127800,0.1447610
+severe,40,available,1 minus -1 youth 10,0.1221400,0.1059200,0.1386010
+severe,40,available,1 minus -1 change,-0.0070200,-0.0256815,0.0121005
+severe,40,continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+severe,40,continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+severe,40,continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+severe,40,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+severe,40,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+severe,40,continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+severe,40,continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,40,continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,40,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+severe,40,adult_available,practice at cap -1,-0.0409200,-0.0522410,-0.0297200
+severe,40,adult_available,practice at cap 1,-0.0466800,-0.0597205,-0.0333995
+severe,40,adult_available,practice at cap 2,-0.0347600,-0.0510005,-0.0181800
+severe,40,adult_available,practice at cap 3,-0.0370800,-0.0540600,-0.0209795
+severe,40,adult_available,practice at cap 6,-0.0527400,-0.0724805,-0.0337190
+severe,40,adult_available,2 minus 1 youth 0,0.0727000,0.0564795,0.0890800
+severe,40,adult_available,2 minus 1 youth 10,0.0846200,0.0686200,0.1007210
+severe,40,adult_available,2 minus 1 change,0.0119200,-0.0100405,0.0339825
+severe,40,adult_available,3 minus 2 youth 0,0.0096200,-0.0076815,0.0270600
+severe,40,adult_available,3 minus 2 youth 10,0.0073000,-0.0081605,0.0223010
+severe,40,adult_available,3 minus 2 change,-0.0023200,-0.0283015,0.0223010
+severe,40,adult_available,6 minus 2 youth 0,0.0127800,-0.0041430,0.0304205
+severe,40,adult_available,6 minus 2 youth 10,-0.0052000,-0.0215405,0.0114805
+severe,40,adult_available,6 minus 2 change,-0.0179800,-0.0449005,0.0077620
+severe,40,adult_available,1 minus -1 youth 0,0.1291600,0.1135195,0.1449015
+severe,40,adult_available,1 minus -1 youth 10,0.1234000,0.1113590,0.1353405
+severe,40,adult_available,1 minus -1 change,-0.0057600,-0.0214800,0.0097210
+severe,40,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,practice at cap 2,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,2 minus 1 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,2 minus 1 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,2 minus 1 change,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,3 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,6 minus 2 change,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+severe,40,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+severe,40,output,practice at cap -1,0.1485600,0.1326395,0.1640205
+severe,40,output,practice at cap 1,0.1491400,0.1314995,0.1663820
+severe,40,output,practice at cap 2,0.1567800,0.1392790,0.1746102
+severe,40,output,practice at cap 3,0.1473333,0.1284598,0.1655001
+severe,40,output,practice at cap 6,0.1466550,0.1248755,0.1673299
+severe,40,output,2 minus 1 youth 0,0.0216500,0.0054798,0.0372502
+severe,40,output,2 minus 1 youth 10,0.0292900,0.0071093,0.0517810
+severe,40,output,2 minus 1 change,0.0076400,-0.0174407,0.0339310
+severe,40,output,3 minus 2 youth 0,0.0080000,-0.0086707,0.0240900
+severe,40,output,3 minus 2 youth 10,-0.0014467,-0.0219076,0.0179042
+severe,40,output,3 minus 2 change,-0.0094467,-0.0372010,0.0168850
+severe,40,output,6 minus 2 youth 0,0.0105700,-0.0064503,0.0284625
+severe,40,output,6 minus 2 youth 10,0.0004450,-0.0209770,0.0214318
+severe,40,output,6 minus 2 change,-0.0101250,-0.0396773,0.0173301
+severe,40,output,1 minus -1 youth 0,0.1344600,0.1178395,0.1512605
+severe,40,output,1 minus -1 youth 10,0.1350400,0.1153785,0.1544410
+severe,40,output,1 minus -1 change,0.0005800,-0.0211805,0.0225210
+severe,40,premium,practice at cap -1,0.2228400,0.1987200,0.2460008
+severe,40,premium,practice at cap 1,0.2237100,0.1984500,0.2504407
+severe,40,premium,practice at cap 2,0.2140200,0.1895663,0.2389705
+severe,40,premium,practice at cap 3,0.1997133,0.1738399,0.2247669
+severe,40,premium,practice at cap 6,0.2025050,0.1728344,0.2325035
+severe,40,premium,2 minus 1 youth 0,-0.0038600,-0.0268003,0.0192300
+severe,40,premium,2 minus 1 youth 10,-0.0135500,-0.0461505,0.0195407
+severe,40,premium,2 minus 1 change,-0.0096900,-0.0468220,0.0263107
+severe,40,premium,3 minus 2 youth 0,0.0098200,-0.0128705,0.0322610
+severe,40,premium,3 minus 2 youth 10,-0.0044867,-0.0330837,0.0230403
+severe,40,premium,3 minus 2 change,-0.0143067,-0.0515996,0.0216233
+severe,40,premium,6 minus 2 youth 0,0.0127500,-0.0112805,0.0373205
+severe,40,premium,6 minus 2 youth 10,0.0012350,-0.0286452,0.0307380
+severe,40,premium,6 minus 2 change,-0.0115150,-0.0515840,0.0267586
+severe,40,premium,1 minus -1 youth 0,0.2016900,0.1766670,0.2271315
+severe,40,premium,1 minus -1 youth 10,0.2025600,0.1733385,0.2325900
+severe,40,premium,1 minus -1 change,0.0008700,-0.0320100,0.0339315
+switch,25,available,practice at cap -1,0.1465800,0.1290990,0.1643000
+switch,25,available,practice at cap 1,0.0531200,0.0442600,0.0620205
+switch,25,available,practice at cap 2,0.0038600,0.0023800,0.0054800
+switch,25,available,practice at cap 3,0.0006800,0.0000400,0.0016005
+switch,25,available,practice at cap 6,0.0002400,0.0000400,0.0005000
+switch,25,available,2 minus 1 youth 0,0.0633200,0.0543000,0.0726810
+switch,25,available,2 minus 1 youth 10,0.0140600,0.0106400,0.0177805
+switch,25,available,2 minus 1 change,-0.0492600,-0.0583000,-0.0402995
+switch,25,available,3 minus 2 youth 0,0.0034200,0.0016200,0.0053000
+switch,25,available,3 minus 2 youth 10,0.0002400,0.0000200,0.0005400
+switch,25,available,3 minus 2 change,-0.0031800,-0.0050205,-0.0014200
+switch,25,available,6 minus 2 youth 0,0.0038600,0.0023800,0.0054800
+switch,25,available,6 minus 2 youth 10,0.0002400,0.0000200,0.0005400
+switch,25,available,6 minus 2 change,-0.0036200,-0.0052405,-0.0021400
+switch,25,available,1 minus -1 youth 0,0.1038000,0.0852595,0.1219205
+switch,25,available,1 minus -1 youth 10,0.0103400,0.0041795,0.0166605
+switch,25,available,1 minus -1 change,-0.0934600,-0.1131005,-0.0741995
+switch,25,continuous,practice at cap -1,0.0400000,0.0100000,0.0800000
+switch,25,continuous,practice at cap 1,0.0500000,0.0100000,0.1000000
+switch,25,continuous,practice at cap 2,0.3900000,0.2800000,0.4900000
+switch,25,continuous,practice at cap 3,0.0600000,0.0000000,0.1300000
+switch,25,continuous,practice at cap 6,0.0500000,0.0100000,0.1000000
+switch,25,continuous,2 minus 1 youth 0,0.5600000,0.4600000,0.6600000
+switch,25,continuous,2 minus 1 youth 10,0.9000000,0.8400000,0.9500000
+switch,25,continuous,2 minus 1 change,0.3400000,0.2300000,0.4500000
+switch,25,continuous,3 minus 2 youth 0,0.3400000,0.2200000,0.4600000
+switch,25,continuous,3 minus 2 youth 10,0.0100000,-0.0400000,0.0600000
+switch,25,continuous,3 minus 2 change,-0.3300000,-0.4500000,-0.2000000
+switch,25,continuous,6 minus 2 youth 0,0.3900000,0.2800000,0.5000000
+switch,25,continuous,6 minus 2 youth 10,0.0500000,0.0100000,0.1000000
+switch,25,continuous,6 minus 2 change,-0.3400000,-0.4500000,-0.2300000
+switch,25,continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+switch,25,continuous,1 minus -1 youth 10,0.0100000,-0.0400000,0.0600000
+switch,25,continuous,1 minus -1 change,0.0100000,-0.0400000,0.0600000
+switch,25,adult_available,practice at cap -1,0.0931200,0.0739380,0.1122000
+switch,25,adult_available,practice at cap 1,0.0170000,0.0079200,0.0266400
+switch,25,adult_available,practice at cap 2,0.0026000,0.0009600,0.0043805
+switch,25,adult_available,practice at cap 3,0.0003600,-0.0003800,0.0013200
+switch,25,adult_available,practice at cap 6,0.0001200,-0.0002400,0.0004400
+switch,25,adult_available,2 minus 1 youth 0,0.0633200,0.0547200,0.0726200
+switch,25,adult_available,2 minus 1 youth 10,0.0489200,0.0423795,0.0559400
+switch,25,adult_available,2 minus 1 change,-0.0144000,-0.0243005,-0.0051200
+switch,25,adult_available,3 minus 2 youth 0,0.0034200,0.0016600,0.0052600
+switch,25,adult_available,3 minus 2 youth 10,0.0011800,0.0004000,0.0020000
+switch,25,adult_available,3 minus 2 change,-0.0022400,-0.0042605,-0.0003000
+switch,25,adult_available,6 minus 2 youth 0,0.0038600,0.0024000,0.0055005
+switch,25,adult_available,6 minus 2 youth 10,0.0013800,0.0006400,0.0021600
+switch,25,adult_available,6 minus 2 change,-0.0024800,-0.0043000,-0.0008200
+switch,25,adult_available,1 minus -1 youth 0,0.1038000,0.0859395,0.1218410
+switch,25,adult_available,1 minus -1 youth 10,0.0276800,0.0173395,0.0387005
+switch,25,adult_available,1 minus -1 change,-0.0761200,-0.0981405,-0.0543985
+switch,25,adult_continuous,practice at cap -1,0.0000000,0.0000000,0.0000000
+switch,25,adult_continuous,practice at cap 1,0.0000000,0.0000000,0.0000000
+switch,25,adult_continuous,practice at cap 2,0.1200000,-0.0200000,0.2600000
+switch,25,adult_continuous,practice at cap 3,-0.0100000,-0.0900000,0.0700000
+switch,25,adult_continuous,practice at cap 6,0.0400000,0.0000000,0.0900000
+switch,25,adult_continuous,2 minus 1 youth 0,0.5600000,0.4600000,0.6600000
+switch,25,adult_continuous,2 minus 1 youth 10,0.6800000,0.5900000,0.7700000
+switch,25,adult_continuous,2 minus 1 change,0.1200000,-0.0200000,0.2600000
+switch,25,adult_continuous,3 minus 2 youth 0,0.3400000,0.2200000,0.4500000
+switch,25,adult_continuous,3 minus 2 youth 10,0.2100000,0.1000000,0.3200000
+switch,25,adult_continuous,3 minus 2 change,-0.1300000,-0.3000000,0.0400000
+switch,25,adult_continuous,6 minus 2 youth 0,0.3900000,0.2800000,0.5000000
+switch,25,adult_continuous,6 minus 2 youth 10,0.3100000,0.2200000,0.4000000
+switch,25,adult_continuous,6 minus 2 change,-0.0800000,-0.2300000,0.0800000
+switch,25,adult_continuous,1 minus -1 youth 0,0.0000000,0.0000000,0.0000000
+switch,25,adult_continuous,1 minus -1 youth 10,0.0000000,0.0000000,0.0000000
+switch,25,adult_continuous,1 minus -1 change,0.0000000,0.0000000,0.0000000
+switch,25,output,practice at cap -1,0.7730400,0.7336540,0.8140620
+switch,25,output,practice at cap 1,0.5384600,0.5037365,0.5731605
+switch,25,output,practice at cap 2,0.5175500,0.4927393,0.5420700
+switch,25,output,practice at cap 3,0.4990833,0.4724833,0.5258228
+switch,25,output,practice at cap 6,0.4819767,0.4633936,0.5012593
+switch,25,output,2 minus 1 youth 0,0.2237100,0.1954680,0.2532520
+switch,25,output,2 minus 1 youth 10,0.2028000,0.1752388,0.2299615
+switch,25,output,2 minus 1 change,-0.0209100,-0.0630410,0.0205505
+switch,25,output,3 minus 2 youth 0,-0.0200100,-0.0439946,0.0041901
+switch,25,output,3 minus 2 youth 10,-0.0384767,-0.0601240,-0.0174292
+switch,25,output,3 minus 2 change,-0.0184667,-0.0492552,0.0138268
+switch,25,output,6 minus 2 youth 0,-0.0212233,-0.0412920,-0.0015605
+switch,25,output,6 minus 2 youth 10,-0.0567967,-0.0787391,-0.0349640
+switch,25,output,6 minus 2 change,-0.0355733,-0.0644950,-0.0060253
+switch,25,output,1 minus -1 youth 0,0.3998600,0.3600395,0.4395010
+switch,25,output,1 minus -1 youth 10,0.1652800,0.1283975,0.2025420
+switch,25,output,1 minus -1 change,-0.2345800,-0.2883840,-0.1808175
+switch,25,premium,practice at cap -1,1.1595600,1.1002485,1.2202830
+switch,25,premium,practice at cap 1,0.8076900,0.7542870,0.8577660
+switch,25,premium,practice at cap 2,0.5255700,0.5007595,0.5506310
+switch,25,premium,practice at cap 3,0.5080567,0.4806950,0.5358403
+switch,25,premium,practice at cap 6,0.4894893,0.4702578,0.5089988
+switch,25,premium,2 minus 1 youth 0,-0.5279300,-0.5693105,-0.4874283
+switch,25,premium,2 minus 1 youth 10,-0.8100500,-0.8489105,-0.7705375
+switch,25,premium,2 minus 1 change,-0.2821200,-0.3379105,-0.2248270
+switch,25,premium,3 minus 2 youth 0,-0.0338467,-0.0595267,-0.0077862
+switch,25,premium,3 minus 2 youth 10,-0.0513600,-0.0733701,-0.0287797
+switch,25,premium,3 minus 2 change,-0.0175133,-0.0497584,0.0155072
+switch,25,premium,6 minus 2 youth 0,-0.0311660,-0.0529071,-0.0093664
+switch,25,premium,6 minus 2 youth 10,-0.0672467,-0.0889788,-0.0432691
+switch,25,premium,6 minus 2 change,-0.0360807,-0.0668221,-0.0053858
+switch,25,premium,1 minus -1 youth 0,0.5997900,0.5405655,0.6619942
+switch,25,premium,1 minus -1 youth 10,0.2479200,0.1935210,0.3043808
+switch,25,premium,1 minus -1 change,-0.3518700,-0.4356308,-0.2717985
+switch,40,available,practice at cap -1,0.0090800,0.0061800,0.0124605
+switch,40,available,practice at cap 1,0.0007600,0.0000800,0.0014200
+switch,40,available,practice at cap 2,0.0000000,0.0000000,0.0000000
+switch,40,available,practice at cap 3,0.0000000,0.0000000,0.0000000
+switch,40,available,practice at cap 6,0.0000000,0.0000000,0.0000000
+switch,40,available,2 minus 1 youth 0,0.0012000,0.0007200,0.0017400
+switch,40,available,2 minus 1 youth 10,0.0004400,0.0001000,0.0008800
+switch,40,available,2 minus 1 change,-0.0007600,-0.0014200,-0.0000800
+switch,40,available,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+switch,40,available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,available,3 minus 2 change,0.0000000,0.0000000,0.0000000
+switch,40,available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+switch,40,available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+switch,40,available,1 minus -1 youth 0,0.0082400,0.0052600,0.0116400
+switch,40,available,1 minus -1 youth 10,-0.0000800,-0.0005805,0.0003800
+switch,40,available,1 minus -1 change,-0.0083200,-0.0117205,-0.0053000
+switch,40,continuous,practice at cap -1,0.6100000,0.5100000,0.7100000
+switch,40,continuous,practice at cap 1,0.3300000,0.2200000,0.4400000
+switch,40,continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+switch,40,continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+switch,40,continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+switch,40,continuous,2 minus 1 youth 0,0.4200000,0.3200000,0.5200000
+switch,40,continuous,2 minus 1 youth 10,0.1000000,0.0500000,0.1600000
+switch,40,continuous,2 minus 1 change,-0.3200000,-0.4400000,-0.2000000
+switch,40,continuous,3 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+switch,40,continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,continuous,3 minus 2 change,-0.0100000,-0.0300000,0.0000000
+switch,40,continuous,6 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+switch,40,continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,continuous,6 minus 2 change,-0.0100000,-0.0300000,0.0000000
+switch,40,continuous,1 minus -1 youth 0,0.3300000,0.2100000,0.4500000
+switch,40,continuous,1 minus -1 youth 10,0.0500000,-0.0400000,0.1400000
+switch,40,continuous,1 minus -1 change,-0.2800000,-0.4300000,-0.1300000
+switch,40,adult_available,practice at cap -1,0.0047200,0.0012795,0.0084000
+switch,40,adult_available,practice at cap 1,-0.0010200,-0.0022600,0.0001000
+switch,40,adult_available,practice at cap 2,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,practice at cap 3,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,practice at cap 6,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,2 minus 1 youth 0,0.0012000,0.0007000,0.0017400
+switch,40,adult_available,2 minus 1 youth 10,0.0022200,0.0013200,0.0032800
+switch,40,adult_available,2 minus 1 change,0.0010200,-0.0001000,0.0022600
+switch,40,adult_available,3 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,3 minus 2 change,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,6 minus 2 youth 0,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,6 minus 2 change,0.0000000,0.0000000,0.0000000
+switch,40,adult_available,1 minus -1 youth 0,0.0082400,0.0052000,0.0115800
+switch,40,adult_available,1 minus -1 youth 10,0.0025000,0.0009600,0.0041400
+switch,40,adult_available,1 minus -1 change,-0.0057400,-0.0094800,-0.0022600
+switch,40,adult_continuous,practice at cap -1,0.1700000,0.0600000,0.2800000
+switch,40,adult_continuous,practice at cap 1,-0.0800000,-0.2100000,0.0500000
+switch,40,adult_continuous,practice at cap 2,0.0100000,0.0000000,0.0300000
+switch,40,adult_continuous,practice at cap 3,0.0000000,0.0000000,0.0000000
+switch,40,adult_continuous,practice at cap 6,0.0000000,0.0000000,0.0000000
+switch,40,adult_continuous,2 minus 1 youth 0,0.4200000,0.3200000,0.5200000
+switch,40,adult_continuous,2 minus 1 youth 10,0.5100000,0.4100000,0.6100000
+switch,40,adult_continuous,2 minus 1 change,0.0900000,-0.0400000,0.2202500
+switch,40,adult_continuous,3 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+switch,40,adult_continuous,3 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,adult_continuous,3 minus 2 change,-0.0100000,-0.0300000,0.0000000
+switch,40,adult_continuous,6 minus 2 youth 0,0.0100000,0.0000000,0.0300000
+switch,40,adult_continuous,6 minus 2 youth 10,0.0000000,0.0000000,0.0000000
+switch,40,adult_continuous,6 minus 2 change,-0.0100000,-0.0300000,0.0000000
+switch,40,adult_continuous,1 minus -1 youth 0,0.3300000,0.2000000,0.4500000
+switch,40,adult_continuous,1 minus -1 youth 10,0.0800000,-0.0600000,0.2200000
+switch,40,adult_continuous,1 minus -1 change,-0.2500000,-0.4300000,-0.0700000
+switch,40,output,practice at cap -1,1.1359800,1.0832800,1.1863805
+switch,40,output,practice at cap 1,0.7875200,0.7511395,0.8231805
+switch,40,output,practice at cap 2,0.8220800,0.7929275,0.8507147
+switch,40,output,practice at cap 3,0.8045433,0.7785659,0.8304655
+switch,40,output,practice at cap 6,0.8099323,0.7843485,0.8351259
+switch,40,output,2 minus 1 youth 0,0.1322700,0.0972600,0.1668310
+switch,40,output,2 minus 1 youth 10,0.1668300,0.1369982,0.1969937
+switch,40,output,2 minus 1 change,0.0345600,-0.0111205,0.0811317
+switch,40,output,3 minus 2 youth 0,-0.0546933,-0.0809341,-0.0287484
+switch,40,output,3 minus 2 youth 10,-0.0722300,-0.0965870,-0.0485297
+switch,40,output,3 minus 2 change,-0.0175367,-0.0522770,0.0178833
+switch,40,output,6 minus 2 youth 0,-0.0765320,-0.1029499,-0.0506683
+switch,40,output,6 minus 2 youth 10,-0.0886797,-0.1148487,-0.0624355
+switch,40,output,6 minus 2 change,-0.0121477,-0.0493765,0.0254304
+switch,40,output,1 minus -1 youth 0,0.5388000,0.4930980,0.5827030
+switch,40,output,1 minus -1 youth 10,0.1903400,0.1538795,0.2270660
+switch,40,output,1 minus -1 change,-0.3484600,-0.4066060,-0.2894585
+switch,40,premium,practice at cap -1,1.7039700,1.6283685,1.7816445
+switch,40,premium,practice at cap 1,1.1812800,1.1297392,1.2335100
+switch,40,premium,practice at cap 2,0.8297900,0.7967873,0.8618115
+switch,40,premium,practice at cap 3,0.8121600,0.7848199,0.8387647
+switch,40,premium,practice at cap 6,0.8258910,0.7953881,0.8556329
+switch,40,premium,2 minus 1 youth 0,-1.2807300,-1.3258810,-1.2348987
+switch,40,premium,2 minus 1 youth 10,-1.6322200,-1.6751065,-1.5894993
+switch,40,premium,2 minus 1 change,-0.3514900,-0.4120513,-0.2913400
+switch,40,premium,3 minus 2 youth 0,-0.0732733,-0.1013807,-0.0450812
+switch,40,premium,3 minus 2 youth 10,-0.0909033,-0.1162735,-0.0656209
+switch,40,premium,3 minus 2 change,-0.0176300,-0.0546623,0.0196978
+switch,40,premium,6 minus 2 youth 0,-0.0860283,-0.1160716,-0.0562963
+switch,40,premium,6 minus 2 youth 10,-0.0899273,-0.1185026,-0.0603356
+switch,40,premium,6 minus 2 change,-0.0038990,-0.0479025,0.0396853
+switch,40,premium,1 minus -1 youth 0,0.8082000,0.7379100,0.8778330
+switch,40,premium,1 minus -1 youth 10,0.2855100,0.2288692,0.3415837
+switch,40,premium,1 minus -1 change,-0.5226900,-0.6101805,-0.4351170

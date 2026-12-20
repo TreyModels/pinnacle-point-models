@@ -33,3 +33,7 @@ This runs the acquisition, component/cue and residence unit tests, checks record
 Documentation and DOCX source are deliberately versioned. To build documents after figures, run `python3 manuscript/build_docx.py` in an environment with python-docx and Pillow, and render/inspect the DOCX files. The PDF outputs shipped here correspond to the visually inspected DOCX revision. In case of changes to the source, regenerate both formats.
 
 The material renewal recurrence is exact in its controlled binary-state process. The full population model uses state-dependent renewal and normalized search progress. Simulation years do not represent Pleistocene chronological estimates. The proposed acquisition framework is conditional and the tested cross-architecture scalar transfer failed materially. The archival payoff-effect claim was corrected. None of the work has been submitted to a journal or released publicly.
+
+## December 20 follow-up studies
+
+[Follow-up experiments and findings](followups/README.md) archive 103,870 simulated histories across earlier controls, a finer band-size sweep, and the latest sensitivity study. The count includes replays. The archive includes source, raw CSVs, summaries, reproduction instructions and SHA-256 checksums. The [cross-model assessment](followups/study/synthesis.md) records the limits of the comparisons, including adult-only scoring, flexible learners, and costly skill maintenance. These results are follow-up simulations under hypothetical assumptions.

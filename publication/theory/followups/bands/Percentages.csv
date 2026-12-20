@@ -1,0 +1,112 @@
+People,Learning,Support,Availability last 500 years original rule,Availability last 500 years pooled,Availability last 500 years adult original rule,Availability last 500 years adult pooled,Uninterrupted 1000 years original rule,Uninterrupted 1000 years pooled,Uninterrupted 1000 years adult original rule,Uninterrupted 1000 years adult pooled,Uninterrupted last 500 years original rule,Uninterrupted last 500 years pooled,Uninterrupted last 500 years adult original rule,Uninterrupted last 500 years adult pooled
+25,Assigned specialists,Free practice,97.68,97.68,0.0,92.554,4.0,4.0,0.0,0.0,15.0,15.0,0.0,0.0
+25,Assigned specialists,No extra practice,82.248,82.248,0.0,82.248,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+25,Assigned specialists,Practice costs teaching time,97.683,97.683,0.0,92.295,1.5,1.5,0.0,0.0,12.5,12.5,0.0,0.0
+25,Flexible one skill,Free practice,0.0,98.668,0.0,95.197,0.0,4.5,0.0,0.0,0.0,22.5,0.0,2.0
+25,Flexible one skill,No extra practice,0.0,93.47,0.0,93.47,0.0,0.0,0.0,0.0,0.0,1.5,0.0,1.5
+25,Flexible one skill,Practice costs teaching time,0.0,98.509,0.0,94.911,0.0,3.5,0.0,0.0,0.0,22.0,0.0,1.5
+25,Sequential generalists,Free practice,88.092,91.976,88.092,91.972,1.5,6.0,1.5,6.0,8.0,16.0,8.0,16.0
+25,Sequential generalists,No extra practice,84.11,88.523,84.11,88.523,1.0,2.5,1.0,2.5,8.0,14.5,8.0,14.5
+25,Sequential generalists,Practice costs teaching time,86.91,91.442,86.909,91.441,2.0,8.0,2.0,8.0,8.5,18.0,8.5,18.0
+30,Assigned specialists,Free practice,99.472,99.472,0.0,97.31,31.5,31.5,0.0,0.5,56.0,56.0,0.0,9.0
+30,Assigned specialists,No extra practice,92.766,92.766,0.0,92.766,0.0,0.0,0.0,0.0,3.5,3.5,0.0,3.5
+30,Assigned specialists,Practice costs teaching time,99.234,99.234,0.0,96.861,23.5,23.5,0.0,0.5,49.0,49.0,0.0,7.5
+30,Sequential generalists,Free practice,92.259,95.429,92.259,95.429,6.0,18.0,6.0,18.0,17.5,32.5,17.5,32.5
+30,Sequential generalists,No extra practice,89.056,92.367,89.056,92.367,3.5,10.5,3.5,10.5,14.0,25.0,14.0,25.0
+30,Sequential generalists,Practice costs teaching time,92.632,95.353,92.632,95.353,7.0,16.5,7.0,16.5,17.5,34.0,17.5,34.0
+35,Assigned specialists,Free practice,99.844,99.844,0.0,98.903,71.0,71.0,0.0,10.0,84.0,84.0,0.0,30.0
+35,Assigned specialists,No extra practice,97.147,97.147,0.0,97.147,1.5,1.5,0.0,1.5,13.0,13.0,0.0,13.0
+35,Assigned specialists,Practice costs teaching time,99.853,99.853,0.0,98.902,69.0,69.0,0.0,11.0,84.5,84.5,0.0,28.0
+35,Sequential generalists,Free practice,96.079,98.058,96.079,98.058,15.5,34.5,15.5,34.5,35.5,57.5,35.5,57.5
+35,Sequential generalists,No extra practice,93.34,95.81,93.34,95.81,11.0,23.0,11.0,23.0,26.5,41.0,26.5,41.0
+35,Sequential generalists,Practice costs teaching time,95.308,97.592,95.308,97.592,16.0,33.5,16.0,33.5,30.5,53.0,30.5,53.0
+40,Assigned specialists,Free practice,99.953,99.953,0.0,99.55,90.0,90.0,0.0,35.5,93.0,93.0,0.0,56.5
+40,Assigned specialists,No extra practice,98.526,98.526,0.0,98.526,16.5,16.5,0.0,16.5,35.0,35.0,0.0,35.0
+40,Assigned specialists,Practice costs teaching time,99.955,99.955,0.0,99.517,87.5,87.5,0.0,30.0,93.0,93.0,0.0,52.0
+40,Sequential generalists,Free practice,97.476,98.903,97.476,98.903,24.5,50.0,24.5,50.0,42.5,65.5,42.5,65.5
+40,Sequential generalists,No extra practice,96.168,97.976,96.168,97.976,22.5,44.0,22.5,44.0,39.0,57.5,39.0,57.5
+40,Sequential generalists,Practice costs teaching time,97.089,98.638,97.087,98.638,23.0,46.0,23.0,46.0,43.5,64.0,43.5,64.0
+42,Assigned specialists,Free practice,99.984,99.984,0.0,99.72,94.0,94.0,0.0,45.0,96.5,96.5,0.0,66.5
+42,Assigned specialists,No extra practice,99.208,99.208,0.0,99.208,27.5,27.5,0.0,27.5,50.5,50.5,0.0,50.5
+42,Assigned specialists,Practice costs teaching time,99.984,99.984,0.0,99.675,94.5,94.5,0.0,42.0,96.0,96.0,0.0,61.0
+42,Sequential generalists,Free practice,98.119,99.119,98.119,99.119,32.0,58.5,32.0,58.5,54.5,75.0,54.5,75.0
+42,Sequential generalists,No extra practice,97.018,98.394,97.018,98.394,28.5,50.0,28.5,50.0,46.5,66.5,46.5,66.5
+42,Sequential generalists,Practice costs teaching time,97.64,98.841,97.639,98.84,33.0,58.0,33.0,58.0,50.5,72.0,50.5,72.0
+44,Assigned specialists,Free practice,99.997,99.997,0.0,99.829,98.0,98.0,0.0,57.5,98.5,98.5,0.0,76.5
+44,Assigned specialists,No extra practice,99.411,99.411,0.0,99.411,40.0,40.0,0.0,40.0,63.0,63.0,0.0,63.0
+44,Assigned specialists,Practice costs teaching time,99.993,99.993,0.0,99.809,96.5,96.5,0.0,59.5,98.0,98.0,0.0,76.0
+44,Sequential generalists,Free practice,98.465,99.389,98.465,99.389,45.0,70.5,45.0,70.5,60.5,77.5,60.5,77.5
+44,Sequential generalists,No extra practice,97.8,99.031,97.8,99.031,31.5,54.0,31.5,54.0,54.5,72.5,54.5,72.5
+44,Sequential generalists,Practice costs teaching time,98.526,99.477,98.526,99.477,35.5,63.0,35.5,63.0,55.5,79.0,55.5,79.0
+46,Assigned specialists,Free practice,100.0,100.0,0.0,99.912,98.5,98.5,0.0,71.5,100.0,100.0,0.0,85.0
+46,Assigned specialists,No extra practice,99.548,99.548,0.0,99.548,48.5,48.5,0.0,48.5,69.5,69.5,0.0,69.5
+46,Assigned specialists,Practice costs teaching time,99.998,99.998,0.0,99.875,97.0,97.0,0.0,68.0,99.5,99.5,0.0,80.5
+46,Sequential generalists,Free practice,98.9,99.643,98.9,99.643,51.0,71.0,51.0,71.0,68.0,82.0,68.0,82.0
+46,Sequential generalists,No extra practice,97.743,98.777,97.743,98.777,37.5,59.5,37.5,59.5,57.5,75.0,57.5,75.0
+46,Sequential generalists,Practice costs teaching time,98.285,99.296,98.283,99.294,43.5,68.0,43.5,68.0,60.0,76.0,60.0,76.0
+48,Assigned specialists,Free practice,99.998,99.998,0.0,99.919,99.0,99.0,0.0,76.0,99.5,99.5,0.0,87.5
+48,Assigned specialists,No extra practice,99.688,99.688,0.0,99.688,59.0,59.0,0.0,59.0,74.0,74.0,0.0,74.0
+48,Assigned specialists,Practice costs teaching time,99.992,99.992,0.0,99.893,97.0,97.0,0.0,66.5,98.5,98.5,0.0,83.5
+48,Sequential generalists,Free practice,99.333,99.739,99.333,99.739,58.5,80.5,58.5,80.5,73.5,88.0,73.5,88.0
+48,Sequential generalists,No extra practice,98.514,99.263,98.514,99.263,47.0,66.0,47.0,66.0,62.0,77.5,62.0,77.5
+48,Sequential generalists,Practice costs teaching time,98.997,99.711,98.997,99.709,56.5,79.5,56.5,79.5,69.0,86.5,69.0,86.5
+50,Assigned specialists,Free practice,99.998,99.998,0.0,99.903,99.0,99.0,0.0,80.0,99.0,99.0,0.0,85.5
+50,Assigned specialists,No extra practice,99.817,99.817,0.0,99.817,70.0,70.0,0.0,70.0,83.5,83.5,0.0,83.5
+50,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,99.942,99.5,99.5,0.0,82.5,100.0,100.0,0.0,89.0
+50,Sequential generalists,Free practice,99.002,99.542,99.002,99.542,59.0,76.5,59.0,76.5,71.5,85.5,71.5,85.5
+50,Sequential generalists,No extra practice,98.604,99.385,98.604,99.385,48.5,73.5,48.5,73.5,69.0,83.5,69.0,83.5
+50,Sequential generalists,Practice costs teaching time,98.912,99.701,98.912,99.701,57.0,79.5,57.0,79.5,70.0,86.5,70.0,86.5
+52,Assigned specialists,Free practice,99.998,99.998,0.0,99.912,99.5,99.5,0.0,81.5,99.5,99.5,0.0,89.5
+52,Assigned specialists,No extra practice,99.887,99.887,0.0,99.887,80.0,80.0,0.0,80.0,88.0,88.0,0.0,88.0
+52,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,99.95,99.5,99.5,0.0,81.5,100.0,100.0,0.0,89.5
+52,Sequential generalists,Free practice,99.411,99.822,99.411,99.822,59.5,87.5,59.5,87.5,76.0,94.0,76.0,94.0
+52,Sequential generalists,No extra practice,98.795,99.458,98.795,99.458,50.0,76.5,50.0,76.5,64.5,85.5,64.5,85.5
+52,Sequential generalists,Practice costs teaching time,99.329,99.804,99.329,99.804,63.0,89.0,63.0,89.0,76.0,94.0,76.0,94.0
+54,Assigned specialists,Free practice,100.0,100.0,0.0,99.982,99.5,99.5,0.0,90.0,100.0,100.0,0.0,96.5
+54,Assigned specialists,No extra practice,99.894,99.894,0.0,99.894,81.5,81.5,0.0,81.5,90.5,90.5,0.0,90.5
+54,Assigned specialists,Practice costs teaching time,99.999,99.999,0.0,99.977,99.0,99.0,0.0,90.0,99.5,99.5,0.0,94.5
+54,Sequential generalists,Free practice,99.668,99.86,99.668,99.86,67.5,86.5,67.5,86.5,82.0,93.5,82.0,93.5
+54,Sequential generalists,No extra practice,99.03,99.652,99.03,99.652,56.0,77.0,56.0,77.0,71.0,86.5,71.0,86.5
+54,Sequential generalists,Practice costs teaching time,99.306,99.695,99.306,99.695,66.0,86.5,66.0,86.5,78.5,90.5,78.5,90.5
+56,Assigned specialists,Free practice,100.0,100.0,0.0,99.987,100.0,100.0,0.0,96.0,100.0,100.0,0.0,98.0
+56,Assigned specialists,No extra practice,99.913,99.913,0.0,99.913,86.5,86.5,0.0,86.5,92.0,92.0,0.0,92.0
+56,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,99.987,100.0,100.0,0.0,93.0,100.0,100.0,0.0,97.5
+56,Sequential generalists,Free practice,99.662,99.901,99.661,99.901,74.0,91.0,74.0,91.0,83.5,94.5,83.5,94.5
+56,Sequential generalists,No extra practice,99.159,99.67,99.159,99.67,63.0,84.5,63.0,84.5,74.5,90.5,74.5,90.5
+56,Sequential generalists,Practice costs teaching time,99.55,99.784,99.55,99.784,72.5,88.0,72.5,88.0,84.0,92.5,84.0,92.5
+58,Assigned specialists,Free practice,100.0,100.0,0.0,99.996,100.0,100.0,0.0,96.0,100.0,100.0,0.0,99.0
+58,Assigned specialists,No extra practice,99.93,99.93,0.0,99.93,90.0,90.0,0.0,90.0,94.0,94.0,0.0,94.0
+58,Assigned specialists,Practice costs teaching time,99.998,99.998,0.0,99.975,99.5,99.5,0.0,94.0,99.5,99.5,0.0,95.5
+58,Sequential generalists,Free practice,99.686,99.883,99.686,99.883,77.5,92.5,77.5,92.5,85.0,95.0,85.0,95.0
+58,Sequential generalists,No extra practice,99.35,99.643,99.35,99.643,66.5,82.0,66.5,82.0,81.5,89.5,81.5,89.5
+58,Sequential generalists,Practice costs teaching time,99.618,99.912,99.618,99.912,70.5,92.0,70.5,92.0,80.5,95.0,80.5,95.0
+60,Assigned specialists,Free practice,100.0,100.0,0.0,99.995,100.0,100.0,0.0,96.5,100.0,100.0,0.0,98.5
+60,Assigned specialists,No extra practice,99.971,99.971,0.0,99.971,91.5,91.5,0.0,91.5,95.5,95.5,0.0,95.5
+60,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,99.999,100.0,100.0,0.0,97.0,100.0,100.0,0.0,99.5
+60,Sequential generalists,Free practice,99.711,99.89,99.711,99.89,82.5,92.5,82.5,92.5,86.0,94.5,86.0,94.5
+60,Sequential generalists,No extra practice,99.634,99.878,99.634,99.878,75.5,92.0,75.5,92.0,85.5,95.0,85.5,95.0
+60,Sequential generalists,Practice costs teaching time,99.548,99.875,99.548,99.875,77.5,91.5,77.5,91.5,84.0,94.0,84.0,94.0
+65,Assigned specialists,Free practice,100.0,100.0,0.0,99.997,100.0,100.0,0.0,98.5,100.0,100.0,0.0,99.5
+65,Assigned specialists,No extra practice,99.994,99.994,0.0,99.994,96.5,96.5,0.0,96.5,98.5,98.5,0.0,98.5
+65,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,99.997,100.0,100.0,0.0,99.0,100.0,100.0,0.0,99.5
+65,Sequential generalists,Free practice,99.884,99.961,99.884,99.961,86.0,97.5,86.0,97.5,91.5,99.0,91.5,99.0
+65,Sequential generalists,No extra practice,99.715,99.844,99.715,99.844,85.5,92.5,85.5,92.5,91.0,95.0,91.0,95.0
+65,Sequential generalists,Practice costs teaching time,99.774,99.968,99.774,99.968,84.0,97.0,84.0,97.0,90.0,98.0,90.0,98.0
+70,Assigned specialists,Free practice,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+70,Assigned specialists,No extra practice,99.995,99.995,0.0,99.995,98.0,98.0,0.0,98.0,99.0,99.0,0.0,99.0
+70,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+70,Sequential generalists,Free practice,99.941,99.986,99.941,99.986,91.5,98.0,91.5,98.0,94.0,99.0,94.0,99.0
+70,Sequential generalists,No extra practice,99.843,99.947,99.843,99.947,86.5,94.5,86.5,94.5,92.0,97.5,92.0,97.5
+70,Sequential generalists,Practice costs teaching time,99.85,99.956,99.85,99.956,92.0,96.0,92.0,96.0,93.0,97.0,93.0,97.0
+80,Assigned specialists,Free practice,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+80,Assigned specialists,No extra practice,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+80,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+80,Sequential generalists,Free practice,100.0,100.0,100.0,100.0,99.5,100.0,99.5,100.0,100.0,100.0,100.0,100.0
+80,Sequential generalists,No extra practice,99.974,100.0,99.974,100.0,95.0,99.0,95.0,99.0,98.0,100.0,98.0,100.0
+80,Sequential generalists,Practice costs teaching time,99.985,99.998,99.985,99.998,97.0,99.5,97.0,99.5,97.5,99.5,97.5,99.5
+100,Assigned specialists,Free practice,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+100,Assigned specialists,No extra practice,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+100,Assigned specialists,Practice costs teaching time,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0,100.0,100.0,0.0,100.0
+100,Sequential generalists,Free practice,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0
+100,Sequential generalists,No extra practice,99.986,100.0,99.986,100.0,98.0,100.0,98.0,100.0,98.5,100.0,98.5,100.0
+100,Sequential generalists,Practice costs teaching time,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0
