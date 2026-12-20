@@ -255,9 +255,9 @@ def fig4_paleolithic_chains():
 
     ax1.bar(x - w, dis, w, color=C_CORAL, alpha=0.88, label="No scaffolding (nominal steps)")
     ax1.bar(x, lit, w, color=C_AMBER, alpha=0.88, label="Lithic + fire scaffolding only")
-    ax1.bar(x + w, ful, w, color=C_TEAL, label="Full Hidalgo (+ organic crafts)")
+    ax1.bar(x + w, ful, w, color=C_TEAL, label="Full scaffolding (+ organic)")
     ax1.axhspan(3, 5, color=C_TEAL, alpha=0.10, label="Model cliff zone (b* = 3 to 5)")
-    ax1.annotate("19 -> 3 steps\n(11 orders of magnitude\nsmaller search space)",
+    ax1.annotate("19 -> 3 phases (84% drop;\n10^11 smaller at V=5)",
                  xy=(5 + w, 3), xytext=(1.65, 13.8), fontsize=8, color=C_TEAL, fontweight="bold",
                  bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#CBD5E1", alpha=0.92),
                  arrowprops=dict(arrowstyle="->", color=C_TEAL, lw=1.0))
@@ -276,7 +276,7 @@ def fig4_paleolithic_chains():
     mc_ful_hi = [float(gr(t, "full_hidalgo")["mc_b_star_q95"]) for t, _ in techs]
 
     ax2.barh(y + 0.18, mc_dis, 0.34, color=C_CORAL, alpha=0.75, label="No scaffolding (MC median)")
-    ax2.barh(y - 0.18, mc_ful, 0.34, color=C_TEAL, label="Full Hidalgo (MC median, 90% CI)")
+    ax2.barh(y - 0.18, mc_ful, 0.34, color=C_TEAL, label="Full scaffolding (MC median, 90% CI)")
     ax2.errorbar(mc_ful, y - 0.18,
                  xerr=[np.array(mc_ful) - np.array(mc_ful_lo), np.array(mc_ful_hi) - np.array(mc_ful)],
                  fmt="none", ecolor=C_NAVY, elinewidth=1.2, capsize=2.5)
