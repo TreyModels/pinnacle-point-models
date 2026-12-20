@@ -162,7 +162,7 @@ def fig2_mobile_reinvestment():
     ax2.set_xticks(costs)
     ax2.set_xlabel("Surplus cost per supported youth-year")
     ax2.set_ylabel("Share of youth-years funded by tool surplus")
-    ax2.set_ylim(0.38, 1.04)
+    ax2.set_ylim(0.32, 1.04)
     ax2.set_title("B. Stepping stones & Riccati surplus fund teenagers")
     ax2.legend(loc="lower left", fontsize=7.6)
 
