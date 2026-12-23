@@ -1,6 +1,38 @@
 # The Ecology of Cumulative Technological Knowledge
 
-Publication research program, branch `explore/ecology-acquisition-theory`, based on archived revision `a78cb7f`. The branch is local and has not been pushed. The manuscript is in `manuscript/`, with its editable text source and generated DOCX/PDF. The supplement is also available as text, DOCX and PDF. Figures are exported in PNG, SVG and PDF and their underlying data can be regenerated.
+## Current working paper
+
+[Read the paper](manuscript/unified/manuscript_v3.md) · [PDF](manuscript/unified/Ecology_of_Cumulative_Technological_Knowledge.pdf) · [Word](manuscript/unified/Ecology_of_Cumulative_Technological_Knowledge.docx) · [Experiment files](followups/continuity/README.md)
+
+In 200 bands of 40 people, all six crafts were available in 98.7% of the last 500 years on average. Only 40% of the bands had all six every year in that period. The paper asks how access to practice, information about other practitioners and the cost of maintaining a second craft affect the likelihood of an interruption.
+
+## Checking the paper
+
+Use Python 3.10 from this directory on the branch `explore/ecology-acquisition-theory`. The checks use the archived files in the checkout. They leave the original experiment results in place.
+
+```sh
+python3 -m venv /tmp/ecology-check
+source /tmp/ecology-check/bin/activate
+python3 -m pip install -r followups/continuity/requirements.txt
+bash check_paper.sh
+```
+
+The script checks the earlier manifests, runs 27 unit tests and 24 replays, regenerates the 24,000 founding comparisons and 600 age schedules, and reruns the transfer calculations. It then reruns the six [continuity suites](followups/continuity/) and checks 75,300 history rows. To run only the first part use `bash check_paper.sh archive`. GitHub Actions runs the six continuity suites on pushes that change the package or workflow on this branch.
+
+| Paper | Data and executables |
+|---|---|
+| Learning and workshop provision | [Prospective models](hidalgo_three_way/) and [workshop](three_way_v3/) contain the simulation drivers. The adult comparisons in section 4 use [delivery and eligibility controls](followups/continuity/controls/). |
+| Figure 5 and Tables 2–3 | [Pooling and maintenance](followups/study/), [finer population grid](followups/bands/README.txt) and [paired resampling](followups/dec23/archive.py) |
+| Table 1 and founding skills | [Schedules and initial holdings](followups/dec23/study/) |
+| Figure 6 | [Grid](followups/continuity/grid/) and [plot](manuscript/unified/timing_figure.py). Install matplotlib 3.10.9 and run `python3 manuscript/unified/timing_figure.py` to redraw. |
+| Tutor contacts, practice and information | [Lineages](followups/continuity/lineages/) and [practice and allocation](followups/continuity/main/) |
+| Component learning | [Learning rules](followups/continuity/engines/) and [trial costs](followups/continuity/stress/) |
+| Archaeological sequences and Figure 8 | [Source data and analysis](empirical/README.md), [craft reconstructions](empirical/directed_chains.py), [transfer](followups/dec23/transfer/) |
+
+Historical suites have separate reproduction instructions and environments. The check above uses their archived outputs and tests. It does not rebuild the original research program or download third-party data. For the Paige and Perreault null tests use the pinned source and checksum in the empirical directory. The document builder described below applies to the older separate manuscript and supplement. The current Word and Markdown files are in manuscript/unified.
+
+## Earlier research program
+
 
 ## Orienting files
 
@@ -32,8 +64,8 @@ This runs the acquisition, component/cue and residence unit tests, checks record
 
 Documentation and DOCX source are deliberately versioned. To build documents after figures, run `python3 manuscript/build_docx.py` in an environment with python-docx and Pillow, and render/inspect the DOCX files. The PDF outputs shipped here correspond to the visually inspected DOCX revision. In case of changes to the source, regenerate both formats.
 
-The material renewal recurrence is exact in its controlled binary-state process. The full population model uses state-dependent renewal and normalized search progress. Simulation years do not represent Pleistocene chronological estimates. The proposed acquisition framework is conditional and the tested cross-architecture scalar transfer failed materially. The archival payoff-effect claim was corrected. None of the work has been submitted to a journal or released publicly.
+The material renewal recurrence is exact in its controlled binary-state process. The full population model uses state-dependent renewal and normalized search progress. Simulation years do not represent Pleistocene chronological estimates. The proposed acquisition framework is conditional and the tested cross-architecture scalar transfer failed materially. The archival payoff-effect claim was corrected.
 
 ## December 20 follow-up studies
 
-[Follow-up experiments and findings](followups/README.md) archive 103,870 simulated histories across earlier controls, a finer band-size sweep, and the latest sensitivity study. The count includes replays. The archive includes source, raw CSVs, summaries, reproduction instructions and SHA-256 checksums. The [cross-model assessment](followups/study/synthesis.md) records the limits of the comparisons, including adult-only scoring, flexible learners, and costly skill maintenance. These results are follow-up simulations under hypothetical assumptions.
+[Follow-up experiments and findings](followups/README.md) archive 103,870 simulated histories across earlier controls, a finer band-size sweep, and the pooled production study. The count includes replays. The archive includes source, raw CSVs, summaries, reproduction instructions and SHA-256 checksums. The [cross-model assessment](followups/study/synthesis.md) records the limits of the comparisons, including adult-only scoring, flexible learners, and costly skill maintenance. These results are follow-up simulations under hypothetical assumptions.

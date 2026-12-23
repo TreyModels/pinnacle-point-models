@@ -1,5 +1,7 @@
 # Pinnacle Point models: coast, tide calendars, prophets and cumulative culture
 
+[The Ecology of Cumulative Technological Knowledge — paper, code and replication guide](publication/theory/README.md)
+
 Agent-based models asking what could have sparked, and repeatedly lost, "behavioural modernity" on the south coast of
 South Africa (Pinnacle Point / Mossel Bay, from about 164,000 years ago). By Trey Menefee, built with AI assistance.
 

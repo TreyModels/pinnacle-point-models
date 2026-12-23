@@ -1,24 +1,26 @@
 # The Ecology of Cumulative Technological Knowledge
 
-A Many-Model Approach to Learning, Specialization, and Cultural Continuity
+Learning a Craft and Keeping It in the Band
 
 Dr. Trey Menefee Working Paper · 23 December 2026 Code & verified archives: github.com/TreyModels/pinnacle-point-models (explore/ecology-acquisition-theory)
 
 ## Abstract
 
-How does a small community preserve a technology if no one knows the entire recipe? I follow simulated bands in which the death of the last person who knows how to make one component can interrupt production. Among 200 bands of 40 people assigned to six specialties, the tool could be made in 98.7% of the final 500 years on average. Only 40% could do so every year over that same period. Across the full 1,000 years, supported early practice raised continuity from 15% to 87%. In a separate experiment I offered the same number of additional attempts each year for ten years. When the offer began at birth, 89% of bands retained the ability to produce the tool throughout the run, compared with 20% when it began at age ten. Learners in both groups learned at the same rate per attempt. Allowing specialists to reconsider which craft to learn helped even when each could master only one. A second craft could insure the band against loss or leave its members with too little time to maintain either skill. I use reconstructed Paleolithic repertoires to examine how much of the apparent difficulty of learning a craft depends on what a learner can carry over from other work.
+How often would we have to visit a community to discover that it had lost the ability to make a tool? I assigned each of 40 people in a simulated band one of six complementary crafts. Across 200 such bands the tool could be made in an average of 98.7% of the last 500 years. Only 40% could make it every year. I examine how the division of labor, the time available for learning and the usefulness of what people already know bear on this distinction. Offering ten years of additional practice from birth gave more bands uninterrupted coverage of the six crafts than offering it from age ten in all 20 combinations of practice budgets and waiting periods when failure gave no indication of which step was wrong. With 125 ordinary attempts and a five-year wait before a retry, learners used 74 of the 120 additional attempts offered early and 29 of those offered later. With average use approximately equal, the difference in continuity was 18 percentage points. Counting only practitioners aged ten or older reduced it to 2.3 points. When learners could identify their mistakes and try again at little cost, almost all bands retained the six crafts without support. Even where someone could make each part every year, the people making it sometimes had no identifiable connection through their tutors to the founding practitioners.
 
 ## 1. Introduction
 
-Consider a child in a Pleistocene community learning to make a bow and arrows. She might already know how to twist plant fiber into cordage for nets and snares, scrape a straight wooden shaft and tend a fire to prepare a resin and ochre adhesive. Each craft could be useful in its own right. What appears to us to be an extraordinary leap might, to the child, be a series of modest advances on what she already knows.
+Suppose we visit a small community once a year for 500 years and ask whether anybody can make a bow and arrows. In all but six or seven years somebody can. How long has the community been able to make a bow and arrows? We could have come upon the last few years of a very long interruption at the beginning of our visits. We might equally well have witnessed the loss and recovery of the craft half a dozen times.
 
-A different question arises if our unit of analysis is a foraging band. The band could make a tool in nearly every year and yet lose the ability to make it at least once over its existence. As members can relearn the missing skills, keeping a tradition and recovering it after an interruption are different problems.
+There is a further difficulty. One person knows how to make a bow, another how to twist plant fiber into cordage for the string and a third how to prepare a compound adhesive. It takes the death of only one of them to interrupt production. It may take considerably less time to teach a child who already makes cordage for nets and snares to make a bowstring than it took the first person to learn to make cordage. Just how difficult a bow and arrows is to make depends in part on whom we ask.
 
-Suppose one person in a band knows how to prepare a compound adhesive. A larger band may increase the chance that somebody learns the recipe before that expert dies. Providing for a young apprentice's practice could help earlier if the band can make use of her work. A second proficient maker provides some insurance against sudden loss, but keeping two demanding crafts current takes time. Under what conditions are adding people, providing early practice and training backups substitutes for one another, and under what conditions do they encounter the same constraints?
+I am interested in what a band gains by providing for that child while she practices. By the time she would otherwise have taken up the craft, she might have learned it in the ordinary course of her work. She might also have lost the one person in the band who could have taught her. In either case an offer of ten years of practice made at one age has a different value from the same offer made at another.
 
 Three research traditions address how small societies acquire and retain complex technologies. Demographic models concern the size and connectedness of populations (Henrich, 2004; Powell et al., 2009). Work on capability networks and economic complexity considers intermediate skills transferable to other crafts, material traces at workshops, and the distribution of knowledge across specialists ("personbytes", Hidalgo, 2025; Hidalgo & Stojkoski, 2025a, 2025b). Life-history models emphasize the unusually long, adult-provisioned period of learning in humans (Kaplan et al., 2000; Smith et al., 2010). As these traditions tend to have their own stylized models they seldom examine the mechanisms on the same computational grounds.
 
 Following Page (2018), I use several models because the question changes with the scale of analysis. Population growth can increase the probability that somebody in a band discovers a technique without greatly increasing each person's probability of mastery. If production depends on complementary specialists, the same increase in population can prevent interruptions. Disagreement among models thus helps establish which assumptions matter to each outcome.
+
+The distinction has some bearing on what we can infer from a succession of similar artifacts. A community can make the same tool on two occasions, lose a craft in the interval and recover it independently. In the models I can ask who knew how to make each part, when each person died and whom the next practitioner encountered while learning. An archaeologist seldom has the benefit of any one of these observations.
 
 ## 2. Learning Mechanics, Thresholds, and Outcomes
 
@@ -34,7 +36,7 @@ In the individual-learning baseline, each agent has A = 12 attempts per model ye
 
 Figure 1. The baseline opaque-recipe learning problem and the four ecological levers that reshape it at the camp level: teaching (m), reusable stepping-stone skills (lowering b∗), informative physical traces left at workshops, and persistent places where traces renew rather than decay. Extended early practice (tau) acts across the life cycle by adding supported juvenile attempts while holding expected lifespan constant.
 
-## 2.2 Outcome glossary
+## 2.2 What survives?
 
 Because the models concern different senses in which a skill can persist, the results specify whose skills are counted, over what period and whether young learners can contribute to production.
 
@@ -48,7 +50,13 @@ Majority criterion: Mean late prevalence of at least 50%. The persist flag in th
 
 Rossetti (n.d., Section 3.2.2) notes that “The data within a replication may or may not be independent.” I distinguish observations within each finite-horizon history from observations across independently generated histories. I first calculate the outcome for each simulated band and use the separate histories for estimates of continuity and uncertainty. The paired bootstrap resamples matched seeds, and the Wilson intervals describe Monte Carlo variation at individual settings. Neither includes uncertainty about the prehistoric values of model inputs.
 
-For a proportion near one half, 200 independent histories give a Monte Carlo standard error of about 3.5 percentage points, compared with 5 points for 100 histories and 7.9 for 40. These figures give an indication of the precision available in the different experiments. I report pointwise intervals throughout. Particularly striking comparisons selected after inspecting several results warrant a further test on fresh histories.
+For an estimated proportion near one half, the Monte Carlo standard error is about 3.5 percentage points with 200 independent histories, 5 with 100 and 7.9 with 40. I report pointwise intervals. I use fresh seeds for selected comparisons suggested by the simulations and distinguish these exploratory comparisons from the prospective designs in Appendix C.
+
+In a band of 40 I assign each founder one of six crafts, with the numbers in each craft differing by at most one. A new member takes up a craft in short supply. For the comparisons of starting ages I hold survival by age fixed and allow people to teach and resume an abandoned craft from age ten. Each person has twelve ordinary attempts a year. An attempt at a four-step craft costs 0.8 units, so that a budget of 100 buys 125 attempts. A learner who exhausts it in her eleventh year may have to wait five years to try again. Much of an offer made at ten can fall in those five years.
+
+I vary the budget per learning episode (50, 75, 100, 150 or 200 units) and the time to the next attempt after exhaustion (1, 3, 5 or 10 years). At each combination I compare no provision with twelve extra attempts a year for ten years beginning at birth, five, ten or fifteen. Provision costs no teaching slots in these comparisons. Ordinary instruction still takes a teacher’s time. I use the same 200 seeds in each condition and record the six crafts at each annual census before deaths.
+
+How much practice would I have to offer the younger children for them to use as much on average as the older ones? For each combination I estimate use under the offer at ten, then narrow the range of possible early offers in nine steps using 20 pilot histories. I compare the resulting schedules in 300 fresh paired histories. I divide the number of additional attempts used by all births with 25 years of potential observation, including children who died. This leaves considerable room for differences in who practices, how much ordinary practice she gets and who teaches her.
 
 ## 3. Capability Cliffs, Population Scale, and Mentor Crowding
 
@@ -82,9 +90,9 @@ Traces on arrival and traces during occupation. Given ten-year stays (high tethe
 
 Mobile workshops and early practice reinforce each other. With annual moves and fast-renewing traces (rho = 0.5), ten years of practice supported under strict costs raise all-age prevalence from 73.4% to 86.5% (+13.1 pp, with adult prevalence rising from 73.4% to 95.1% and a free-support interaction of +8.84 pp). Where traces renew slowly during decadal stays, all-age prevalence without support is 49.9% (54% strict continuity). With early practice the prevalence reaches 59.5% under free support and 58.9% under strict support (adult prevalence of 68.2% and 67.7% respectively), and continuity reaches 100%.
 
-Grants offered and attempts used. With annual moves, fast-renewing traces and free support, bands with youth support reach 86.7% all-age prevalence, compared with 74.3% for a population-wide adult grant (C1) and 76.5% for unskilled-adult apprenticeships (C2). The grants per birth for C1 and youths are nearly identical (114.16 vs. 114.18), but youths use 59.94 extra attempts, compared with 10.70 for C1 and 22.06 for C2. Many adults already know the craft or die before spending the grants.
+Across 50 histories of a band of 25 moving annually between sites where traces renew rapidly, 86.74% of the population knew the craft in the late period when the young received support. With a general adult grant the figure was 74.29% and with an apprenticeship for unskilled adults it was 77.40%. These figures refer to free provision at constant expected lifetime. I charge any teaching time required by a general grant when the adult receives it. An apprentice qualifies only while she has a craft she can work on.
 
-Two qualifications concern the implementation of these controls. Under slot-costed C1 the mentor slots are debited in youth years and grants paid to adults. In the archived C2 code, apprentice_eligible() did not exclude adults in the 5-year cooldown, wasting 34–42% of apprenticeship years. Patching the check (a 50-seed sensitivity test) raises C2 continuity with decadal stays and slow traces from 84% to 92–94% (Youth remains at 100%). With tau = 10, changing annual practice speed also changes the age of adult participation and mortality by age while keeping expected lifespan constant. The comparison neither identifies a biological advantage to early learning nor explains the evolution of longer childhood.
+Per birth in cohorts observed away from the beginning and end of the simulation, the workshop accounts credited 59.94 extra attempts to the young, 10.70 to adults generally and 24.22 to apprentices. The accounts credit a whole annual allocation when an episode is active. In the absence of informative traces the difference could be quite small. Under the two arrangements that charged for support, the advantages of youth provision over apprenticeship in 200 paired histories were 0.17 percentage points (95% interval −0.25 to 0.58) and 0.13 (−0.30 to 0.56).
 
 ![Figure](figures_v3/image4.png)
 
@@ -102,9 +110,9 @@ A tailored hide garment, a composite harpoon or a bow-and-arrow set depends on s
 
 Suppose the band has only one person who knows how to prepare the adhesive. I can assign a newborn child to that craft. By the time she is in a position to learn it, two other people may have succeeded in making the adhesive and the last bowstring maker may have died. In both the assigned and flexible arrangements I assume that the band knows how many people hold each skill. What differs is when the learner can act on that information.
 
-In an initial development experiment with 50 seeds (Test 3, 9,000 worlds, six four-step modules), the assigned specialists pool their individual modules while solo generalists must each master all six. For 10-person bands of specialists the late availability is only 7.9%, against 49.2% for solo generalists. At N = 25, ten years of support reverse the ranking: among specialists, from 83.4% to 98.3% (97.4% slot-costed), and among solo generalists, from 88.1% → 90.9% (89.2% slot-costed). The respective increases in individual mastery are from 63% to 90% for specialists and 9% to 13% for solo learners mastering all six. At N = 50, uninterrupted continuity without support is 76% for specialists and 62% for solo generalists, rising with support to 100% and 70–74%, respectively.
+In a comparison with 50 seeds (Test 3, 9,000 worlds, six four-step modules), the assigned specialists pool their individual modules while solo generalists must each master all six. For 10-person bands of specialists the late availability is only 7.9%, against 49.2% for solo generalists. At N = 25, ten years of support reverse the ranking: among specialists, from 83.4% to 98.3% (97.4% slot-costed), and among solo generalists, from 88.1% → 90.9% (89.2% slot-costed). The respective increases in individual mastery are from 63% to 90% for specialists and 9% to 13% for solo learners mastering all six. At N = 50, uninterrupted continuity without support is 76% for specialists and 62% for solo generalists, rising with support to 100% and 70–74%, respectively.
 
-The generalists in this first experiment could not pool what they knew. I therefore repeated the comparison with teams in which different people could supply different parts of the tool. One team learns the crafts in a fixed sequence. In another, each learner chooses a scarce skill whenever she starts a new learning episode. Assigned specialists keep the craft allocated to them at birth. In the follow-up all groups start with every craft represented and support draws on adult teaching time. I used 200 fresh histories per condition for the comparisons in Figure 5.
+The solo generalist has to make every part of the tool herself. What happens if several generalists can pool what they know? I compare a team learning in a fixed sequence with one in which each learner chooses a scarce skill at the beginning of a learning episode. Assigned specialists keep the craft allocated to them at birth. In Figure 5 all groups start with every craft represented and support draws on adult teaching time. Each estimate uses 200 histories.
 
 If learners can form teams and there are 25 people, assigned specialists can produce the tool in 82.69% of late years in the absence of extra practice, compared with 87.97% for teams learning in a fixed sequence (−5.28 pp). When early practice is paid for in teaching time, availability rises to 97.31% and 91.44%, respectively (+5.87 pp for assigned specialists). This is a shift of +11.15 percentage points in their relative advantage (paired bootstrap 95% interval 9.05 to 13.27). If only adults can participate in making the tool, however, the supported difference becomes −0.12 points (−1.37 to 1.12). With flexible allocation of learning toward the skills that are scarce in the group, coverage of all specialties is 100% of observed late years under both practice schedules.
 
@@ -118,9 +126,13 @@ Figure 5. Teams pooling their skills. Panel A compares late availability in band
 
 How much of the difference between 98.7% availability and 15% continuity in Figure 5 arises from observing the bands for twice as long when measuring continuity? Restricting both measures to the last 500 years, I found that 40% of the unsupported bands could make the tool every year. Of the 200 bands, 111 could make it in at least 95% of those years and still experienced an interruption. With support, 93.5% went through the same 500 years without a gap, a difference of 53.5 percentage points (paired 95% bootstrap interval 46 to 61).
 
+The death of the last practitioner may escape even an annual census. In 100 paired histories I recorded the holders of all six crafts both at the census and immediately after deaths. I also recorded each learner’s contacts with tutors during the episode in which she succeeded. A practitioner has a possible link to a founder if a tutor in that episode held such a link for the same craft. A contact tells us whom the learner could have learned from. She might have succeeded on her own.
+
+With free provision from age ten, 14 of the 100 bands had every craft at each census. Ten retained every craft immediately after every round of deaths. Only nine had a practitioner of each craft with a possible link to a founder at every census. With provision from birth the corresponding counts were 93, 92 and 88. A band can therefore pass the annual test even when the last practitioner dies and somebody learns the craft in time for the next count.
+
 ## 5.2 When does an additional opportunity to practice help?
 
-What difference would it make if we waited until the child was ten before providing for her practice? To make the comparison I first had to separate several changes I had made together in Figure 5. I started again with 200 fresh histories per condition, six four-step specialties and 40 people. In the last column of Table 1 I apply the same age restriction to production throughout, including in the original baseline.
+The arrangements in Figure 5 differ in several respects. Table 1 separates the contributions of survival, eligibility to teach and try again, additional practice and the use of a teaching slot to provide for a learner. Each row retains the rules in the rows above it. I use 200 paired histories of bands of 40 and count producers aged ten or older separately under every arrangement.
 
 Table 1. Percentage of bands able to make the tool at every annual observation over 1,000 years. Each row retains the changes introduced above it.
 
@@ -132,15 +144,27 @@ Table 1. Percentage of bands able to make the tool at every annual observation o
 | D | Extra practice at ages 0–9 | 86.5% | 26.0% |
 | E | Charge a teaching slot for support | 88.5% | 29.5% |
 
-Introducing the juvenile survival schedule while retaining the same expected lifetime actually reduced continuity. By far the largest change came when I offered younger learners additional attempts (81 percentage points, 95% interval 75 to 86.5). Charging a teaching slot for each supported learner subsequently changed continuity by two points (−4 to 8). These differences depend on the order in which I introduced the rules. The 18% and 88.5% in this series repeat the design of the 15% and 87% comparison on different seeds.
+Allowing for juvenile mortality at the same expected lifetime reduced continuity. With the survival and eligibility rules in place, additional practice raised continuity by 81 percentage points (95% interval 75 to 86.5). Charging a teaching slot changed it by a further two points (−4 to 8). The size of each contribution depends on the order in which the rules enter the comparison.
 
-I then kept the survival schedule and the age at which people could teach and retry abandoned crafts fixed. In a further 200 histories per condition I offered twelve additional attempts a year for ten years, beginning either at birth or at age ten. Neither offer used a teaching slot. With no offer, 4% of the bands retained all six specialties throughout. With the earlier offer 89% did so, compared with 20% with the later one (difference 69 points, 95% interval 61.5 to 76.5).
+At a budget of 100 and a five-year wait, 7% of bands retained the six crafts throughout 1,000 years without additional practice. With free provision from birth, 89% did so. Starting at five gave 37.5%, at ten 14.5% and at fifteen 17.5%. The earliest offer gave the highest observed continuity in all 20 combinations of budget and waiting time. There is little reason to expect each year of delay to cost the band the same amount. A learner of fifteen may be ready to try again after spending much of the preceding five years waiting.
 
-Part of the advantage might seem to lie in having children available to help make the tool. Counting only producers aged ten or older, continuity was 34.5% with the earlier offer and 1.5% with the later one (difference 33 points, 26 to 39.5). A child could therefore contribute to the band’s subsequent ability to make the tool even if she spent her first ten years entirely out of production.
+Of the 120 additional attempts on offer, learners used an average of 74.16 when provision began at birth and 29.19 when it began at ten. Death, prior mastery and the wait before a new episode each reduced what the learner could use. When I reduced the early offer sufficiently to bring use to 29.34 and 29.19 attempts per birth respectively in the paired comparison, 35% of the bands with early provision kept all six crafts, compared with 17% of those with later provision. The difference was 18 percentage points (11.3 to 24.7). Counting only holders aged ten or older left 14 of 300 bands in the early group and seven in the later group, a difference of 2.3 points (−0.3 to 5.0).
 
-There is no age premium on learning in these calculations. A learner waiting for the later offer may die, master the skill or exhaust her budget for an episode before the offer arrives. Giving people the same opportunity on paper can leave them with quite different opportunities to use it. Whether an hour of practice at one age is worth more than an hour at another remains open.
+![Figure](figures_v3/image8.png)
 
-## 5.3 Who knew the craft to begin with?
+Figure 6. Difference in uninterrupted coverage of all six crafts between provision from birth and from age ten, in percentage points. Darker cells indicate larger advantages to starting early. Each cell compares 200 paired histories in A and 300 in B. In B I adjust the early offer separately for each cell. The largest difference in use is 0.56 attempts per birth.
+
+At a budget of 100 (Figure 6), extending the wait from one year to ten increased the advantage of the early offer from 55.5 to 81.5 points. Halving the budget reversed the direction of this change. The advantage fell from 47.5 to 17.5 points. With fewer attempts before exhausting the budget, even a child receiving support from birth can spend much of her childhood waiting to try again.
+
+At a budget of 50 and a one-year wait, bringing average use together still left a difference of 45.3 points (38.7 to 52.0). At 100 and a ten-year wait, the later group used fewer than seven of the additional attempts per birth. Reducing early provision to that level left 2.3% of the early and 3.3% of the later bands continuously capable (difference −1.0 point, −3.7 to 1.7). Here we learn very little about the relative merits of the two ages. Almost everybody lost a craft under either arrangement.
+
+## 5.3 What can be learned from a mistake?
+
+The learner in Figure 1 can fail to make the adhesive without knowing which part of the preparation went wrong. Suppose instead that she can identify one of her mistakes. I give each of four steps five possible settings. In one version a failed trial identifies an incorrect setting that the learner can rule out. In another she receives information about the success of each choice and occasionally tries an alternative. In a third she can copy one of a teacher’s settings, sometimes incorrectly, and receives feedback on her own work.
+
+When a trial cost ten units of effort, 97% to 100% of the bands could make the tool throughout the simulation even without extra practice. There was very little left for an early start to accomplish. At twenty units, the advantages of starting at birth over starting at ten were 29 points with an identified error (21 to 38), 30 with separate rewards for each step (21 to 39) and 15 with imperfect copying (8 to 22). Each comparison uses 100 paired histories. I have no independent measure of how many trials at making a compound adhesive would correspond to either cost.
+
+## 5.4 Who knew the craft to begin with?
 
 In the team comparison in Figure 5 the founding members of a team learning in sequence already know all six crafts. Each assigned specialist knows one. I therefore started every team of 25 with one skill per person and distributed the six crafts as evenly as possible. Without support the assigned specialists could produce the tool in 82.94% of late years and the team learning in sequence in 88.95%. With support the corresponding figures were 97.08% and 92.15%. The change in their relative position was 10.94 points (95% interval 9.21 to 12.76). None of the 200 supported bands of assigned specialists went through all 1,000 years without an interruption.
 
@@ -148,23 +172,27 @@ Must a specialist master a second craft to improve on the assigned arrangement? 
 
 I also gave just one founder in a band of 40 the first specialty and distributed the other five among the remaining 39. For assigned specialists the proportion retaining all six skills throughout fell from 18% to 13.5% without support and from 88.5% to 83.5% with it. Every band could still make the tool at the outset. How such a band first acquired the repertoire is a different question.
 
-## 5.4 How many people are enough?
+How would a learner know which craft the band was likely to lose? Among supported bands of 40, assigning a scarce craft at birth gave 88.5% continuity and allowing a new choice at each learning episode gave 94%. With counts in error by up to two practitioners the figures were 85.5% and 91%. With counts five years old they fell to 14.5% and 30%. Consulting only eight local positions in the band gave 54.5% and 70.5%. Each comparison uses 200 histories and allows each member to hold just one skill.
 
-The band size required for continuity in the simulations depends on the technology that the band maintains. Figure 6 gives the proportions of groups that maintain uninterrupted 1,000-year capability at each population size for technologies requiring 2, 6, 12 and 20 specialties of four steps apiece (200 runs per point, 95% Wilson intervals). Table 2 records the first band size at which 90% continuity is achieved at each of the eight complexity levels tested.
+A learner who chooses again has little to gain from doing so at random. In supported bands of 25, assigned and flexible specialists choosing at random could make the tool in 69.81% and 69.55% of late years respectively (difference for flexible learners −0.26 points, −2.66 to 2.17). With current counts they could do so in 97.30% and 98.27%. A count five years old may direct several learners to a craft that others have since mastered.
+
+## 5.5 How many people are enough?
+
+The band size required for continuity in the simulations depends on the technology that the band maintains. Figure 7 gives the proportions of groups that maintain uninterrupted 1,000-year capability at each population size for technologies requiring 2, 6, 12 and 20 specialties of four steps apiece (200 runs per point, 95% Wilson intervals). Table 2 records the first band size at which 90% continuity is achieved at each of the eight complexity levels tested.
 
 These crossings depend on the tested grid and on sampling variation in the observed rates. In the exploratory five-step stress test, none of 1,280 runs across 32 cells maintained uninterrupted capability. Each cell contained 40 runs, so zero observed successes still allows a nonzero probability of continuity.
 
 ![Figure](figures_v3/image6.png)
 
-Figure 6. Uninterrupted 1,000-year continuity as a function of group size for 2, 6, 12, and 20 four-step specialties (assigned roles, slot-costed support, 200 runs per point with 95% Wilson intervals). Dashed lines show adult-only production under supported practice; horizontal dotted line marks 90% continuity.
+Figure 7. Uninterrupted 1,000-year continuity as a function of group size for 2, 6, 12, and 20 four-step specialties (assigned roles, slot-costed support, 200 runs per point with 95% Wilson intervals). Dashed lines show adult-only production under supported practice; horizontal dotted line marks 90% continuity.
 
 Table 2. First tested group size reaching 90% uninterrupted 1,000-year continuity (four-step specialties, assigned roles, all skilled ages contributing, 200 runs per point). Coarse grid values are observed crossings, not exact cutoffs.
 
-| Upkeep per skill | One skill | Two skills |
+| Specialties | Without support | With support |
 | --- | --- | --- |
-| 5 attempts | 91% | 100% |
-| 8 attempts | 91% | 75% |
-| 6 | 66 (finer sweep: 58) | 42 |
+| 2 | 18 | 14 |
+| 4 | 44 | 28 |
+| 6 | 66 | 42 |
 | 8 | 88 | 56 |
 | 10 | 110 | 90 |
 | 12 | 132 | 108 |
@@ -175,16 +203,16 @@ For a tool with six complementary four-step specialties the observed 90% continu
 
 To see how readily a crossing might move, I resampled whole seed histories 10,000 times, retaining each seed across the population grid. For six specialties with support, the first observed crossing occurred at 42 people in 9,249 resamples and at 54 in the remaining 751. For twenty specialties without support it occurred at 220 in 2,914 resamples and at 260 in 7,086. Resampling cannot tell us what happens at the intervening sizes we never tried.
 
-## 5.5 The cost of a backup
+## 5.6 The cost of a backup
 
 A person with two skills has twelve ordinary practice attempts a year. If each skill takes five to keep current, she can maintain both with two attempts to spare. At eight apiece she is four short. I compared these two cases under the same rule for losing a skill when practice falls short. Each person in the comparison can reconsider which craft to learn.
 
 Table 3. Uninterrupted capability in supported bands of 40 over 1,000 years. Figures are percentages of 100 paired histories per condition. The last column gives the change from allowing a second skill and its pointwise 95% paired bootstrap interval in percentage points.
 
-| Maintenance regime | 1 flexible skill | 2 flexible skills (backup) | Adult-only continuity (2 skills) |
+| Upkeep per skill | One skill | Two skills | Difference (points) |
 | --- | --- | --- | --- |
-| Modest upkeep + 1% annual loss (mid) | 32% (24–42%) | 97% (92–99%) | 76% |
-| Upkeep exceeds ordinary practice (highoverload) | 91% (84–95%) | 75% (66–82%) | 21% |
+| 5 attempts | 91% | 100% | +9 (4 to 15) |
+| 8 attempts | 91% | 75% | −16 (−27 to −6) |
 
 The advantage of keeping a second skill fell by 25 percentage points (95% interval −34 to −17). I stipulated that a shortfall placed each skill at risk. What I wanted to find out was whether the band could still gain enough from having a second person available to compensate for the additional losses. In these two cases the answer changes. The comparison gives us no empirical estimate of the cost of keeping a craft current.
 
@@ -192,7 +220,7 @@ The choice of a forgetting rule matters. With modest upkeep and an independent 1
 
 ## 6. Archaeological Repertoires and Distinguishing Mechanisms
 
-## 6.1 Negative null result on presence-absence toolkits
+## 6.1 What can the presence of a tool tell us?
 
 Paige and Perreault (2024) code the manufacturing procedures in 64 archaeological-coded sequences spanning the Pleistocene and Holocene, including a Hawaiian adze reconstruction. When I take those procedures as presence-absence data, 46 of the 50 post-600 ka sequences fall on the solver's mathematical floor (b∗ = 2). Neither a fixed-margin Curveball shuffle (p = 0.930) nor a count-matched date shuffle (p = 0.505) provides evidence that the mean bottleneck is unusually low under its stated null. The problem with this form of evidence is that it identifies which procedures have been documented within an assemblage. It does not identify how many separate techniques a learner must acquire simultaneously to execute a new craft, so the procedure count alone cannot tell us if the hardest step in learning had become shorter.
 
@@ -202,13 +230,13 @@ To illustrate what happens if skills in organic crafts are carried over to other
 
 ![Figure](figures_v3/image7.png)
 
-Figure 7. Accessibility in reconstructed Paleolithic craft repertoires. Panel A: minimum-bottleneck jump across six craft sets with no shared repertoire (nominal phases), stone and fire alone, and the full reconstructed organic repertoire. Panel B: sensitivity across all 512 equally weighted subsets of organic intermediates for the MSA bow-and-arrow set (holding stone and fire fixed), yielding a median bottleneck of 5 phases.
+Figure 8. Accessibility in reconstructed Paleolithic craft repertoires. Panel A: minimum-bottleneck jump across six craft sets with no shared repertoire (nominal phases), stone and fire alone, and the full reconstructed organic repertoire. Panel B: sensitivity across all 512 equally weighted subsets of organic intermediates for the MSA bow-and-arrow set (holding stone and fire fixed), yielding a median bottleneck of 5 phases.
 
-With only stone and fire skills shared, the 19-phase MSA bow and arrow's bottleneck falls from 19 to 14 phases (Figure 7). There are several organic intermediates, such as ochre kits known at 164 ka Pinnacle Point and 100 ka Blombos (Marean et al., 2007; Henshilwood et al., 2011), wooden shafts from Schöningen and cordage from ~41–52 ka Abri du Maras (Hardy et al., 2020). The latter two sites are treated strictly as proxies for the existence of perishable Pleistocene crafts under preservation bias, without positing local precursors to the South African MSA.
+With only stone and fire skills shared, the 19-phase MSA bow and arrow's bottleneck falls from 19 to 14 phases (Figure 8). There are several organic intermediates, such as ochre kits known at 164 ka Pinnacle Point and 100 ka Blombos (Marean et al., 2007; Henshilwood et al., 2011), wooden shafts from Schöningen and cordage from ~41–52 ka Abri du Maras (Hardy et al., 2020). The latter two sites are treated strictly as proxies for the existence of perishable Pleistocene crafts under preservation bias, without positing local precursors to the South African MSA.
 
-Including the entire organic repertoire reduces the bottleneck to 3 phases. Some intermediate components are of uncertain standalone utility, so an exhaustive ablation uses all 512 equally weighted organic subsets with stone and fire held constant. The median bottleneck for the bow and arrow is 5 phases (Figure 7B). These 512 subsets are for sensitivity analysis, and cannot be read as historical frequencies. Nor are operational phases equivalent to the five-option search steps. In these reconstructions, omitting perishable crafts from the repertoire increases the apparent learning leap involved in a composite tool.
+Including the entire organic repertoire reduces the bottleneck to 3 phases. Some intermediate components are of uncertain standalone utility, so an exhaustive ablation uses all 512 equally weighted organic subsets with stone and fire held constant. The median bottleneck for the bow and arrow is 5 phases (Figure 8B). These 512 subsets are for sensitivity analysis, and cannot be read as historical frequencies. Nor are operational phases equivalent to the five-option search steps. In these reconstructions, omitting perishable crafts from the repertoire increases the apparent learning leap involved in a composite tool.
 
-How much of what she knows about making a net can a learner use in making a bowstring? In Figure 7 I varied the crafts available to her. I now give her access to all 13 intermediate crafts and vary how much she can carry from one to another. On completing an intermediate craft she retains each of its phases for use elsewhere with probability p. I draw once for each craft and phase. Once she has acquired a transferable skill she keeps it.
+How much of what she knows about making a net can a learner use in making a bowstring? In Figure 8 I varied the crafts available to her. I now give her access to all 13 intermediate crafts and vary how much she can carry from one to another. On completing an intermediate craft she retains each of its phases for use elsewhere with probability p. I draw once for each craft and phase. Once she has acquired a transferable skill she keeps it.
 
 Across 1,000 paired draws the median bottleneck for the bow was 19, 10, 6, 4 and 3 phases at transfer probabilities of 0, 0.25, 0.50, 0.75 and 1. At 0.50 it ranged from 3 to 11. Requiring the learner to complete certain crafts before beginning others, including cordage before the bowstring, left the result unchanged in every paired comparison (Appendix B.9). This imposes an order on products. The order of operations within each product remains unspecified.
 
@@ -222,29 +250,33 @@ Novice skill versus chronological age. At Upper Paleolithic Solvieux the spatial
 
 The age at which juveniles could contribute. Fossil dental histology indicates a prolongation of childhood growth among Middle and Late Pleistocene Homo (Smith et al., 2010). The recent work on early Homo at Dmanisi, however, suggests a mosaic evolution of extended dental and somatic development before the appearance of Homo sapiens (Zollikofer et al., 2024). A test of the support for early practice therefore needs evidence of what juveniles do in the workshop, as well as their life-history timing.
 
-Apparent interruptions in the record. In earlier simulations of archaeological sampling on the South African coast (calibrated to 17 excavated sites), a continuous tradition with no actual loss gave rise to repeated apparent gaps of at least 5,000 years in 70% of the simulated archaeological records (RESULTS_p18.md). The apparent "flickering" of MSA technologies could thus reflect episodes of genuine loss or the sparse sampling of largely continuous traditions.
+Apparent interruptions in the record. In simulations of archaeological sampling on the South African coast (calibrated to 17 excavated sites), a continuous tradition with no actual loss gave rise to repeated apparent gaps of at least 5,000 years in 70% of the simulated archaeological records (RESULTS_p18.md). The apparent "flickering" of MSA technologies could thus reflect episodes of genuine loss or the sparse sampling of largely continuous traditions.
 
-Recovery through contact with other bands. The groups modeled in this paper are closed. Seasonal congregation of bands (in earlier runs lunar scheduling improved the accuracy of meetings by 26% at intervals of 120 days), coastal dispersal out of Africa and reintroduction of a missing skill from a neighboring band remain hypotheses to be investigated.
+Recovery through contact with other bands. I have treated the bands as closed. At a seasonal gathering, a person who has failed repeatedly to make an adhesive might encounter somebody who knows how to make it. In such a case what appears locally to be a rediscovery may be an instance of transmission at a larger geographical scale.
 
-## 7. Discussion and Limitations
+## 7. Discussion
 
-A child who takes up cordage rather than adhesive making could spend her entire working life as a specialist. What matters for the band is whether she takes up the craft somebody will be needed to perform. The results in Table 4 suggest why we might reach quite different conclusions about the usefulness of specialization according to when that choice is made, what the learner knows about the work of others and how often she can reconsider it.
+If the last person who knows how to make a bowstring dies on Tuesday and somebody else works out how to make one on Thursday, it would take an unusually well-timed visit to discover that the band had lost the craft. Yet we might be able to establish quite readily that the two makers had never met. Adding people to a band could have given the first maker somebody to teach. It could equally well have increased the chances of somebody working out how to make the string on Thursday.
 
-Table 4. What changes across the experiments? Several models share a learning process. Agreement among them gives us a check on the assumptions I varied.
+Table 4. Conditions under which a band retains a craft or recovers it.
 
-| Claim | Evidence in this package | Judgment & scope limit |
+| Comparison | Finding | Qualification |
 | --- | --- | --- |
 | Population size | Larger groups more often retained a full set of specialists. | At a bottleneck of five, raising population changed individual prevalence little. |
-| Timing of practice | Continuity at 40 people was 89% with the early offer and 20% with the later one. | Actual attempts used can differ. The model gives no biological advantage to children. |
-| Choice of craft | At 25 people, flexible one-skill learners exceeded assigned specialists in availability with and without support. | Both observe scarcity. Only the flexible learner can reconsider. |
+| Age at provision | At the reference budget and wait the advantage was 74.5 points for equal offers and 18 for similar use. | With useful feedback, nearly all bands can succeed without support at low trial costs. |
+| Choice of craft | With five-year-old counts, allowing a new choice raised continuity from 14.5% to 30%. | With current counts the figures were 88.5% and 94%. |
 | Backup skills | The advantage of a second craft changed from +9 to −16 points. | The model specifies how inadequate upkeep leads to loss. |
 | Transfer between crafts | The median bow bottleneck fell from 19 phases to 6 at half transfer and 3 at full transfer. | The phases and the transfer rule depend on the reconstruction. |
 
-Model years, attempt budgets and maintenance costs are hypothetical (without calibration to calendar time or calories). The tau = 10 schedule can provide up to 24 physical attempts annually instead of 12 when support and an eligible target are available, charges only A = 12 to the budget and raises adult mortality hazard slightly to hold expected lifespan at 45.5 years. The workshop traces are free to read and accurate, whereas companion runs suggest that noisy or misleading traces quickly reduce the benefit. Flexible learners know which skills are scarce, with no cost of obtaining accurate information. Neither the number of years a band can make a tool nor its uninterrupted coverage of skills traces the actual transmission of knowledge from teacher to learner; a lost skill can be learned again independently.
+The value of providing for a child depends partly on what she would have been doing in the absence of provision. For a child who can identify her mistakes and try again tomorrow, the additional practice may be redundant. For another who has exhausted her practice budget and must wait several years for an opportunity to try again, the same provision may arrive too late. A model year has no calibrated equivalent in the time it took to learn a particular Paleolithic craft. The interval between attempts is as much an assumption as the number of attempts required.
 
-I have held expected lifetime constant. The expected number of adult periods from birth falls from 45.5 to about 36 when the juvenile stage lasts ten years. The fixed age comparison in Table 1 allows us to distinguish who can contribute from who has learned the craft. It leaves open how children in a particular community actually divided their time.
+The comparisons also leave out the work involved in finding out what other people know. The learner who consults a current count can act on a skill acquired moments before her turn. The learner consulting an old count cannot. It is quite possible that in a small community one learns of a shortage in the course of doing the work itself. The simulations give no indication of how often this happened. Nor does holding expected lifetime at 45.5 years hold the time available to teach constant. With ten years of juvenile life, the expected number of adult periods from birth falls to about 36.
 
-Suppose we visited a band on a single occasion and found it making the tool. We would have been very likely to do so under either arrangement in Figure 5. To discover what the additional practice had bought the band we would have had to ask when it last found itself unable to make one of the parts. To establish who taught whom we would have to ask a different question again.
+## 8. Conclusion
+
+Had we sampled the bands of 40 at a random date in the last 500 years, we would have found almost every one of them able to make the tool. Following the same bands through those years we would have seen three in five lose at least one of the crafts. What we are likely to conclude about the persistence of a technology depends as much on the question we put to the evidence as on the frequency with which we find the tool.
+
+A child need learn no faster than an adult for the time at which she takes up a craft to matter. She may have more occasions to practice, be able to contribute while still a child or meet a practitioner who will have died by the time she is ten. Which of these opportunities she has depends on the organization of work in the band. In considering how a community kept a complicated technology, I would want to know how long a learner had to wait after a failed attempt and who was still there to help her when she tried again.
 
 ## Appendix A. Model Variables Anchored to the Literature
 
@@ -295,63 +327,53 @@ This gives L = 45.50185 model years (q_a(10) = 0.975133 vs. q_0 = 0.978023). Eac
 
 ## B.7 Collective O-Ring Availability & Continuity
 
-For a technology requiring M specialties, C(y) = 1 if and only if every specialty m in {1..M} is held by at least one eligible member before deaths in year y (in the original comparisons, either all living ages or those aged at least tau, with the adult cutoff at 10 under support and 0 without it). Otherwise C(y) is 0. Late availability is the mean of C(y) over y = 500..999, and uninterrupted continuity holds if min_{y=0..999} C(y) = 1. In Table 1 and the later timing comparison I score production twice, first counting all holders and then only those aged at least ten, regardless of tau.
+For a technology requiring M specialties, C(y) = 1 if and only if every specialty m in {1..M} is held by at least one eligible member before deaths in year y (in the original comparisons, either all living ages or those aged at least tau, with the adult cutoff at 10 under support and 0 without it). Otherwise C(y) is 0. Late availability is the mean of C(y) over y = 500..999, and uninterrupted continuity holds if min_{y=0..999} C(y) = 1. In Table 1 and the comparisons of starting ages I score production twice, first counting all holders and then only those aged at least ten, regardless of tau.
 
 ## B.8 Founders, assignment and the order of events
 
-In the December follow-up all founders start at age ten. Under the original distribution, assigned and flexible one-skill founders divide the six crafts cyclically. Sequential and flexible six-skill founders hold all six. I also start everyone with one craft, either in a balanced distribution or with one holder of the first craft and the remaining founders distributed cyclically over the other five. The balanced distribution duplicates the original for the two one-skill arrangements.
+In the comparisons of founding skills and starting ages, all founders start at age ten. Under the original distribution, assigned and flexible one-skill founders divide the six crafts cyclically. Sequential and flexible six-skill founders hold all six. I also start everyone with one craft, either in a balanced distribution or with one holder of the first craft and the remaining founders distributed cyclically over the other five. The balanced distribution duplicates the original for the two one-skill arrangements.
 
 Where forgetting applies I draw losses before teaching. I shuffle the order of the people in the band, allocate support from the available teaching slots where required and let each person work in turn. A flexible learner chooses among the least represented eligible crafts at the start of an episode, with random ties. The next learner can observe a skill just acquired. The fixed sequence instead takes the first eligible craft in a common order. I record coverage after learning and before mortality. Each death brings in a new learner. I assign incoming specialists a scarce craft using counts among the survivors, with ties settled at random.
 
 In the exploratory comparisons in Table 3 a change of craft costs up to six remaining practice units. For h skills at a fee of f units each, annual loss risk per skill is zero if hf ≤ 12 and 0.25 × (1 − 12/(hf)) otherwise. I assess this risk against ordinary capacity before adding any bonus. I then deduct upkeep on the remaining skills from the time available for practice, including the bonus. In the separate 1% comparison each skill costs three units and loss occurs independently of the shortfall.
 
+In a separate comparison of 500 paired histories I offer 3.9 extra attempts a year from birth or twelve from age ten. Learners use 29.10 and 29.21 attempts per birth respectively over cohorts with twenty years of potential observation. The difference in continuity is 16.8 points (11.6 to 22.0) across all ages and 2.0 (0.0 to 4.0) among holders aged ten or older. With twelve attempts offered at both ages the corresponding differences are 73.0 and 36.0 points. In a further 200 pairs with the full offers, 89% of bands retain all six crafts under early provision and 20% under later provision.
+
 ## B.9 Transfer and prerequisites
 
 For each draw I fix a random number for every intermediate craft and phase and reuse it at all five transfer probabilities. At a proposed bottleneck I complete each eligible craft once and pool its transferable phases, iterating until no further craft qualifies. The ordered version requires a flake before an unstrung bow, a shaft before an arrow shaft, cordage before a bowstring and fire before adhesive. A hafted arrow requires a bladelet, adhesive, arrow shaft and bowstring. The final target requires the unstrung bow, bowstring and hafted arrow. These are illustrative restrictions. A separate search over states agreed in 40 checks.
 
-## Appendix C. Code Architecture, Archive Integrity, and Reproduction
+## B.10 Practice, information and tutor contacts
 
-The simulation code, individual histories and verification files are in the Pinnacle Point repository on the explore/ecology-acquisition-theory branch. The December 23 experiments are archived at commit 9f631d3c in publication/theory/followups/dec23.
+A grant lasts from age s through s + 9. I spend bonus attempts before ordinary attempts. I debit only ordinary attempts against the episode budget. A failure in year y permits a new episode from year y + r, subject to the minimum age of ten. The matched early offer lies between zero and twelve attempts per year. The difference in mean bonus use between schedules was at most 0.56 attempts per birth across the 20 paired comparisons. The bootstrap conditions on the chosen offer. It does not include uncertainty from selecting it.
 
-## C.1 Protocol Provenance (Original Suites vs. Follow-up Archive)
+For a delayed count I use the band at the beginning of the specified earlier year. For a local count I use the learner’s position and the next seven positions, wrapping around the end of the list. The annual census precedes mortality. An additional count immediately after deaths includes the final mortality step. I retain possible founder links acquired through tutor contact during the successful episode, separately for each craft. A new holder can restore annual coverage without restoring a link.
 
-The archive distinguishes the original prospective suites from the retrospective controls and exploratory stress tests. Some of the runs use the same engines and replay original seeds, so adding counts from the two layers without deduplication would overcount the simulated histories.
+In the component models I accumulate effort until a joint trial is affordable. The feedback rule selects one incorrect component at random after failure. The reward rule explores with probability 0.25 per component and otherwise chooses a setting with the highest estimated reward, breaking ties at random. In copying, an instruction gives the correct setting with probability 0.8 and a uniform draw otherwise. The resulting probability of a correct setting is 0.84. I vary effort per trial from five to thirty in steps of five and examine forty on separate seeds. The alternatives change the information available to the learner as well as the difficulty of the task.
 
-## Original prospective suites (commit d94e0b34):
+## Appendix C. Data and replication
 
-publication/theory/three_way_v3/ — 28,800 validation + 4,800 calibration mobile-workshop worlds (SHA256SUMS verified; 5/5 unit tests pass).
+The code and simulation histories are in publication/theory on the explore/ecology-acquisition-theory branch of github.com/TreyModels/pinnacle-point-models. The replication guide in that directory identifies the files for each comparison. The archived designs distinguish the questions specified in advance from those suggested by the results.
 
-publication/theory/hidalgo_three_way/ — 27,000 worlds across Tests 1 (4,800), 2 (6,000), 2b (7,200), and 3 (9,000) (SHA256SUMS verified; 19/19 unit tests pass).
+## C.1 Simulation designs
 
-publication/theory/empirical/ — Paige & Perreault (2024) 64-sequence null analysis (analyze.py) and 6 reconstructed Paleolithic craft repertoires (directed_chains.py).
+The prospective designs cover 27,000 histories of individual learning, surplus and specialization in hidalgo_three_way and 28,800 validation histories with 4,800 calibration histories in three_way_v3. The latter supply the workshop comparisons. The empirical directory contains the analysis of 64 sequences from Paige and Perreault (2024) and the six reconstructed craft repertoires.
 
-Follow-up sensitivity & continuity archive (commit 7380c895, publication/theory/followups/, 90 manifest files SHA-256 verified):
+The exploratory designs in followups/previous and followups/bands contain 33,750 control histories and 22,200 histories at more closely spaced band sizes. The pooled production comparisons in followups/study use 47,920 histories. The files grid.csv and cost_summary.csv give the population and maintenance results, with paired intervals in paired.csv. I use the same histories for more than one question.
 
-followups/previous/ — 33,750 retrospective control runs (including n50.csv, t1.csv, thresholds.csv, and the 512-subset bow-and-arrow ablation repertoire.csv).
+## C.2 Paired comparisons
 
-followups/bands/ — 22,200 finer band-size runs (Runs.csv, Percentages.csv).
+The founding distributions, age schedules and transfer calculations are in followups/dec23. The founding design crosses five schedules, two band sizes, four learning arrangements and three founding distributions on 200 seeds. The transfer calculations use 1,000 draws at five probabilities under two orderings. I use 10,000 paired resamples for the age contrasts and population crossings and 20,000 for the additional contrasts from the pooling archive.
 
-followups/study/ — 47,920 runs in the earlier pooling study (24,320 population-sweep histories summarized in grid.csv, 12,000 maintenance/cost histories summarized in cost_summary.csv, 3,600 fresh 200-seed comparisons in check rows, and 8,000 exploratory refinement/overload follow-ups; 5,000 paired bootstrap resamples with pointwise 95% intervals in paired.csv).
-
-## C.2 Experiments of 23 December 2026
-
-I archived the new work under publication/theory/followups/dec23. The study directory contains the exploratory plan, 24,000 rows covering the five schedules, two band sizes, four learning arrangements and three founding distributions (seeds 2312700–2312899). After inspecting these results I ran the three timing conditions on seeds 2313000–2313199 (600 rows). The offer beginning at age ten lasts through age 19. In these runs ordinary teaching still requires a slot. Founders already hold their assigned skill.
-
-Within a comparison I reuse mortality draws and seed values. Subsequent learning draws can diverge. I resample whole matched seeds 10,000 times for the new contrasts and population crossings. For additional comparisons from the earlier archive I use 20,000 resamples in archive.py. Rows sharing seeds or duplicating founder conditions supply no additional independent replications. The transfer directory contains the 1,000 paired draws at five transfer probabilities under two orderings.
+The followups/continuity directory contains 75,300 condition-by-seed records. These include 10,800 workshop controls, 400 histories with tutor contacts, 19,500 practice and information comparisons, 12,600 learning-rule comparisons and 32,000 histories varying budgets, waiting periods and ages. I treat these designs as exploratory. The 20,000 equal-offer and 12,000 matched-use records use different seeds. I resample paired histories 5,000 times for the grid intervals. Repeated reference conditions and shared seeds cannot be counted as additional independent observations.
 
 ## C.3 Verification and reproduction
 
-From publication/theory/followups/dec23 run python3 archive.py. In study run python3 run.py, python3 analyze.py, python3 timing.py and python3 timing_summary.py in that order. In transfer run python3 experiment.py. The accompanying README gives software versions and output definitions.
+From publication/theory run bash check_paper.sh in the Python 3.10 environment described in the replication guide. This verifies the archive manifests, runs the model tests, replays the founding distributions, age schedules and transfer calculations, and regenerates the six continuity suites. The reference inputs remain in place. The empirical directory gives the source, checksum and separate commands for the archaeological data.
 
-Verify follow-up archive integrity: cd publication/theory/followups && sha256sum -c SHA256SUMS
+From publication/theory/followups/continuity install the packages in requirements.txt under Python 3.10 and run bash replicate.sh. The script regenerates the six suites in a temporary directory and checks the individual records against the archive. The grid directory gives means and paired differences for all combinations. The GitHub Actions workflow runs the same comparison when the package changes on the theory branch.
 
-Run directed-chain tests: python3 -m unittest discover -s publication/theory/empirical -p 'test_directed_chains.py' -v. Download the source CSV as specified in empirical/README.md, then run: python3 publication/theory/empirical/test_solver.py /path/to/paige-data.csv
-
-Run v3 mobile-workshop unit tests: python3 -m unittest discover -s publication/theory/three_way_v3 -p 'test_*.py' -v
-
-Run three-mechanism suite unit tests: python3 -m unittest discover -s publication/theory/hidalgo_three_way -p 'test_*.py' -v
-
-Replay 24 original follow-up verification cases: cd publication/theory/followups/study && python3 verify.py
+For the six suites alone, run bash replicate.sh from followups/continuity. The GitHub Actions workflow executes this comparison when the package changes on the theory branch. The grid directory contains the group means, paired differences and pointwise intervals for Figure 6.
 
 ## Appendix D. Supplement: Over-Aspiration Traps and Social-Threshold Freezes
 
