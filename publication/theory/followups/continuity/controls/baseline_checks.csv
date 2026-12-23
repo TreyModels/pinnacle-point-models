@@ -1,0 +1,13 @@
+config,matches
+"('A', 25, 'disjoint', 0, 0.0, 0, 'constant')",True
+"('A', 25, 'disjoint', 0, 0.0, 1, 'constant')",True
+"('A', 25, 'disjoint', 0, 0.0, 2, 'constant')",True
+"('A', 25, 'shared', 0, 0.0, 0, 'constant')",True
+"('A', 25, 'shared', 0, 0.0, 1, 'constant')",True
+"('A', 25, 'shared', 0, 0.0, 2, 'constant')",True
+"('B', 25, 'none', 1, 0.5, 0, 'constant')",True
+"('B', 25, 'none', 1, 0.5, 1, 'constant')",True
+"('B', 25, 'none', 1, 0.5, 2, 'constant')",True
+"('B', 25, 'trace', 1, 0.5, 0, 'constant')",True
+"('B', 25, 'trace', 1, 0.5, 1, 'constant')",True
+"('B', 25, 'trace', 1, 0.5, 2, 'constant')",True

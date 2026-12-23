@@ -1,0 +1,6 @@
+       continuity  no_missing_founder  no_post_loss  annual_without_founder  annual_with_loss
+arm                                                                                          
+A            13.0                   9            12                       4                 1
+E            87.0                  83            85                       4                 2
+early        93.0                  88            92                       5                 1
+late         14.0                   9            10                       5                 4

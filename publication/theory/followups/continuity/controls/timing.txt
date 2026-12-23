@@ -1,0 +1,2 @@
+Elapsed seconds: 56.8
+Worlds: 9600
